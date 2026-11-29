@@ -48,7 +48,7 @@ from faithfulmed.adk_pipeline import (
     SimplifyStep,
     VerifyStep,
     RefineStep,
-    readability,
+    ReadabilityStep,
     MODEL
 )
 from faithfulmed.agents.simplifier import simplify
@@ -61,7 +61,7 @@ if not os.environ.get("GEMINI_API_KEY"):
     os.environ["GEMINI_API_KEY"] = getpass.getpass("Enter your Gemini API key: ")
 os.environ["GOOGLE_GENAI_USE_VERTEXAI"] = "FALSE"
 
-RESULTS_FILE = Path("experiments/simplifier_ablation_results.csv")
+RESULTS_FILE = Path("experiments/simplifier_ablation2_results.csv")
 
 # --------------------------------------------------
 # Ablation Steps
@@ -114,15 +114,6 @@ class NoRagSimplifyStep(BaseAgent):
 # Pipeline Builders (Avoids cloning conflicts)
 # --------------------------------------------------
 
-def build_readability(prefix: str):
-    return LlmAgent(
-        name=f"{prefix}Readability",
-        model=MODEL,
-        description=readability.description,
-        instruction=readability.instruction,
-        output_key="text"
-    )
-
 def build_refine_loop(prefix: str):
     return LoopAgent(
         name=f"{prefix}RefineLoop",
@@ -135,7 +126,7 @@ pipeline_full = SequentialAgent(
     sub_agents=[
         ExtractAtomsStep(name="FullExtractor"),
         SimplifyStep(name="FullSimplifier"),
-        build_readability("Full"),
+        ReadabilityStep(name="FullReadability"),
         build_refine_loop("Full")
     ]
 )
@@ -145,7 +136,7 @@ pipeline_no_simplifier = SequentialAgent(
     sub_agents=[
         ExtractAtomsStep(name="NoSimpExtractor"),
         NoSimplifierStep(name="NoSimpSimplifier"),
-        build_readability("NoSimp"),
+        ReadabilityStep(name="NoSimpReadability"),
         build_refine_loop("NoSimp")
     ]
 )
@@ -155,7 +146,7 @@ pipeline_no_rag = SequentialAgent(
     sub_agents=[
         ExtractAtomsStep(name="NoRagExtractor"),
         NoRagSimplifyStep(name="NoRagSimplifier"),
-        build_readability("NoRag"),
+        ReadabilityStep(name="NoRagReadability"),
         build_refine_loop("NoRag")
     ]
 )
@@ -194,6 +185,7 @@ async def run_pipeline(agent, medical_text):
         "latency_seconds": latency,
     }
 
+# error handling
 async def run_with_retries(agent, medical_text, max_attempts=5):
     for attempt in range(1, max_attempts + 1):
         try:
