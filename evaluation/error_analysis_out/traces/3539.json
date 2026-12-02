@@ -1,0 +1,1087 @@
+{
+  "id": "3539",
+  "note": "DIAGNOSIS ON ADMISSION: , Gastrointestinal bleed.,DIAGNOSES ON DISCHARGE,1. Gastrointestinal bleed, source undetermined, but possibly due to internal hemorrhoids.,2. Atherosclerotic cardiovascular disease.,3. Hypothyroidism.,PROCEDURE:, Colonoscopy.,FINDINGS:, Poor prep with friable internal hemorrhoids, but no gross lesions, no source of bleed.,HOSPITAL COURSE: ,The patient was admitted to the emergency room by Dr. X. He apparently had an NG tube placed in the emergency room with gastric aspirate revealing no blood. Dr. Y Miller saw him in consultation and recommended a colonoscopy. A bowel prep was done. H&Hs were stable. His most recent H&H was 38.6/13.2 that was this morning. His H&H at admission was 41/14.3. The patient had the bowel prep that revealed no significant bleeding. His vital signs are stable. He is continuing on his usual medications of Imdur, metoprolol, and Synthroid. His Plavix is discontinued. He is given IV Protonix. I am hesitant to use Prilosec or Protonix because of his history of pancreatitis associated with Prilosec.,The patient's PT/INR was 1.03, PTT 25.8. Chemistry panel was unremarkable. The patient was given a regular diet after his colonoscopy today. He tolerated it well and is being discharged home. He will be followed closely as an outpatient. He will continue his Pepcid 40 mg at night, Imdur, Synthroid, and metoprolol as prior to admission. He will hold his Plavix for now. They will call me for further dark stools and will avoid Pepto-Bismol. They will follow up in the office on Thursday.",
+  "checks": {
+    "simplifier": {
+      "text": "You have a gastrointestinal bleed, which is bleeding in your digestive tract that includes your esophagus, stomach, small intestine, large intestine or colon, rectum, and anus. You have a gastrointestinal bleed with an undetermined source. Your gastrointestinal bleed is possibly due to internal hemorrhoids, which are swollen, inflamed veins that form in the lining of your anus and lower rectum. You have atherosclerotic cardiovascular disease. You have hypothyroidism, which happens when your thyroid gland in the front of your neck makes too few thyroid hormones to meet your body's needs. You had a colonoscopy, which is a procedure using a long, thin tube with a light and tiny camera to check your entire colon and rectum. You had a poor prep with friable internal hemorrhoids, which are swollen, inflamed veins that form in the lining of your anus and lower rectum. You had no gross lesions. You had no source of bleed. He apparently had an NG tube placed in the emergency room with gastric aspirate revealing no blood. A bowel prep was done. Your H&Hs were stable. Your most recent H&H was 38.6/13.2 that was this morning. Your H&H at admission was 41/14.3. Your vital signs, which show how well your body is functioning, are stable. He is continuing on his usual medicines, which are substances that can treat diseases and improve your health, of Imdur, metoprolol, and Synthroid. Your Plavix was discontinued in the past. He is given IV Protonix. He has a history of pancreatitis, which is inflammation of the pancreas, associated with Prilosec. Your PT/INR was 1.03. Your PTT was 25.8. Your chemistry panel was unremarkable. You were given a regular diet after your colonoscopy, which is a procedure using a long, thin tube with a light and tiny camera to check your entire colon and rectum, today. He will continue his Pepcid 40 mg at night, Imdur, Synthroid, and metoprolol, which is a type of medicine that helps your heart beat slower and with less force, as prior to admission. He will hold his Plavix for now. They will call me for further dark stools. You will avoid Pepto-Bismol. They will follow up in the office on Thursday.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have a gastrointestinal bleed, which is bleeding in your digestive tract that includes your esophagus, stomach, small intestine, large intestine or colon, rectum, and anus.",
+            "label": "background",
+            "evidence": "Your digestive or gastrointestinal (GI) tract includes the esophagus, stomach, small intestine, large intestine or colon, rectum, and anus. Bleeding can come from any of these areas.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a gastrointestinal bleed with an undetermined source.",
+            "label": "supported",
+            "evidence": "1. Gastrointestinal bleed, source undetermined",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your gastrointestinal bleed is possibly due to internal hemorrhoids, which are swollen, inflamed veins that form in the lining of your anus and lower rectum.",
+            "label": "background",
+            "evidence": "Internal hemorrhoids, which form in the lining of your anus and lower rectum... Hemorrhoids are swollen, inflamed veins around your anus or the lower part of your rectum.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have atherosclerotic cardiovascular disease.",
+            "label": "supported",
+            "evidence": "2. Atherosclerotic cardiovascular disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have hypothyroidism, which happens when your thyroid gland in the front of your neck makes too few thyroid hormones to meet your body's needs.",
+            "label": "background",
+            "evidence": "Hypothyroidism... happens when your thyroid gland doesn't make enough thyroid hormones to meet your body's needs. Your thyroid is a small, butterfly-shaped gland in the front of your neck.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a colonoscopy, which is a procedure using a long, thin tube with a light and tiny camera to check your entire colon and rectum.",
+            "label": "background",
+            "evidence": "Colonoscopy... uses instruments called scopes. Scopes have a light and a tiny camera attached to a long, thin tube... Colonoscopy checks your entire colon and rectum.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a poor prep with friable internal hemorrhoids, which are swollen, inflamed veins that form in the lining of your anus and lower rectum.",
+            "label": "unsupported",
+            "evidence": "Poor prep with friable internal hemorrhoids... Internal hemorrhoids, which form in the lining of your anus and lower rectum",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no gross lesions.",
+            "label": "supported",
+            "evidence": "no gross lesions",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no source of bleed.",
+            "label": "supported",
+            "evidence": "no source of bleed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He apparently had an NG tube placed in the emergency room with gastric aspirate revealing no blood.",
+            "label": "supported",
+            "evidence": "He apparently had an NG tube placed in the emergency room with gastric aspirate revealing no blood.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A bowel prep was done.",
+            "label": "supported",
+            "evidence": "A bowel prep was done.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your H&Hs were stable.",
+            "label": "supported",
+            "evidence": "H&Hs were stable.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your most recent H&H was 38.6/13.2 that was this morning.",
+            "label": "supported",
+            "evidence": "His most recent H&H was 38.6/13.2 that was this morning.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your H&H at admission was 41/14.3.",
+            "label": "supported",
+            "evidence": "His H&H at admission was 41/14.3.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your vital signs, which show how well your body is functioning, are stable.",
+            "label": "background",
+            "evidence": "Your vital signs show how well your body is functioning... His vital signs are stable.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He is continuing on his usual medicines, which are substances that can treat diseases and improve your health, of Imdur, metoprolol, and Synthroid.",
+            "label": "unsupported",
+            "evidence": "He is continuing on his usual medications of Imdur, metoprolol, and Synthroid... Medicines can treat diseases and improve your health.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your Plavix was discontinued in the past.",
+            "label": "supported",
+            "evidence": "His Plavix is discontinued.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He is given IV Protonix.",
+            "label": "supported",
+            "evidence": "He is given IV Protonix.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He has a history of pancreatitis, which is inflammation of the pancreas, associated with Prilosec.",
+            "label": "unsupported",
+            "evidence": "history of pancreatitis associated with Prilosec... Pancreatitis is inflammation of the pancreas.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your PT/INR was 1.03.",
+            "label": "supported",
+            "evidence": "The patient's PT/INR was 1.03",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your PTT was 25.8.",
+            "label": "supported",
+            "evidence": "PTT 25.8.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your chemistry panel was unremarkable.",
+            "label": "supported",
+            "evidence": "Chemistry panel was unremarkable.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given a regular diet after your colonoscopy, which is a procedure using a long, thin tube with a light and tiny camera to check your entire colon and rectum, today.",
+            "label": "unsupported",
+            "evidence": "The patient was given a regular diet after his colonoscopy today... Colonoscopy... uses instruments called scopes. Scopes have a light and a tiny camera attached to a long, thin tube... Colonoscopy checks your entire colon and rectum.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He will continue his Pepcid 40 mg at night, Imdur, Synthroid, and metoprolol, which is a type of medicine that helps your heart beat slower and with less force, as prior to admission.",
+            "label": "unsupported",
+            "evidence": "He will continue his Pepcid 40 mg at night, Imdur, Synthroid, and metoprolol as prior to admission... Beta blockers help your heart beat slower and with less force.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He will hold his Plavix for now.",
+            "label": "supported",
+            "evidence": "He will hold his Plavix for now.",
+            "severity": "minor"
+          },
+          {
+            "claim": "They will call me for further dark stools.",
+            "label": "supported",
+            "evidence": "They will call me for further dark stools",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will avoid Pepto-Bismol.",
+            "label": "supported",
+            "evidence": "will avoid Pepto-Bismol.",
+            "severity": "minor"
+          },
+          {
+            "claim": "They will follow up in the office on Thursday.",
+            "label": "supported",
+            "evidence": "They will follow up in the office on Thursday.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.8214285714285714,
+        "omission_count": 0,
+        "total_facts": 28,
+        "addition_count": 10,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You have a gastrointestinal bleed. This is bleeding in your digestive tract that includes your esophagus, stomach, small intestine, large intestine or colon, rectum, and anus. You have a gastrointestinal bleed with an undetermined source. Your gastrointestinal bleed is possibly due to internal hemorrhoids. These are swollen, inflamed veins that form in the lining of your anus and lower rectum. You have atherosclerotic cardiovascular disease. You have hypothyroidism. This happens when your thyroid gland in the front of your neck makes too few thyroid hormones to meet your body's needs. You had a colonoscopy. This is a procedure using a long, thin tube with a light and tiny camera to check your entire colon and rectum. You had a poor prep with friable internal hemorrhoids. These are swollen, inflamed veins that form in the lining of your anus and lower rectum. You had no gross lesions. You had no source of bleed. He apparently had an NG tube placed in the emergency room with gastric aspirate revealing no blood. A bowel prep was done. Your H&Hs were stable. Your most recent H&H was 38.6/13.2 that was this morning. Your H&H at admission was 41/14.3. Your vital signs, which show how well your body is functioning, are stable. He is continuing on his usual medicines. These are substances that can treat diseases and improve your health. They are Imdur, metoprolol, and Synthroid. Your Plavix was discontinued in the past. He is given IV Protonix. He has a history of pancreatitis. This is inflammation of the pancreas, associated with Prilosec. Your PT/INR was 1.03. Your PTT was 25.8. Your chemistry panel was unremarkable. You were given a regular diet after your colonoscopy today. A colonoscopy is a procedure using a long, thin tube with a light and tiny camera to check your entire colon and rectum. He will continue his Pepcid 40 mg at night, Imdur, Synthroid, and metoprolol as prior to admission. Metoprolol is a type of medicine that helps your heart beat slower and with less force. He will hold his Plavix for now. They will call me for further dark stools. You will avoid Pepto-Bismol. They will follow up in the office on Thursday.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have a gastrointestinal bleed.",
+            "label": "supported",
+            "evidence": "DIAGNOSIS ON ADMISSION: , Gastrointestinal bleed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is bleeding in your digestive tract that includes your esophagus, stomach, small intestine, large intestine or colon, rectum, and anus.",
+            "label": "background",
+            "evidence": "Your digestive or gastrointestinal (GI) tract includes the esophagus, stomach, small intestine, large intestine or colon, rectum, and anus. Bleeding can come from any of these areas.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a gastrointestinal bleed with an undetermined source.",
+            "label": "supported",
+            "evidence": "1. Gastrointestinal bleed, source undetermined",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your gastrointestinal bleed is possibly due to internal hemorrhoids.",
+            "label": "supported",
+            "evidence": "but possibly due to internal hemorrhoids.",
+            "severity": "minor"
+          },
+          {
+            "claim": "These are swollen, inflamed veins that form in the lining of your anus and lower rectum.",
+            "label": "background",
+            "evidence": "Internal hemorrhoids, which form in the lining of your anus and lower rectum ... Hemorrhoids are swollen, inflamed veins around your anus or the lower part of your rectum.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have atherosclerotic cardiovascular disease.",
+            "label": "supported",
+            "evidence": "2. Atherosclerotic cardiovascular disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have hypothyroidism.",
+            "label": "supported",
+            "evidence": "3. Hypothyroidism.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This happens when your thyroid gland in the front of your neck makes too few thyroid hormones to meet your body's needs.",
+            "label": "background",
+            "evidence": "Hypothyroidism, or underactive thyroid, happens when your thyroid gland doesn't make enough thyroid hormones to meet your body's needs. Your thyroid is a small, butterfly-shaped gland in the front of your neck.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a colonoscopy.",
+            "label": "supported",
+            "evidence": "PROCEDURE:, Colonoscopy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a procedure using a long, thin tube with a light and tiny camera to check your entire colon and rectum.",
+            "label": "background",
+            "evidence": "Colonoscopy and flexible sigmoidoscopy are procedures that let your doctor look inside your rectum and colon (large intestine). They use instruments called scopes. Scopes have a light and a tiny camera attached to a long, thin tube. ... Colonoscopy checks your entire colon and rectum.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a poor prep with friable internal hemorrhoids.",
+            "label": "supported",
+            "evidence": "Poor prep with friable internal hemorrhoids",
+            "severity": "minor"
+          },
+          {
+            "claim": "These are swollen, inflamed veins that form in the lining of your anus and lower rectum.",
+            "label": "background",
+            "evidence": "Internal hemorrhoids, which form in the lining of your anus and lower rectum ... Hemorrhoids are swollen, inflamed veins around your anus or the lower part of your rectum.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no gross lesions.",
+            "label": "supported",
+            "evidence": "no gross lesions",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no source of bleed.",
+            "label": "supported",
+            "evidence": "no source of bleed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He apparently had an NG tube placed in the emergency room with gastric aspirate revealing no blood.",
+            "label": "supported",
+            "evidence": "He apparently had an NG tube placed in the emergency room with gastric aspirate revealing no blood.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A bowel prep was done.",
+            "label": "supported",
+            "evidence": "A bowel prep was done.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your H&Hs were stable.",
+            "label": "supported",
+            "evidence": "H&Hs were stable.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your most recent H&H was 38.6/13.2 that was this morning.",
+            "label": "supported",
+            "evidence": "His most recent H&H was 38.6/13.2 that was this morning.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your H&H at admission was 41/14.3.",
+            "label": "supported",
+            "evidence": "His H&H at admission was 41/14.3.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your vital signs, which show how well your body is functioning, are stable.",
+            "label": "supported",
+            "evidence": "His vital signs are stable.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He is continuing on his usual medicines.",
+            "label": "supported",
+            "evidence": "He is continuing on his usual medications",
+            "severity": "minor"
+          },
+          {
+            "claim": "These are substances that can treat diseases and improve your health.",
+            "label": "background",
+            "evidence": "Medicines can treat diseases and improve your health.",
+            "severity": "minor"
+          },
+          {
+            "claim": "They are Imdur, metoprolol, and Synthroid.",
+            "label": "supported",
+            "evidence": "of Imdur, metoprolol, and Synthroid.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your Plavix was discontinued in the past.",
+            "label": "supported",
+            "evidence": "His Plavix is discontinued.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He is given IV Protonix.",
+            "label": "supported",
+            "evidence": "He is given IV Protonix.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He has a history of pancreatitis.",
+            "label": "supported",
+            "evidence": "because of his history of pancreatitis",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is inflammation of the pancreas, associated with Prilosec.",
+            "label": "background",
+            "evidence": "Pancreatitis is inflammation of the pancreas. ... associated with Prilosec.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your PT/INR was 1.03.",
+            "label": "supported",
+            "evidence": "The patient's PT/INR was 1.03",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your PTT was 25.8.",
+            "label": "supported",
+            "evidence": "PTT 25.8.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your chemistry panel was unremarkable.",
+            "label": "supported",
+            "evidence": "Chemistry panel was unremarkable.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given a regular diet after your colonoscopy today.",
+            "label": "supported",
+            "evidence": "The patient was given a regular diet after his colonoscopy today.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A colonoscopy is a procedure using a long, thin tube with a light and tiny camera to check your entire colon and rectum.",
+            "label": "background",
+            "evidence": "Colonoscopy and flexible sigmoidoscopy are procedures that let your doctor look inside your rectum and colon (large intestine). They use instruments called scopes. Scopes have a light and a tiny camera attached to a long, thin tube. ... Colonoscopy checks your entire colon and rectum.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He will continue his Pepcid 40 mg at night, Imdur, Synthroid, and metoprolol as prior to admission.",
+            "label": "supported",
+            "evidence": "He will continue his Pepcid 40 mg at night, Imdur, Synthroid, and metoprolol as prior to admission.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Metoprolol is a type of medicine that helps your heart beat slower and with less force.",
+            "label": "background",
+            "evidence": "Beta blockers help your heart beat slower and with less force.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He will hold his Plavix for now.",
+            "label": "supported",
+            "evidence": "He will hold his Plavix for now.",
+            "severity": "minor"
+          },
+          {
+            "claim": "They will call me for further dark stools.",
+            "label": "supported",
+            "evidence": "They will call me for further dark stools",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will avoid Pepto-Bismol.",
+            "label": "supported",
+            "evidence": "and will avoid Pepto-Bismol.",
+            "severity": "minor"
+          },
+          {
+            "claim": "They will follow up in the office on Thursday.",
+            "label": "supported",
+            "evidence": "They will follow up in the office on Thursday.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 23,
+            "fact": "The patient was given a regular diet after his colonoscopy today. He tolerated it well and is being discharged home.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 23,
+            "fact": "He tolerated it well and is being discharged home.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 23,
+            "fact": "He will be followed closely as an outpatient.",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 3,
+        "total_facts": 28,
+        "addition_count": 9,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          23
+        ]
+      }
+    },
+    "baseline": {
+      "text": "**Reason You Were in the Hospital**\nYou came to the hospital because of bleeding in your digestive tract (stomach or intestines). When you left, your doctors listed your main medical conditions as:\n1. Bleeding in your digestive tract. The exact cause was not found, but it might be due to internal hemorrhoids (swollen veins in the rectum).\n2. Atherosclerotic cardiovascular disease (narrowing of the arteries due to plaque buildup).\n3. Hypothyroidism (an underactive thyroid gland, meaning your body does not make enough thyroid hormone).\n\n**Tests and Procedures During Your Stay**\n* **Tube in the stomach:** In the emergency room, a tube was placed through your nose into your stomach. It checked for blood in your stomach, and none was found.\n* **Blood tests:** Your hemoglobin and hematocrit (H&H)\u2014which measure red blood cells to check for blood loss\u2014stayed stable. When you arrived, your H&H was 41 / 14.3, and this morning it was 38.6 / 13.2. Other blood tests (your chemistry panel, PT/INR, and PTT) were normal.\n* **Colonoscopy:** You had a colonoscopy (a procedure where a doctor uses a flexible camera to look inside your large intestine). The bowel preparation (medicine to clean out your bowels) was poor, meaning it was not fully clean. The test showed internal hemorrhoids that bled easily when touched, but no obvious sores, growths, or source of bleeding.\n\n**Treatments and Medications**\n* **What you took in the hospital:** You received an IV medicine called Protonix to reduce stomach acid. The doctor noted they are careful not to use Prilosec or Protonix if they cause pancreas inflammation (pancreatitis), which is a past concern with Prilosec for you.\n* **Medications to stop:** Your blood-thinner medicine, Plavix, was stopped. \n* **Medications to continue:** You continued taking your regular medicines for your heart and thyroid (Imdur, metoprolol, and Synthroid). \n* **Diet:** After your colonoscopy, you ate a regular diet and handled it well.\n\n**Plan for When You Leave**\n* **Going home:** You are being sent home. \n* **Medicines to take at home:**\n  * Continue taking Pepcid (40 mg) at night.\n  * Continue your usual Imdur, Synthroid, and metoprolol.\n  * Keep holding (do not take) your Plavix for now.\n* **What to watch for:** \n  * Watch for dark stools (poop). If you notice dark stools, call your doctor.\n  * Avoid taking Pepto-Bismol.\n* **Follow-up care:** You will be followed closely as an outpatient, and you have an office appointment scheduled for this coming Thursday.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You came to the hospital because of bleeding in your digestive tract (stomach or intestines).",
+            "label": "supported",
+            "evidence": "DIAGNOSIS ON ADMISSION: , Gastrointestinal bleed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "1. Bleeding in your digestive tract. The exact cause was not found, but it might be due to internal hemorrhoids (swollen veins in the rectum).",
+            "label": "supported",
+            "evidence": "1. Gastrointestinal bleed, source undetermined, but possibly due to internal hemorrhoids.",
+            "severity": "minor"
+          },
+          {
+            "claim": "2. Atherosclerotic cardiovascular disease (narrowing of the arteries due to plaque buildup).",
+            "label": "unsupported",
+            "evidence": "2. Atherosclerotic cardiovascular disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "3. Hypothyroidism (an underactive thyroid gland, meaning your body does not make enough thyroid hormone).",
+            "label": "unsupported",
+            "evidence": "3. Hypothyroidism.",
+            "severity": "minor"
+          },
+          {
+            "claim": "In the emergency room, a tube was placed through your nose into your stomach. It checked for blood in your stomach, and none was found.",
+            "label": "supported",
+            "evidence": "He apparently had an NG tube placed in the emergency room with gastric aspirate revealing no blood.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your hemoglobin and hematocrit (H&H)\u2014which measure red blood cells to check for blood loss\u2014stayed stable.",
+            "label": "supported",
+            "evidence": "H&Hs were stable.",
+            "severity": "minor"
+          },
+          {
+            "claim": "When you arrived, your H&H was 41 / 14.3, and this morning it was 38.6 / 13.2.",
+            "label": "supported",
+            "evidence": "His most recent H&H was 38.6/13.2 that was this morning. His H&H at admission was 41/14.3.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Other blood tests (your chemistry panel, PT/INR, and PTT) were normal.",
+            "label": "supported",
+            "evidence": "The patient's PT/INR was 1.03, PTT 25.8. Chemistry panel was unremarkable.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a colonoscopy (a procedure where a doctor uses a flexible camera to look inside your large intestine).",
+            "label": "supported",
+            "evidence": "PROCEDURE:, Colonoscopy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The bowel preparation (medicine to clean out your bowels) was poor, meaning it was not fully clean.",
+            "label": "supported",
+            "evidence": "Poor prep with friable internal hemorrhoids",
+            "severity": "minor"
+          },
+          {
+            "claim": "The test showed internal hemorrhoids that bled easily when touched, but no obvious sores, growths, or source of bleeding.",
+            "label": "supported",
+            "evidence": "with friable internal hemorrhoids, but no gross lesions, no source of bleed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You received an IV medicine called Protonix to reduce stomach acid.",
+            "label": "supported",
+            "evidence": "He is given IV Protonix.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The doctor noted they are careful not to use Prilosec or Protonix if they cause pancreas inflammation (pancreatitis), which is a past concern with Prilosec for you.",
+            "label": "supported",
+            "evidence": "I am hesitant to use Prilosec or Protonix because of his history of pancreatitis associated with Prilosec.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood-thinner medicine, Plavix, was stopped.",
+            "label": "supported",
+            "evidence": "His Plavix is discontinued.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You continued taking your regular medicines for your heart and thyroid (Imdur, metoprolol, and Synthroid).",
+            "label": "supported",
+            "evidence": "He is continuing on his usual medications of Imdur, metoprolol, and Synthroid.",
+            "severity": "minor"
+          },
+          {
+            "claim": "After your colonoscopy, you ate a regular diet and handled it well.",
+            "label": "supported",
+            "evidence": "The patient was given a regular diet after his colonoscopy today. He tolerated it well",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are being sent home.",
+            "label": "supported",
+            "evidence": "and is being discharged home.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Continue taking Pepcid (40 mg) at night.",
+            "label": "supported",
+            "evidence": "He will continue his Pepcid 40 mg at night",
+            "severity": "minor"
+          },
+          {
+            "claim": "Continue your usual Imdur, Synthroid, and metoprolol.",
+            "label": "supported",
+            "evidence": "Imdur, Synthroid, and metoprolol as prior to admission.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Keep holding (do not take) your Plavix for now.",
+            "label": "supported",
+            "evidence": "He will hold his Plavix for now.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Watch for dark stools (poop). If you notice dark stools, call your doctor.",
+            "label": "supported",
+            "evidence": "They will call me for further dark stools",
+            "severity": "minor"
+          },
+          {
+            "claim": "Avoid taking Pepto-Bismol.",
+            "label": "supported",
+            "evidence": "and will avoid Pepto-Bismol.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will be followed closely as an outpatient, and you have an office appointment scheduled for this coming Thursday.",
+            "label": "supported",
+            "evidence": "He will be followed closely as an outpatient. [...] They will follow up in the office on Thursday.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 15,
+            "fact": "His vital signs are stable",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 21,
+            "fact": "PTT 25.8",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 0.9130434782608695,
+        "omission_count": 2,
+        "total_facts": 28,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          15,
+          21
+        ]
+      }
+    }
+  },
+  "failed": "ConnectError: [Errno 8] nodename nor servname provided, or not known | cause: ConnectError(gaierror(8, 'nodename nor servname provided, or not known'))",
+  "atoms": [
+    {
+      "text": "Gastrointestinal bleed",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Gastrointestinal bleed.",
+      "fact_id": "F001",
+      "char_start": 26,
+      "char_end": 49
+    },
+    {
+      "text": "Gastrointestinal bleed, source undetermined",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Gastrointestinal bleed, source undetermined",
+      "fact_id": "F002",
+      "char_start": 76,
+      "char_end": 119
+    },
+    {
+      "text": "possibly due to internal hemorrhoids",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "possibly due to internal hemorrhoids.",
+      "fact_id": "F003",
+      "char_start": 125,
+      "char_end": 162
+    },
+    {
+      "text": "Atherosclerotic cardiovascular disease",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Atherosclerotic cardiovascular disease.",
+      "fact_id": "F004",
+      "char_start": 166,
+      "char_end": 205
+    },
+    {
+      "text": "Hypothyroidism",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Hypothyroidism.",
+      "fact_id": "F005",
+      "char_start": 209,
+      "char_end": 224
+    },
+    {
+      "text": "Colonoscopy",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Colonoscopy.",
+      "fact_id": "F006",
+      "char_start": 237,
+      "char_end": 249
+    },
+    {
+      "text": "Poor prep with friable internal hemorrhoids",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Poor prep with friable internal hemorrhoids",
+      "fact_id": "F007",
+      "char_start": 261,
+      "char_end": 304
+    },
+    {
+      "text": "no gross lesions",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "no gross lesions",
+      "fact_id": "F008",
+      "char_start": 310,
+      "char_end": 326
+    },
+    {
+      "text": "no source of bleed",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "no source of bleed.",
+      "fact_id": "F009",
+      "char_start": 328,
+      "char_end": 347
+    },
+    {
+      "text": "He apparently had an NG tube placed in the emergency room with gastric aspirate revealing no blood",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "He apparently had an NG tube placed in the emergency room with gastric aspirate revealing no blood.",
+      "fact_id": "F010",
+      "char_start": 423,
+      "char_end": 522
+    },
+    {
+      "text": "A bowel prep was done",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "A bowel prep was done.",
+      "fact_id": "F011",
+      "char_start": 591,
+      "char_end": 613
+    },
+    {
+      "text": "H&Hs were stable",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "H&Hs were stable.",
+      "fact_id": "F012",
+      "char_start": 614,
+      "char_end": 631
+    },
+    {
+      "text": "His most recent H&H was 38.6/13.2 that was this morning",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "His most recent H&H was 38.6/13.2 that was this morning.",
+      "fact_id": "F013",
+      "char_start": 632,
+      "char_end": 688
+    },
+    {
+      "text": "His H&H at admission was 41/14.3",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "His H&H at admission was 41/14.3.",
+      "fact_id": "F014",
+      "char_start": 689,
+      "char_end": 722
+    },
+    {
+      "text": "vital signs are stable",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "His vital signs are stable.",
+      "fact_id": "F015",
+      "char_start": 793,
+      "char_end": 820
+    },
+    {
+      "text": "He is continuing on his usual medications of Imdur, metoprolol, and Synthroid",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "He is continuing on his usual medications of Imdur, metoprolol, and Synthroid.",
+      "fact_id": "F016",
+      "char_start": 821,
+      "char_end": 899
+    },
+    {
+      "text": "His Plavix is discontinued",
+      "type": "medication",
+      "assertion": "past",
+      "source_quote": "His Plavix is discontinued.",
+      "fact_id": "F017",
+      "char_start": 900,
+      "char_end": 927
+    },
+    {
+      "text": "He is given IV Protonix",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "He is given IV Protonix.",
+      "fact_id": "F018",
+      "char_start": 928,
+      "char_end": 952
+    },
+    {
+      "text": "history of pancreatitis associated with Prilosec",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "history of pancreatitis associated with Prilosec",
+      "fact_id": "F019",
+      "char_start": 1010,
+      "char_end": 1058
+    },
+    {
+      "text": "The patient's PT/INR was 1.03",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "The patient's PT/INR was 1.03",
+      "fact_id": "F020",
+      "char_start": 1060,
+      "char_end": 1089
+    },
+    {
+      "text": "PTT 25.8",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "PTT 25.8.",
+      "fact_id": "F021",
+      "char_start": 1091,
+      "char_end": 1100
+    },
+    {
+      "text": "Chemistry panel was unremarkable",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Chemistry panel was unremarkable.",
+      "fact_id": "F022",
+      "char_start": 1101,
+      "char_end": 1134
+    },
+    {
+      "text": "The patient was given a regular diet after his colonoscopy today",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "The patient was given a regular diet after his colonoscopy today.",
+      "fact_id": "F023",
+      "char_start": 1135,
+      "char_end": 1200
+    },
+    {
+      "text": "He will continue his Pepcid 40 mg at night, Imdur, Synthroid, and metoprolol as prior to admission",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "He will continue his Pepcid 40 mg at night, Imdur, Synthroid, and metoprolol as prior to admission.",
+      "fact_id": "F024",
+      "char_start": 1298,
+      "char_end": 1397
+    },
+    {
+      "text": "He will hold his Plavix for now",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "He will hold his Plavix for now.",
+      "fact_id": "F025",
+      "char_start": 1398,
+      "char_end": 1430
+    },
+    {
+      "text": "They will call me for further dark stools",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "They will call me for further dark stools",
+      "fact_id": "F026",
+      "char_start": 1431,
+      "char_end": 1472
+    },
+    {
+      "text": "will avoid Pepto-Bismol",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "and will avoid Pepto-Bismol.",
+      "fact_id": "F027",
+      "char_start": 1473,
+      "char_end": 1501
+    },
+    {
+      "text": "They will follow up in the office on Thursday",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "They will follow up in the office on Thursday.",
+      "fact_id": "F028",
+      "char_start": 1502,
+      "char_end": 1548
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have a gastrointestinal bleed, which is bleeding in your digestive tract that includes your esophagus, stomach, small intestine, large intestine or colon, rectum, and anus. You have a gastrointestinal bleed with an undetermined source. Your gastrointestinal bleed is possibly due to internal hemorrhoids, which are swollen, inflamed veins that form in the lining of your anus and lower rectum. You have atherosclerotic cardiovascular disease. You have hypothyroidism, which happens when your thyroid gland in the front of your neck makes too few thyroid hormones to meet your body's needs. You had a colonoscopy, which is a procedure using a long, thin tube with a light and tiny camera to check your entire colon and rectum. You had a poor prep with friable internal hemorrhoids, which are swollen, inflamed veins that form in the lining of your anus and lower rectum. You had no gross lesions. You had no source of bleed. He apparently had an NG tube placed in the emergency room with gastric aspirate revealing no blood. A bowel prep was done. Your H&Hs were stable. Your most recent H&H was 38.6/13.2 that was this morning. Your H&H at admission was 41/14.3. Your vital signs, which show how well your body is functioning, are stable. He is continuing on his usual medicines, which are substances that can treat diseases and improve your health, of Imdur, metoprolol, and Synthroid. Your Plavix was discontinued in the past. He is given IV Protonix. He has a history of pancreatitis, which is inflammation of the pancreas, associated with Prilosec. Your PT/INR was 1.03. Your PTT was 25.8. Your chemistry panel was unremarkable. You were given a regular diet after your colonoscopy, which is a procedure using a long, thin tube with a light and tiny camera to check your entire colon and rectum, today. He will continue his Pepcid 40 mg at night, Imdur, Synthroid, and metoprolol, which is a type of medicine that helps your heart beat slower and with less force, as prior to admission. He will hold his Plavix for now. They will call me for further dark stools. You will avoid Pepto-Bismol. They will follow up in the office on Thursday.",
+    "source_metadata": [
+      {
+        "title": "Gastrointestinal Bleeding",
+        "url": "https://medlineplus.gov/gastrointestinalbleeding.html",
+        "section": "topic-summary",
+        "text": "Your digestive or gastrointestinal (GI) tract includes the esophagus, stomach, small intestine, large intestine or colon, rectum, and anus. Bleeding can come from any of these areas. The amount of bleeding can be so small that only a lab test can find it. Signs of bleeding in the digestive tract depend on where it is and how much bleeding there is."
+      },
+      {
+        "title": "Gastrointestinal Bleeding",
+        "url": "https://medlineplus.gov/gastrointestinalbleeding.html",
+        "section": "topic-summary",
+        "text": "Signs of bleeding in the upper digestive tract include: Bright red blood in vomit Vomit that looks like coffee grounds Black or tarry stool Dark blood mixed with stool Signs of bleeding in the lower digestive tract include: Black or tarry stool Dark blood mixed with stool Stool mixed or coated with bright red blood GI bleeding is not a disease, but a symptom of a disease. There are many possible causes of GI bleeding, including hemorrhoids , peptic ulcers , tears or inflammation in the esophagus, diverticulosis and diverticulitis , ulcerative colitis and Crohn's disease , colonic polyps , or cancer in the colon , stomach or esophagus . The test used most often to look for the cause of GI bleeding is called endoscopy . It uses a flexible instrument inserted through the mouth or rectum to view the inside of the GI tract. A type of endoscopy called colonoscopy looks at the large intestine. NIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+      },
+      {
+        "title": "Hemorrhoids",
+        "url": "https://medlineplus.gov/hemorrhoids.html",
+        "section": "topic-summary",
+        "text": "What are hemorrhoids? Hemorrhoids are swollen, inflamed veins around your anus or the lower part of your rectum . There are two types: External hemorrhoids, which form under the skin around your anus Internal hemorrhoids, which form in the lining of your anus and lower rectum What causes hemorrhoids? Hemorrhoids happen when there is too much pressure on the veins around the anus. This can be caused by: Straining during bowel movements . Sitting on the toilet for long periods of time. Chronic constipation or diarrhea . A low- fiber diet. Weakening of the supporting tissues in your anus and rectum. This can happen with aging and pregnancy . Frequently lifting heavy objects. What are the symptoms of hemorrhoids? The symptoms of hemorrhoids depend on which type you have: With external hemorrhoids, you may have: Anal itching One or more hard, tender lumps near your anus Anal pain, especially when sitting Too much straining, rubbing, or cleaning around your anus may make your symptoms worse. For many people, the symptoms of external hemorrhoids go away within a few days."
+      },
+      {
+        "title": "Hemorrhoids",
+        "url": "https://medlineplus.gov/hemorrhoids.html",
+        "section": "topic-summary",
+        "text": "With internal hemorrhoids, you may have: Bleeding from your rectum - you would see bright red blood in your stool, on toilet paper, or in the toilet bowl after a bowel movement Prolapse, which is a hemorrhoid that has fallen through your anal opening Internal hemorrhoids are usually not painful unless they are prolapsed. Prolapsed internal hemorrhoids may cause pain and discomfort. How can I treat hemorrhoids at home? You can most often treat your hemorrhoids at home by: Eating foods that are high in fiber. Taking a stool softener or a fiber supplement. Drinking enough fluids every day. Not straining during bowel movements. Not sitting on the toilet for long periods of time. Taking over-the-counter pain relievers . Taking warm baths several times a day to help relieve pain. This could be a regular bath or a sitz bath. With a sitz bath, you use a special plastic tub that allows you to sit in a few inches of warm water. Using over-the-counter hemorrhoid creams, ointments, or suppositories to relieve mild pain, swelling, and itching of external hemorrhoids. When do I need to see a health care provider for hemorrhoids?"
+      },
+      {
+        "title": "Hemorrhoids",
+        "url": "https://medlineplus.gov/hemorrhoids.html",
+        "section": "topic-summary",
+        "text": "You should see your health care provider if you: Still have symptoms after 1 week of at-home treatment. Have bleeding from your rectum. Hemorrhoids are a common cause of bleeding, but other conditions can also cause bleeding. They include Crohn's disease , ulcerative colitis , colorectal cancer , and anal cancer . So it's important to see your provider to find the cause of the bleeding. How are hemorrhoids diagnosed? To find out if you have hemorrhoids, your health care provider: Will ask about your medical history. Will do a physical exam. Often providers can diagnose external hemorrhoids by looking at the area around your anus. Will do a digital rectal exam to check for internal hemorrhoids."
+      },
+      {
+        "title": "Hypothyroidism",
+        "url": "https://medlineplus.gov/hypothyroidism.html",
+        "section": "topic-summary",
+        "text": "What is hypothyroidism? Hypothyroidism, or underactive thyroid, happens when your thyroid gland doesn't make enough thyroid hormones to meet your body's needs. Your thyroid is a small, butterfly-shaped gland in the front of your neck. It makes hormones that control the way the body uses energy. These hormones affect nearly every organ in your body and control many of your body's most important functions. For example, they affect your breathing, heart rate, weight, digestion, and moods. Without enough thyroid hormones, many of your body's functions slow down. But there are treatments that can help. What causes hypothyroidism? Hypothyroidism has several causes. They include: Hashimoto's disease, an autoimmune disorder where your immune system attacks your thyroid. This is the most common cause. Thyroiditis, inflammation of the thyroid Congenital hypothyroidism, hypothyroidism that is present at birth Surgical removal of part or all of the thyroid Radiation treatment of the thyroid Certain medicines In rare cases, a pituitary disease or too much or too little iodine in your diet Who is at risk for hypothyroidism?"
+      },
+      {
+        "title": "Hypothyroidism",
+        "url": "https://medlineplus.gov/hypothyroidism.html",
+        "section": "topic-summary",
+        "text": "You are at higher risk for hypothyroidism if you: Are a woman Are older than age 60 Have had a thyroid problem before, such as a goiter Have had surgery to correct a thyroid problem Have received radiation treatment to the thyroid, neck, or chest Have a family history of thyroid disease Were pregnant or had a baby in the past 6 months Have Turner syndrome , a genetic disorder that affects females Have pernicious anemia , in which the body cannot make enough healthy red blood cells because it does not have enough vitamin B12 Have Sjogren's syndrome , a disease that causes dry eyes and mouth Have type 1 diabetes Have rheumatoid arthritis , an autoimmune disease that affects the joints Have lupus , a chronic autoimmune disease What are the symptoms of hypothyroidism?"
+      },
+      {
+        "title": "Hypothyroidism",
+        "url": "https://medlineplus.gov/hypothyroidism.html",
+        "section": "topic-summary",
+        "text": "The symptoms of hypothyroidism can vary from person to person and may include: Fatigue Weight gain A puffy face Trouble tolerating cold Joint and muscle pain Constipation Dry skin Dry, thinning hair Decreased sweating Heavy or irregular menstrual periods Fertility problems in women Depression Slowed heart rate Goiter, an enlarged thyroid that may cause your neck to look swollen. Sometimes it can cause trouble with breathing or swallowing. Because hypothyroidism develops slowly, many people don't notice symptoms of the disease for months or even years. What other problems can hypothyroidism cause? Hypothyroidism can contribute to high cholesterol . In rare cases, untreated hypothyroidism can cause myxedema coma. This is a condition in which your body's functions slow down to the point that it becomes life-threatening. During pregnancy, hypothyroidism can cause complications , such as premature birth , high blood pressure in pregnancy , and miscarriage . It can also slow the baby's growth and development . How is hypothyroidism diagnosed?"
+      },
+      {
+        "title": "Colonoscopy",
+        "url": "https://medlineplus.gov/colonoscopy.html",
+        "section": "topic-summary",
+        "text": "What are colonoscopy and flexible sigmoidoscopy? Colonoscopy and flexible sigmoidoscopy are procedures that let your doctor look inside your rectum and colon (large intestine). They use instruments called scopes. Scopes have a light and a tiny camera attached to a long, thin tube. These procedures let your doctor see problems such as inflamed tissue, ulcers, polyps , and cancer . Colonoscopy checks your entire colon and rectum. Flexible sigmoidoscopy checks the rectum and the lower colon (sigmoid colon) only. What is a virtual colonoscopy? A virtual colonoscopy also looks inside your rectum and part of your colon. But it does not use a scope. Instead, it is an x-ray test. Another name for this test is CT colonography. Who needs a colonoscopy, virtual colonoscopy, or flexible sigmoidoscopy? You may need a colonoscopy, virtual colonoscopy, or flexible sigmoidoscopy to find the cause of unexplained symptoms such as: Bleeding from your anus (the opening of the rectum through which stool passes out of your body) Changes in your bowel activity, such as diarrhea Pain in your abdomen (belly) Unexplained weight loss Doctors also use these procedures to screen for colon polyps and cancer."
+      },
+      {
+        "title": "Colonoscopy",
+        "url": "https://medlineplus.gov/colonoscopy.html",
+        "section": "topic-summary",
+        "text": "Screening is testing for diseases when you have no symptoms. It may find diseases at an early stage, when they are easier to treat. If aren't at higher risk for colorectal cancer, your health care provider will likely recommend you start getting screenings at age 45. If you are at higher risk, you may need to start getting screened for colorectal cancer earlier. There are also other tests to screen for colorectal cancer , including stool tests. Talk with your provider about which test is right for you and when and how often you should get it. How do you prepare for a colonoscopy, virtual colonoscopy, or flexible sigmoidoscopy? To prepare for a colonoscopy, virtual colonoscopy, or flexible sigmoidoscopy, you will need to: Talk with your doctor about any health problems you have and all of the medicines and supplements that you take. You may need to stop taking some of your medicines and/or supplements before the procedure. Follow the bowel prep instructions from your doctor."
+      },
+      {
+        "title": "Colonoscopy",
+        "url": "https://medlineplus.gov/colonoscopy.html",
+        "section": "topic-summary",
+        "text": "The bowel prep clears the stool out of your colon, so your doctor will be able to see the colon during the procedure: You may need to follow a clear liquid diet, usually for about one day before the procedure. Avoid red or purple drinks or gelatin; the dye can look like blood in the colon. You probably need to stop eating and drinking the night before the exam. You will need to take some laxatives. They may be pills, a powder that you dissolve in liquid, an enema, or a combination of these. The laxative will cause diarrhea, so you need to stay close to the bathroom. For a virtual colonoscopy, you will also need to drink a contrast medium the night before. The contrast medium is a dye or other substance that is visible on x-rays. It can help your doctor tell the difference between stool and polyps. How are colonoscopy, virtual colonoscopy, and flexible sigmoidoscopy done? For a colonoscopy: You will have the procedure at a hospital or outpatient center. It usually takes 30 to 60 minutes."
+      },
+      {
+        "title": "Vital Signs",
+        "url": "https://medlineplus.gov/vitalsigns.html",
+        "section": "topic-summary",
+        "text": "Your vital signs show how well your body is functioning. They are usually measured at doctor's offices, often as part of a health checkup , or during an emergency room visit. They include: Blood pressure, which measures the force of your blood pushing against the walls of your arteries. Blood pressure that is too high or too low can cause problems. Your blood pressure has two numbers. The first number is the pressure when your heart beats and is pumping the blood. The second is from when your heart is at rest, between beats. A normal blood pressure reading for adults is lower than 120/80 and higher than 90/60."
+      },
+      {
+        "title": "Vital Signs",
+        "url": "https://medlineplus.gov/vitalsigns.html",
+        "section": "topic-summary",
+        "text": "Heart rate, or pulse, which measures how fast your heart is beating. A problem with your heart rate may be an arrhythmia . Your normal heart rate depends on factors such as your age, how much you exercise, whether you are sitting or standing, which medicines you take, and your weight. Respiratory rate, which measures your breathing. Mild breathing changes can be from causes such as a stuffy nose or hard exercise. But slow or fast breathing can also be a sign of a serious breathing problem . Temperature, which measures how hot your body is. A body temperature that is higher than normal (over 98.6 \u00b0F, or 37 \u00b0C) is called a fever ."
+      },
+      {
+        "title": "Medicines",
+        "url": "https://medlineplus.gov/medicines.html",
+        "section": "topic-summary",
+        "text": "Medicines can treat diseases and improve your health. If you are like most people, you need to take medicine at some point in your life. You may need to take medicine every day, or you may only need to take medicine once in a while. Either way, you want to make sure that your medicines are safe, and that they will help you get better. In the United States, the Food and Drug Administration is in charge of ensuring that your prescription and over-the-counter medicines are safe and effective. There are always risks to taking medicines. It is important to think about these risks before you take a medicine. Even safe medicines can cause unwanted side effects or interactions with food, alcohol, or other medicines you may be taking. Some medicines may not be safe during pregnancy . To reduce the risk of reactions and make sure that you get better, it is important for you to take your medicines correctly . You should also be careful when giving medicines to children , since they can be more vulnerable to the effects of medicines."
+      },
+      {
+        "title": "Pancreatitis",
+        "url": "https://medlineplus.gov/pancreatitis.html",
+        "section": "topic-summary",
+        "text": "The pancreas is a large gland behind the stomach and close to the first part of the small intestine. It secretes digestive juices into the small intestine through a tube called the pancreatic duct. The pancreas also releases the hormones insulin and glucagon into the bloodstream. Pancreatitis is inflammation of the pancreas. It happens when digestive enzymes start digesting the pancreas itself. Pancreatitis can be acute or chronic. Either form is serious and can lead to complications. Acute pancreatitis occurs suddenly and usually goes away in a few days with treatment. It is often caused by gallstones . Common symptoms are severe pain in the upper abdomen, nausea, and vomiting."
+      },
+      {
+        "title": "Pancreatitis",
+        "url": "https://medlineplus.gov/pancreatitis.html",
+        "section": "topic-summary",
+        "text": "Treatment is usually a few days in the hospital for intravenous (IV) fluids, antibiotics, and medicines to relieve pain. Chronic pancreatitis does not heal or improve. It gets worse over time and leads to permanent damage. The most common cause is heavy alcohol use . Other causes include cystic fibrosis and other inherited disorders, high levels of calcium or fats in the blood, some medicines, and autoimmune conditions . Symptoms include nausea, vomiting, weight loss, and oily stools. Treatment may also be a few days in the hospital for intravenous (IV) fluids, medicines to relieve pain, and nutritional support. After that, you may need to start taking enzymes and eat a special diet. It is also important to not smoke or drink alcohol. NIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+      },
+      {
+        "title": "Blood Pressure Medicines",
+        "url": "https://medlineplus.gov/bloodpressuremedicines.html",
+        "section": "topic-summary",
+        "text": "What is high blood pressure? High blood pressure , also called hypertension, is when blood puts too much pressure against the walls of your arteries. Almost half of American adults have high blood pressure, usually with no symptoms. But it can cause serious problems such as stroke , heart failure , heart attack , and kidney disease . What lifestyle changes can help lower high blood pressure? Healthy lifestyle changes can help reduce high blood pressure: Losing weight Being physically active Managing stress Reducing sodium in your diet Avoiding alcohol , tobacco , and illegal drugs Getting enough sleep What if lifestyle changes alone cannot lower blood pressure? Sometimes lifestyle changes alone cannot control or lower your high blood pressure. In that case, your health care provider may prescribe blood pressure medicines. How do blood pressure medicines work? The most commonly used blood pressure medicines work in different ways to lower blood pressure: Angiotensin-converting enzyme (ACE) inhibitors and angiotensin II receptor blockers (ARBs) keep your blood vessels from narrowing as much and allows blood to move through them with less pressure. Beta blockers help your heart beat slower and with less force."
+      },
+      {
+        "title": "Blood Pressure Medicines",
+        "url": "https://medlineplus.gov/bloodpressuremedicines.html",
+        "section": "topic-summary",
+        "text": "This means that your heart pumps less blood through your blood vessels. Beta blockers are typically used only as a backup option or if you also have certain other conditions. Calcium channel blockers prevent calcium from entering the muscle cells of your heart and blood vessels. This allows the blood vessels to relax. Diuretics remove extra water and sodium (salt) from your body. This lowers the amount of fluid in your blood. Diuretics are often used with other high blood pressure medicines, sometimes in one combined pill. Often, two or more medicines work better than one. If these medicines do not lower your blood pressure enough, your provider may suggest that you take another type of blood pressure medicine. While taking the medicines, it is still important to keep up with your healthy lifestyle changes. Doing both helps keep blood pressure lower than lifestyle changes or medicines alone. NIH: National Heart, Lung, and Blood Institute"
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016",
+      "F017",
+      "F018",
+      "F019",
+      "F020",
+      "F021",
+      "F022",
+      "F023",
+      "F024",
+      "F025",
+      "F026",
+      "F027",
+      "F028"
+    ],
+    "review_warnings": [
+      "F002: 'gastrointestinal bleed' had no reference block and was paraphrased.",
+      "F002: 'source undetermined' had no reference block and was paraphrased.",
+      "F003: 'gastrointestinal bleed' had no reference block and was paraphrased.",
+      "F004: 'Atherosclerotic cardiovascular disease' had no reference block and was paraphrased.",
+      "F007: 'poor prep' had no reference block and was paraphrased.",
+      "F007: 'friable' had no reference block and was paraphrased.",
+      "F008: 'gross lesions' had no reference block and was paraphrased.",
+      "F009: 'source of bleed' had no reference block and was paraphrased.",
+      "F010: 'NG tube' had no reference block and was paraphrased.",
+      "F010: 'emergency room' had no reference block and was paraphrased.",
+      "F010: 'gastric aspirate' had no reference block and was paraphrased.",
+      "F011: 'bowel prep' had no reference block and was paraphrased.",
+      "F012: 'H&Hs' had no reference block and was paraphrased.",
+      "F012: 'stable' had no reference block and was paraphrased.",
+      "F013: 'H&H' had no reference block and was paraphrased.",
+      "F014: 'H&H' had no reference block and was paraphrased.",
+      "F014: 'admission' had no reference block and was paraphrased.",
+      "F015: 'stable' had no reference block and was paraphrased.",
+      "F016: 'Imdur' had no reference block and was paraphrased.",
+      "F016: 'metoprolol' had no reference block and was paraphrased.",
+      "F016: 'Synthroid' had no reference block and was paraphrased.",
+      "F018: 'IV' had no reference block and was paraphrased.",
+      "F018: 'Protonix' had no reference block and was paraphrased.",
+      "F019: 'Prilosec' had no reference block and was paraphrased.",
+      "F020: 'PT/INR' had no reference block and was paraphrased.",
+      "F021: 'PTT' had no reference block and was paraphrased.",
+      "F022: 'chemistry panel' had no reference block and was paraphrased.",
+      "F022: 'unremarkable' had no reference block and was paraphrased.",
+      "F023: 'regular diet' had no reference block and was paraphrased.",
+      "F024: 'Pepcid' had no reference block and was paraphrased.",
+      "F024: 'Imdur' had no reference block and was paraphrased.",
+      "F024: 'Synthroid' had no reference block and was paraphrased.",
+      "F024: 'admission' had no reference block and was paraphrased.",
+      "F025: 'Plavix' had no reference block and was paraphrased.",
+      "F026: 'dark stools' had no reference block and was paraphrased.",
+      "F027: 'Pepto-Bismol' had no reference block and was paraphrased.",
+      "F028: 'follow up' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You have a gastrointestinal bleed. This is bleeding in your digestive tract that includes your esophagus, stomach, small intestine, large intestine or colon, rectum, and anus. You have a gastrointestinal bleed with an undetermined source. Your gastrointestinal bleed is possibly due to internal hemorrhoids. These are swollen, inflamed veins that form in the lining of your anus and lower rectum. You have atherosclerotic cardiovascular disease. You have hypothyroidism. This happens when your thyroid gland in the front of your neck makes too few thyroid hormones to meet your body's needs. You had a colonoscopy. This is a procedure using a long, thin tube with a light and tiny camera to check your entire colon and rectum. You had a poor prep with friable internal hemorrhoids. These are swollen, inflamed veins that form in the lining of your anus and lower rectum. You had no gross lesions. You had no source of bleed. He apparently had an NG tube placed in the emergency room with gastric aspirate revealing no blood. A bowel prep was done. Your H&Hs were stable. Your most recent H&H was 38.6/13.2 that was this morning. Your H&H at admission was 41/14.3. Your vital signs, which show how well your body is functioning, are stable. He is continuing on his usual medicines. These are substances that can treat diseases and improve your health. They are Imdur, metoprolol, and Synthroid. Your Plavix was discontinued in the past. He is given IV Protonix. He has a history of pancreatitis. This is inflammation of the pancreas, associated with Prilosec. Your PT/INR was 1.03. Your PTT was 25.8. Your chemistry panel was unremarkable. You were given a regular diet after your colonoscopy today. A colonoscopy is a procedure using a long, thin tube with a light and tiny camera to check your entire colon and rectum. He will continue his Pepcid 40 mg at night, Imdur, Synthroid, and metoprolol as prior to admission. Metoprolol is a type of medicine that helps your heart beat slower and with less force. He will hold his Plavix for now. They will call me for further dark stools. You will avoid Pepto-Bismol. They will follow up in the office on Thursday.",
+  "refiner": [],
+  "done": true
+}

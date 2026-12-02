@@ -1,0 +1,33 @@
+1. Mol Syndromol. 2014 Aug;5(5):236-40. doi: 10.1159/000358846. Epub 2014 Feb 27.
+
+A novel fibrillin 1 gene mutation leading to marfan syndrome with minimal 
+cardiac features.
+
+Martínez-Quintana E(1), Rodríguez-González F(2), Garay-Sánchez P(3), Tugores 
+A(3).
+
+Author information:
+(1)Cardiology Service, Complejo Hospitalario Universitario Insular-Materno 
+Infantil, Las Palmas de Gran Canaria, Spain.
+(2)Ophthamology Service, Hospital Universitario Dr. Negrín, Las Palmas de Gran 
+Canaria, Spain.
+(3)Research Unit, Complejo Hospitalario Universitario Insular-Materno Infantil, 
+Las Palmas de Gran Canaria, Spain.
+
+Marfan syndrome is an autosomal dominant disorder of the connective tissue, 
+characterized by early development of thoracic aortic aneurysms and/or 
+dissections, accompanied by ocular and/or skeletal involvement, and is caused by 
+mutations in the fibrillin 1 (FBN1) gene. We report on a patient with ectopia 
+lentis and a nonprogressive aortic root dilatation who presented with a novel 
+mutation affecting a conserved cysteine residue present in a calcium-binding 
+epidermal growth factor-like domain of FBN1 (ENSP00000325527, p.Cys538Phe; 
+Chr15:48,805,751 G>T), as revealed by complete sequencing of the FBN1 gene exons 
+and flanking sequences. Identification of the mutation led to genetic screening 
+of apparently asymptomatic family members, allowing the detection of 
+characteristic ocular phenotypes in the absence of typical cardiac Marfan 
+features. This finding stresses the importance of genetic screening of 
+asymptomatic relatives for FBN1 gene mutation carriers.
+
+DOI: 10.1159/000358846
+PMCID: PMC4188161
+PMID: 25337071

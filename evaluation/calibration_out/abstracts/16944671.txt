@@ -1,0 +1,28 @@
+1. Sleep. 2006 Aug;29(8):1031-5.
+
+Practice parameters for the medical therapy of obstructive sleep apnea.
+
+Morgenthaler TI(1), Kapen S, Lee-Chiong T, Alessi C, Boehlecke B, Brown T, 
+Coleman J, Friedman L, Kapur V, Owens J, Pancer J, Swick T; Standards of 
+Practice Committee; American Academy of Sleep Medicine.
+
+Author information:
+(1)Sleep Disorders Center, Pulm Crit Care Medicine, Mayo Clinic, 200 First 
+Street SW, Rochester, MN 55905, USA. morgenthaler.timothy@mayo.edu
+
+Therapies for obstructive sleep apnea other than positive airway pressure, oral 
+appliances, and surgical modifications of the upper airway are reviewed in this 
+practice parameter. Several of these therapies such as weight loss and 
+positional therapy hold some promise. Others, such as serotonergic agents, may 
+gain credibility in the future but lack well-designed clinical trials. No 
+practice parameters could be developed for a number of possible therapeutic 
+modalities that had little or no evidence-based data on which to form a 
+conclusion. The role of an organized, targeted weight-loss program either as a 
+single therapy or as a supplement to PAP needs to be clarified. Although 
+bariatric surgery is increasingly performed for refractory medically complicated 
+obesity, its long-term effectiveness in treatment of obstructive sleep apnea in 
+morbidly obese patients is not yet demonstrated. Positional therapy, or methods 
+for preventing sleep in the supine position, has probably been underutilized due 
+to lack of easily measured predictive factors and randomized controlled trials.
+
+PMID: 16944671 [Indexed for MEDLINE]

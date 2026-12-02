@@ -1,0 +1,1068 @@
+{
+  "id": "3274",
+  "note": "CHIEF COMPLAINT:, Itchy rash.,HISTORY OF PRESENT ILLNESS: , This 34-year-old gentleman awoke this morning noting some itchiness to his back and then within very a short period of time realized that he had an itchy rash all over his torso and arms. No facial swelling. No tongue or lip swelling. No shortness of breath, wheezing, or other associated symptoms. He cannot think of anything that could have triggered this off. There have been no changes in his foods, medications, or other exposures as far as he knows. He states a couple of days ago he did work and was removing some insulation but does not remember feeling itchy that day.,PAST MEDICAL HISTORY: , Negative for chronic medical problems. No local physician. Has had previous back surgery and appendectomy, otherwise generally healthy.,REVIEW OF SYSTEMS: , As mentioned denies any oropharyngeal swelling. No lip or tongue swelling. No wheezing or shortness of breath. No headache. No nausea. Notes itchy rash, especially on his torso and upper arms.,SOCIAL HISTORY: , The patient is accompanied with his wife.,FAMILY HISTORY: , Negative.,MEDICATIONS: , None.,ALLERGIES: , TORADOL, MORPHINE, PENICILLIN, AND AMPICILLIN.,PHYSICAL EXAMINATION: , VITAL SIGNS: The patient was afebrile. He is slightly tachycardic, 105, but stable blood pressure and respiratory rate. GENERAL: The patient is in no distress. Sitting quietly on the gurney. HEENT: Unremarkable. His oral mucosa is moist and well hydrated. Lips and tongue look normal. Posterior pharynx is clear. NECK: Supple. His trachea is midline. There is no stridor. LUNGS: Very clear with good breath sounds in all fields. There is no wheezing. Good air movement in all lung fields. CARDIAC: Without murmur. Slight tachycardia. ABDOMEN: Soft, nontender. SKIN: Notable for a confluence erythematous, blanching rash on the torso as well as more of a blotchy papular, macular rash on the upper arms. He noted some on his buttocks as well. Remaining of the exam is unremarkable.,ED COURSE: , The patient was treated with epinephrine 1:1000, 0.3 mL subcutaneously along with 50 mg of Benadryl intramuscularly. After about 15-20 minutes he states that itching started to feel better. The rash has started to fade a little bit and feeling a lot more comfortable.,IMPRESSION:, ACUTE ALLERGIC REACTION WITH URTICARIA AND PRURITUS.,ASSESSMENT AND PLAN: , The patient has what looks to be some type of allergic reaction, although the underlying cause is difficult to assess. He will make sure he goes home to look around to see if there is in fact anything that changed recently that could have triggered this off. In the meantime, I think he can be managed with some antihistamine over-the-counter. He is responding already to Benadryl and the epinephrine that we gave him here. He is told that if he develops any respiratory complaints, shortness of breath, wheezing, or tongue or lip swelling he will return immediately for evaluation. He is discharged in stable condition.",
+  "checks": {
+    "simplifier": {
+      "text": "Your back is itchy. You have an itchy rash all over your torso and arms. You do not have facial edema, which is swelling caused by fluid in your body's tissues. You do not have tongue or lip edema, which is swelling caused by fluid in your body's tissues. You do not have shortness of breath, wheezing, or other associated symptoms. You do not have chronic medical problems. You had previous back surgery. You had an appendectomy. You deny any oropharyngeal edema, which is swelling caused by fluid in your body's tissues. You do not have lip or tongue edema, which is swelling caused by fluid in your body's tissues. You do not have wheezing or shortness of breath. You do not have a headache, which is the most common form of pain. You do not have nausea, which is when you feel sick to your stomach, as if you are going to throw up. You note an itchy rash, especially on your torso and upper arms. The result is negative. You take none. You are afebrile. You are slightly tachycardic, 105. There is no stridor. There is no wheezing. You are without murmur. You have slight tachycardia. You have a confluence erythematous, blanching rash on your torso. You have a blotchy papular, macular rash on your upper arms. You received epinephrine 1:1000, 0.3 mL subcutaneously. You received 50 mg of Benadryl intramuscularly. You have an acute allergic reaction with hives, which are red and sometimes itchy bumps on your skin, and pruritus. You have a possible allergic reaction. managed with some antihistamine over-the-counter If you develop any respiratory complaints, shortness of breath, wheezing, or tongue or lip edema, which is swelling caused by fluid in your body's tissues, you will return immediately for evaluation.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Your back is itchy.",
+            "label": "supported",
+            "evidence": "This 34-year-old gentleman awoke this morning noting some itchiness to his back",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have an itchy rash all over your torso and arms.",
+            "label": "supported",
+            "evidence": "realized that he had an itchy rash all over his torso and arms.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have facial edema, which is swelling caused by fluid in your body's tissues.",
+            "label": "supported",
+            "evidence": "No facial swelling.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have tongue or lip edema, which is swelling caused by fluid in your body's tissues.",
+            "label": "supported",
+            "evidence": "No tongue or lip swelling.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have shortness of breath, wheezing, or other associated symptoms.",
+            "label": "supported",
+            "evidence": "No shortness of breath, wheezing, or other associated symptoms.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have chronic medical problems.",
+            "label": "supported",
+            "evidence": "Negative for chronic medical problems.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had previous back surgery.",
+            "label": "supported",
+            "evidence": "Has had previous back surgery",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had an appendectomy.",
+            "label": "supported",
+            "evidence": "and appendectomy",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny any oropharyngeal edema, which is swelling caused by fluid in your body's tissues.",
+            "label": "supported",
+            "evidence": "denies any oropharyngeal swelling.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have lip or tongue edema, which is swelling caused by fluid in your body's tissues.",
+            "label": "supported",
+            "evidence": "No lip or tongue swelling.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have wheezing or shortness of breath.",
+            "label": "supported",
+            "evidence": "No wheezing or shortness of breath.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have a headache, which is the most common form of pain.",
+            "label": "supported",
+            "evidence": "No headache.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have nausea, which is when you feel sick to your stomach, as if you are going to throw up.",
+            "label": "supported",
+            "evidence": "No nausea.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You note an itchy rash, especially on your torso and upper arms.",
+            "label": "supported",
+            "evidence": "Notes itchy rash, especially on his torso and upper arms.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The result is negative.",
+            "label": "supported",
+            "evidence": "FAMILY HISTORY: , Negative.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take none.",
+            "label": "supported",
+            "evidence": "MEDICATIONS: , None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are afebrile.",
+            "label": "supported",
+            "evidence": "The patient was afebrile.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are slightly tachycardic, 105.",
+            "label": "supported",
+            "evidence": "He is slightly tachycardic, 105",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no stridor.",
+            "label": "supported",
+            "evidence": "There is no stridor.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no wheezing.",
+            "label": "supported",
+            "evidence": "There is no wheezing.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are without murmur.",
+            "label": "supported",
+            "evidence": "Without murmur.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have slight tachycardia.",
+            "label": "supported",
+            "evidence": "Slight tachycardia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a confluence erythematous, blanching rash on your torso.",
+            "label": "supported",
+            "evidence": "Notable for a confluence erythematous, blanching rash on the torso",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a blotchy papular, macular rash on your upper arms.",
+            "label": "supported",
+            "evidence": "as more of a blotchy papular, macular rash on the upper arms.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You received epinephrine 1:1000, 0.3 mL subcutaneously.",
+            "label": "supported",
+            "evidence": "The patient was treated with epinephrine 1:1000, 0.3 mL subcutaneously",
+            "severity": "minor"
+          },
+          {
+            "claim": "You received 50 mg of Benadryl intramuscularly.",
+            "label": "supported",
+            "evidence": "along with 50 mg of Benadryl intramuscularly.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have an acute allergic reaction with hives, which are red and sometimes itchy bumps on your skin, and pruritus.",
+            "label": "supported",
+            "evidence": "ACUTE ALLERGIC REACTION WITH URTICARIA AND PRURITUS.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a possible allergic reaction.",
+            "label": "supported",
+            "evidence": "The patient has what looks to be some type of allergic reaction",
+            "severity": "minor"
+          },
+          {
+            "claim": "managed with some antihistamine over-the-counter",
+            "label": "supported",
+            "evidence": "he can be managed with some antihistamine over-the-counter.",
+            "severity": "minor"
+          },
+          {
+            "claim": "If you develop any respiratory complaints, shortness of breath, wheezing, or tongue or lip edema, which is swelling caused by fluid in your body's tissues, you will return immediately for evaluation.",
+            "label": "supported",
+            "evidence": "He is told that if he develops any respiratory complaints, shortness of breath, wheezing, or tongue or lip swelling he will return immediately for evaluation.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 30,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "Your back is itchy. You have an itchy rash all over your torso and arms. You do not have facial edema, which is swelling caused by fluid in your body's tissues. You do not have tongue or lip edema, which is swelling caused by fluid in your body's tissues. You do not have shortness of breath, wheezing, or other associated symptoms. You do not have chronic medical problems. You had past back surgery. You had an appendectomy. You deny any oropharyngeal edema, which is swelling caused by fluid in your body's tissues. You do not have lip or tongue edema, which is swelling caused by fluid in your body's tissues. You do not have wheezing or shortness of breath. You do not have a headache, which is the most common form of pain. You do not have nausea, which is when you feel sick to your stomach, as if you are going to throw up. You note an itchy rash, especially on your torso and upper arms. The test result is negative. You take none. You do not have a fever. Your heart rate is a bit fast at 105. There is no stridor. There is no wheezing. Your heart sounds normal with no murmur. You have a fast heart rate. You have a red rash that runs together and fades when pressed on your torso. You have a blotchy rash with bumps and flat spots on your upper arms. You got a shot of 0.3 mL of epinephrine 1:1000 under your skin. You got a 50 mg shot of Benadryl into a muscle. You have a sudden allergic reaction with hives, which are red and sometimes itchy bumps on your skin, and an itchy feeling. You have a possible allergic reaction. It is managed with some over-the-counter antihistamine. If you get any breathing trouble, shortness of breath, wheezing, or swelling of your tongue or lips, which is swelling caused by fluid in your body's tissues, you must come back right away to be checked.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Your back is itchy.",
+            "label": "supported",
+            "evidence": "This 34-year-old gentleman awoke this morning noting some itchiness to his back",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have an itchy rash all over your torso and arms.",
+            "label": "supported",
+            "evidence": "realized that he had an itchy rash all over his torso and arms.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have facial edema, which is swelling caused by fluid in your body's tissues.",
+            "label": "background",
+            "evidence": "Edema means swelling caused by fluid in your body's tissues.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have tongue or lip edema, which is swelling caused by fluid in your body's tissues.",
+            "label": "background",
+            "evidence": "Edema means swelling caused by fluid in your body's tissues.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have shortness of breath, wheezing, or other associated symptoms.",
+            "label": "supported",
+            "evidence": "No shortness of breath, wheezing, or other associated symptoms.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have chronic medical problems.",
+            "label": "supported",
+            "evidence": "Negative for chronic medical problems.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had past back surgery.",
+            "label": "supported",
+            "evidence": "Has had previous back surgery",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had an appendectomy.",
+            "label": "supported",
+            "evidence": "and appendectomy",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny any oropharyngeal edema, which is swelling caused by fluid in your body's tissues.",
+            "label": "background",
+            "evidence": "Edema means swelling caused by fluid in your body's tissues.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have lip or tongue edema, which is swelling caused by fluid in your body's tissues.",
+            "label": "background",
+            "evidence": "Edema means swelling caused by fluid in your body's tissues.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have wheezing or shortness of breath.",
+            "label": "supported",
+            "evidence": "No wheezing or shortness of breath.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have a headache, which is the most common form of pain.",
+            "label": "background",
+            "evidence": "Headache is the most common form of pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have nausea, which is when you feel sick to your stomach, as if you are going to throw up.",
+            "label": "background",
+            "evidence": "Nausea is when you feel sick to your stomach, as if you are going to throw up.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You note an itchy rash, especially on your torso and upper arms.",
+            "label": "supported",
+            "evidence": "Notes itchy rash, especially on his torso and upper arms.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The test result is negative.",
+            "label": "supported",
+            "evidence": "FAMILY HISTORY: , Negative.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take none.",
+            "label": "supported",
+            "evidence": "MEDICATIONS: , None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have a fever.",
+            "label": "supported",
+            "evidence": "The patient was afebrile.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your heart rate is a bit fast at 105.",
+            "label": "supported",
+            "evidence": "He is slightly tachycardic, 105",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no stridor.",
+            "label": "supported",
+            "evidence": "There is no stridor.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no wheezing.",
+            "label": "supported",
+            "evidence": "There is no wheezing.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your heart sounds normal with no murmur.",
+            "label": "supported",
+            "evidence": "CARDIAC: Without murmur.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a fast heart rate.",
+            "label": "supported",
+            "evidence": "Slight tachycardia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a red rash that runs together and fades when pressed on your torso.",
+            "label": "supported",
+            "evidence": "confluence erythematous, blanching rash on the torso",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a blotchy rash with bumps and flat spots on your upper arms.",
+            "label": "supported",
+            "evidence": "blotchy papular, macular rash on the upper arms.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You got a shot of 0.3 mL of epinephrine 1:1000 under your skin.",
+            "label": "supported",
+            "evidence": "epinephrine 1:1000, 0.3 mL subcutaneously",
+            "severity": "minor"
+          },
+          {
+            "claim": "You got a 50 mg shot of Benadryl into a muscle.",
+            "label": "supported",
+            "evidence": "50 mg of Benadryl intramuscularly.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a sudden allergic reaction with hives, which are red and sometimes itchy bumps on your skin, and an itchy feeling.",
+            "label": "background",
+            "evidence": "Hives are red and sometimes itchy bumps on your skin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a possible allergic reaction.",
+            "label": "supported",
+            "evidence": "The patient has what looks to be some type of allergic reaction",
+            "severity": "minor"
+          },
+          {
+            "claim": "It is managed with some over-the-counter antihistamine.",
+            "label": "supported",
+            "evidence": "managed with some antihistamine over-the-counter.",
+            "severity": "minor"
+          },
+          {
+            "claim": "If you get any breathing trouble, shortness of breath, wheezing, or swelling of your tongue or lips, which is swelling caused by fluid in your body's tissues, you must come back right away to be checked.",
+            "label": "background",
+            "evidence": "Edema means swelling caused by fluid in your body's tissues.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 30,
+        "addition_count": 8,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**Reason for Visit:**\nA 34-year-old man came in because he woke up with an itchy rash. It started on his back and quickly spread to his chest, stomach, arms, and buttocks. \n\n**What Happened:**\nThe patient does not know what caused the rash. He has not changed his foods, medicines, or daily habits. He did touch insulation while working a couple of days ago, but he did not feel itchy that day. He has no swelling in his face, lips, tongue, or throat, and he has no trouble breathing or wheezing. \n\n**Medical Background:**\n* **Past Medical History:** No ongoing health problems. He had a past back surgery and appendix removal, but is otherwise generally healthy. He does not have a regular doctor.\n* **Medicines:** He takes no regular medicines.\n* **Allergies:** He is allergic to Toradol, morphine, penicillin, and ampicillin.\n* **Family History:** Nothing notable.\n\n**Exam Results:**\n* **Vitals:** His temperature was normal. His blood pressure and breathing rate were normal. His heart rate was a little fast at 105 beats per minute, but stable. \n* **General:** He was sitting quietly and did not look distressed. \n* **Head, Neck, and Lungs:** His mouth, lips, tongue, and throat looked completely normal with no swelling. His lungs were very clear with no wheezing or breathing trouble. \n* **Heart and Stomach:** His heart had no murmurs (though it beat a bit fast), and his stomach was soft and not tender.\n* **Skin:** He had a red, connected rash on his chest and stomach (torso), plus blotchy, raised spots on his upper arms and buttocks. \n\n**Treatment in the Emergency Department:**\nHe was given a shot of epinephrine (0.3 mL under the skin) and a shot of Benadryl (50 mg into a muscle). After 15 to 20 minutes, his itching felt better, the rash started to fade, and he felt much more comfortable.\n\n**Diagnosis:**\nThe doctor diagnosed an acute allergic reaction with hives (urticaria) and itching (pruritus). \n\n**Plan:**\n* The exact cause of the reaction is unknown. The patient was advised to go home and look around to see if anything recently changed that might have triggered it.\n* Since he is already responding well to the treatments given at the hospital, he can manage the rest of his recovery at home using over-the-counter antihistamine medicine.\n* **Important Warning:** He was told to return to the hospital immediately if he develops any breathing trouble, shortness of breath, wheezing, or swelling of his tongue, lips, or throat. \n* He was sent home in stable condition.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "A 34-year-old man came in because he woke up with an itchy rash.",
+            "label": "supported",
+            "evidence": "CHIEF COMPLAINT:, Itchy rash.,HISTORY OF PRESENT ILLNESS: , This 34-year-old gentleman awoke this morning noting some itchiness to his back and then within very a short period of time realized that he had an itchy rash all over his torso and arms.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It started on his back and quickly spread to his chest, stomach, arms, and buttocks.",
+            "label": "supported",
+            "evidence": "awoke this morning noting some itchiness to his back and then within very a short period of time realized that he had an itchy rash all over his torso and arms... He noted some on his buttocks as well.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient does not know what caused the rash.",
+            "label": "supported",
+            "evidence": "He cannot think of anything that could have triggered this off.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He has not changed his foods, medicines, or daily habits.",
+            "label": "supported",
+            "evidence": "There have been no changes in his foods, medications, or other exposures as far as he knows.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He did touch insulation while working a couple of days ago, but he did not feel itchy that day.",
+            "label": "supported",
+            "evidence": "He states a couple of days ago he did work and was removing some insulation but does not remember feeling itchy that day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He has no swelling in his face, lips, tongue, or throat, and he has no trouble breathing or wheezing.",
+            "label": "supported",
+            "evidence": "No facial swelling. No tongue or lip swelling. No shortness of breath, wheezing, or other associated symptoms.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No ongoing health problems.",
+            "label": "supported",
+            "evidence": "Negative for chronic medical problems.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He had a past back surgery and appendix removal, but is otherwise generally healthy.",
+            "label": "supported",
+            "evidence": "Has had previous back surgery and appendectomy, otherwise generally healthy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He does not have a regular doctor.",
+            "label": "supported",
+            "evidence": "No local physician.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He takes no regular medicines.",
+            "label": "supported",
+            "evidence": "MEDICATIONS: , None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He is allergic to Toradol, morphine, penicillin, and ampicillin.",
+            "label": "supported",
+            "evidence": "ALLERGIES: , TORADOL, MORPHINE, PENICILLIN, AND AMPICILLIN.",
+            "severity": "major"
+          },
+          {
+            "claim": "Nothing notable.",
+            "label": "supported",
+            "evidence": "FAMILY HISTORY: , Negative.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His temperature was normal.",
+            "label": "supported",
+            "evidence": "The patient was afebrile.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His blood pressure and breathing rate were normal.",
+            "label": "supported",
+            "evidence": "stable blood pressure and respiratory rate.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His heart rate was a little fast at 105 beats per minute, but stable.",
+            "label": "supported",
+            "evidence": "He is slightly tachycardic, 105, but stable blood pressure and respiratory rate.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He was sitting quietly and did not look distressed.",
+            "label": "supported",
+            "evidence": "The patient is in no distress. Sitting quietly on the gurney.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His mouth, lips, tongue, and throat looked completely normal with no swelling.",
+            "label": "supported",
+            "evidence": "His oral mucosa is moist and well hydrated. Lips and tongue look normal. Posterior pharynx is clear.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His lungs were very clear with no wheezing or breathing trouble.",
+            "label": "supported",
+            "evidence": "LUNGS: Very clear with good breath sounds in all fields. There is no wheezing.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His heart had no murmurs (though it beat a bit fast), and his stomach was soft and not tender.",
+            "label": "supported",
+            "evidence": "CARDIAC: Without murmur. Slight tachycardia. ABDOMEN: Soft, nontender.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He had a red, connected rash on his chest and stomach (torso), plus blotchy, raised spots on his upper arms and buttocks.",
+            "label": "supported",
+            "evidence": "SKIN: Notable for a confluence erythematous, blanching rash on the torso as well as more of a blotchy papular, macular rash on the upper arms. He noted some on his buttocks as well.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He was given a shot of epinephrine (0.3 mL under the skin) and a shot of Benadryl (50 mg into a muscle).",
+            "label": "supported",
+            "evidence": "The patient was treated with epinephrine 1:1000, 0.3 mL subcutaneously along with 50 mg of Benadryl intramuscularly.",
+            "severity": "major"
+          },
+          {
+            "claim": "After 15 to 20 minutes, his itching felt better, the rash started to fade, and he felt much more comfortable.",
+            "label": "supported",
+            "evidence": "After about 15-20 minutes he states that itching started to feel better. The rash has started to fade a little bit and feeling a lot more comfortable.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The doctor diagnosed an acute allergic reaction with hives (urticaria) and itching (pruritus).",
+            "label": "supported",
+            "evidence": "IMPRESSION:, ACUTE ALLERGIC REACTION WITH URTICARIA AND PRURITUS.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The exact cause of the reaction is unknown.",
+            "label": "supported",
+            "evidence": "The patient has what looks to be some type of allergic reaction, although the underlying cause is difficult to assess.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient was advised to go home and look around to see if anything recently changed that might have triggered it.",
+            "label": "supported",
+            "evidence": "He will make sure he goes home to look around to see if there is in fact anything that changed recently that could have triggered this off.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Since he is already responding well to the treatments given at the hospital, he can manage the rest of his recovery at home using over-the-counter antihistamine medicine.",
+            "label": "supported",
+            "evidence": "In the meantime, I think he can be managed with some antihistamine over-the-counter. He is responding already to Benadryl and the epinephrine that we gave him here.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Important Warning: He was told to return to the hospital immediately if he develops any breathing trouble, shortness of breath, wheezing, or swelling of his tongue, lips, or throat.",
+            "label": "supported",
+            "evidence": "He is told that if he develops any respiratory complaints, shortness of breath, wheezing, or tongue or lip swelling he will return immediately for evaluation.",
+            "severity": "major"
+          },
+          {
+            "claim": "He was sent home in stable condition.",
+            "label": "supported",
+            "evidence": "He is discharged in stable condition.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 9,
+            "fact": "denies any oropharyngeal swelling",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 12,
+            "fact": "No headache",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 13,
+            "fact": "No nausea",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 19,
+            "fact": "There is no stridor",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 4,
+        "total_facts": 30,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          9,
+          12,
+          13,
+          19
+        ]
+      }
+    }
+  },
+  "atoms": [
+    {
+      "text": "itchiness to his back",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "awoke this morning noting some itchiness to his back",
+      "fact_id": "F001",
+      "char_start": 87,
+      "char_end": 139
+    },
+    {
+      "text": "itchy rash all over his torso and arms",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "realized that he had an itchy rash all over his torso and arms",
+      "fact_id": "F002",
+      "char_start": 184,
+      "char_end": 246
+    },
+    {
+      "text": "No facial swelling",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No facial swelling.",
+      "fact_id": "F003",
+      "char_start": 248,
+      "char_end": 267
+    },
+    {
+      "text": "No tongue or lip swelling",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No tongue or lip swelling.",
+      "fact_id": "F004",
+      "char_start": 268,
+      "char_end": 294
+    },
+    {
+      "text": "No shortness of breath, wheezing, or other associated symptoms",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No shortness of breath, wheezing, or other associated symptoms.",
+      "fact_id": "F005",
+      "char_start": 295,
+      "char_end": 358
+    },
+    {
+      "text": "Negative for chronic medical problems",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Negative for chronic medical problems.",
+      "fact_id": "F006",
+      "char_start": 662,
+      "char_end": 700
+    },
+    {
+      "text": "previous back surgery",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "Has had previous back surgery",
+      "fact_id": "F007",
+      "char_start": 721,
+      "char_end": 750
+    },
+    {
+      "text": "appendectomy",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "and appendectomy",
+      "fact_id": "F008",
+      "char_start": 751,
+      "char_end": 767
+    },
+    {
+      "text": "denies any oropharyngeal swelling",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "denies any oropharyngeal swelling.",
+      "fact_id": "F009",
+      "char_start": 832,
+      "char_end": 866
+    },
+    {
+      "text": "No lip or tongue swelling",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No lip or tongue swelling.",
+      "fact_id": "F010",
+      "char_start": 867,
+      "char_end": 893
+    },
+    {
+      "text": "No wheezing or shortness of breath",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No wheezing or shortness of breath.",
+      "fact_id": "F011",
+      "char_start": 894,
+      "char_end": 929
+    },
+    {
+      "text": "No headache",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No headache.",
+      "fact_id": "F012",
+      "char_start": 930,
+      "char_end": 942
+    },
+    {
+      "text": "No nausea",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No nausea.",
+      "fact_id": "F013",
+      "char_start": 943,
+      "char_end": 953
+    },
+    {
+      "text": "Notes itchy rash, especially on his torso and upper arms",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "Notes itchy rash, especially on his torso and upper arms.",
+      "fact_id": "F014",
+      "char_start": 954,
+      "char_end": 1011
+    },
+    {
+      "text": "Negative",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "FAMILY HISTORY: , Negative.",
+      "fact_id": "F015",
+      "char_start": 1072,
+      "char_end": 1099
+    },
+    {
+      "text": "None",
+      "type": "medication",
+      "assertion": "absent",
+      "source_quote": "MEDICATIONS: , None.",
+      "fact_id": "F016",
+      "char_start": 1100,
+      "char_end": 1120
+    },
+    {
+      "text": "afebrile",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "The patient was afebrile.",
+      "fact_id": "F021",
+      "char_start": 1218,
+      "char_end": 1243
+    },
+    {
+      "text": "slightly tachycardic, 105",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "He is slightly tachycardic, 105",
+      "fact_id": "F022",
+      "char_start": 1244,
+      "char_end": 1275
+    },
+    {
+      "text": "There is no stridor",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "There is no stridor.",
+      "fact_id": "F023",
+      "char_start": 1556,
+      "char_end": 1576
+    },
+    {
+      "text": "There is no wheezing",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "There is no wheezing.",
+      "fact_id": "F024",
+      "char_start": 1634,
+      "char_end": 1655
+    },
+    {
+      "text": "Without murmur",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Without murmur.",
+      "fact_id": "F025",
+      "char_start": 1703,
+      "char_end": 1718
+    },
+    {
+      "text": "Slight tachycardia",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Slight tachycardia.",
+      "fact_id": "F026",
+      "char_start": 1719,
+      "char_end": 1738
+    },
+    {
+      "text": "confluence erythematous, blanching rash on the torso",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "confluence erythematous, blanching rash on the torso",
+      "fact_id": "F028",
+      "char_start": 1785,
+      "char_end": 1837
+    },
+    {
+      "text": "blotchy papular, macular rash on the upper arms",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "blotchy papular, macular rash on the upper arms",
+      "fact_id": "F029",
+      "char_start": 1859,
+      "char_end": 1906
+    },
+    {
+      "text": "epinephrine 1:1000, 0.3 mL subcutaneously",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "treated with epinephrine 1:1000, 0.3 mL subcutaneously",
+      "fact_id": "F030",
+      "char_start": 2015,
+      "char_end": 2069
+    },
+    {
+      "text": "50 mg of Benadryl intramuscularly",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "50 mg of Benadryl intramuscularly.",
+      "fact_id": "F031",
+      "char_start": 2081,
+      "char_end": 2115
+    },
+    {
+      "text": "ACUTE ALLERGIC REACTION WITH URTICARIA AND PRURITUS",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "ACUTE ALLERGIC REACTION WITH URTICARIA AND PRURITUS.",
+      "fact_id": "F032",
+      "char_start": 2280,
+      "char_end": 2332
+    },
+    {
+      "text": "allergic reaction",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "The patient has what looks to be some type of allergic reaction",
+      "fact_id": "F033",
+      "char_start": 2356,
+      "char_end": 2419
+    },
+    {
+      "text": "managed with some antihistamine over-the-counter",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "he can be managed with some antihistamine over-the-counter.",
+      "fact_id": "F034",
+      "char_start": 2640,
+      "char_end": 2699
+    },
+    {
+      "text": "if he develops any respiratory complaints, shortness of breath, wheezing, or tongue or lip swelling he will return immediately for evaluation",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "He is told that if he develops any respiratory complaints, shortness of breath, wheezing, or tongue or lip swelling he will return immediately for evaluation.",
+      "fact_id": "F035",
+      "char_start": 2780,
+      "char_end": 2938
+    }
+  ],
+  "draft": {
+    "simplified_text": "Your back is itchy. You have an itchy rash all over your torso and arms. You do not have facial edema, which is swelling caused by fluid in your body's tissues. You do not have tongue or lip edema, which is swelling caused by fluid in your body's tissues. You do not have shortness of breath, wheezing, or other associated symptoms. You do not have chronic medical problems. You had previous back surgery. You had an appendectomy. You deny any oropharyngeal edema, which is swelling caused by fluid in your body's tissues. You do not have lip or tongue edema, which is swelling caused by fluid in your body's tissues. You do not have wheezing or shortness of breath. You do not have a headache, which is the most common form of pain. You do not have nausea, which is when you feel sick to your stomach, as if you are going to throw up. You note an itchy rash, especially on your torso and upper arms. The result is negative. You take none. You are afebrile. You are slightly tachycardic, 105. There is no stridor. There is no wheezing. You are without murmur. You have slight tachycardia. You have a confluence erythematous, blanching rash on your torso. You have a blotchy papular, macular rash on your upper arms. You received epinephrine 1:1000, 0.3 mL subcutaneously. You received 50 mg of Benadryl intramuscularly. You have an acute allergic reaction with hives, which are red and sometimes itchy bumps on your skin, and pruritus. You have a possible allergic reaction. managed with some antihistamine over-the-counter If you develop any respiratory complaints, shortness of breath, wheezing, or tongue or lip edema, which is swelling caused by fluid in your body's tissues, you will return immediately for evaluation.",
+    "source_metadata": [
+      {
+        "title": "Edema",
+        "url": "https://medlineplus.gov/edema.html",
+        "section": "topic-summary",
+        "text": "Edema means swelling caused by fluid in your body's tissues. It usually occurs in the feet, ankles and legs, but it can involve your entire body. Causes of edema include: Eating too much salt Sunburn Heart failure Kidney disease Liver problems from cirrhosis Pregnancy Problems with lymph nodes , especially after mastectomy Some medicines Standing or walking a lot when the weather is warm To keep swelling down, your health care provider may recommend keeping your legs raised when sitting, wearing support stockings, limiting how much salt you eat, or taking a medicine called a diuretic - also called a water pill."
+      },
+      {
+        "title": "Hives",
+        "url": "https://medlineplus.gov/hives.html",
+        "section": "topic-summary",
+        "text": "Hives are red and sometimes itchy bumps on your skin. An allergic reaction to a drug or food usually causes them. Allergic reactions cause your body to release chemicals that can make your skin swell up in hives. People who have other allergies are more likely to get hives than other people. Other causes include infections and stress. Hives are very common. They usually go away on their own, but if you have a serious case, you might need medicine or a shot. In rare cases, hives can cause a dangerous swelling in your airways, making it hard to breathe - which is a medical emergency."
+      },
+      {
+        "title": "Over-the-Counter Medicines",
+        "url": "https://medlineplus.gov/overthecountermedicines.html",
+        "section": "topic-summary",
+        "text": "Over-the-counter (OTC) medicines are drugs you can buy without a prescription. Some OTC medicines relieve aches, pains, and itches. Some prevent or cure diseases, like tooth decay and athlete's foot. Others help manage recurring problems, like migraines and allergies. In the United States, the Food and Drug Administration decides whether a medicine is safe and effective enough to sell over-the-counter. This allows you to take a more active role in your health care. But you also need to be careful to avoid mistakes . Make sure to follow the instructions on the drug label. If you don't understand the instructions, ask your pharmacist or health care provider."
+      },
+      {
+        "title": "Myalgic Encephalomyelitis/Chronic Fatigue Syndrome",
+        "url": "https://medlineplus.gov/myalgicencephalomyelitischronicfatiguesyndrome.html",
+        "section": "topic-summary",
+        "text": "How is myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) diagnosed? ME/CFS can be difficult to diagnose. There is no specific test for ME/CFS, and other illnesses can cause similar symptoms. Your health care provider has to rule out other diseases before making a diagnosis of ME/CFS. Your provider will do a thorough medical exam, which will include: Asking about your medical history and your family's medical history. Asking about your current illness, including your symptoms. Some questions they may ask could include how often you have symptoms, how bad they are, how long they have lasted, and how they affect your life. Thorough physical and mental status exams. Blood, urine, or other tests to check for other illnesses which could be causing your symptoms. Your provider may also ask you to see a specialist to check for other conditions which can cause similar symptoms. What are the treatments for myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS)? There is no cure or approved treatment for ME/CFS, but you may be able to treat or manage some of your symptoms. You, your family, and your provider should work together to decide on a plan."
+      },
+      {
+        "title": "Coping with Chronic Illness",
+        "url": "https://medlineplus.gov/copingwithchronicillness.html",
+        "section": "topic-summary",
+        "text": "Having a long-term, or chronic, illness can disrupt your life in many ways. You may often be tired and in pain . Your illness might affect your appearance or your physical abilities and independence. You may not be able to work, causing financial problems. For children, chronic illnesses can be frightening, because they may not understand why this is happening to them. These changes can cause stress, anxiety, and anger. If they do, it is important to seek help. A trained counselor can help you develop strategies to regain a feeling of control. Support groups might help, too. You will find that you are not alone, and you may learn some new tips on how to cope. You may be able to manage your illness better if you learn more about it. It is important to evaluate the information that you find, to make sure that it is reliable. It is also important to find a health care provider that you can trust."
+      },
+      {
+        "title": "Chronic Pain",
+        "url": "https://medlineplus.gov/chronicpain.html",
+        "section": "topic-summary",
+        "text": "Sometimes, acute pain can become chronic pain. The original cause may have been an injury or infection, or you may have an ongoing cause of pain, such as arthritis or cancer . In some cases, there is no clear cause. Environmental factors and psychological factors such as mood and stress can make chronic pain worse. What are the symptoms of chronic pain? Since people feel pain in different ways, two people could have the same issue, but each may have different symptoms. Chronic pain can occur anywhere in your body and may cause other symptoms such as fatigue , mood changes, or difficulty sleeping . If you have depression or stress, it may make chronic pain worse. Who is more likely to get chronic pain? Many older adults have chronic pain. Women also report having more chronic pain than men, and they are at a greater risk for many pain conditions. Some people have two or more chronic pain conditions. You may be more likely to have chronic pain if you have certain medical conditions such as: Headaches or migraines Cancer Fibromyalgia Arthritis Nerve damage Back problems How is chronic pain diagnosed?"
+      },
+      {
+        "title": "Back Injuries",
+        "url": "https://medlineplus.gov/backinjuries.html",
+        "section": "topic-summary",
+        "text": "Your back is made of bones, muscles, and other tissues extending from your neck to your pelvis. Back injuries can result from sports injuries, work around the house or in the garden, or a sudden jolt such as a car accident. The lower back is the most common site of back injuries and back pain . Common back injuries include : Sprains and strains Herniated disks Fractured (broken) vertebrae These injuries can cause pain and limit your movement. Treatments vary but might include medicines, icing, bed rest, physical therapy, or surgery. You might be able to prevent some back injuries by maintaining a healthy weight, lifting objects with your legs, and using lower-back support when you sit."
+      },
+      {
+        "title": "Back Pain",
+        "url": "https://medlineplus.gov/backpain.html",
+        "section": "topic-summary",
+        "text": "If you've ever groaned, \"Oh, my aching back!\", you are not alone. Back pain is one of the most common medical problems, affecting 8 out of 10 people at some point during their lives. Back pain can range from a dull, constant ache to a sudden, sharp pain. Acute back pain comes on suddenly and usually lasts from a few days to a few weeks. Back pain is called chronic if it lasts for more than three months. Most back pain goes away on its own, though it may take awhile. Taking over-the-counter pain relievers and resting can help. However, staying in bed for more than 1 or 2 days can make it worse. If your back pain is severe or doesn't improve after three days, you should call your health care provider. You should also get medical attention if you have back pain following an injury . Treatment for back pain depends on what kind of pain you have, and what is causing it. It may include hot or cold packs, exercise, medicines, injections, complementary treatments, and sometimes surgery. NIH: National Institute of Arthritis and Musculoskeletal and Skin Diseases"
+      },
+      {
+        "title": "After Surgery",
+        "url": "https://medlineplus.gov/aftersurgery.html",
+        "section": "topic-summary",
+        "text": "After any operation , you'll have some side effects. There is usually some pain with surgery. There may also be swelling and soreness around the area that the surgeon cut. Your surgeon can tell you which side effects to expect. There can also be complications. These are unplanned events linked to the operation. Some complications are infection, too much bleeding, reaction to anesthesia , or accidental injury. Some people have a greater risk of complications because of other medical conditions. Your surgeon can tell you how you might feel and what you will be able to do - or not do - the first few days, weeks, or months after surgery. Some other questions to ask are: How long you will be in the hospital What kind of supplies, equipment, and help you might need when you go home When you can go back to work When it is ok to start exercising again Are there any other restrictions in your activities Following your surgeon's advice can help you recover as soon as possible. Agency for Healthcare Research and Quality"
+      },
+      {
+        "title": "Headache",
+        "url": "https://medlineplus.gov/headache.html",
+        "section": "topic-summary",
+        "text": "Almost everyone has had a headache. Headache is the most common form of pain. It's a major reason people miss days at work or school or visit the doctor. The most common type of headache is a tension headache. Tension headaches are due to tight muscles in your shoulders, neck, scalp and jaw. They are often related to stress, depression or anxiety. You are more likely to get tension headaches if you work too much, don't get enough sleep, miss meals, or use alcohol. Other common types of headaches include migraines , cluster headaches, and sinus headaches. Most people can feel much better by making lifestyle changes, learning ways to relax and taking pain relievers . Not all headaches require a doctor's attention. But sometimes headaches warn of a more serious disorder. Let your health care provider know if you have sudden, severe headaches. Get medical help right away if you have a headache after a blow to your head, or if you have a headache along with a stiff neck, fever, confusion, loss of consciousness, or pain in the eye or ear. NIH: National Institute of Neurological Disorders and Stroke"
+      },
+      {
+        "title": "Nausea and Vomiting",
+        "url": "https://medlineplus.gov/nauseaandvomiting.html",
+        "section": "topic-summary",
+        "text": "What are nausea and vomiting? Nausea is when you feel sick to your stomach, as if you are going to throw up. Vomiting is when you throw up. What causes nausea and vomiting? Nausea and vomiting can be symptoms of many different conditions, including: Morning sickness during pregnancy Gastroenteritis (infection of your intestines) and other infections Migraines Motion sickness Food poisoning Medicines, including those for cancer chemotherapy GERD (reflux) and ulcers Intestinal obstruction When do I need to see a health care provider for nausea and vomiting? Nausea and vomiting are common. They are usually not serious. However, you should contact your health care provider immediately if you have: A reason to think that your vomiting is from poisoning Vomited for longer than 24 hours Blood in the vomit Severe abdominal pain Severe headache and stiff neck Signs of dehydration , such as dry mouth, infrequent urination or dark urine How is the cause of nausea and vomiting diagnosed? Your health care provider will take your medical history, ask about your symptoms and do a physical exam. The provider will look for signs of dehydration."
+      },
+      {
+        "title": "Nausea and Vomiting",
+        "url": "https://medlineplus.gov/nauseaandvomiting.html",
+        "section": "topic-summary",
+        "text": "You may have some tests, including blood and urine tests. Women may also have a pregnancy test. What are the treatments for nausea and vomiting? Treatments for nausea and vomiting depend on the cause. You may get treatment for the underlying problem. There are some medicines that can treatment nausea and vomiting. For severe cases of vomiting, you may need extra fluids through an IV (intravenous). There are things that you can do to feel better: Get enough fluids, to avoid dehydration. If you are having trouble keeping liquids down, drink small amounts of clear liquids often. Eat bland foods; stay away from spicy, fatty, or salty foods Eat smaller meals more often Avoid strong smells, since they can sometimes trigger nausea and vomiting If you are pregnant and have morning sickness, eat crackers before you get out of bed in the morning"
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016",
+      "F021",
+      "F022",
+      "F023",
+      "F024",
+      "F025",
+      "F026",
+      "F028",
+      "F029",
+      "F030",
+      "F031",
+      "F032",
+      "F033",
+      "F034",
+      "F035"
+    ],
+    "review_warnings": [
+      "F001: 'back' had no reference block and was paraphrased.",
+      "F002: 'torso' had no reference block and was paraphrased.",
+      "F002: 'arms' had no reference block and was paraphrased.",
+      "F003: 'facial' had no reference block and was paraphrased.",
+      "F004: 'tongue' had no reference block and was paraphrased.",
+      "F004: 'lip' had no reference block and was paraphrased.",
+      "F005: 'shortness of breath' had no reference block and was paraphrased.",
+      "F005: 'wheezing' had no reference block and was paraphrased.",
+      "F006: 'chronic medical problems' had no reference block and was paraphrased.",
+      "F007: 'back surgery' had no reference block and was paraphrased.",
+      "F008: 'appendectomy' had no reference block and was paraphrased.",
+      "F009: 'oropharyngeal' had no reference block and was paraphrased.",
+      "F010: 'lip' had no reference block and was paraphrased.",
+      "F010: 'tongue' had no reference block and was paraphrased.",
+      "F011: 'wheezing' had no reference block and was paraphrased.",
+      "F011: 'shortness of breath' had no reference block and was paraphrased.",
+      "F014: 'torso' had no reference block and was paraphrased.",
+      "F014: 'upper arms' had no reference block and was paraphrased.",
+      "F021: 'afebrile' had no reference block and was paraphrased.",
+      "F022: 'tachycardic' had no reference block and was paraphrased.",
+      "F022: '105' had no reference block and was paraphrased.",
+      "F023: 'stridor' had no reference block and was paraphrased.",
+      "F024: 'wheezing' had no reference block and was paraphrased.",
+      "F025: 'without murmur' had no reference block and was paraphrased.",
+      "F026: 'slight tachycardia' had no reference block and was paraphrased.",
+      "F028: 'confluence erythematous, blanching rash' had no reference block and was paraphrased.",
+      "F028: 'torso' had no reference block and was paraphrased.",
+      "F029: 'blotchy papular, macular rash' had no reference block and was paraphrased.",
+      "F029: 'upper arms' had no reference block and was paraphrased.",
+      "F030: 'epinephrine 1:1000' had no reference block and was paraphrased.",
+      "F030: '0.3 mL' had no reference block and was paraphrased.",
+      "F030: 'subcutaneously' had no reference block and was paraphrased.",
+      "F031: '50 mg' had no reference block and was paraphrased.",
+      "F031: 'Benadryl' had no reference block and was paraphrased.",
+      "F031: 'intramuscularly' had no reference block and was paraphrased.",
+      "F032: 'acute' had no reference block and was paraphrased.",
+      "F032: 'pruritus' had no reference block and was paraphrased.",
+      "F033: 'possible allergic reaction' had no reference block and was paraphrased.",
+      "F034: 'managed' had no reference block and was paraphrased.",
+      "F034: 'antihistamine' had no reference block and was paraphrased.",
+      "F034: added a negation the fact does not have. Source wording used.",
+      "F035: 'respiratory complaints' had no reference block and was paraphrased.",
+      "F035: 'shortness of breath' had no reference block and was paraphrased.",
+      "F035: 'wheezing' had no reference block and was paraphrased.",
+      "F035: 'return immediately for evaluation' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "Your back is itchy. You have an itchy rash all over your torso and arms. You do not have facial edema, which is swelling caused by fluid in your body's tissues. You do not have tongue or lip edema, which is swelling caused by fluid in your body's tissues. You do not have shortness of breath, wheezing, or other associated symptoms. You do not have chronic medical problems. You had past back surgery. You had an appendectomy. You deny any oropharyngeal edema, which is swelling caused by fluid in your body's tissues. You do not have lip or tongue edema, which is swelling caused by fluid in your body's tissues. You do not have wheezing or shortness of breath. You do not have a headache, which is the most common form of pain. You do not have nausea, which is when you feel sick to your stomach, as if you are going to throw up. You note an itchy rash, especially on your torso and upper arms. The test result is negative. You take none. You do not have a fever. Your heart rate is a bit fast at 105. There is no stridor. There is no wheezing. Your heart sounds normal with no murmur. You have a fast heart rate. You have a red rash that runs together and fades when pressed on your torso. You have a blotchy rash with bumps and flat spots on your upper arms. You got a shot of 0.3 mL of epinephrine 1:1000 under your skin. You got a 50 mg shot of Benadryl into a muscle. You have a sudden allergic reaction with hives, which are red and sometimes itchy bumps on your skin, and an itchy feeling. You have a possible allergic reaction. It is managed with some over-the-counter antihistamine. If you get any breathing trouble, shortness of breath, wheezing, or swelling of your tongue or lips, which is swelling caused by fluid in your body's tissues, you must come back right away to be checked.",
+  "refiner": [],
+  "done": true
+}

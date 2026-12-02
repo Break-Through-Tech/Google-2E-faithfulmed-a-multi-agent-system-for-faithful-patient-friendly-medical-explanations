@@ -1,0 +1,50 @@
+1. J Dtsch Dermatol Ges. 2020 Jun;18(6):582-609. doi: 10.1111/ddg.14128. Epub
+2020  Jun 3.
+
+Side effect management during immune checkpoint blockade using CTLA-4 and PD-1 
+antibodies for metastatic melanoma - an update.
+
+Kähler KC(1), Hassel JC(2), Heinzerling L(3), Loquai C(4), Thoms KM(5), Ugurel 
+S(6), Zimmer L(6), Gutzmer R(7); committee on “Cutaneous Adverse Events“ of the 
+German Working Group for Dermatological Oncology (Arbeitsgemeinschaft 
+Dermatologische Onkologie, ADO).
+
+Author information:
+(1)Department of Dermatology, Venereology and Allergology, University Medical 
+Center of Schleswig-Holstein, Campus Kiel, Kiel, Germany.
+(2)Department of Dermatology and National Center for Tumor Diseases, University 
+Medical Center, Heidelberg, Germany.
+(3)Department of Dermatology, University Medical Center, Erlangen, Germany.
+(4)Department of Dermatology, University Medical Center, Mainz, Germany.
+(5)Department of Dermatology, Venereology and Allergology, University Medical 
+Center, Göttingen, Germany.
+(6)Department of Dermatology, Venereology and Allergology, University Medical 
+Center, Essen, Germany.
+(7)Department of Dermatology, Venereology and Allergology, Skin Cancer Center, 
+Hanover Medical School, Hanover, Germany.
+
+CTLA-4 and PD-1 play a key role in tumor-induced downregulation of lymphocytic 
+immune responses. Immune checkpoint inhibitors have been shown to alter the 
+immune response to various cancer types. Anti-CTLA-4 and anti-PD-1 antibodies 
+affect the interaction between tumor, antigen-presenting cells and 
+T lymphocytes. Clinical studies of the anti-CTLA-4 antibody ipilimumab and the 
+anti-PD-1 antibodies nivolumab and pembrolizumab have provided evidence of their 
+positive effects on overall survival in melanoma patients. Combined treatment 
+using ipilimumab and nivolumab has been shown to achieve five-year survival 
+rates of 52 %. Such enhancement of the immune response is inevitably associated 
+with adverse events. Knowledge of the spectrum of side effects is essential, 
+both in terms of prevention and management. Adverse events include colitis, 
+dermatitis, hypophysitis, thyroiditis, hepatitis and other, less common 
+autoimmune phenomena. In recent years, considerable progress has been made in 
+the detection and treatment of the aforementioned immune-related adverse events. 
+However, early diagnosis of rare neurological or cardiac side effects, which may 
+be associated with increased mortality, frequently pose a challenge. The present 
+update highlights our current understanding as well as new insights into the 
+spectrum of side effects associated with checkpoint inhibitors and their 
+management.
+
+© 2020 Deutsche Dermatologische Gesellschaft (DDG). Published by John Wiley & 
+Sons Ltd.
+
+DOI: 10.1111/ddg.14128
+PMID: 32489011 [Indexed for MEDLINE]

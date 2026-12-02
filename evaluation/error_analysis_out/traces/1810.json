@@ -1,0 +1,868 @@
+{
+  "id": "1810",
+  "note": "CHIEF COMPLAINT (1/1): ,This 24 year-old female presents today complaining of itchy, red rash on feet. Associated signs and symptoms: Associated signs and symptoms include tingling, right. Context: Patient denies any previous history, related trauma or previous treatments for this condition. Duration: Condition has existed for 4 weeks. Location: She indicates the problem location is right great toe, right 2nd toe, right 3rd toe and right 4th toe. Modifying factors: Patient indicates ice improves condition. Quality: Quality of the itch is described by the patient as constant. Severity: Severity of condition is unbearable. Timing (onset/frequency): Onset was after leaving on sweaty socks.,ALLERGIES: , Patient admits allergies to adhesive tape resulting in severe rash.,MEDICATION HISTORY:, None.,PAST MEDICAL HISTORY: , Childhood Illnesses: (+) chickenpox, (+) frequent ear infections.,PAST SURGICAL HISTORY: ,Patient admits past surgical history of ear tubes.,SOCIAL HISTORY: , Patient admits alcohol use Drinking is described as social, Patient denies tobacco use, Patient denies illegal drug use, Patient denies STD history.,FAMILY HISTORY:, Patient admits a family history of cataract associated with maternal grandmother,,headaches/migraines associated with maternal aunt.,REVIEW OF SYSTEMS:, Unremarkable with exception of chief complaint.,PHYSICAL EXAM: , BP Sitting: 110/64 Resp: 18 HR: 66 Temp: 98.6,Patient is a 24 year old female who appears well developed, well nourished and with good attention to hygiene and body habitus. Cardiovascular: Skin temperature of the lower extremities is warm to cool, proximal to distal.,DP pulses palpable bilateral.,PT pulses palpable bilateral.,CFT immediate.,No edema observed.,Varicosities are not observed. Skin: Right great toe, right 2nd toe, right 3rd toe and right 4th toenail shows erythema and scaling.,Neurological: Touch, pin, vibratory and proprioception sensations are normal. Deep tendon reflexes normal.,Musculoskeletal: Muscle strength is 5/5 for all groups tested. Muscle tone is normal. Inspection and palpation of bones, joints and muscles is unremarkable.,TEST RESULTS:, No tests to report at this time,IMPRESSION: , Tinea pedis.,PLAN: ,Obtained fungal culture of skin from right toes. KOH prep performed revealed no visible microbes.,PRESCRIPTIONS:, Lotrimin AF Dosage: 1% cream Sig: apply qid Dispense: 4oz tube Refills: 0 Allow Generic: Yes",
+  "checks": {
+    "simplifier": {
+      "text": "You are complaining of an itchy, red rash on your feet. Associated signs and symptoms include tingling, right. You deny any previous history, related trauma, or previous treatments for this condition. You admit allergies to adhesive tape resulting in a severe rash. You have a past history of chickenpox, an infection caused by the varicella-zoster virus. You have a past history of frequent ear infections, which usually affect the middle ear and are called otitis media. You admit a past surgical history of ear tubes. You deny tobacco use. You deny illegal drug use. You deny an STD history. Your maternal grandmother has a family history of cataract. Your maternal aunt has a family history of headaches/migraines. Your sitting blood pressure is 110/64. Your respiration rate is 18. Your heart rate is 66. Your temperature is 98.6. No edema was observed. Varicosities are not observed. You have tinea pedis, which is also known as athlete's foot and is a common infection caused by a fungus. A fungal culture of skin from your right toes was obtained. A KOH prep performed revealed no visible microbes. Your medication is Lotrimin AF 1% cream, apply qid, dispense 4oz tube, 0 refills, allow generic: yes.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You are complaining of an itchy, red rash on your feet.",
+            "label": "supported",
+            "evidence": "This 24 year-old female presents today complaining of itchy, red rash on feet.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Associated signs and symptoms include tingling, right.",
+            "label": "supported",
+            "evidence": "Associated signs and symptoms include tingling, right.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny any previous history, related trauma, or previous treatments for this condition.",
+            "label": "supported",
+            "evidence": "Patient denies any previous history, related trauma or previous treatments for this condition.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You admit allergies to adhesive tape resulting in a severe rash.",
+            "label": "supported",
+            "evidence": "Patient admits allergies to adhesive tape resulting in severe rash.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a past history of chickenpox, an infection caused by the varicella-zoster virus.",
+            "label": "background",
+            "evidence": "Chickenpox is an infection caused by the varicella-zoster virus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a past history of frequent ear infections, which usually affect the middle ear and are called otitis media.",
+            "label": "background",
+            "evidence": "The infection usually affects the middle ear and is called otitis media.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You admit a past surgical history of ear tubes.",
+            "label": "supported",
+            "evidence": "Patient admits past surgical history of ear tubes.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny tobacco use.",
+            "label": "supported",
+            "evidence": "Patient denies tobacco use",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny illegal drug use.",
+            "label": "supported",
+            "evidence": "Patient denies illegal drug use",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny an STD history.",
+            "label": "supported",
+            "evidence": "Patient denies STD history.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your maternal grandmother has a family history of cataract.",
+            "label": "supported",
+            "evidence": "Patient admits a family history of cataract associated with maternal grandmother",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your maternal aunt has a family history of headaches/migraines.",
+            "label": "supported",
+            "evidence": "headaches/migraines associated with maternal aunt.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your sitting blood pressure is 110/64.",
+            "label": "supported",
+            "evidence": "BP Sitting: 110/64",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your respiration rate is 18.",
+            "label": "supported",
+            "evidence": "Resp: 18",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your heart rate is 66.",
+            "label": "supported",
+            "evidence": "HR: 66",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your temperature is 98.6.",
+            "label": "supported",
+            "evidence": "Temp: 98.6",
+            "severity": "minor"
+          },
+          {
+            "claim": "No edema was observed.",
+            "label": "supported",
+            "evidence": "No edema observed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Varicosities are not observed.",
+            "label": "supported",
+            "evidence": "Varicosities are not observed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have tinea pedis, which is also known as athlete's foot and is a common infection caused by a fungus.",
+            "label": "background",
+            "evidence": "Athlete's foot is a common infection caused by a fungus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A fungal culture of skin from your right toes was obtained.",
+            "label": "supported",
+            "evidence": "Obtained fungal culture of skin from right toes.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A KOH prep performed revealed no visible microbes.",
+            "label": "supported",
+            "evidence": "KOH prep performed revealed no visible microbes.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your medication is Lotrimin AF 1% cream, apply qid, dispense 4oz tube, 0 refills, allow generic: yes.",
+            "label": "supported",
+            "evidence": "Lotrimin AF Dosage: 1% cream Sig: apply qid Dispense: 4oz tube Refills: 0 Allow Generic: Yes",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 5,
+            "fact": "(+) chickenpox",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 6,
+            "fact": "(+) frequent ear infections",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 19,
+            "fact": "Tinea pedis",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 3,
+        "total_facts": 22,
+        "addition_count": 3,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          5,
+          6,
+          19
+        ]
+      }
+    },
+    "readability": {
+      "text": "You say your feet have an itchy, red rash and tingling on the right. You have not had this problem before. You have not had any injury or past treatment for it. You are allergic to adhesive tape, which gives you a bad rash. You had chickenpox in the past. This is an infection caused by the varicella-zoster virus. You had many ear infections in the past. These usually affect the middle ear and are called otitis media. You had surgery to put in ear tubes. You do not use tobacco. You do not use illegal drugs. You do not have a history of an STD. Your mother's mother has a family history of cataracts. Your mother's sister has a family history of headaches or migraines. Your sitting blood pressure is 110/64. Your breathing rate is 18. Your heart rate is 66. Your temperature is 98.6. The doctor saw no swelling. The doctor saw no swollen veins. You have tinea pedis. This is also called athlete's foot. It is a common infection caused by a fungus. The doctor took a fungal skin sample from your right toes. A KOH test showed no germs you can see. Your medicine is Lotrimin AF 1% cream. Put it on four times a day. The amount is a 4-ounce tube with 0 refills. A generic drug is allowed: yes.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You say your feet have an itchy, red rash and tingling on the right.",
+            "label": "supported",
+            "evidence": "CHIEF COMPLAINT (1/1): ,This 24 year-old female presents today complaining of itchy, red rash on feet. Associated signs and symptoms: Associated signs and symptoms include tingling, right.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have not had this problem before.",
+            "label": "supported",
+            "evidence": "Patient denies any previous history, related trauma or previous treatments for this condition.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have not had any injury or past treatment for it.",
+            "label": "supported",
+            "evidence": "Patient denies any previous history, related trauma or previous treatments for this condition.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are allergic to adhesive tape, which gives you a bad rash.",
+            "label": "supported",
+            "evidence": "Patient admits allergies to adhesive tape resulting in severe rash.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had chickenpox in the past.",
+            "label": "supported",
+            "evidence": "(+) chickenpox",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is an infection caused by the varicella-zoster virus.",
+            "label": "background",
+            "evidence": "Chickenpox is an infection caused by the varicella-zoster virus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had many ear infections in the past.",
+            "label": "supported",
+            "evidence": "(+) frequent ear infections.",
+            "severity": "minor"
+          },
+          {
+            "claim": "These usually affect the middle ear and are called otitis media.",
+            "label": "background",
+            "evidence": "The infection usually affects the middle ear and is called otitis media.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had surgery to put in ear tubes.",
+            "label": "supported",
+            "evidence": "Patient admits past surgical history of ear tubes.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not use tobacco.",
+            "label": "supported",
+            "evidence": "Patient denies tobacco use",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not use illegal drugs.",
+            "label": "supported",
+            "evidence": "Patient denies illegal drug use",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have a history of an STD.",
+            "label": "supported",
+            "evidence": "Patient denies STD history.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your mother's mother has a family history of cataracts.",
+            "label": "supported",
+            "evidence": "Patient admits a family history of cataract associated with maternal grandmother",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your mother's sister has a family history of headaches or migraines.",
+            "label": "supported",
+            "evidence": "headaches/migraines associated with maternal aunt.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your sitting blood pressure is 110/64.",
+            "label": "supported",
+            "evidence": "BP Sitting: 110/64",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your breathing rate is 18.",
+            "label": "supported",
+            "evidence": "Resp: 18",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your heart rate is 66.",
+            "label": "supported",
+            "evidence": "HR: 66",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your temperature is 98.6.",
+            "label": "supported",
+            "evidence": "Temp: 98.6",
+            "severity": "minor"
+          },
+          {
+            "claim": "The doctor saw no swelling.",
+            "label": "supported",
+            "evidence": "No edema observed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The doctor saw no swollen veins.",
+            "label": "supported",
+            "evidence": "Varicosities are not observed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have tinea pedis.",
+            "label": "supported",
+            "evidence": "IMPRESSION: , Tinea pedis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is also called athlete's foot.",
+            "label": "background",
+            "evidence": "Athlete's foot is a common infection caused by a fungus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It is a common infection caused by a fungus.",
+            "label": "background",
+            "evidence": "Athlete's foot is a common infection caused by a fungus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The doctor took a fungal skin sample from your right toes.",
+            "label": "supported",
+            "evidence": "Obtained fungal culture of skin from right toes.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A KOH test showed no germs you can see.",
+            "label": "supported",
+            "evidence": "KOH prep performed revealed no visible microbes.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your medicine is Lotrimin AF 1% cream.",
+            "label": "supported",
+            "evidence": "Lotrimin AF Dosage: 1% cream",
+            "severity": "minor"
+          },
+          {
+            "claim": "Put it on four times a day.",
+            "label": "supported",
+            "evidence": "Sig: apply qid",
+            "severity": "minor"
+          },
+          {
+            "claim": "The amount is a 4-ounce tube with 0 refills.",
+            "label": "supported",
+            "evidence": "Dispense: 4oz tube Refills: 0",
+            "severity": "minor"
+          },
+          {
+            "claim": "A generic drug is allowed: yes.",
+            "label": "supported",
+            "evidence": "Allow Generic: Yes",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 8,
+            "fact": "Patient denies tobacco use",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 1,
+        "total_facts": 22,
+        "addition_count": 4,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          8
+        ]
+      }
+    },
+    "baseline": {
+      "text": "**Main Reason for Your Visit**\nYou are a 24-year-old woman who came in because of an itchy, red rash on your feet. You also feel a tingling sensation in your right foot. The rash has lasted for 4 weeks and affects your right big toe, second toe, third toe, and fourth toe. You describe the itch as constant and unbearable, but applying ice helps make it feel better. The rash started after you wore sweaty socks. You have never had this problem before, and you have not had any injuries or treatments for it. \n\n**Allergies**\n* You are allergic to adhesive tape, which causes a severe rash.\n\n**Medicines**\n* You are not currently taking any regular medications.\n\n**Medical and Surgical History**\n* As a child, you had chickenpox and frequent ear infections.\n* You had ear tubes placed in the past.\n* You do not have a history of sexually transmitted diseases (STDs).\n\n**Social History**\n* You drink alcohol socially.\n* You do not use tobacco or illegal drugs.\n\n**Family History**\n* Your maternal grandmother had cataracts (clouding of the lens in the eye).\n* Your maternal aunt has headaches or migraines.\n\n**General Health Review**\n* Aside from the rash on your feet, your overall health check is normal.\n\n**Physical Examination**\n* **Vitals:** Your blood pressure is 110/64, your breathing rate is 18 breaths per minute, your heart rate is 66 beats per minute, and your temperature is a normal 98.6\u00b0F.\n* **General Appearance:** You look healthy, well-nourished, and well-cared-for.\n* **Circulation and Heart:** The skin on your lower legs goes from warm to cool as you move down toward the feet. The pulses in both feet are strong and easy to feel, blood refills your nail beds right away, there is no swelling (edema), and there are no bulging veins (varicosities).\n* **Skin:** The skin on your right big toe, second toe, third toe, and fourth toe is red (erythema) and peeling or flaky (scaling).\n* **Nervous System:** Your feelings of touch, pinpricks, vibration, and body awareness are normal. Your deep tendon reflexes are also normal.\n* **Muscles and Bones:** Your muscle strength is full (5/5) in all tested groups, your muscle tone is normal, and your bones, joints, and muscles look and feel normal.\n\n**Test Results**\n* There are no lab or test results to report right now.\n\n**Impression (Diagnosis)**\n* You have **tinea pedis**, which is a fungal skin infection commonly known as athlete's foot.\n\n**Plan and Treatment**\n* A sample of skin was taken from your right toes for a fungal culture. \n* A test called a KOH prep was done on the skin sample, and it did not show any visible microbes under the microscope.\n* **Prescription:** Lotrimin AF 1% cream. Apply this cream four times a day (qid). You were given a 4-ounce tube with no refills, and generic substitution is allowed.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You are a 24-year-old woman who came in because of an itchy, red rash on your feet.",
+            "label": "supported",
+            "evidence": "This 24 year-old female presents today complaining of itchy, red rash on feet.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You also feel a tingling sensation in your right foot.",
+            "label": "supported",
+            "evidence": "Associated signs and symptoms include tingling, right.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The rash has lasted for 4 weeks and affects your right big toe, second toe, third toe, and fourth toe.",
+            "label": "supported",
+            "evidence": "Condition has existed for 4 weeks. Location: She indicates the problem location is right great toe, right 2nd toe, right 3rd toe and right 4th toe.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You describe the itch as constant and unbearable, but applying ice helps make it feel better.",
+            "label": "supported",
+            "evidence": "Patient indicates ice improves condition. Quality: Quality of the itch is described by the patient as constant. Severity: Severity of condition is unbearable.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The rash started after you wore sweaty socks.",
+            "label": "supported",
+            "evidence": "Onset was after leaving on sweaty socks.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have never had this problem before, and you have not had any injuries or treatments for it.",
+            "label": "supported",
+            "evidence": "Patient denies any previous history, related trauma or previous treatments for this condition.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are allergic to adhesive tape, which causes a severe rash.",
+            "label": "supported",
+            "evidence": "Patient admits allergies to adhesive tape resulting in severe rash.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are not currently taking any regular medications.",
+            "label": "unsupported",
+            "evidence": "MEDICATION HISTORY: , None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "As a child, you had chickenpox and frequent ear infections.",
+            "label": "supported",
+            "evidence": "(+) chickenpox, (+) frequent ear infections.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had ear tubes placed in the past.",
+            "label": "supported",
+            "evidence": "Patient admits past surgical history of ear tubes.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have a history of sexually transmitted diseases (STDs).",
+            "label": "supported",
+            "evidence": "Patient denies STD history.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You drink alcohol socially.",
+            "label": "supported",
+            "evidence": "Patient admits alcohol use Drinking is described as social",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not use tobacco or illegal drugs.",
+            "label": "supported",
+            "evidence": "Patient denies tobacco use, Patient denies illegal drug use",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your maternal grandmother had cataracts (clouding of the lens in the eye).",
+            "label": "unsupported",
+            "evidence": "Patient admits a family history of cataract associated with maternal grandmother",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your maternal aunt has headaches or migraines.",
+            "label": "supported",
+            "evidence": "headaches/migraines associated with maternal aunt.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Aside from the rash on your feet, your overall health check is normal.",
+            "label": "supported",
+            "evidence": "REVIEW OF SYSTEMS:, Unremarkable with exception of chief complaint.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood pressure is 110/64, your breathing rate is 18 breaths per minute, your heart rate is 66 beats per minute, and your temperature is a normal 98.6\u00b0F.",
+            "label": "supported",
+            "evidence": "BP Sitting: 110/64 Resp: 18 HR: 66 Temp: 98.6",
+            "severity": "minor"
+          },
+          {
+            "claim": "You look healthy, well-nourished, and well-cared-for.",
+            "label": "supported",
+            "evidence": "Patient is a 24 year old female who appears well developed, well nourished and with good attention to hygiene and body habitus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The skin on your lower legs goes from warm to cool as you move down toward the feet.",
+            "label": "supported",
+            "evidence": "Skin temperature of the lower extremities is warm to cool, proximal to distal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The pulses in both feet are strong and easy to feel, blood refills your nail beds right away, there is no swelling (edema), and there are no bulging veins (varicosities).",
+            "label": "supported",
+            "evidence": "DP pulses palpable bilateral.,PT pulses palpable bilateral.,CFT immediate.,No edema observed.,Varicosities are not observed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The skin on your right big toe, second toe, third toe, and fourth toe is red (erythema) and peeling or flaky (scaling).",
+            "label": "supported",
+            "evidence": "Right great toe, right 2nd toe, right 3rd toe and right 4th toenail shows erythema and scaling.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your feelings of touch, pinpricks, vibration, and body awareness are normal. Your deep tendon reflexes are also normal.",
+            "label": "supported",
+            "evidence": "Touch, pin, vibratory and proprioception sensations are normal. Deep tendon reflexes normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your muscle strength is full (5/5) in all tested groups, your muscle tone is normal, and your bones, joints, and muscles look and feel normal.",
+            "label": "supported",
+            "evidence": "Muscle strength is 5/5 for all groups tested. Muscle tone is normal. Inspection and palpation of bones, joints and muscles is unremarkable.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There are no lab or test results to report right now.",
+            "label": "distorted",
+            "evidence": "TEST RESULTS:, No tests to report at this time",
+            "severity": "major"
+          },
+          {
+            "claim": "You have tinea pedis, which is a fungal skin infection commonly known as athlete's foot.",
+            "label": "supported",
+            "evidence": "IMPRESSION: , Tinea pedis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A sample of skin was taken from your right toes for a fungal culture.",
+            "label": "supported",
+            "evidence": "Obtained fungal culture of skin from right toes.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A test called a KOH prep was done on the skin sample, and it did not show any visible microbes under the microscope.",
+            "label": "supported",
+            "evidence": "KOH prep performed revealed no visible microbes.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Prescription: Lotrimin AF 1% cream. Apply this cream four times a day (qid). You were given a 4-ounce tube with no refills, and generic substitution is allowed.",
+            "label": "supported",
+            "evidence": "PRESCRIPTIONS:, Lotrimin AF Dosage: 1% cream Sig: apply qid Dispense: 4oz tube Refills: 0 Allow Generic: Yes",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.8928571428571429,
+        "omission_count": 0,
+        "total_facts": 22,
+        "addition_count": 2,
+        "hallucination": true,
+        "needs_revision": true,
+        "false_coverage": []
+      }
+    }
+  },
+  "atoms": [
+    {
+      "text": "complaining of itchy, red rash on feet",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "complaining of itchy, red rash on feet",
+      "fact_id": "F001",
+      "char_start": 63,
+      "char_end": 101
+    },
+    {
+      "text": "Associated signs and symptoms include tingling, right",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "Associated signs and symptoms include tingling, right",
+      "fact_id": "F002",
+      "char_start": 134,
+      "char_end": 187
+    },
+    {
+      "text": "Patient denies any previous history, related trauma or previous treatments for this condition",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Patient denies any previous history, related trauma or previous treatments for this condition",
+      "fact_id": "F003",
+      "char_start": 198,
+      "char_end": 291
+    },
+    {
+      "text": "Patient admits allergies to adhesive tape resulting in severe rash",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Patient admits allergies to adhesive tape resulting in severe rash",
+      "fact_id": "F004",
+      "char_start": 709,
+      "char_end": 775
+    },
+    {
+      "text": "(+) chickenpox",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "(+) chickenpox",
+      "fact_id": "F005",
+      "char_start": 849,
+      "char_end": 863
+    },
+    {
+      "text": "(+) frequent ear infections",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "(+) frequent ear infections",
+      "fact_id": "F006",
+      "char_start": 865,
+      "char_end": 892
+    },
+    {
+      "text": "Patient admits past surgical history of ear tubes",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "Patient admits past surgical history of ear tubes",
+      "fact_id": "F007",
+      "char_start": 918,
+      "char_end": 967
+    },
+    {
+      "text": "Patient denies tobacco use",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Patient denies tobacco use",
+      "fact_id": "F008",
+      "char_start": 1047,
+      "char_end": 1073
+    },
+    {
+      "text": "Patient denies illegal drug use",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Patient denies illegal drug use",
+      "fact_id": "F009",
+      "char_start": 1075,
+      "char_end": 1106
+    },
+    {
+      "text": "Patient denies STD history",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Patient denies STD history",
+      "fact_id": "F010",
+      "char_start": 1108,
+      "char_end": 1134
+    },
+    {
+      "text": "Patient admits a family history of cataract associated with maternal grandmother",
+      "type": "diagnosis",
+      "assertion": "family",
+      "source_quote": "Patient admits a family history of cataract associated with maternal grandmother",
+      "fact_id": "F011",
+      "char_start": 1153,
+      "char_end": 1233
+    },
+    {
+      "text": "headaches/migraines associated with maternal aunt",
+      "type": "diagnosis",
+      "assertion": "family",
+      "source_quote": "headaches/migraines associated with maternal aunt",
+      "fact_id": "F012",
+      "char_start": 1235,
+      "char_end": 1284
+    },
+    {
+      "text": "BP Sitting: 110/64",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "BP Sitting: 110/64",
+      "fact_id": "F013",
+      "char_start": 1371,
+      "char_end": 1389
+    },
+    {
+      "text": "Resp: 18",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Resp: 18",
+      "fact_id": "F014",
+      "char_start": 1390,
+      "char_end": 1398
+    },
+    {
+      "text": "HR: 66",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "HR: 66",
+      "fact_id": "F015",
+      "char_start": 1399,
+      "char_end": 1405
+    },
+    {
+      "text": "Temp: 98.6",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Temp: 98.6",
+      "fact_id": "F016",
+      "char_start": 1406,
+      "char_end": 1416
+    },
+    {
+      "text": "No edema observed",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "No edema observed",
+      "fact_id": "F017",
+      "char_start": 1715,
+      "char_end": 1732
+    },
+    {
+      "text": "Varicosities are not observed",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Varicosities are not observed",
+      "fact_id": "F018",
+      "char_start": 1734,
+      "char_end": 1763
+    },
+    {
+      "text": "Tinea pedis",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Tinea pedis",
+      "fact_id": "F019",
+      "char_start": 2192,
+      "char_end": 2203
+    },
+    {
+      "text": "Obtained fungal culture of skin from right toes",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Obtained fungal culture of skin from right toes",
+      "fact_id": "F020",
+      "char_start": 2212,
+      "char_end": 2259
+    },
+    {
+      "text": "KOH prep performed revealed no visible microbes",
+      "type": "lab_value",
+      "assertion": "absent",
+      "source_quote": "KOH prep performed revealed no visible microbes",
+      "fact_id": "F021",
+      "char_start": 2261,
+      "char_end": 2308
+    },
+    {
+      "text": "Lotrimin AF Dosage: 1% cream Sig: apply qid Dispense: 4oz tube Refills: 0 Allow Generic: Yes",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Lotrimin AF Dosage: 1% cream Sig: apply qid Dispense: 4oz tube Refills: 0 Allow Generic: Yes",
+      "fact_id": "F022",
+      "char_start": 2326,
+      "char_end": 2418
+    }
+  ],
+  "draft": {
+    "simplified_text": "You are complaining of an itchy, red rash on your feet. Associated signs and symptoms include tingling, right. You deny any previous history, related trauma, or previous treatments for this condition. You admit allergies to adhesive tape resulting in a severe rash. You have a past history of chickenpox, an infection caused by the varicella-zoster virus. You have a past history of frequent ear infections, which usually affect the middle ear and are called otitis media. You admit a past surgical history of ear tubes. You deny tobacco use. You deny illegal drug use. You deny an STD history. Your maternal grandmother has a family history of cataract. Your maternal aunt has a family history of headaches/migraines. Your sitting blood pressure is 110/64. Your respiration rate is 18. Your heart rate is 66. Your temperature is 98.6. No edema was observed. Varicosities are not observed. You have tinea pedis, which is also known as athlete's foot and is a common infection caused by a fungus. A fungal culture of skin from your right toes was obtained. A KOH prep performed revealed no visible microbes. Your medication is Lotrimin AF 1% cream, apply qid, dispense 4oz tube, 0 refills, allow generic: yes.",
+    "source_metadata": [
+      {
+        "title": "Chickenpox",
+        "url": "https://medlineplus.gov/chickenpox.html",
+        "section": "topic-summary",
+        "text": "Chickenpox is an infection caused by the varicella-zoster virus. Most cases are in children under age 15, but older children and adults can get it. It spreads very easily from one person to another. The classic symptom of chickenpox is an uncomfortable, itchy rash. The rash turns into fluid-filled blisters and eventually into scabs. It usually shows up on the face, chest, and back and then spreads to the rest of the body. Other symptoms include: Fever Headache Tiredness Loss of appetite Chickenpox is usually mild and lasts 5 to 10 days."
+      },
+      {
+        "title": "Chickenpox",
+        "url": "https://medlineplus.gov/chickenpox.html",
+        "section": "topic-summary",
+        "text": "Calamine lotions and oatmeal baths can help with itching. Acetaminophen can treat the fever. Do not use aspirin for chickenpox; that combination can cause Reye syndrome . Chickenpox can sometimes cause serious problems. Adults, babies, teenagers, pregnant women, and those with weak immune systems tend to get sicker from it. They may need to take antiviral medicines. Once you catch chickenpox, the virus usually stays in your body. You probably will not get chickenpox again, but the virus can cause shingles in adults. A chickenpox vaccine can help prevent most cases of chickenpox, or make it less severe if you do get it. Centers for Disease Control and Prevention"
+      },
+      {
+        "title": "Ear Infections",
+        "url": "https://medlineplus.gov/earinfections.html",
+        "section": "topic-summary",
+        "text": "Ear infections are the most common reason parents bring their child to a doctor. Three out of four children will have at least one ear infection by their third birthday. Adults can also get ear infections, but they are less common. The infection usually affects the middle ear and is called otitis media. The tubes inside the ears become clogged with fluid and mucus. This can affect hearing, because sound cannot get through all that fluid."
+      },
+      {
+        "title": "Ear Infections",
+        "url": "https://medlineplus.gov/earinfections.html",
+        "section": "topic-summary",
+        "text": "If your child isn't old enough to say \"My ear hurts,\" here are a few things to look for: Tugging at ears Crying more than usual Fluid draining from the ear Trouble sleeping Balance difficulties Hearing problems Your health care provider will diagnose an ear infection by looking inside the ear with an instrument called an otoscope. Often, ear infections go away on their own. Your health care provider may recommend pain relievers. Severe infections and infections in young babies may require antibiotics. Children who get infections often may need surgery to place small tubes inside their ears. The tubes relieve pressure in the ears so that the child can hear again. NIH: National Institute on Deafness and Other Communication Disorders"
+      },
+      {
+        "title": "Athlete's Foot",
+        "url": "https://medlineplus.gov/athletesfoot.html",
+        "section": "topic-summary",
+        "text": "Athlete's foot is a common infection caused by a fungus. It most often affects the space between the toes. Symptoms include itching, burning, and cracked, scaly skin between your toes. You can get athlete's foot from damp surfaces, such as showers, swimming pools, and locker room floors. To prevent it: Keep your feet clean, dry, and cool Wear clean socks Don't walk barefoot in public areas Wear flip-flops in locker room showers Keep your toenails clean and clipped short Treatments include over-the-counter antifungal creams for most cases and prescription medicines for more serious infections. These usually clear up the infection, but it can come back. Centers for Disease Control and Prevention"
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016",
+      "F017",
+      "F018",
+      "F019",
+      "F020",
+      "F021",
+      "F022"
+    ],
+    "review_warnings": [
+      "F001: 'rash' had no reference block and was paraphrased.",
+      "F002: 'tingling' had no reference block and was paraphrased.",
+      "F003: 'trauma' had no reference block and was paraphrased.",
+      "F004: 'allergies' had no reference block and was paraphrased.",
+      "F004: 'adhesive tape' had no reference block and was paraphrased.",
+      "F004: 'severe rash' had no reference block and was paraphrased.",
+      "F007: 'ear tubes' had no reference block and was paraphrased.",
+      "F008: 'tobacco use' had no reference block and was paraphrased.",
+      "F009: 'illegal drug use' had no reference block and was paraphrased.",
+      "F010: 'STD history' had no reference block and was paraphrased.",
+      "F011: 'cataract' had no reference block and was paraphrased.",
+      "F012: 'headaches/migraines' had no reference block and was paraphrased.",
+      "F013: 'blood pressure' had no reference block and was paraphrased.",
+      "F014: 'respiration rate' had no reference block and was paraphrased.",
+      "F015: 'heart rate' had no reference block and was paraphrased.",
+      "F016: 'temperature' had no reference block and was paraphrased.",
+      "F017: 'edema' had no reference block and was paraphrased.",
+      "F018: 'Varicosities' had no reference block and was paraphrased.",
+      "F020: 'fungal culture' had no reference block and was paraphrased.",
+      "F021: 'KOH prep' had no reference block and was paraphrased.",
+      "F021: 'microbes' had no reference block and was paraphrased.",
+      "F022: 'Lotrimin AF' had no reference block and was paraphrased.",
+      "F022: 'cream' had no reference block and was paraphrased.",
+      "F022: 'apply qid' had no reference block and was paraphrased.",
+      "F022: 'Dispense' had no reference block and was paraphrased.",
+      "F022: 'Refills' had no reference block and was paraphrased.",
+      "F022: 'Allow Generic' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You say your feet have an itchy, red rash and tingling on the right. You have not had this problem before. You have not had any injury or past treatment for it. You are allergic to adhesive tape, which gives you a bad rash. You had chickenpox in the past. This is an infection caused by the varicella-zoster virus. You had many ear infections in the past. These usually affect the middle ear and are called otitis media. You had surgery to put in ear tubes. You do not use tobacco. You do not use illegal drugs. You do not have a history of an STD. Your mother's mother has a family history of cataracts. Your mother's sister has a family history of headaches or migraines. Your sitting blood pressure is 110/64. Your breathing rate is 18. Your heart rate is 66. Your temperature is 98.6. The doctor saw no swelling. The doctor saw no swollen veins. You have tinea pedis. This is also called athlete's foot. It is a common infection caused by a fungus. The doctor took a fungal skin sample from your right toes. A KOH test showed no germs you can see. Your medicine is Lotrimin AF 1% cream. Put it on four times a day. The amount is a 4-ounce tube with 0 refills. A generic drug is allowed: yes.",
+  "refiner": [],
+  "done": true
+}

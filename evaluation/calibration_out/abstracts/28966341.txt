@@ -1,0 +1,39 @@
+1. Am J Case Rep. 2017 Oct 2;18:1048-1052. doi: 10.12659/ajcr.904925.
+
+Guillain-Barré Syndrome: A Variant Consisting of Facial Diplegia and Paresthesia 
+with Left Facial Hemiplegia Associated with Antibodies to Galactocerebroside and 
+Phosphatidic Acid.
+
+Nishiguchi S(1), Branch J(1), Tsuchiya T(1), Ito R(1), Kawada J(2).
+
+Author information:
+(1)Department of General Internal Medicine, Shonan Kamakura General Hospital, 
+Kamakura, Kanagawa, Japan.
+(2)Department of Neurology, Shonan Kamakura General Hospital, Kamakura, 
+Kanagawa, Japan.
+
+BACKGROUND A rare variant of Guillain-Barré syndrome (GBS) consists of facial 
+diplegia and paresthesia, but an even more rare association is with facial 
+hemiplegia, similar to Bell's palsy. This case report is of this rare variant of 
+GBS that was associated with IgG antibodies to galactocerebroside and 
+phosphatidic acid. CASE REPORT A 54-year-old man presented with lower left 
+facial palsy and paresthesia of his extremities, following an upper respiratory 
+tract infection. Physical examination confirmed lower left facial palsy and 
+paresthesia of his extremities with hyporeflexia of his lower limbs and sensory 
+loss of all four extremities. The differential diagnosis was between a variant 
+of GBS and Bell's palsy. Following initial treatment with glucocorticoids 
+followed by intravenous immunoglobulin (IVIG), his sensory abnormalities 
+resolved. Serum IgG antibodies to galactocerebroside and phosphatidic acid were 
+positive in this patient, but not other antibodies to glycolipids or 
+phospholipids were found. Five months following discharge from hospital, his 
+left facial palsy had improved. CONCLUSIONS A case of a rare variant of GBS is 
+presented with facial diplegia and paresthesia and with unilateral facial palsy. 
+This rare variant of GBS may which may mimic Bell's palsy. In this case, IgG 
+antibodies to galactocerebroside and phosphatidic acid were detected.
+
+DOI: 10.12659/ajcr.904925
+PMCID: PMC5633102
+PMID: 28966341 [Indexed for MEDLINE]
+
+Conflict of interest statement: Conflict of interest: None declared Conflict of 
+interest None.

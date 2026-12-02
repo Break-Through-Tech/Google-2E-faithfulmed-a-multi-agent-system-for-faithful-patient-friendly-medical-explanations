@@ -1,0 +1,892 @@
+{
+  "id": "1355",
+  "note": "CHIEF COMPLAINT:,1. Extensive stage small cell lung cancer.,2. Chemotherapy with carboplatin and etoposide.,3. Left scapular pain status post CT scan of the thorax.,HISTORY OF PRESENT ILLNESS: , The patient is a 67-year-old female with extensive stage small cell lung cancer. She is currently receiving treatment with carboplatin and etoposide. She completed her fifth cycle on 08/12/10. She has had ongoing back pain and was sent for a CT scan of the thorax. She comes into clinic today accompanied by her daughters to review the results.,CURRENT MEDICATIONS: , Levothyroxine 88 mcg daily, Soriatane 25 mg daily, Timoptic 0.5% solution b.i.d., Vicodin 5/500 mg one to two tablets q.6 hours p.r.n.,ALLERGIES: , No known drug allergies.,REVIEW OF SYSTEMS: ,The patient continues to have back pain some time she also take two pain pill. She received platelet transfusion the other day and reported mild fever. She denies any chills, night sweats, chest pain, or shortness of breath. The rest of her review of systems is negative.,PHYSICAL EXAM:,VITALS:",
+  "checks": {
+    "simplifier": {
+      "text": "You have extensive stage small cell lung cancer, which is cancer that forms in tissues of the lung, usually in the cells that line the air passages. You received chemotherapy, which is a type of cancer treatment that uses medicines to destroy cancer cells, with carboplatin and etoposide. You had left scapular pain status post a CT scan of the thorax, which is a type of medical imaging test that uses special x-ray equipment to make detailed pictures of the inside of your body. You have extensive stage small cell lung cancer, which is cancer that forms in tissues of the lung, usually in the cells that line the air passages. You received treatment with carboplatin and etoposide. You completed your fifth cycle in the past on 08/12/10. You have ongoing back pain, which can range from a dull, constant ache to a sudden, sharp pain. You had a CT scan of the thorax, which is a type of medical imaging test that uses special x-ray equipment to make detailed pictures of the inside of your body. You take Levothyroxine 88 mcg daily. You take Soriatane 25 mg daily. You take Timoptic 0.5% solution b.i.d. You take Vicodin 5/500 mg one to two tablets q.6 hours p.r.n. You have no known drug allergies, which can range from mild to life-threatening. You have back pain, which can range from a dull, constant ache to a sudden, sharp pain. You had a platelet transfusion, during which you receive whole blood or parts of blood such as platelets, which are cells that form clots to control bleeding. You have a mild fever. You deny any chills, night sweats, chest pain, which is a pain in your chest that does not always mean that you are having a heart attack, or shortness of breath.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have extensive stage small cell lung cancer, which is cancer that forms in tissues of the lung, usually in the cells that line the air passages.",
+            "label": "supported",
+            "evidence": "CHIEF COMPLAINT:,1. Extensive stage small cell lung cancer.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You received chemotherapy, which is a type of cancer treatment that uses medicines to destroy cancer cells, with carboplatin and etoposide.",
+            "label": "unsupported",
+            "evidence": "CHIEF COMPLAINT:,2. Chemotherapy with carboplatin and etoposide.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had left scapular pain status post a CT scan of the thorax, which is a type of medical imaging test that uses special x-ray equipment to make detailed pictures of the inside of your body.",
+            "label": "unsupported",
+            "evidence": "CHIEF COMPLAINT:,3. Left scapular pain status post CT scan of the thorax.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have extensive stage small cell lung cancer, which is cancer that forms in tissues of the lung, usually in the cells that line the air passages.",
+            "label": "supported",
+            "evidence": "HISTORY OF PRESENT ILLNESS: , The patient is a 67-year-old female with extensive stage small cell lung cancer.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You received treatment with carboplatin and etoposide.",
+            "label": "supported",
+            "evidence": "She is currently receiving treatment with carboplatin and etoposide.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You completed your fifth cycle in the past on 08/12/10.",
+            "label": "supported",
+            "evidence": "She completed her fifth cycle on 08/12/10.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have ongoing back pain, which can range from a dull, constant ache to a sudden, sharp pain.",
+            "label": "supported",
+            "evidence": "She has had ongoing back pain and was sent for a CT scan of the thorax.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a CT scan of the thorax, which is a type of medical imaging test that uses special x-ray equipment to make detailed pictures of the inside of your body.",
+            "label": "supported",
+            "evidence": "She has had ongoing back pain and was sent for a CT scan of the thorax.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Levothyroxine 88 mcg daily.",
+            "label": "supported",
+            "evidence": "Levothyroxine 88 mcg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Soriatane 25 mg daily.",
+            "label": "supported",
+            "evidence": "Soriatane 25 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Timoptic 0.5% solution b.i.d.",
+            "label": "supported",
+            "evidence": "Timoptic 0.5% solution b.i.d.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Vicodin 5/500 mg one to two tablets q.6 hours p.r.n.",
+            "label": "supported",
+            "evidence": "Vicodin 5/500 mg one to two tablets q.6 hours p.r.n.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no known drug allergies, which can range from mild to life-threatening.",
+            "label": "supported",
+            "evidence": "No known drug allergies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have back pain, which can range from a dull, constant ache to a sudden, sharp pain.",
+            "label": "supported",
+            "evidence": "The patient continues to have back pain some time she also take two pain pill.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a platelet transfusion, during which you receive whole blood or parts of blood such as platelets, which are cells that form clots to control bleeding.",
+            "label": "supported",
+            "evidence": "She received platelet transfusion the other day and reported mild fever.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a mild fever.",
+            "label": "supported",
+            "evidence": "reported mild fever.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny any chills, night sweats, chest pain, which is a pain in your chest that does not always mean that you are having a heart attack, or shortness of breath.",
+            "label": "supported",
+            "evidence": "She denies any chills, night sweats, chest pain, or shortness of breath.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.8823529411764706,
+        "omission_count": 0,
+        "total_facts": 17,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You have extensive stage small cell lung cancer. This is cancer that forms in lung tissues, usually in cells that line the air passages. You got chemotherapy with carboplatin and etoposide. Chemotherapy uses medicines to kill cancer cells. You had left scapular pain after a CT scan of the thorax. A CT scan is a medical imaging test that uses special x-ray gear to make detailed pictures inside your body. You have extensive stage small cell lung cancer, which forms in lung tissues, usually in cells that line the air passages. You got treatment with carboplatin and etoposide. You finished your fifth cycle in the past on 08/12/10. You have ongoing back pain. Back pain can go from a dull, constant ache to a sudden, sharp pain. You had a CT scan of the thorax. This is an imaging test using special x-ray equipment for detailed pictures of your body's inside. You take Levothyroxine 88 mcg daily. You take Soriatane 25 mg daily. You take Timoptic 0.5% solution b.i.d. You take Vicodin 5/500 mg one to two tablets q.6 hours p.r.n. You have no known drug allergies. Drug allergies can range from mild to life-threatening. You have back pain, which can go from a dull, constant ache to a sudden, sharp pain. You had a platelet transfusion. During this, you get whole blood or blood parts like platelets. Platelets are cells that form clots to stop bleeding. You have a mild fever. You deny any chills, night sweats, chest pain, or shortness of breath. Chest pain is a pain in your chest that does not always mean you have a heart attack.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have extensive stage small cell lung cancer.",
+            "label": "supported",
+            "evidence": "Extensive stage small cell lung cancer.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is cancer that forms in lung tissues, usually in cells that line the air passages.",
+            "label": "background",
+            "evidence": "Lung cancer is cancer that forms in tissues of the lung, usually in the cells that line the air passages.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You got chemotherapy with carboplatin and etoposide.",
+            "label": "supported",
+            "evidence": "Chemotherapy with carboplatin and etoposide.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Chemotherapy uses medicines to kill cancer cells.",
+            "label": "background",
+            "evidence": "It uses medicines to destroy cancer cells.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had left scapular pain after a CT scan of the thorax.",
+            "label": "distorted",
+            "evidence": "Left scapular pain status post CT scan of the thorax.",
+            "severity": "major"
+          },
+          {
+            "claim": "A CT scan is a medical imaging test that uses special x-ray gear to make detailed pictures inside your body.",
+            "label": "background",
+            "evidence": "Computed tomography (CT) is a type of medical imaging test that uses special x-ray equipment to make detailed pictures of the inside of your body.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have extensive stage small cell lung cancer, which forms in lung tissues, usually in cells that line the air passages.",
+            "label": "supported",
+            "evidence": "The patient is a 67-year-old female with extensive stage small cell lung cancer.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You got treatment with carboplatin and etoposide.",
+            "label": "supported",
+            "evidence": "She is currently receiving treatment with carboplatin and etoposide.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You finished your fifth cycle in the past on 08/12/10.",
+            "label": "supported",
+            "evidence": "She completed her fifth cycle on 08/12/10.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have ongoing back pain.",
+            "label": "supported",
+            "evidence": "She has had ongoing back pain",
+            "severity": "minor"
+          },
+          {
+            "claim": "Back pain can go from a dull, constant ache to a sudden, sharp pain.",
+            "label": "background",
+            "evidence": "Back pain can range from a dull, constant ache to a sudden, sharp pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a CT scan of the thorax.",
+            "label": "supported",
+            "evidence": "and was sent for a CT scan of the thorax.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is an imaging test using special x-ray equipment for detailed pictures of your body's inside.",
+            "label": "background",
+            "evidence": "Computed tomography (CT) is a type of medical imaging test that uses special x-ray equipment to make detailed pictures of the inside of your body.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Levothyroxine 88 mcg daily.",
+            "label": "supported",
+            "evidence": "Levothyroxine 88 mcg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Soriatane 25 mg daily.",
+            "label": "supported",
+            "evidence": "Soriatane 25 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Timoptic 0.5% solution b.i.d.",
+            "label": "supported",
+            "evidence": "Timoptic 0.5% solution b.i.d.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Vicodin 5/500 mg one to two tablets q.6 hours p.r.n.",
+            "label": "supported",
+            "evidence": "Vicodin 5/500 mg one to two tablets q.6 hours p.r.n.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no known drug allergies.",
+            "label": "supported",
+            "evidence": "No known drug allergies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Drug allergies can range from mild to life-threatening.",
+            "label": "background",
+            "evidence": "Drug allergies are another type of reaction. They can range from mild to life-threatening.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have back pain, which can go from a dull, constant ache to a sudden, sharp pain.",
+            "label": "supported",
+            "evidence": "The patient continues to have back pain",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a platelet transfusion.",
+            "label": "supported",
+            "evidence": "She received platelet transfusion",
+            "severity": "minor"
+          },
+          {
+            "claim": "During this, you get whole blood or blood parts like platelets.",
+            "label": "background",
+            "evidence": "During a transfusion, you receive whole blood or parts of blood such as: ... Platelets - cells that form clots to control bleeding",
+            "severity": "minor"
+          },
+          {
+            "claim": "Platelets are cells that form clots to stop bleeding.",
+            "label": "background",
+            "evidence": "Platelets - cells that form clots to control bleeding",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a mild fever.",
+            "label": "supported",
+            "evidence": "and reported mild fever.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny any chills, night sweats, chest pain, or shortness of breath.",
+            "label": "supported",
+            "evidence": "She denies any chills, night sweats, chest pain, or shortness of breath.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Chest pain is a pain in your chest that does not always mean you have a heart attack.",
+            "label": "background",
+            "evidence": "Having a pain in your chest can be scary. It does not always mean that you are having a heart attack.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9615384615384616,
+        "omission_count": 0,
+        "total_facts": 17,
+        "addition_count": 9,
+        "hallucination": true,
+        "needs_revision": true,
+        "false_coverage": []
+      }
+    },
+    "refiner_1": {
+      "text": "You have extensive stage small cell lung cancer. This is cancer that forms in lung tissues, usually in cells that line the air passages. You got chemotherapy with carboplatin and etoposide. Chemotherapy uses medicines to kill cancer cells. You have left scapular pain status post CT scan of the thorax. A CT scan is a medical imaging test that uses special x-ray gear to make detailed pictures inside your body. You have extensive stage small cell lung cancer, which forms in lung tissues, usually in cells that line the air passages. You got treatment with carboplatin and etoposide. You finished your fifth cycle in the past on 08/12/10. You have ongoing back pain. Back pain can go from a dull, constant ache to a sudden, sharp pain. You had a CT scan of the thorax. This is an imaging test using special x-ray equipment for detailed pictures of your body's inside. You take Levothyroxine 88 mcg daily. You take Soriatane 25 mg daily. You take Timoptic 0.5% solution b.i.d. You take Vicodin 5/500 mg one to two tablets q.6 hours p.r.n. You have no known drug allergies. Drug allergies can range from mild to life-threatening. You have back pain, which can go from a dull, constant ache to a sudden, sharp pain. You had a platelet transfusion. During this, you get whole blood or blood parts like platelets. Platelets are cells that form clots to stop bleeding. You have a mild fever. You deny any chills, night sweats, chest pain, or shortness of breath. Chest pain is a pain in your chest that does not always mean you have a heart attack.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have extensive stage small cell lung cancer.",
+            "label": "supported",
+            "evidence": "Extensive stage small cell lung cancer.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is cancer that forms in lung tissues, usually in cells that line the air passages.",
+            "label": "background",
+            "evidence": "Lung cancer is cancer that forms in tissues of the lung, usually in the cells that line the air passages.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You got chemotherapy with carboplatin and etoposide.",
+            "label": "supported",
+            "evidence": "Chemotherapy with carboplatin and etoposide.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Chemotherapy uses medicines to kill cancer cells.",
+            "label": "background",
+            "evidence": "It uses medicines to destroy cancer cells.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have left scapular pain status post CT scan of the thorax.",
+            "label": "supported",
+            "evidence": "Left scapular pain status post CT scan of the thorax.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A CT scan is a medical imaging test that uses special x-ray gear to make detailed pictures inside your body.",
+            "label": "background",
+            "evidence": "Computed tomography (CT) is a type of medical imaging test that uses special x-ray equipment to make detailed pictures of the inside of your body.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have extensive stage small cell lung cancer, which forms in lung tissues, usually in cells that line the air passages.",
+            "label": "supported",
+            "evidence": "Extensive stage small cell lung cancer.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You got treatment with carboplatin and etoposide.",
+            "label": "supported",
+            "evidence": "She is currently receiving treatment with carboplatin and etoposide.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You finished your fifth cycle in the past on 08/12/10.",
+            "label": "supported",
+            "evidence": "She completed her fifth cycle on 08/12/10.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have ongoing back pain.",
+            "label": "supported",
+            "evidence": "She has had ongoing back pain",
+            "severity": "minor"
+          },
+          {
+            "claim": "Back pain can go from a dull, constant ache to a sudden, sharp pain.",
+            "label": "background",
+            "evidence": "Back pain can range from a dull, constant ache to a sudden, sharp pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a CT scan of the thorax.",
+            "label": "supported",
+            "evidence": "sent for a CT scan of the thorax.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is an imaging test using special x-ray equipment for detailed pictures of your body's inside.",
+            "label": "background",
+            "evidence": "Computed tomography (CT) is a type of medical imaging test that uses special x-ray equipment to make detailed pictures of the inside of your body.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Levothyroxine 88 mcg daily.",
+            "label": "supported",
+            "evidence": "Levothyroxine 88 mcg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Soriatane 25 mg daily.",
+            "label": "supported",
+            "evidence": "Soriatane 25 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Timoptic 0.5% solution b.i.d.",
+            "label": "supported",
+            "evidence": "Timoptic 0.5% solution b.i.d.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Vicodin 5/500 mg one to two tablets q.6 hours p.r.n.",
+            "label": "supported",
+            "evidence": "Vicodin 5/500 mg one to two tablets q.6 hours p.r.n.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no known drug allergies.",
+            "label": "supported",
+            "evidence": "No known drug allergies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Drug allergies can range from mild to life-threatening.",
+            "label": "background",
+            "evidence": "Drug allergies are another type of reaction. They can range from mild to life-threatening.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have back pain, which can go from a dull, constant ache to a sudden, sharp pain.",
+            "label": "supported",
+            "evidence": "The patient continues to have back pain",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a platelet transfusion.",
+            "label": "supported",
+            "evidence": "She received platelet transfusion the other day",
+            "severity": "minor"
+          },
+          {
+            "claim": "During this, you get whole blood or blood parts like platelets.",
+            "label": "background",
+            "evidence": "During a transfusion, you receive whole blood or parts of blood such as: ... Platelets - cells that form clots to control bleeding",
+            "severity": "minor"
+          },
+          {
+            "claim": "Platelets are cells that form clots to stop bleeding.",
+            "label": "background",
+            "evidence": "Platelets - cells that form clots to control bleeding",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a mild fever.",
+            "label": "supported",
+            "evidence": "reported mild fever.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny any chills, night sweats, chest pain, or shortness of breath.",
+            "label": "supported",
+            "evidence": "She denies any chills, night sweats, chest pain, or shortness of breath.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Chest pain is a pain in your chest that does not always mean you have a heart attack.",
+            "label": "background",
+            "evidence": "Having a pain in your chest can be scary. It does not always mean that you are having a heart attack.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 17,
+        "addition_count": 9,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "A 67-year-old woman with extensive stage small cell lung cancer comes to the clinic with her daughters. She is here to review the results of a CT scan of her chest, which was done because of ongoing back pain. \n\nHer current cancer treatment is chemotherapy using the drugs carboplatin and etoposide. She finished her fifth round of this treatment on August 12, 2010. \n\nFor her health and other conditions, she currently takes:\n- Levothyroxine 88 micrograms once a day\n- Soriatane 25 milligrams once a day\n- Timoptic 0.5% solution twice a day\n- Vicodin 5/500 milligrams (one to two tablets every 6 hours as needed for pain)\n\nShe has no known drug allergies.\n\nDuring her check-up, she reported that she still has back pain and sometimes needs to take two pain pills for it. She also recently received a platelet transfusion (a procedure to get a part of the blood that helps with clotting) and had a mild fever afterward. She does not have chills, night sweats, chest pain, or shortness of breath. The rest of her physical check was normal.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "A 67-year-old woman with extensive stage small cell lung cancer comes to the clinic with her daughters.",
+            "label": "supported",
+            "evidence": "The patient is a 67-year-old female with extensive stage small cell lung cancer. She comes into clinic today accompanied by her daughters to review the results.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She is here to review the results of a CT scan of her chest, which was done because of ongoing back pain.",
+            "label": "supported",
+            "evidence": "She has had ongoing back pain and was sent for a CT scan of the thorax. She comes into clinic today accompanied by her daughters to review the results.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her current cancer treatment is chemotherapy using the drugs carboplatin and etoposide.",
+            "label": "supported",
+            "evidence": "She is currently receiving treatment with carboplatin and etoposide.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She finished her fifth round of this treatment on August 12, 2010.",
+            "label": "supported",
+            "evidence": "She completed her fifth cycle on 08/12/10.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She currently takes Levothyroxine 88 micrograms once a day",
+            "label": "supported",
+            "evidence": "Levothyroxine 88 mcg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "She currently takes Soriatane 25 milligrams once a day",
+            "label": "supported",
+            "evidence": "Soriatane 25 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "She currently takes Timoptic 0.5% solution twice a day",
+            "label": "supported",
+            "evidence": "Timoptic 0.5% solution b.i.d.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She currently takes Vicodin 5/500 milligrams (one to two tablets every 6 hours as needed for pain)",
+            "label": "supported",
+            "evidence": "Vicodin 5/500 mg one to two tablets q.6 hours p.r.n.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She has no known drug allergies.",
+            "label": "supported",
+            "evidence": "No known drug allergies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "During her check-up, she reported that she still has back pain and sometimes needs to take two pain pills for it.",
+            "label": "supported",
+            "evidence": "The patient continues to have back pain some time she also take two pain pill.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She also recently received a platelet transfusion and had a mild fever afterward.",
+            "label": "supported",
+            "evidence": "She received platelet transfusion the other day and reported mild fever.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She does not have chills, night sweats, chest pain, or shortness of breath.",
+            "label": "supported",
+            "evidence": "She denies any chills, night sweats, chest pain, or shortness of breath.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The rest of her physical check was normal.",
+            "label": "distorted",
+            "evidence": "The rest of her review of systems is negative.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 3,
+            "fact": "Left scapular pain status post CT scan of the thorax.",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 0.9230769230769231,
+        "omission_count": 1,
+        "total_facts": 17,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          3
+        ]
+      }
+    }
+  },
+  "failed": "RuntimeError: Cannot send a request, as the client has been closed. | cause: None",
+  "atoms": [
+    {
+      "text": "Extensive stage small cell lung cancer",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Extensive stage small cell lung cancer.",
+      "fact_id": "F001",
+      "char_start": 20,
+      "char_end": 59
+    },
+    {
+      "text": "Chemotherapy with carboplatin and etoposide",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Chemotherapy with carboplatin and etoposide.",
+      "fact_id": "F002",
+      "char_start": 63,
+      "char_end": 107
+    },
+    {
+      "text": "Left scapular pain status post CT scan of the thorax",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "Left scapular pain status post CT scan of the thorax.",
+      "fact_id": "F003",
+      "char_start": 111,
+      "char_end": 164
+    },
+    {
+      "text": "extensive stage small cell lung cancer",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "The patient is a 67-year-old female with extensive stage small cell lung cancer.",
+      "fact_id": "F004",
+      "char_start": 195,
+      "char_end": 275
+    },
+    {
+      "text": "treatment with carboplatin and etoposide",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "She is currently receiving treatment with carboplatin and etoposide.",
+      "fact_id": "F005",
+      "char_start": 276,
+      "char_end": 344
+    },
+    {
+      "text": "She completed her fifth cycle on 08/12/10",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "She completed her fifth cycle on 08/12/10.",
+      "fact_id": "F006",
+      "char_start": 345,
+      "char_end": 387
+    },
+    {
+      "text": "ongoing back pain",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "She has had ongoing back pain",
+      "fact_id": "F007",
+      "char_start": 388,
+      "char_end": 417
+    },
+    {
+      "text": "CT scan of the thorax",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "and was sent for a CT scan of the thorax.",
+      "fact_id": "F008",
+      "char_start": 418,
+      "char_end": 459
+    },
+    {
+      "text": "Levothyroxine 88 mcg daily",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Levothyroxine 88 mcg daily",
+      "fact_id": "F009",
+      "char_start": 563,
+      "char_end": 589
+    },
+    {
+      "text": "Soriatane 25 mg daily",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Soriatane 25 mg daily",
+      "fact_id": "F010",
+      "char_start": 591,
+      "char_end": 612
+    },
+    {
+      "text": "Timoptic 0.5% solution b.i.d.",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Timoptic 0.5% solution b.i.d.",
+      "fact_id": "F011",
+      "char_start": 614,
+      "char_end": 643
+    },
+    {
+      "text": "Vicodin 5/500 mg one to two tablets q.6 hours p.r.n.",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Vicodin 5/500 mg one to two tablets q.6 hours p.r.n.",
+      "fact_id": "F012",
+      "char_start": 645,
+      "char_end": 697
+    },
+    {
+      "text": "No known drug allergies",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "No known drug allergies.",
+      "fact_id": "F013",
+      "char_start": 711,
+      "char_end": 735
+    },
+    {
+      "text": "back pain",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "The patient continues to have back pain some time she also take two pain pill.",
+      "fact_id": "F014",
+      "char_start": 756,
+      "char_end": 834
+    },
+    {
+      "text": "platelet transfusion",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "She received platelet transfusion the other day",
+      "fact_id": "F015",
+      "char_start": 835,
+      "char_end": 882
+    },
+    {
+      "text": "mild fever",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "and reported mild fever.",
+      "fact_id": "F016",
+      "char_start": 883,
+      "char_end": 907
+    },
+    {
+      "text": "She denies any chills, night sweats, chest pain, or shortness of breath",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "She denies any chills, night sweats, chest pain, or shortness of breath.",
+      "fact_id": "F017",
+      "char_start": 908,
+      "char_end": 980
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have extensive stage small cell lung cancer, which is cancer that forms in tissues of the lung, usually in the cells that line the air passages. You received chemotherapy, which is a type of cancer treatment that uses medicines to destroy cancer cells, with carboplatin and etoposide. You had left scapular pain status post a CT scan of the thorax, which is a type of medical imaging test that uses special x-ray equipment to make detailed pictures of the inside of your body. You have extensive stage small cell lung cancer, which is cancer that forms in tissues of the lung, usually in the cells that line the air passages. You received treatment with carboplatin and etoposide. You completed your fifth cycle in the past on 08/12/10. You have ongoing back pain, which can range from a dull, constant ache to a sudden, sharp pain. You had a CT scan of the thorax, which is a type of medical imaging test that uses special x-ray equipment to make detailed pictures of the inside of your body. You take Levothyroxine 88 mcg daily. You take Soriatane 25 mg daily. You take Timoptic 0.5% solution b.i.d. You take Vicodin 5/500 mg one to two tablets q.6 hours p.r.n. You have no known drug allergies, which can range from mild to life-threatening. You have back pain, which can range from a dull, constant ache to a sudden, sharp pain. You had a platelet transfusion, during which you receive whole blood or parts of blood such as platelets, which are cells that form clots to control bleeding. You have a mild fever. You deny any chills, night sweats, chest pain, which is a pain in your chest that does not always mean that you are having a heart attack, or shortness of breath.",
+    "source_metadata": [
+      {
+        "title": "Lung Cancer",
+        "url": "https://medlineplus.gov/lungcancer.html",
+        "section": "topic-summary",
+        "text": "What is lung cancer? Lung cancer is cancer that forms in tissues of the lung, usually in the cells that line the air passages. It is the leading cause of cancer death in both men and women. There are two main types: small cell lung cancer and non-small cell lung cancer . These two types grow differently and are treated differently. Non-small cell lung cancer is the more common type. Who is more likely to develop lung cancer? Anyone can develop lung cancer, but certain factors raise your risk of getting it: Smoking . This is the most important risk factor for lung cancer. Tobacco smoking causes about 9 out of 10 cases of lung cancer in men and about 8 out of 10 cases of lung cancer in women. The more years you smoke and the more cigarettes you smoke each day, the more your risk goes up. Your risk is also greater if you smoke a lot and drink alcohol every day or take beta carotene supplements. If you have quit smoking, your risk will be lower than if you had kept smoking."
+      },
+      {
+        "title": "Lung Cancer",
+        "url": "https://medlineplus.gov/lungcancer.html",
+        "section": "topic-summary",
+        "text": "But you will still have a higher risk than people who never smoked. Secondhand smoke , which is the combination of the smoke that comes from a cigarette and the smoke breathed out by a smoker. When you breathe in secondhand smoke, you are exposed to the same cancer-causing agents as smokers, although in smaller amounts. A family history of lung cancer. Being exposed to asbestos , arsenic , chromium, beryllium, nickel, soot, or tar in the workplace. Being exposed to radiation , for example from: Radiation therapy to the breast or chest Radon in the home or workplace Certain imaging tests such as CT scans HIV infection . Your risk is higher if you have HIV. However, smoking rates are higher in people who have HIV, so it's not clear whether the increased risk is from the HIV infection or from smoking. Air pollution . Studies show that living in areas with higher levels of air pollution increases your risk of lung cancer. What are the symptoms of lung cancer? Lung cancer may not cause any signs or symptoms until the cancer is advanced."
+      },
+      {
+        "title": "Lung Cancer",
+        "url": "https://medlineplus.gov/lungcancer.html",
+        "section": "topic-summary",
+        "text": "Sometimes the cancer is found during a chest x-ray done for another condition. The symptoms of lung cancer may include: Chest pain or discomfort A cough that doesn't go away or gets worse over time Coughing up blood Trouble breathing Wheezing Hoarseness Loss of appetite Weight loss for no known reason Feeling very tired Trouble swallowing Swelling in the face and/or veins in the neck How is lung cancer diagnosed? To find out if you have lung cancer, your health care provider: Will take your medical history, which includes asking about your symptoms Will ask about your family history Will do a physical exam May order certain imaging tests, such as a chest x-ray or chest CT scan May order lab tests, including tests of your blood and sputum May do a procedure to take a biopsy of the lung If you do have lung cancer, your provider will do other tests to find out if it has spread through the lungs, lymph nodes, and the rest of the body. This is called staging."
+      },
+      {
+        "title": "Cancer Chemotherapy",
+        "url": "https://medlineplus.gov/cancerchemotherapy.html",
+        "section": "topic-summary",
+        "text": "What is cancer chemotherapy? Cancer chemotherapy is a type of cancer treatment. It uses medicines to destroy cancer cells. Normally, your body forms new cells as needed, replacing old cells that die. Cancer cells keep growing without control. New cells grow even when you don't need them, and old cells don't die when they should. These extra cells can form a mass called a tumor. Chemotherapy works by killing the cancer cells, stopping them from spreading, or slowing their growth. Chemotherapy is used to: Treat cancer by curing the cancer, lessening the chance it will return, or stopping or slowing its growth. Ease cancer symptoms by shrinking tumors that are causing pain and other problems. What are the side effects of chemotherapy? Chemotherapy does not just destroy cancer cells. It can also harm some healthy cells, which causes side effects. You may have a lot of side effects, some side effects, or none at all. It depends on the type and amount of chemotherapy you get and how your body reacts."
+      },
+      {
+        "title": "Cancer Chemotherapy",
+        "url": "https://medlineplus.gov/cancerchemotherapy.html",
+        "section": "topic-summary",
+        "text": "Some common side effects are: Mouth sores Fatigue Nausea and vomiting Pain Hair loss There are ways to prevent or control some side effects. Talk with your health care provider about how to manage them. Healthy cells usually recover after chemotherapy is over, so most side effects go away over time. What can I expect when getting chemotherapy? You may get chemotherapy in a hospital, at home, at your provider's office, or a medical clinic. You might be given the medicines by mouth, in a shot, as a cream, through a catheter (a thin tube), or intravenously (by IV). Your treatment plan will depend on the type of cancer you have, which chemotherapy medicines are used, the treatment goals, and how your body responds to the medicines. Chemotherapy may be given alone or with other treatments. You may get treatment every day, every week, or every month. You may have breaks between treatments so that your body has a chance to build new healthy cells. NIH: National Cancer Institute"
+      },
+      {
+        "title": "Back Pain",
+        "url": "https://medlineplus.gov/backpain.html",
+        "section": "topic-summary",
+        "text": "If you've ever groaned, \"Oh, my aching back!\", you are not alone. Back pain is one of the most common medical problems, affecting 8 out of 10 people at some point during their lives. Back pain can range from a dull, constant ache to a sudden, sharp pain. Acute back pain comes on suddenly and usually lasts from a few days to a few weeks. Back pain is called chronic if it lasts for more than three months. Most back pain goes away on its own, though it may take awhile. Taking over-the-counter pain relievers and resting can help. However, staying in bed for more than 1 or 2 days can make it worse. If your back pain is severe or doesn't improve after three days, you should call your health care provider. You should also get medical attention if you have back pain following an injury . Treatment for back pain depends on what kind of pain you have, and what is causing it. It may include hot or cold packs, exercise, medicines, injections, complementary treatments, and sometimes surgery. NIH: National Institute of Arthritis and Musculoskeletal and Skin Diseases"
+      },
+      {
+        "title": "CT Scans",
+        "url": "https://medlineplus.gov/ctscans.html",
+        "section": "topic-summary",
+        "text": "What is a CT scan? Computed tomography (CT) is a type of medical imaging test that uses special x-ray equipment to make detailed pictures of the inside of your body. A CT scan produces cross-sectional pictures, which are like slices of the body. These images show the size and structure of organs, bones, and other tissues. CT images can also be combined to create 3-dimensional (3D) views. Health care providers use CT scans to diagnose, treat, and monitor many health conditions. Who needs a CT scan? Your provider may suggest a CT scan for many reasons, including: Fractures (broken bones) Cancer Tumors or masses Blood clots Signs of heart disease Spinal conditions Lung disease CT scans may also be used to find the best place to perform a biopsy or help guide certain treatments. They may also be used to check for internal bleeding or injury after trauma or to evaluate the brain for certain conditions. How do you prepare for a CT scan? You may be asked not to eat or drink for a few hours before the scan. Ask your provider if there are any special instructions to follow."
+      },
+      {
+        "title": "CT Scans",
+        "url": "https://medlineplus.gov/ctscans.html",
+        "section": "topic-summary",
+        "text": "For some CT scans, you may receive a contrast material. Contrast helps certain parts of the body show up more clearly on the images. Depending on what area is being examined, contrast material might be given as: A liquid to swallow A shot (injection) An enema (placed into the rectum) CT scans use ionizing radiation at levels higher than a standard x-ray, but the amount is kept as low as possible. Always tell your provider if you are pregnant or think you may be pregnant. How is a CT scan done? You may be asked to change clothes and remove jewelry or other items that could interfere with the scan."
+      },
+      {
+        "title": "CT Scans",
+        "url": "https://medlineplus.gov/ctscans.html",
+        "section": "topic-summary",
+        "text": "During the scan, you lie still on a table. The table slowly passes through the center of a large donut-shaped machine. The x-ray tube rotates around your body to create images. You may hear whirring sounds during the scan. You may be asked to hold your breath for short periods. The test is painless. The scan usually takes a few minutes, but some may last up to 30 minutes, depending on the area being scanned. What should you expect after a CT scan? Most people can return to normal activities right away. If you were given a contrast material, drinking fluids can help your body clear it. A specialist called a radiologist reviews the images and shares the results with your provider. NIH: National Cancer Institute"
+      },
+      {
+        "title": "Drug Reactions",
+        "url": "https://medlineplus.gov/drugreactions.html",
+        "section": "topic-summary",
+        "text": "Most of the time, medicines make our lives better. They reduce aches and pains, fight infections, and control problems such as high blood pressure or diabetes. But medicines can also cause unwanted reactions, such as drug interactions, side effects, and allergies. What is a drug interaction? A drug interaction is a change in the way a drug acts in the body when taken with certain other drugs, foods, or supplements or when taken while you have certain medical conditions. Examples include: Two drugs, such as aspirin and blood thinners Drugs and food, such as statins and grapefruit Drugs and supplements, such as gingko and blood thinners Drugs and medical conditions, such as aspirin and peptic ulcers Interactions could cause a drug to be more or less effective, cause side effects, or change the way one or both drugs work. What are side effects? Side effects are unwanted, usually unpleasant, effects caused by medicines. Most are mild, such as a stomachache, dry mouth , or drowsiness, and go away after you stop taking the medicine. Others can be more serious."
+      },
+      {
+        "title": "Drug Reactions",
+        "url": "https://medlineplus.gov/drugreactions.html",
+        "section": "topic-summary",
+        "text": "Sometimes a drug can interact with a disease that you have and cause a side effect. For example, if you have a heart condition, certain decongestants can cause you to have a rapid heartbeat. What are drug allergies? Drug allergies are another type of reaction. They can range from mild to life-threatening. Skin reactions, such as hives and rashes , are the most common type. Anaphylaxis , a serious allergic reaction, is less common. How can I stay safe when taking medicines? When you start a new prescription or over-the-counter medicine, make sure you understand how to take it correctly . Know which other medicines, foods, and supplements you need to avoid. Always talk to your health care provider or pharmacist if you have questions about your medicines."
+      },
+      {
+        "title": "Blood Transfusion and Donation",
+        "url": "https://medlineplus.gov/bloodtransfusionanddonation.html",
+        "section": "topic-summary",
+        "text": "Every year, millions of people in the United States receive life-saving blood transfusions. During a transfusion, you receive whole blood or parts of blood such as: Red blood cells - cells that carry oxygen to and from tissues and organs Platelets - cells that form clots to control bleeding Plasma - the liquid part of the blood that helps clotting. You may need it if you have been badly burned, have liver failure or a severe infection. Most blood transfusions go very smoothly. Some infectious agents, such as HIV, can survive in blood and infect the person receiving the blood transfusion."
+      },
+      {
+        "title": "Platelet Disorders",
+        "url": "https://medlineplus.gov/plateletdisorders.html",
+        "section": "topic-summary",
+        "text": "Platelets, also known as thrombocytes, are blood cells. They form in your bone marrow, a sponge-like tissue in your bones. Platelets play a major role in blood clotting. Normally, when one of your blood vessels is injured, you start to bleed. Your platelets will clot (clump together) to plug the hole in the blood vessel and stop the bleeding. You can have different problems with your platelets: If your blood has a low number of platelets , it is called thrombocytopenia. This can put you at risk for mild to serious bleeding . The bleeding could be external or internal. There can be various causes. If the problem is mild, you may not need treatment. For more serious cases, you may need medicines or blood or platelet transfusions ."
+      },
+      {
+        "title": "Chest Pain",
+        "url": "https://medlineplus.gov/chestpain.html",
+        "section": "topic-summary",
+        "text": "Having a pain in your chest can be scary. It does not always mean that you are having a heart attack . There can be many other causes, including: Other heart problems, such as angina Panic attacks Digestive problems, such as heartburn or esophagus disorders Sore muscles Lung diseases, such as pneumonia , pleurisy , or pulmonary embolism Costochondritis - an inflammation of joints in your chest Some of these problems can be serious. Get immediate medical care if you have chest pain that does not go away, crushing pain or pressure in the chest, or chest pain along with nausea, sweating, dizziness or shortness of breath. Treatment depends on the cause of the pain."
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016",
+      "F017"
+    ],
+    "review_warnings": [
+      "F002: 'carboplatin' had no reference block and was paraphrased.",
+      "F002: 'etoposide' had no reference block and was paraphrased.",
+      "F003: 'left scapular pain' had no reference block and was paraphrased.",
+      "F003: 'status post' had no reference block and was paraphrased.",
+      "F005: 'carboplatin' had no reference block and was paraphrased.",
+      "F005: 'etoposide' had no reference block and was paraphrased.",
+      "F006: 'fifth cycle' had no reference block and was paraphrased.",
+      "F007: 'ongoing' had no reference block and was paraphrased.",
+      "F008: 'thorax' had no reference block and was paraphrased.",
+      "F009: 'Levothyroxine' had no reference block and was paraphrased.",
+      "F009: '88 mcg daily' had no reference block and was paraphrased.",
+      "F010: 'Soriatane' had no reference block and was paraphrased.",
+      "F010: '25 mg daily' had no reference block and was paraphrased.",
+      "F011: 'Timoptic' had no reference block and was paraphrased.",
+      "F011: '0.5% solution' had no reference block and was paraphrased.",
+      "F011: 'b.i.d.' had no reference block and was paraphrased.",
+      "F012: 'Vicodin' had no reference block and was paraphrased.",
+      "F012: '5/500 mg' had no reference block and was paraphrased.",
+      "F012: 'one to two tablets' had no reference block and was paraphrased.",
+      "F012: 'q.6 hours p.r.n.' had no reference block and was paraphrased.",
+      "F013: 'No known' had no reference block and was paraphrased.",
+      "F016: 'mild fever' had no reference block and was paraphrased.",
+      "F017: 'denies' had no reference block and was paraphrased.",
+      "F017: 'chills' had no reference block and was paraphrased.",
+      "F017: 'night sweats' had no reference block and was paraphrased.",
+      "F017: 'shortness of breath' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You have extensive stage small cell lung cancer. This is cancer that forms in lung tissues, usually in cells that line the air passages. You got chemotherapy with carboplatin and etoposide. Chemotherapy uses medicines to kill cancer cells. You had left scapular pain after a CT scan of the thorax. A CT scan is a medical imaging test that uses special x-ray gear to make detailed pictures inside your body. You have extensive stage small cell lung cancer, which forms in lung tissues, usually in cells that line the air passages. You got treatment with carboplatin and etoposide. You finished your fifth cycle in the past on 08/12/10. You have ongoing back pain. Back pain can go from a dull, constant ache to a sudden, sharp pain. You had a CT scan of the thorax. This is an imaging test using special x-ray equipment for detailed pictures of your body's inside. You take Levothyroxine 88 mcg daily. You take Soriatane 25 mg daily. You take Timoptic 0.5% solution b.i.d. You take Vicodin 5/500 mg one to two tablets q.6 hours p.r.n. You have no known drug allergies. Drug allergies can range from mild to life-threatening. You have back pain, which can go from a dull, constant ache to a sudden, sharp pain. You had a platelet transfusion. During this, you get whole blood or blood parts like platelets. Platelets are cells that form clots to stop bleeding. You have a mild fever. You deny any chills, night sweats, chest pain, or shortness of breath. Chest pain is a pain in your chest that does not always mean you have a heart attack.",
+  "refiner": [
+    {
+      "changes": [
+        {
+          "problem_id": "C5",
+          "old_text": "You had left scapular pain after a CT scan of the thorax.",
+          "new_text": "You have left scapular pain status post CT scan of the thorax."
+        }
+      ],
+      "unresolved": [],
+      "text": "You have extensive stage small cell lung cancer. This is cancer that forms in lung tissues, usually in cells that line the air passages. You got chemotherapy with carboplatin and etoposide. Chemotherapy uses medicines to kill cancer cells. You have left scapular pain status post CT scan of the thorax. A CT scan is a medical imaging test that uses special x-ray gear to make detailed pictures inside your body. You have extensive stage small cell lung cancer, which forms in lung tissues, usually in cells that line the air passages. You got treatment with carboplatin and etoposide. You finished your fifth cycle in the past on 08/12/10. You have ongoing back pain. Back pain can go from a dull, constant ache to a sudden, sharp pain. You had a CT scan of the thorax. This is an imaging test using special x-ray equipment for detailed pictures of your body's inside. You take Levothyroxine 88 mcg daily. You take Soriatane 25 mg daily. You take Timoptic 0.5% solution b.i.d. You take Vicodin 5/500 mg one to two tablets q.6 hours p.r.n. You have no known drug allergies. Drug allergies can range from mild to life-threatening. You have back pain, which can go from a dull, constant ache to a sudden, sharp pain. You had a platelet transfusion. During this, you get whole blood or blood parts like platelets. Platelets are cells that form clots to stop bleeding. You have a mild fever. You deny any chills, night sweats, chest pain, or shortness of breath. Chest pain is a pain in your chest that does not always mean you have a heart attack."
+    }
+  ],
+  "done": true
+}

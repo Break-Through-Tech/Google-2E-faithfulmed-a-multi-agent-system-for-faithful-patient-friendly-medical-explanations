@@ -1,0 +1,46 @@
+1. J Clin Diagn Res. 2014 Jul;8(7):CC01-3. doi: 10.7860/JCDR/2014/8125.4530. Epub
+ 2014 Jul 20.
+
+Oxidative stress in non-obese women with polycystic ovarian syndrome.
+
+Desai V(1), Prasad NR(2), Manohar SM(3), Sachan A(4), Narasimha SR(5), Bitla 
+AR(3).
+
+Author information:
+(1)Post graduate, Department of Biochemistry, Sri Venkateswara Institute of 
+Medical Sciences , Tirupati, (A.P), India .
+(2)Resident, Department of Endocrinology, Narayana Medical College , Nellore, 
+India .
+(3)Associate Professor, Department of Biochemistry, Sri Venkateswara Institute 
+of Medical Sciences , Tirupati, (A.P), India .
+(4)Professor and Head, Department of Endocrinology and Metabolism, Sri 
+Venkateswara Institute of Medical Sciences , Tirupati, (A.P), India .
+(5)Professor and Head, Department of Biochemistry, Sri Venkateswara Institute of 
+Medical Sciences , Tirupati, (A.P), India .
+
+BACKGROUND: Polycystic ovarian syndrome (PCOS) is one of the most common 
+endocrine diseases of women. Oxidative stress is an important component of the 
+cardio-metabolic risk seen in these women. Oxidative stress has been reported in 
+obese PCOS women. This study is taken up to study oxidative stress in non-obese 
+PCOS women.
+MATERIALS AND METHODS: Twenty five non-obese women with PCOS attending the 
+Endocrinology outpatient Department of Sri Venkateswara Institute of Medical 
+Sciences, Tirupati, India along with 25 healthy BMI matched controls were 
+included in the study. The changes in the lipid peroxidation products (MDA), and 
+total anti oxidant capacity (FRAP) as an index of anti oxidant status along with 
+fasting glucose, insulin and uric acid levels were measured in both groups. 
+Insulin resistance was evaluated by using homeostasis model assessment for 
+insulin resistance [HOMA-IR)= [FPG (mg/dl) × insulin (mIU/L)]/ 405] in both 
+groups.
+RESULTS: Serum MDA and uric acid levels were increased in the study group 
+compared with controls and FRAP levels were decreased in the study group 
+compared to controls though statistically insignificant.
+CONCLUSION: Oxidative stress is also present in non-obese women with PCOS. 
+Oxidative stress further increases the CVD risk in these women.Correcting 
+oxidative stress with antioxidants along with monitoring the antioxidant status 
+using a simple assay like FRAP could have a beneficial effect on oxidative 
+stress induced insulin resistance and hyperandrogenism seen in these women.
+
+DOI: 10.7860/JCDR/2014/8125.4530
+PMCID: PMC4149064
+PMID: 25177558

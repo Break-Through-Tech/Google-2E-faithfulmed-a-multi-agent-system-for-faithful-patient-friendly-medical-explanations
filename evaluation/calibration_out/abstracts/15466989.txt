@@ -1,0 +1,23 @@
+1. Postgrad Med J. 2004 Oct;80(948):560-70. doi: 10.1136/pgmj.2003.017764.
+
+Gene therapy in clinical medicine.
+
+Selkirk SM(1).
+
+Author information:
+(1)Department of Neurology, University Hospital of Cleveland, Hanna House 5, 
+11100 Euclid Avenue, Cleveland, OH 44106, USA. stephen_selkirk@hotmail.com
+
+Although the field of gene therapy has experienced significant setbacks and 
+limited success, it is one of the most promising and active research fields in 
+medicine. Interest in this therapeutic modality is based on the potential for 
+treatment and cure of some of the most malignant and devastating diseases 
+affecting humans. Over the next decade, the relevance of gene therapy to medical 
+practices will increase and it will become important for physicians to 
+understand the basic principles and strategies that underlie the therapeutic 
+intervention. This report reviews the history, basic strategies, tools, and 
+several current clinical paradigms for application.
+
+DOI: 10.1136/pgmj.2003.017764
+PMCID: PMC1743106
+PMID: 15466989 [Indexed for MEDLINE]

@@ -1,0 +1,27 @@
+1. Am J Ophthalmol. 2007 Feb;143(2):351-3. doi: 10.1016/j.ajo.2006.09.032. Epub 
+2006 Oct 23.
+
+Choroidal detachment following the use of tamsulosin (Flomax).
+
+Shapiro BL(1), Petrovic V, Lee SE, Flach A, McCaffery S, O'Brien JM.
+
+Author information:
+(1)University of California San Francisco, School of Medicine, San Francisco, 
+California 94143-0730, USA.
+
+PURPOSE: To report choroidal detachment following tamsulosin (Flomax, an 
+alpha(1A)-adrenoceptor antagonist) treatment of benign prostatic hyperplasia 
+(BPH).
+DESIGN: Case report.
+METHODS: Chart review, serial examination.
+RESULTS: A 65-year-old man underwent uncomplicated cataract extraction and 
+placement of a posterior chamber intraocular lens. The patient subsequently 
+developed three separate episodes of choroidal detachments in the operated eye. 
+Each episode was preceded by treatment with an alpha(1)-adrenoceptor antagonist.
+CONCLUSIONS: Tamsulosin may cause adverse ocular effects including recurrent 
+choroidal detachments. alpha(1A) is the dominant alpha-adrenoceptor in the 
+rabbit choroid, and the mechanism for choroidal detachment in this patient could 
+include some effect of antagonists like tamsulosin on these receptors.
+
+DOI: 10.1016/j.ajo.2006.09.032
+PMID: 17258532 [Indexed for MEDLINE]

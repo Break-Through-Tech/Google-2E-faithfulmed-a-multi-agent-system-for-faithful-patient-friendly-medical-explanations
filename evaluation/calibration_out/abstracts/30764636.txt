@@ -1,0 +1,41 @@
+1. Clin Child Psychol Psychiatry. 2020 Jan;25(1):33-44. doi: 
+10.1177/1359104519827629. Epub 2019 Feb 15.
+
+Long-term outcome and psychiatric comorbidity of adolescent-onset anorexia 
+nervosa.
+
+Andrés-Pepiñá S(1)(2)(3), Plana MT(1)(3), Flamarique I(1)(2)(3), Romero S(1)(3), 
+Borràs R(1)(3), Julià L(1)(3), Gárriz M(4), Castro-Fornieles J(1)(2)(3)(5).
+
+Author information:
+(1)Department of Child and Adolescent Psychiatry and Psychology, 2017SGR881, 
+Institute of Neurosciences, Hospital Clinic de Barcelona, Spain.
+(2)Institut d'Investigacions Biomèdiques August Pi i Sunyer (IDIBAPS), Spain.
+(3)Centro de Investigación Biomédica en Red de Salud Mental (CIBERSAM), Spain.
+(4)Institut de Neuropsiquiatria i Addiccions, CSMA La Mina, Parc de Salut Mar, 
+Spain.
+(5)Department of Medicine, University of Barcelona, Spain.
+
+OBJECTIVE: To assess the outcome of adolescents with anorexia nervosa (AN) about 
+20 years after first treatment.
+METHODS: Sixty-two women diagnosed with AN during adolescence were invited to 
+participate. Of these 62 patients, 38 agreed to participate and were assessed 
+with a battery of questionnaires and interviews. A control group of 30 women of 
+similar age was also assessed.
+RESULTS: Of the patients who completed the full assessment, 13 (34%) presented 
+some degree of eating disorder (ED) at follow-up (10 (26%) met full Diagnostic 
+and Statistical Manual of Mental Disorders (5th ed.; DSM-5) criteria for an ED 
+and 3 (8%) showed partial remission of an ED). The remaining 25 (66%) patients 
+had fully recovered from AN. The duration of untreated illness before admission 
+was significantly associated with an increased risk of a current ED (odds ratio 
+(OR) = 3.334 (1.3-8.7); p = .014). Of the patients who had recovered totally 
+from their ED, 24% showed another psychiatric disorder. This percentage rose to 
+70% in patients with a current ED.
+CONCLUSION: Sixty-six percent of adolescents who completed the assessment 
+achieved remission of their AN. Comorbidity was more common in the current ED 
+group. The variable that best predicted complete remission was the number of 
+years without treatment, showing the importance of detection and early 
+intervention.
+
+DOI: 10.1177/1359104519827629
+PMID: 30764636 [Indexed for MEDLINE]

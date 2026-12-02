@@ -1,0 +1,1125 @@
+{
+  "139|M18|4|18227633": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "In addition, anorexia can cause neuroendocrine changes, including impairment of gonadotropin-releasing hormone pulsatile secretion and changes in neuropeptide activity.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "142|M8|5|26215211": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "It is crucial to be aware of potential drug interactions, as they can significantly impact blood pressure management.",
+        "label": "supported",
+        "evidence": "Knowledge of drugs that interact with known antihypertensive agents is paramount to avoiding or reducing adverse events, hospitalizations, and health care dollars.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "117|M19|1|27509906": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Mutations in the RUNX2 gene will likely affect bone formation and remodeling",
+        "label": "supported",
+        "evidence": "RUNX2 is an important osteo-specific factor with crucial functions in bone formation and remodelling as well as resorption of teeth.",
+        "severity": "minor"
+      },
+      {
+        "claim": "leading to impaired osteogenesis and osteoclastogenesis.",
+        "label": "supported",
+        "evidence": "RUNX2 mutation impairs bone remodelling of dental follicle cells and periodontal ligament cells in patients with cleidocranial dysplasia... The ability of osteoclastogenesis in DFCs and PDLCs detected by tartrate-resistant acid phosphatase staining in the co-culture system was also reduced by the RUNX2 mutation",
+        "severity": "minor"
+      }
+    ]
+  },
+  "145|M24|2|27085692": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "These include immune-related adverse events such as myasthenia gravis, hepatitis, pneumonitis, and acute renal failure.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "141|M1|1|15487593": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Possible complications for a person with yellow fever include severe liver dysfunction",
+        "label": "supported",
+        "evidence": "In severe cases, jaundice, bleeding diathesis, with hepatorenal involvement are common.",
+        "severity": "minor"
+      },
+      {
+        "claim": "coagulopathy",
+        "label": "supported",
+        "evidence": "bleeding diathesis",
+        "severity": "minor"
+      },
+      {
+        "claim": "jaundice",
+        "label": "supported",
+        "evidence": "In severe cases, jaundice...",
+        "severity": "minor"
+      },
+      {
+        "claim": "bleeding diathesis",
+        "label": "supported",
+        "evidence": "bleeding diathesis",
+        "severity": "minor"
+      },
+      {
+        "claim": "renal impairment",
+        "label": "supported",
+        "evidence": "hepatorenal involvement",
+        "severity": "minor"
+      },
+      {
+        "claim": "neurological impairment",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "multiorgan failure",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "145|M9|1|28738054": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Opdivo (nivolumab) is an immunotherapy drug used to treat melanoma",
+        "label": "supported",
+        "evidence": "ipilimumab alone or combined with nivolumab (Opdivo\u00ae) does so in those with unresectable or metastatic melanoma. These immunotherapies",
+        "severity": "minor"
+      },
+      {
+        "claim": "it is known to cause immune-related adverse events (irAEs)",
+        "label": "supported",
+        "evidence": "These immunotherapies are associated with immune-related adverse events (irAEs).",
+        "severity": "minor"
+      }
+    ]
+  },
+  "151|M18|1|20523842": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The skin changes could be due to various conditions, including ashy dermatosis, argyria, hypothyroidism, or exogenous causes such as contact with certain plants, occupational agents, trauma, or infection.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "130|M6|2|36279177": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "OS in PCOS is characterized by an imbalance between reactive oxygen species (ROS) production and antioxidant defenses, contributing to metabolic and reproductive dysfunctions.",
+        "label": "supported",
+        "evidence": "Oxidative stress (OS), an imbalance between oxidants and antioxidants in cells, is one of many factors playing essential roles in the pathogenesis of polycystic ovary syndrome (PCOS).",
+        "severity": "minor"
+      }
+    ]
+  },
+  "133|M4|3|24858999": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Long-term effects can include a higher risk of infertility",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "as well as a lower success rate for in vitro fertilization (IVF) and intracytoplasmic sperm injection (ICSI) treatments",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "121|M24|6|30764034": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Critical illness-related corticosteroid insufficiency involves insufficient circulating cortisol and impaired cellular utilization of cortisol",
+        "label": "supported",
+        "evidence": "Patients with critical illness-related corticosteroid insufficiency not only have insufficient circulating cortisol but also have impaired cellular utilization of cortisol.",
+        "severity": "minor"
+      },
+      {
+        "claim": "highlighting the need for careful monitoring in critically ill patients",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "131|M24|1|16226024": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Formoterol can cause a range of side effects, including tremor, headache, and palpitations.",
+        "label": "supported",
+        "evidence": "the most common events being tremor, hypokalaemia, headache and palpitation.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "122|M6|1|26391699": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "T-wave abnormalities on an electrocardiogram (ECG) signify disruptions in ventricular repolarization",
+        "label": "supported",
+        "evidence": "several ventricular depolarization and repolarization abnormalities in the standard 12-lead electrocardiogram (ECG) have been associated with increased vulnerability to lethal ventricular arrhythmias. Several benign and pathological conditions can induce changes in repolarization detected as alteration of the ST segment or T wave.",
+        "severity": "minor"
+      },
+      {
+        "claim": "and can indicate various cardiac pathologies",
+        "label": "supported",
+        "evidence": "Several benign and pathological conditions can induce changes in repolarization detected as alteration of the ST segment or T wave.",
+        "severity": "minor"
+      },
+      {
+        "claim": "including myocardial edema in non-ST-segment elevation acute coronary syndromes (NSTE-ACS)",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "increased cardiovascular mortality risk and potential for sudden cardiac death (SCD)",
+        "label": "supported",
+        "evidence": "minor ST-T abnormalities have predicted reduced survival and increased risk of SCD in the adult population.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "120|M6|6|37731412": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Systemic conditions such as Fahr's disease, characterized by basal ganglia calcifications, can manifest with facial sensory deficits.",
+        "label": "supported",
+        "evidence": "Fahr's disease is a rare hereditary neurological disorder characterized by idiopathic basal ganglia and cerebral cortex calcifications. It presents a wide range of neurological manifestations, including motor dysfunction, sensory deficits... Her main symptom was left facial numbness.",
+        "severity": "minor"
+      },
+      {
+        "claim": "Autoimmune diseases like systemic lupus erythematosus can manifest with facial sensory deficits.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "135|M29|1|37556077": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "If you are prescribed thyroid medications but don't take them, you may experience a range of negative consequences, including poor growth and development",
+        "label": "supported",
+        "evidence": "In children and adolescents, the most devastating consequences of undertreatment are poor growth and development.",
+        "severity": "minor"
+      },
+      {
+        "claim": "compromised brain and physical function",
+        "label": "supported",
+        "evidence": "The resulting consequences are also at this age group compromised brain and physical functioning",
+        "severity": "minor"
+      },
+      {
+        "claim": "increased risk of cardiovascular disease",
+        "label": "supported",
+        "evidence": "increased cardiovascular disease burden",
+        "severity": "minor"
+      },
+      {
+        "claim": "obesity",
+        "label": "unsupported",
+        "evidence": "obesity",
+        "severity": "minor"
+      },
+      {
+        "claim": "hypertension",
+        "label": "supported",
+        "evidence": "hypertension",
+        "severity": "minor"
+      },
+      {
+        "claim": "poor physical capacity",
+        "label": "supported",
+        "evidence": "poor physical capacity",
+        "severity": "minor"
+      },
+      {
+        "claim": "poor quality of life",
+        "label": "supported",
+        "evidence": "poor quality of life",
+        "severity": "minor"
+      }
+    ]
+  },
+  "145|M1|4|37700996": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Immune-related adverse events (irAEs) can also occur, affecting various organs, including the skin, gastrointestinal tract, liver, endocrine system, and other organ systems.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "122|M11|2|37449521": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The T wave represents the repolarization of the ventricles",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "abnormalities in this wave can indicate various heart conditions, such as myocardial infarction, coronary artery disease, or other cardiac problems",
+        "label": "supported",
+        "evidence": "ECG changes indicative of ischemic heart disease, such as Q waves, ST depression, and T wave inversion, were the most prevalent changes.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "143|M6|5|25063190": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Community-based exercise programs and patient education initiatives can enhance coping strategies and social support, further improving quality of life.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "145|M9|5|28872489": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "In rare cases, anemia may occur.",
+        "label": "supported",
+        "evidence": "in rare cases, anemia may be present.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "143|M16|6|34216010": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "A patient-centered approach that acknowledges the individual's experiences, emotions, and needs is crucial for effective care.",
+        "label": "supported",
+        "evidence": "Person-centered care (PCC) is recognized as a key component of the delivery of quality healthcare and a model for healthcare systems worldwide. The experience of illness through a person's perspective is one domain defining PCC",
+        "severity": "minor"
+      }
+    ]
+  },
+  "119|M14|3|23767419": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Triple therapy, which includes a LABA, LAMA, and ICS, is also used, although its superiority over dual therapy remains uncertain.",
+        "label": "supported",
+        "evidence": "Triple therapy (ie, a long-acting anticholinergic, a LABA, and an ICS) also is used, but it is unclear if triple therapy is superior to dual therapy.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M20|2|37879237": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Studies have shown that regular contemplative mental training, mindfulness meditation, and cognitive-behavioral stress management can reduce cortisol levels.",
+        "label": "distorted",
+        "evidence": "Mindfulness and meditation (g = 0. 345) and relaxation (g = 0. 347) interventions were most effective at changing cortisol levels, while mind body therapies (g = 0. 129) and talking therapies (g = 0.107) were shown to have smaller and non-significant effect sizes.",
+        "severity": "major"
+      }
+    ]
+  },
+  "140|M14|4|37227976": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Additionally, conditions like chronic kidney disease can significantly elevate the risk of fragility fractures.",
+        "label": "supported",
+        "evidence": "The risk of bone fracture is high in patients with chronic kidney disease (CKD), and aggressive treatment to reduce fragility fracture risk is the major strategy.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "131|M10|3|18363201": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Other drug-related adverse effects occurring in more than 1% of patients include dry mouth, nausea, and insomnia.",
+        "label": "supported",
+        "evidence": "Drug related AEs in the FFIS arm with a frequency > or = 1% and exceeding placebo were dry mouth, nausea, and insomnia.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "135|M4|2|37556077": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "In young women, undertreatment can lead to subnormal fertility, recurrent pregnancy loss, preeclampsia, and compromised fetal growth and neurocognitive development.",
+        "label": "supported",
+        "evidence": "In young women of fertile age the consequences of undertreatment with LT4 are subnormal fertility, recurrent pregnancy loss, preeclampsia, compromised fetal growth and neurocognitive development.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "119|M16|1|20496301": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "For stage 4 COPD, a combination of inhaled corticosteroids (ICS) and long-acting bronchodilators, such as long-acting beta-2-adrenoceptor agonists (LABA) and long-acting muscarinic antagonists (LAMA), is commonly used.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "130|M9|4|16249279": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Oxidative stress contributes to a proinflammatory state that can induce insulin resistance and hyperandrogenism, key features of PCOS.",
+        "label": "supported",
+        "evidence": "The resultant oxidative stress may contribute to a proinflammatory state that induces insulin resistance and hyperandrogenism in women with this disorder.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "130|M29|2|22301329": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Oxidative stress is a condition that occurs as a result of an imbalance between the production of reactive oxygen species (ROS) and the body's ability to detoxify and neutralize them.",
+        "label": "supported",
+        "evidence": "Oxidative stress is defined by an imbalance between increased levels of reactive oxygen species (ROS) and a low activity of antioxidant mechanisms.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "148|M24|3|22460356": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Connective tissue disorders, including Ehlers-Danlos Syndrome and benign hypermobility syndromes, are known causes.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "143|M21|4|19576265": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "A multidisciplinary care team, including neurologists, psychologists, occupational therapists, speech and language therapists, social workers, and nursing home doctors, can work together to provide comprehensive care.",
+        "label": "supported",
+        "evidence": "A team of a neurologist, psychologist, occupational therapist, speech and language therapist, social worker and nursing home doctor monitors the patient and companion on a half-year basis and provide them with a plan of care.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M17|2|37879237": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "These interventions have been shown to reduce cortisol levels in various studies",
+        "label": "distorted",
+        "evidence": "stress management interventions outperformed pooled control conditions with a medium positive effect size (g = 0.282).",
+        "severity": "major"
+      },
+      {
+        "claim": "mindfulness and meditation being the most effective",
+        "label": "supported",
+        "evidence": "Mindfulness and meditation (g = 0. 345) and relaxation (g = 0. 347) interventions were most effective at changing cortisol levels",
+        "severity": "minor"
+      }
+    ]
+  },
+  "120|M24|7|16096940": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Melkersson-Rosenthal syndrome, characterized by recurrent facial swelling",
+        "label": "supported",
+        "evidence": "The syndrome is classically characterized by a triad of signs consisting of facial edema",
+        "severity": "minor"
+      },
+      {
+        "claim": "can also present with numbness",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "130|M24|1|23303572": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "PCOS is linked to increased oxidative stress levels",
+        "label": "supported",
+        "evidence": "Circulating markers of oxidative stress are abnormal in women with PCOS independent of weight excess.",
+        "severity": "minor"
+      },
+      {
+        "claim": "oxidative stress plays a central role in its pathophysiology",
+        "label": "distorted",
+        "evidence": "This finding suggests that oxidative stress may participate in the pathophysiology of this common disorder.",
+        "severity": "major"
+      }
+    ]
+  },
+  "121|M10|4|25732317": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Regular physical activity can help",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "a study indicated significant reductions in cortisol levels after a preparation phase of exercise",
+        "label": "supported",
+        "evidence": "There were significant decrements of cortisol plasma levels (at rest 33.4%; after test 27.46%), with insignificant changes of ACTH plasma levels, after 6 weeks of preparation phase and after finishing of half season",
+        "severity": "minor"
+      }
+    ]
+  },
+  "130|M16|1|37337194": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Polycystic ovary syndrome (PCOS) is indeed linked to oxidative stress, as evidenced by multiple studies.",
+        "label": "distorted",
+        "evidence": "There was no causal relationship between PCOS and the OS indices (all P > 0.05).",
+        "severity": "major"
+      }
+    ]
+  },
+  "138|M19|1|23375990": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Using Sudafed after Afrin for nasal congestion is not recommended due to the risk of rebound congestion, also known as rhinitis medicamentosa.",
+        "label": "distorted",
+        "evidence": "The task force explained the rebound congestion observed after stopping nasal decongestant treatment by return of the nasal congestion induced by rhinosinusitis and rejected the concept of rhinitis medicamentosa in the absence of scientific evidence from patients with rhinosinusitis.",
+        "severity": "major"
+      }
+    ]
+  },
+  "121|M17|2|23696104": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "These interventions have been shown to reduce cortisol levels in various studies",
+        "label": "supported",
+        "evidence": "Prior research has shown that an additional training session immediately after acute stress decreases release of salivary cortisol",
+        "severity": "minor"
+      },
+      {
+        "claim": "with mindfulness and meditation being the most effective",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "131|M6|2|16303295": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Common adverse effects include headache, tremor, palpitations, muscle cramps, and hypokalemia.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "138|M17|3|23375990": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Sudafed, which contains pseudoephedrine, can help relieve nasal congestion",
+        "label": "supported",
+        "evidence": "Systemic and topical nasal decongestants are widely used in otorhinolaryngology and general practice for the management of acute rhinosinusitis... very effective to rapidly improve nasal congestion",
+        "severity": "minor"
+      },
+      {
+        "claim": "using it in combination with Afrin may increase the risk of rebound congestion",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "133|M17|5|31586249": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Women who undergo surgery for ovarian cysts may also experience short-term complications, such as postoperative pain, fever, and hospital stay, but these complications are generally not severe.",
+        "label": "distorted",
+        "evidence": "Postoperative complications (pain score, hospital stay, febrile illness and recurrence of ovarian cyst) were comparable between groups.",
+        "severity": "major"
+      }
+    ]
+  },
+  "121|M3|2|24049209": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The association of cortisol and mindfulness has yet to be rigorously evaluated, and findings are inconclusive.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "145|M24|8|27084345": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Cardiovascular complications like myocarditis are potential risks.",
+        "label": "distorted",
+        "evidence": "Not yet reported side-effects such as meningo-(radiculitis), polyradiculitis, cardiac arrhythmia, asystolia, and paresis have been observed.",
+        "severity": "major"
+      }
+    ]
+  },
+  "133|M1|1|30686836": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Surgery for ovarian cysts can have both short-term and long-term effects on women's fertility.",
+        "label": "supported",
+        "evidence": "This large study aimed to determine how ovarian cyst removal affects success rates of IVF/ICSI therapies.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "142|M24|8|32918434": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Rifampin interacts with antihypertensive drugs, potentially altering their effectiveness.",
+        "label": "supported",
+        "evidence": "We postulate that rifampicin has attenuated the therapeutic effect of amlodipine via potent induction of hepatic CYP3A4 but the failure to control the blood pressure even with medications unrelated to cytochrome P450 pathways raises the spectre of an additional interaction.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "117|M3|3|37663774": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The relationship between RUNX2 and cancer is complex and warrants further exploration.",
+        "label": "supported",
+        "evidence": "The datasets can be used by researchers to identify novel targets of RUNX2 and elucidate the role and underlying mechanism of RUNX2 in osteosarcoma pathogenesis and metabolic reprogramming.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "119|M30|3|35853985": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "The snippets mention salmeterol, but do not provide enough information to determine its popularity or effectiveness in stage 4 COPD specifically.",
+        "label": "distorted",
+        "evidence": "We discovered that salmeterol xinafoate/MgIG combination could alleviated lung inflammation infiltration, airway wall thickness (AWT) and the secretion of bronchial mucin MUC5AC of COPD rats more than salmeterol xinafoate, MgIG, or salmeterol xinafoate and fluticasone propionate treatment did",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M18|1|25673371": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Meditation interventions have been shown to efficiently reduce cortisol levels, particularly in at-risk populations, such as those with somatic illnesses or living in stressful life situations.",
+        "label": "distorted",
+        "evidence": "Inconsistent results were found for mindfulness effects on cortisol. Significant changes in cortisol levels were observed in within-participants studies but not observed in randomised controlled trial designs. Mindfulness may influence cortisol, but findings are inconclusive.",
+        "severity": "major"
+      }
+    ]
+  },
+  "121|M29|4|19592515": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "nature engagement, which can cultivate positive states of mind, was not found to be correlated with reduced stress levels in one study.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "142|M18|2|17028488": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Sibutramine is unlikely to cause a critical increase in blood pressure",
+        "label": "distorted",
+        "evidence": "Phenylpropanolamines, some antidepressants, and sibutramine can often be avoided, as they raise blood pressure in a significant proportion of those who take them.",
+        "severity": "major"
+      },
+      {
+        "claim": "blood pressure and heart rate should be monitored closely",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M1|1|23527522": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Mindfulness-based stress reduction, meditation, and yoga can help lower cortisol levels.",
+        "label": "distorted",
+        "evidence": "Cortisol did not significantly change.",
+        "severity": "major"
+      }
+    ]
+  },
+  "133|M20|2|30686836": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Short-term effects include damage to the ovarian reserve, which can lead to a decrease in the number of eggs available for fertilization.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "131|M18|3|16892777": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "The text does not mention that the side effects are not significant.",
+        "label": "distorted",
+        "evidence": "Clinical data also demonstrate that formoterol is safe and well tolerated even in high doses, with an adverse event profile similar to that of SABAs.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "133|M4|2|30686836": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Short-term effects include damage to the ovarian reserve, which can lead to a decrease in the number of eggs available for fertilization.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "131|M16|5|18768573": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The overall safety profile of formoterol is comparable to that of other beta2-adrenergic receptor agonists",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "it is considered effective and safe for the treatment of asthma and chronic obstructive pulmonary disease (COPD)",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "131|M24|4|23722615": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Life-threatening asthma episodes are a serious risk associated with formoterol use.",
+        "label": "distorted",
+        "evidence": "We conclude that this enlarged dataset indicates no increased risk of asthma-related deaths among patients exposed to formoterol compared with non-LABA treatments",
+        "severity": "major"
+      }
+    ]
+  },
+  "133|M9|7|19249702": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "However, the extent of damage to ovarian reserve can vary depending on the type of cyst and the surgical technique used.",
+        "label": "supported",
+        "evidence": "Currently, no definitive data clarify whether the damage to the ovarian reserve, observed in patient with endometrioma, is related to the surgical procedure, to the previous presence of the cyst, or both. Electrosurgial coagulation during hemostasis could play an important role in terms of damage to ovarian stroma and vascularization.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "133|M4|1|36776004": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Surgery for ovarian cysts can have both short-term and long-term effects on women's fertility.",
+        "label": "supported",
+        "evidence": "Conclusions: In short term laparoscopic ovarian cystectomy has no significant effect on ovarian reserve. But with long-term follow-up ovarian reserve, ovarian response to gonadotropin stimulation and pregnancy rate are decreased.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "122|M21|2|33183921": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "T wave abnormalities can be classified into different types, such as T wave inversion, T wave flattening, and T wave alternans.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "141|M18|2|37992431": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "In severe cases, the disease can be fatal, with a case fatality rate of 50% or higher.",
+        "label": "supported",
+        "evidence": "The pooled CFR was 60.6% (95% confidence interval (CI) 51.6-69.4; 95% prediction interval 12.9-99.1).",
+        "severity": "minor"
+      }
+    ]
+  },
+  "142|M26|5|29291681": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Additionally, other medications such as steroids, certain antidepressants, and calcineurin inhibitors can also elevate blood pressure or reduce the effectiveness of antihypertensive treatments.",
+        "label": "supported",
+        "evidence": "The most frequently incriminated drugs are steroids... antidepressants, immunosuppressants... can induce hypertension, increase the blood pressure values in previously controlled hypertension, decrease the effects of antihypertensive medication",
+        "severity": "minor"
+      }
+    ]
+  },
+  "117|M21|5|19767586": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The mutations can also affect the expression of downstream genes involved in osteoblast differentiation and bone formation.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "145|M21|3|28817755": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "These side effects are usually mild and manageable, but in some cases, they can be severe and require early recognition and treatment to prevent long-term clinical sequelae.",
+        "label": "distorted",
+        "evidence": "We observed a 91% incidence of clinically significant immune-related AEs leading to frequent emergency department visits, hospitalizations, and systemic immunosuppression.",
+        "severity": "major"
+      }
+    ]
+  },
+  "142|M24|10|25618128": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Calcium channel blockers are least affected by NSAIDs.",
+        "label": "supported",
+        "evidence": "Not all groups of antihypertensive drugs are affected to the same degree; some are more affected, and others, such as calcium channel blockers, are not affected at all.",
+        "severity": "minor"
+      },
+      {
+        "claim": "Beta-blockers are least affected by NSAIDs.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "121|M16|5|30764034": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Moreover, certain medical conditions, such as Cushing's syndrome, may require medical treatment to lower cortisol levels.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "120|M11|1|17305614": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Left-sided facial numbness can be caused by various conditions, including neoplastic pathology, infection, and compression of the trigeminal nerve.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "122|M11|3|15842426": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "T wave abnormalities can manifest as changes in the shape, size, or direction of the T wave",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "and can be associated with an increased risk of cardiovascular mortality, sudden cardiac death, or other adverse outcomes.",
+        "label": "supported",
+        "evidence": "T-wave abnormalities are a better predictor of cardiovascular mortality than ST depression on the resting electrocardiogram.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "118|M24|2|30059040": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The corneal epithelium usually re-epithelializes promptly after trauma, facilitating rapid healing.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "145|M18|4|30976759": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Immune-related adverse events (irAEs) can also occur, affecting various organs, including the skin, gastrointestinal tract, liver, endocrine system, and other organ systems.",
+        "label": "supported",
+        "evidence": "ICIs significantly target many organ systems, including endocrine system (3.4-fold enrichment), metabolism (3.7-fold enrichment), immune system (3.6-fold enrichment), and autoimmune system (4.8-fold enrichment).",
+        "severity": "minor"
+      }
+    ]
+  },
+  "119|M24|1|21334553": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "For treating stage 4 COPD, LABA/LAMA combinations and triple therapy are most popular.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "118|M11|1|25140844": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Minor corneal abrasions usually heal within 48 hours without complications or eye damage.",
+        "label": "supported",
+        "evidence": "Minor corneal abrasions usually heal within 48 hours without complications or eye damage.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "131|M17|2|14982610": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Some patients may experience systemic effects such as palpitations and tremors, but these are generally not clinically significant.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M13|3|32635830": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "This reduction in cortisol is attributed to the stress-reducing effects of mindfulness meditation.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "118|M16|2|30059040": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The healing process involves the regeneration of the corneal epithelium",
+        "label": "supported",
+        "evidence": "until the wound is re-epithelialized",
+        "severity": "minor"
+      },
+      {
+        "claim": "which can be facilitated by the body's natural wound healing mechanisms.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "135|M23|1|31363424": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "If you are prescribed thyroid meds but don't take them, it can lead to misleading increases in thyroid function tests, potentially leading to a false diagnosis of hyperthyroidism.",
+        "label": "distorted",
+        "evidence": "We present four cases that show a misleading increase in thyroid function tests toward a false diagnosis of Grave's disease after the administration of 20-30 mg biotin for different periods.",
+        "severity": "major"
+      }
+    ]
+  },
+  "121|M28|4|27157507": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "It is also important to avoid overtraining, as intense and prolonged physical activity without adequate recovery can lead to increased cortisol levels, which might negatively impact athletic performance and overall health.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "122|M4|1|24276094": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "A T wave abnormality is an irregularity in the T wave of an electrocardiogram (ECG), which is a test that measures the electrical activity of the heart.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "139|M17|1|28581532": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Untreated anorexia nervosa can lead to a range of long-term outcomes, including a significant increase in the risk of death, with a standardized mortality ratio of 4.37 for lifetime anorexia nervosa.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "143|M24|3|34413240": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Chorea significantly impacts daily functioning",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "dysphagia becomes common in moderate-to-advanced stages",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "155|M8|6|36007251": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "It is crucial to follow your ophthalmologist's instructions regarding the duration of eye drop use after cataract surgery.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "120|M1|1|16264857": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Left-sided facial numbness can be caused by various conditions, including neoplastic pathology, infection, and compression of the trigeminal nerve.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "130|M4|3|23303572": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "PCOS patients have higher levels of oxidative stress markers, such as malondialdehyde, and lower levels of antioxidants, such as glutathione, compared to healthy women.",
+        "label": "supported",
+        "evidence": "Compared with control women, patients with PCOS presented higher circulating concentrations of ... malondialdehyde (47% increase, SMD 1.9, 95CI 1.2-2.6) ... and decreased glutathione levels (50% decrease, SMD -3.7, 95CI -6.2 to -1.2)",
+        "severity": "minor"
+      }
+    ]
+  },
+  "135|M23|1|21041167": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "If you are prescribed thyroid meds but don't take them, it can lead to misleading increases in thyroid function tests",
+        "label": "distorted",
+        "evidence": "severe biochemical hypothyroidism",
+        "severity": "major"
+      },
+      {
+        "claim": "potentially leading to a false diagnosis of hyperthyroidism",
+        "label": "distorted",
+        "evidence": "severe biochemical hypothyroidism",
+        "severity": "major"
+      }
+    ]
+  },
+  "130|M21|1|22940766": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Polycystic ovary syndrome (PCOS) is associated with oxidative stress",
+        "label": "supported",
+        "evidence": "Normal-weight women with PCOS exhibit oxidative stress",
+        "severity": "minor"
+      },
+      {
+        "claim": "oxidative stress is an imbalance between oxidants and antioxidants in cells",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M3|5|33066853": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Engaging in physical activity is also widely recommended and has proven physical, mental, and social benefits, although the direct connection to well-being is still being researched.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  }
+}

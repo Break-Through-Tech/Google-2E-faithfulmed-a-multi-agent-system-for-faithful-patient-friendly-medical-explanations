@@ -1,0 +1,39 @@
+1. Data Brief. 2023 Aug 18;50:109500. doi: 10.1016/j.dib.2023.109500. eCollection
+ 2023 Oct.
+
+Datasets for the effects of RUNX2 silencing on transcriptomic and metabolomic 
+profiles in SJSA-1 osteosarcoma cells.
+
+Le MNU(1), Chen R(2), Xia LE(3), Zhou J(1), Ning Y(1)(3).
+
+Author information:
+(1)State Key Laboratory of Developmental Biology of Freshwater Fish & Key 
+Laboratory of Protein Chemistry and Developmental Biology of the Ministry of 
+Education, College of Life Science, Hunan Normal University, Changsha, Hunan 
+410081, China.
+(2)Hunan Key Laboratory of Tumor Models and Individualized Medicine, The Second 
+Xiangya Hospital, Central South University, Changsha, Hunan, China.
+(3)Chongzuo Key Laboratory of Biomedical Clinical Transformation, The People's 
+Hospital of Chongzuo, Youjiang Medical University for Nationalities, Chongzuo, 
+Guangxi, China.
+
+Osteosarcoma is the most common primary malignant bone tumor with a high risk of 
+metastasis and recurrence. Metabolic reprogramming is a hallmark of osteosarcoma 
+and other cancers and is associated with genetic and epigenetic alterations. 
+RUNX2 is an important transcription factor for osteoblastic differentiation, and 
+aberrant expression of the gene contributes to the development and progression 
+of osteosarcoma. To identify the effects of RUNX2 silencing on transcriptomic 
+and metabolomic profiles in osteosarcomas, we generated SJSA-1 osteosarcoma 
+cells stably expressing RUNX2 shRNA and SJSA-1 cells stably expressing scramble 
+shRNA and analyzed transcriptome and metabolome profiles in the two cell types 
+using Illumina NovaSeq 6000 and ultrahigh-performance liquid chromatography 
+coupled with time-of-flight mass spectrometry, respectively. The datasets can be 
+used by researchers to identify novel targets of RUNX2 and elucidate the role 
+and underlying mechanism of RUNX2 in osteosarcoma pathogenesis and metabolic 
+reprogramming.
+
+© 2023 The Author(s).
+
+DOI: 10.1016/j.dib.2023.109500
+PMCID: PMC10470355
+PMID: 37663774

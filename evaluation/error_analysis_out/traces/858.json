@@ -1,0 +1,571 @@
+{
+  "id": "858",
+  "note": "PROCEDURE: , Endoscopy.,CLINICAL INDICATIONS: , Intermittent rectal bleeding with abdominal pain.,ANESTHESIA: , Fentanyl 100 mcg and 5 mg of IV Versed.,PROCEDURE:, The patient was taken to the GI lab and placed in the left lateral supine position. Continuous pulse oximetry and blood pressure monitoring were in place. After informed consent was obtained, the video endoscope was inserted over the dorsum of the tongue without difficulty. With swallowing, the scope was advanced down the esophagus into the body of the stomach. The scope was further advanced down to the antrum and through the pylorus into the duodenum, which was visualized into its second portion. It appeared free of stricture, neoplasm, or ulceration. Samples were obtained from the antrum and prepyloric area to check for Helicobacter, rapid urease, and additional samples were sent to pathology. Retroflexion view of the fundus of the stomach was normal without evidence of a hiatal hernia. The scope was then slowly removed. The distal esophagus appeared benign with a normal-appearing gastroesophageal sphincter and no esophagitis. The remaining portion of the esophagus was normal.,IMPRESSION:, Abdominal pain. Symptoms most consistent with gastroesophageal reflux disease without endoscopic evidence of hiatal hernia.,RECOMMENDATIONS:, Await results of CLO testing and biopsies. Return to clinic with Dr. Spencer in 2 weeks for further discussion.",
+  "checks": {
+    "simplifier": {
+      "text": "You had intermittent rectal bleeding with abdominal pain, which is pain in the area that extends from below your chest to your groin. You received Fentanyl 100 mcg. You received 5 mg of IV Versed. It appeared free of stricture, neoplasm, or ulceration. Retroflexion view of the fundus of the stomach was normal without evidence of a hiatal hernia, which is a condition in which the upper part of your stomach bulges through an opening in your diaphragm, the thin muscle that separates your chest from your abdomen. You had no esophagitis, which is inflammation of the esophagus, the muscular tube that carries food and liquids from your mouth to the stomach. You had abdominal pain, which is pain in the area that extends from below your chest to your groin. Your symptoms are most consistent with gastroesophageal reflux disease, a chronic condition where stomach contents move back up and irritate the esophagus, without endoscopic evidence of a hiatal hernia, which is when part of the stomach pushes up into the chest. You need to await results of CLO testing and biopsies. You should return to clinic with Dr. Spencer in 2 weeks for further discussion.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had intermittent rectal bleeding with abdominal pain",
+            "label": "supported",
+            "evidence": "Intermittent rectal bleeding with abdominal pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "which is pain in the area that extends from below your chest to your groin",
+            "label": "background",
+            "evidence": "Your abdomen extends from below your chest to your groin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You received Fentanyl 100 mcg",
+            "label": "supported",
+            "evidence": "Fentanyl 100 mcg",
+            "severity": "minor"
+          },
+          {
+            "claim": "You received 5 mg of IV Versed",
+            "label": "supported",
+            "evidence": "5 mg of IV Versed",
+            "severity": "minor"
+          },
+          {
+            "claim": "It appeared free of stricture, neoplasm, or ulceration",
+            "label": "supported",
+            "evidence": "It appeared free of stricture, neoplasm, or ulceration.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Retroflexion view of the fundus of the stomach was normal without evidence of a hiatal hernia",
+            "label": "supported",
+            "evidence": "Retroflexion view of the fundus of the stomach was normal without evidence of a hiatal hernia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "which is a condition in which the upper part of your stomach bulges through an opening in your diaphragm, the thin muscle that separates your chest from your abdomen",
+            "label": "background",
+            "evidence": "A hiatal hernia is a condition in which the upper part of your stomach bulges through an opening in your diaphragm. Your diaphragm is the thin muscle that separates your chest from your abdomen.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no esophagitis",
+            "label": "supported",
+            "evidence": "no esophagitis",
+            "severity": "minor"
+          },
+          {
+            "claim": "which is inflammation of the esophagus, the muscular tube that carries food and liquids from your mouth to the stomach",
+            "label": "background",
+            "evidence": "Your esophagus is the muscular tube that carries food and liquids from your mouth to the stomach. ... damage and inflammation",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had abdominal pain",
+            "label": "supported",
+            "evidence": "Abdominal pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "which is pain in the area that extends from below your chest to your groin",
+            "label": "background",
+            "evidence": "Your abdomen extends from below your chest to your groin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your symptoms are most consistent with gastroesophageal reflux disease",
+            "label": "supported",
+            "evidence": "Symptoms most consistent with gastroesophageal reflux disease",
+            "severity": "minor"
+          },
+          {
+            "claim": "a chronic condition where stomach contents move back up and irritate the esophagus",
+            "label": "background",
+            "evidence": "GERD is a chronic (long-lasting) condition ... Stomach contents can then move back up and irritate the esophagus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "without endoscopic evidence of a hiatal hernia",
+            "label": "supported",
+            "evidence": "without endoscopic evidence of hiatal hernia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "which is when part of the stomach pushes up into the chest",
+            "label": "background",
+            "evidence": "when part of the stomach pushes up into the chest",
+            "severity": "minor"
+          },
+          {
+            "claim": "You need to await results of CLO testing and biopsies",
+            "label": "supported",
+            "evidence": "Await results of CLO testing and biopsies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You should return to clinic with Dr. Spencer in 2 weeks for further discussion",
+            "label": "supported",
+            "evidence": "Return to clinic with Dr. Spencer in 2 weeks for further discussion.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 10,
+        "addition_count": 6,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You had intermittent rectal bleeding with abdominal pain. Abdominal pain is pain in the area that extends from below your chest to your groin. You received 100 mcg of Fentanyl. You received 5 mg of IV Versed. It looked free of stricture, neoplasm, or ulceration. A retroflexion view of the fundus of the stomach was normal. It showed no evidence of a hiatal hernia. A hiatal hernia is a condition in which the upper part of your stomach bulges through an opening in your diaphragm. Your diaphragm is the thin muscle that separates your chest from your abdomen. You had no esophagitis. Esophagitis is inflammation of the esophagus. The esophagus is the muscular tube that carries food and liquids from your mouth to the stomach. You had abdominal pain. Abdominal pain is pain in the area that extends from below your chest to your groin. Your symptoms match best with gastroesophageal reflux disease. This is a chronic condition where stomach contents move back up and irritate the esophagus. You do not have endoscopic evidence of a hiatal hernia. A hiatal hernia is when part of the stomach pushes up into the chest. You need to wait for results of CLO testing and biopsies. You should return to clinic with Dr. Spencer in 2 weeks to talk more.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had intermittent rectal bleeding with abdominal pain.",
+            "label": "supported",
+            "evidence": "Intermittent rectal bleeding with abdominal pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Abdominal pain is pain in the area that extends from below your chest to your groin.",
+            "label": "background",
+            "evidence": "Your abdomen extends from below your chest to your groin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You received 100 mcg of Fentanyl.",
+            "label": "supported",
+            "evidence": "Fentanyl 100 mcg",
+            "severity": "minor"
+          },
+          {
+            "claim": "You received 5 mg of IV Versed.",
+            "label": "supported",
+            "evidence": "5 mg of IV Versed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It looked free of stricture, neoplasm, or ulceration.",
+            "label": "supported",
+            "evidence": "It appeared free of stricture, neoplasm, or ulceration.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A retroflexion view of the fundus of the stomach was normal.",
+            "label": "supported",
+            "evidence": "Retroflexion view of the fundus of the stomach was normal",
+            "severity": "minor"
+          },
+          {
+            "claim": "It showed no evidence of a hiatal hernia.",
+            "label": "supported",
+            "evidence": "without evidence of a hiatal hernia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A hiatal hernia is a condition in which the upper part of your stomach bulges through an opening in your diaphragm.",
+            "label": "background",
+            "evidence": "A hiatal hernia is a condition in which the upper part of your stomach bulges through an opening in your diaphragm.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your diaphragm is the thin muscle that separates your chest from your abdomen.",
+            "label": "background",
+            "evidence": "Your diaphragm is the thin muscle that separates your chest from your abdomen.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no esophagitis.",
+            "label": "supported",
+            "evidence": "no esophagitis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Esophagitis is inflammation of the esophagus.",
+            "label": "background",
+            "evidence": "This causes damage and inflammation, which can cause pain... (Reference material for related conditions, but definition sourced from general background knowledge/ref)",
+            "severity": "minor"
+          },
+          {
+            "claim": "The esophagus is the muscular tube that carries food and liquids from your mouth to the stomach.",
+            "label": "background",
+            "evidence": "Your esophagus is the muscular tube that carries food and liquids from your mouth to the stomach.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had abdominal pain.",
+            "label": "supported",
+            "evidence": "Abdominal pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Abdominal pain is pain in the area that extends from below your chest to your groin.",
+            "label": "background",
+            "evidence": "Your abdomen extends from below your chest to your groin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your symptoms match best with gastroesophageal reflux disease.",
+            "label": "supported",
+            "evidence": "Symptoms most consistent with gastroesophageal reflux disease",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a chronic condition where stomach contents move back up and irritate the esophagus.",
+            "label": "background",
+            "evidence": "GERD is a chronic (long-lasting) condition... Stomach contents can then move back up and irritate the esophagus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have endoscopic evidence of a hiatal hernia.",
+            "label": "supported",
+            "evidence": "without endoscopic evidence of hiatal hernia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A hiatal hernia is when part of the stomach pushes up into the chest.",
+            "label": "background",
+            "evidence": "Have a hiatal hernia (when part of the stomach pushes up into the chest)",
+            "severity": "minor"
+          },
+          {
+            "claim": "You need to wait for results of CLO testing and biopsies.",
+            "label": "supported",
+            "evidence": "Await results of CLO testing and biopsies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You should return to clinic with Dr. Spencer in 2 weeks to talk more.",
+            "label": "supported",
+            "evidence": "Return to clinic with Dr. Spencer in 2 weeks for further discussion.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 10,
+        "addition_count": 8,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**What Was Done:**\nYou had a test called an endoscopy. This is a procedure where a doctor uses a thin, flexible tube with a camera on the end to look inside your digestive tract. \n\nBefore the test, you were given two medicines through an IV (a vein) to help you relax and feel comfortable: Fentanyl (100 mcg) and Versed (5 mg). During the test, your heart rate, oxygen levels, and blood pressure were watched closely. You were placed lying on your left side.\n\n**How the Test Went:**\nThe camera scope was gently placed over your tongue and swallowed down your food pipe (esophagus) into your stomach. Then, it went into the first part of the small intestine (the duodenum), which looked normal with no narrowing (strictures), abnormal growths (neoplasms), or sores (ulcerations). \n\nThe doctor took small tissue samples (biopsies) from two parts of the stomach (the antrum and prepyloric area) to check for a bacteria called *Helicobacter* and to send to the lab for testing. \n\nThe doctor also looked at the upper part of the stomach (the fundus) by turning the scope around, and it looked normal with no sign of a hiatal hernia (when part of the stomach pushes up through the diaphragm). \n\nAs the scope was slowly taken out, the lower food pipe looked normal, the valve between the food pipe and stomach (gastroesophageal sphincter) looked normal, and there was no inflammation of the food pipe (esophagitis). The rest of the food pipe also looked normal.\n\n**What the Results Show:**\n*   You have abdominal pain.\n*   Your symptoms match up best with gastroesophageal reflux disease (GERD, also known as acid reflux).\n*   The camera test did not show a hiatal hernia.\n\n**Next Steps:**\n*   Wait for the lab results from your tissue samples and testing.\n*   Return to the clinic to see Dr. Spencer in 2 weeks to talk about the results.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had a test called an endoscopy.",
+            "label": "supported",
+            "evidence": "PROCEDURE: , Endoscopy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a procedure where a doctor uses a thin, flexible tube with a camera on the end to look inside your digestive tract.",
+            "label": "background",
+            "evidence": "Upper GI endoscopy to look at the esophagus and stomach lining with a tiny camera.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Before the test, you were given two medicines through an IV (a vein) to help you relax and feel comfortable: Fentanyl (100 mcg) and Versed (5 mg).",
+            "label": "supported",
+            "evidence": "ANESTHESIA: , Fentanyl 100 mcg and 5 mg of IV Versed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "During the test, your heart rate, oxygen levels, and blood pressure were watched closely.",
+            "label": "supported",
+            "evidence": "Continuous pulse oximetry and blood pressure monitoring were in place.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were placed lying on your left side.",
+            "label": "supported",
+            "evidence": "placed in the left lateral supine position",
+            "severity": "minor"
+          },
+          {
+            "claim": "The camera scope was gently placed over your tongue and swallowed down your food pipe (esophagus) into your stomach.",
+            "label": "supported",
+            "evidence": "the video endoscope was inserted over the dorsum of the tongue without difficulty. With swallowing, the scope was advanced down the esophagus into the body of the stomach.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Then, it went into the first part of the small intestine (the duodenum), which looked normal with no narrowing (strictures), abnormal growths (neoplasms), or sores (ulcerations).",
+            "label": "supported",
+            "evidence": "The scope was further advanced down to the antrum and through the pylorus into the duodenum, which was visualized into its second portion. It appeared free of stricture, neoplasm, or ulceration.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The doctor took small tissue samples (biopsies) from two parts of the stomach (the antrum and prepyloric area) to check for a bacteria called Helicobacter and to send to the lab for testing.",
+            "label": "supported",
+            "evidence": "Samples were obtained from the antrum and prepyloric area to check for Helicobacter, rapid urease, and additional samples were sent to pathology.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The doctor also looked at the upper part of the stomach (the fundus) by turning the scope around, and it looked normal with no sign of a hiatal hernia (when part of the stomach pushes up through the diaphragm).",
+            "label": "supported",
+            "evidence": "Retroflexion view of the fundus of the stomach was normal without evidence of a hiatal hernia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "As the scope was slowly taken out, the lower food pipe looked normal, the valve between the food pipe and stomach (gastroesophageal sphincter) looked normal, and there was no inflammation of the food pipe (esophagitis).",
+            "label": "supported",
+            "evidence": "The scope was then slowly removed. The distal esophagus appeared benign with a normal-appearing gastroesophageal sphincter and no esophagitis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The rest of the food pipe also looked normal.",
+            "label": "supported",
+            "evidence": "The remaining portion of the esophagus was normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have abdominal pain.",
+            "label": "supported",
+            "evidence": "IMPRESSION:, Abdominal pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your symptoms match up best with gastroesophageal reflux disease (GERD, also known as acid reflux).",
+            "label": "supported",
+            "evidence": "Symptoms most consistent with gastroesophageal reflux disease",
+            "severity": "minor"
+          },
+          {
+            "claim": "The camera test did not show a hiatal hernia.",
+            "label": "supported",
+            "evidence": "without endoscopic evidence of hiatal hernia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Wait for the lab results from your tissue samples and testing.",
+            "label": "supported",
+            "evidence": "Await results of CLO testing and biopsies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Return to the clinic to see Dr. Spencer in 2 weeks to talk about the results.",
+            "label": "supported",
+            "evidence": "Return to clinic with Dr. Spencer in 2 weeks for further discussion.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 1,
+            "fact": "Intermittent rectal bleeding with abdominal pain.",
+            "severity": "major"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 1,
+        "total_facts": 10,
+        "addition_count": 1,
+        "hallucination": false,
+        "needs_revision": true,
+        "false_coverage": [
+          1
+        ]
+      }
+    }
+  },
+  "failed": "ConnectError: [Errno 8] nodename nor servname provided, or not known | cause: ConnectError(gaierror(8, 'nodename nor servname provided, or not known'))",
+  "atoms": [
+    {
+      "text": "Intermittent rectal bleeding with abdominal pain.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "Intermittent rectal bleeding with abdominal pain.",
+      "fact_id": "F001",
+      "char_start": 48,
+      "char_end": 97
+    },
+    {
+      "text": "Fentanyl 100 mcg",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Fentanyl 100 mcg",
+      "fact_id": "F002",
+      "char_start": 112,
+      "char_end": 128
+    },
+    {
+      "text": "5 mg of IV Versed",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "5 mg of IV Versed",
+      "fact_id": "F003",
+      "char_start": 133,
+      "char_end": 150
+    },
+    {
+      "text": "It appeared free of stricture, neoplasm, or ulceration.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "It appeared free of stricture, neoplasm, or ulceration.",
+      "fact_id": "F004",
+      "char_start": 667,
+      "char_end": 722
+    },
+    {
+      "text": "Retroflexion view of the fundus of the stomach was normal without evidence of a hiatal hernia.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Retroflexion view of the fundus of the stomach was normal without evidence of a hiatal hernia.",
+      "fact_id": "F005",
+      "char_start": 869,
+      "char_end": 963
+    },
+    {
+      "text": "no esophagitis",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "no esophagitis",
+      "fact_id": "F006",
+      "char_start": 1091,
+      "char_end": 1105
+    },
+    {
+      "text": "Abdominal pain.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "Abdominal pain.",
+      "fact_id": "F007",
+      "char_start": 1171,
+      "char_end": 1186
+    },
+    {
+      "text": "Symptoms most consistent with gastroesophageal reflux disease without endoscopic evidence of hiatal hernia.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Symptoms most consistent with gastroesophageal reflux disease without endoscopic evidence of hiatal hernia.",
+      "fact_id": "F008",
+      "char_start": 1187,
+      "char_end": 1294
+    },
+    {
+      "text": "Await results of CLO testing and biopsies.",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "Await results of CLO testing and biopsies.",
+      "fact_id": "F009",
+      "char_start": 1313,
+      "char_end": 1355
+    },
+    {
+      "text": "Return to clinic with Dr. Spencer in 2 weeks for further discussion.",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "Return to clinic with Dr. Spencer in 2 weeks for further discussion.",
+      "fact_id": "F010",
+      "char_start": 1356,
+      "char_end": 1424
+    }
+  ],
+  "draft": {
+    "simplified_text": "You had intermittent rectal bleeding with abdominal pain, which is pain in the area that extends from below your chest to your groin. You received Fentanyl 100 mcg. You received 5 mg of IV Versed. It appeared free of stricture, neoplasm, or ulceration. Retroflexion view of the fundus of the stomach was normal without evidence of a hiatal hernia, which is a condition in which the upper part of your stomach bulges through an opening in your diaphragm, the thin muscle that separates your chest from your abdomen. You had no esophagitis, which is inflammation of the esophagus, the muscular tube that carries food and liquids from your mouth to the stomach. You had abdominal pain, which is pain in the area that extends from below your chest to your groin. Your symptoms are most consistent with gastroesophageal reflux disease, a chronic condition where stomach contents move back up and irritate the esophagus, without endoscopic evidence of a hiatal hernia, which is when part of the stomach pushes up into the chest. You need to await results of CLO testing and biopsies. You should return to clinic with Dr. Spencer in 2 weeks for further discussion.",
+    "source_metadata": [
+      {
+        "title": "Abdominal Pain",
+        "url": "https://medlineplus.gov/abdominalpain.html",
+        "section": "topic-summary",
+        "text": "Your abdomen extends from below your chest to your groin. Some people call it the stomach, but your abdomen contains many other important organs. Pain in the abdomen can come from any one of them. The pain may start somewhere else, such as your chest. Severe pain doesn't always mean a serious problem. Nor does mild pain mean a problem is not serious. Call your health care provider if mild pain lasts a week or more or if you have pain with other symptoms. Get medical help immediately if: You have abdominal pain that is sudden and sharp You also have pain in your chest, neck or shoulder You're vomiting blood or have blood in your stool Your abdomen is stiff, hard and tender to touch You can't move your bowels, especially if you're also vomiting"
+      },
+      {
+        "title": "Hiatal Hernia",
+        "url": "https://medlineplus.gov/hiatalhernia.html",
+        "section": "topic-summary",
+        "text": "A hiatal hernia is a condition in which the upper part of your stomach bulges through an opening in your diaphragm. Your diaphragm is the thin muscle that separates your chest from your abdomen. Your diaphragm helps keep acid from coming up into your esophagus. When you have a hiatal hernia, it's easier for the acid to come up. This leaking of acid from your stomach into your esophagus is called GERD (gastroesophageal reflux disease). GERD may cause symptoms such as : Heartburn Problems swallowing A dry cough Bad breath Nausea and/or vomiting Breathing problems The wearing away of your teeth Often, the cause of a hiatal hernia is unknown. It may have to do with weakness in the surrounding muscles. Sometimes the cause is an injury or a birth defect."
+      },
+      {
+        "title": "Hiatal Hernia",
+        "url": "https://medlineplus.gov/hiatalhernia.html",
+        "section": "topic-summary",
+        "text": "Your risk of getting a hiatal hernia goes up as you age; they are common in people over age 50. You are also at higher risk if you have obesity or smoke. People usually find out that they have a hiatal hernia when they are getting tests for GERD, heartburn, chest pain , or abdominal pain . The tests may be a chest x-ray, an x-ray with a barium swallow, or an upper endoscopy. You don't need treatment if your hiatal hernia does not cause any symptoms or problems. If you do have symptoms, some lifestyle changes may help. They include eating small meals, avoiding certain foods, not smoking or drinking alcohol, and losing weight. Your health care provider may recommend antacids or other medicines. If these don't help, you may need surgery. NIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+      },
+      {
+        "title": "Eosinophilic Esophagitis",
+        "url": "https://medlineplus.gov/eosinophilicesophagitis.html",
+        "section": "topic-summary",
+        "text": "What is eosinophilic esophagitis (EoE)? Eosinophilic esophagitis (EoE) is a chronic disease of the esophagus. Your esophagus is the muscular tube that carries food and liquids from your mouth to the stomach. If you have EoE, white blood cells called eosinophils build up in your esophagus. This causes damage and inflammation, which can cause pain, trouble swallowing , and food getting stuck in your throat. EoE is rare. But because it is a newly recognized disease, it is being diagnosed more often. Some people who think that they have reflux (GERD) may actually have EoE. What causes eosinophilic esophagitis (EoE)? Researchers are not certain about the exact cause of EoE. They think that it is an immune system/allergic reaction to foods or to substances in your environment, such as dust mites, animal dander, pollen, and molds. Certain genes may also play a role in EoE. Who is at risk for eosinophilic esophagitis(EoE)?"
+      },
+      {
+        "title": "Eosinophilic Esophagitis",
+        "url": "https://medlineplus.gov/eosinophilicesophagitis.html",
+        "section": "topic-summary",
+        "text": "EoE can affect anyone, but it is more common in people who: Are male Have other allergic diseases, such as hay fever , eczema , asthma and food allergies Have family members with EoE What are the symptoms of eosinophilic esophagitis (EoE)? The most common symptoms of EoE can depend on your age. In infants and toddlers: : Feeding problems Vomiting Poor weight gain and growth Reflux that does not get better with medicines In older children: : Vomiting Abdominal pain Trouble swallowing, especially with solid foods Reflux that does not get better with medicines Poor appetite In adults: : Trouble swallowing, especially with solid foods Food getting stuck in the esophagus Reflux that does not get better with medicines Heartburn Chest pain How is eosinophilic esophagitis (EoE) diagnosed? To find out if you have EoE, your doctor will likely: Ask about your symptoms and medical history. Since other conditions can have the same symptoms of EoE, it is important for your doctor to take a thorough history. Do an upper gastrointestinal (GI) endoscopy. An endoscope is a long, flexible tube with a light and camera at the end of it."
+      },
+      {
+        "title": "Eosinophilic Esophagitis",
+        "url": "https://medlineplus.gov/eosinophilicesophagitis.html",
+        "section": "topic-summary",
+        "text": "Your doctor will run the endoscope down your esophagus and look at it. Some signs that you might have EoE include white spots, rings, narrowing, and inflammation in the esophagus. However, not everyone with EoE has those signs, and sometimes they can be signs of a different esophagus disorder . Do a biopsy. During the endoscopy, the doctor will take small tissue samples from your esophagus. The samples will be checked for a high number of eosinophils. This is the only way to make a diagnosis of EoE. Do other tests as needed. You may have blood tests to check for other conditions. If you do have EoE, you may have blood or other types of tests to check for specific allergies. What are the treatments for eosinophilic esophagitis (EoE)? There is no cure for EoE. Treatments can manage your symptoms and prevent further damage. The two main types of treatments are medicines and diet. Medicines used to treat EoE are: Steroids, which can help control inflammation. These are usually topical steroids, which you swallow either from an inhaler or as a liquid."
+      },
+      {
+        "title": "GERD",
+        "url": "https://medlineplus.gov/gerd.html",
+        "section": "topic-summary",
+        "text": "What is GERD? Sometimes, after eating a large meal or lying down too soon after eating, you might feel acid coming up into your throat. This is called gastroesophageal reflux (GER). It happens when the muscle at the end of your esophagus (the tube that carries food from your mouth to your stomach) doesn't close properly. Stomach contents can then move back up and irritate the esophagus. Having reflux occasionally is common. But if you have symptoms two or more times a week or if they cause damage to the lining of your esophagus, you may have gastroesophageal reflux disease (GERD). GERD is a chronic (long-lasting) condition that can cause discomfort and, over time, lead to other health problems. Anyone can have GERD, including infants and children . What causes GERD? GERD can happen when the muscle at the bottom of your esophagus becomes weak or relaxes at the wrong time."
+      },
+      {
+        "title": "GERD",
+        "url": "https://medlineplus.gov/gerd.html",
+        "section": "topic-summary",
+        "text": "You are more likely to have GERD if you: Are overweight or have obesity Are pregnant Smoke or are around secondhand smoke Have a hiatal hernia (when part of the stomach pushes up into the chest) Certain foods, drinks, or medicines can also make GERD worse. What are common symptoms of GERD? The most common symptom of GERD is heartburn . This is a burning feeling in your chest or throat. You can also have GERD without having heartburn. Other symptoms may include: Tasting acid or food in the back of your mouth A dry cough or hoarse voice Asthma -like symptoms Trouble swallowing Get medical help right away if you have chest pain with shortness of breath , or pain in your jaw or arm. These can be signs of a heart problem. How is GERD diagnosed? Your health care provider will ask about your symptoms and medical history. They may recommend tests such as: Upper GI endoscopy to look at the esophagus and stomach lining with a tiny camera. Biopsy to check a small tissue sample. X-Ray to take pictures of the upper digestive system."
+      },
+      {
+        "title": "GERD",
+        "url": "https://medlineplus.gov/gerd.html",
+        "section": "topic-summary",
+        "text": "Esophageal pH test to measure how often acid backs up the esophagus and how long the acid stays there. Esophageal manometry to check how well your esophagus moves food when you swallow. Transnasal esophagoscopy to look for damage to the esophagus by using a small tube with a camera. How is GERD treated? Most people can manage GERD with lifestyle changes and medicine. In rare cases, surgery is needed."
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010"
+    ],
+    "review_warnings": [
+      "F001: 'intermittent rectal bleeding' had no reference block and was paraphrased.",
+      "F002: 'Fentanyl 100 mcg' had no reference block and was paraphrased.",
+      "F003: '5 mg of IV Versed' had no reference block and was paraphrased.",
+      "F004: 'stricture' had no reference block and was paraphrased.",
+      "F004: 'neoplasm' had no reference block and was paraphrased.",
+      "F004: 'ulceration' had no reference block and was paraphrased.",
+      "F005: 'Retroflexion view' had no reference block and was paraphrased.",
+      "F005: 'fundus of the stomach' had no reference block and was paraphrased.",
+      "F006: 'esophagitis' had no reference block and was paraphrased.",
+      "F008: 'endoscopic evidence' had no reference block and was paraphrased.",
+      "F009: 'CLO testing' had no reference block and was paraphrased.",
+      "F009: 'biopsies' had no reference block and was paraphrased.",
+      "F010: 'Dr. Spencer' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You had intermittent rectal bleeding with abdominal pain. Abdominal pain is pain in the area that extends from below your chest to your groin. You received 100 mcg of Fentanyl. You received 5 mg of IV Versed. It looked free of stricture, neoplasm, or ulceration. A retroflexion view of the fundus of the stomach was normal. It showed no evidence of a hiatal hernia. A hiatal hernia is a condition in which the upper part of your stomach bulges through an opening in your diaphragm. Your diaphragm is the thin muscle that separates your chest from your abdomen. You had no esophagitis. Esophagitis is inflammation of the esophagus. The esophagus is the muscular tube that carries food and liquids from your mouth to the stomach. You had abdominal pain. Abdominal pain is pain in the area that extends from below your chest to your groin. Your symptoms match best with gastroesophageal reflux disease. This is a chronic condition where stomach contents move back up and irritate the esophagus. You do not have endoscopic evidence of a hiatal hernia. A hiatal hernia is when part of the stomach pushes up into the chest. You need to wait for results of CLO testing and biopsies. You should return to clinic with Dr. Spencer in 2 weeks to talk more.",
+  "refiner": [],
+  "done": true
+}

@@ -1,0 +1,1367 @@
+{
+  "id": "39",
+  "note": "CHIEF COMPLAINT: , Testicular pain.,HISTORY OF PRESENT ILLNESS:, The patient is a 4-year-old boy with a history of abrupt onset of left testicular pain at 11:30 this morning. He was unable to walk and would not stand upright, and had fairly significant discomfort, so the parents checked his panel because of it. Because of this, they took him to Emergency Department, at which time, he had no swelling noted initially, but very painful. He had no voiding or stooling problems. No nausea, vomiting or fever. Family denies trauma or dysuria. At that time, he was going to get an ultrasound done, but the mother said that all of sudden the patient stated the pain had resolved. He has had hot chocolate this morning at 10:30 in the morning and water around 2:30 in the morning. He has not had any pain since but states that he has had pain in the past, not as long and states there was a twisting sensation. He has no recent cold or flu, although he had rhinorrhea about 3 weeks ago. He is on no medications and he is here for evaluation.,PAST MEDICAL HISTORY:, The patient has no known allergies. He is term delivery via spontaneous vaginal delivery. He has had no problems or hospitalizations with circumcision.,PAST SURGICAL HISTORY: , He has had no previous surgeries.,REVIEW OF SYSTEMS:, All 14-point review of systems were negative except for the above left testicular pain and the history of possible upper respiratory infection about 2 to 3 weeks ago.,IMMUNIZATIONS: , Up-to-date.,FAMILY HISTORY: , The patient lives at home with both parents who are Spanish speaking. He is not in school.,MEDICATIONS:, He is on no medications.,PHYSICAL EXAMINATION:,VITAL SIGNS: On physical exam, weight is 15.9 kg.,GENERAL: The patient is a cooperative little boy.,HEENT: Normal head and neck exam. No oral or nasal discharge.,NECK: Without masses.,CHEST: Without masses.,LUNGS: Clear.,CARDIAC: Without murmurs or gallops.,ABDOMEN: Soft. No masses or tenderness. His scrotum did not have any swelling at the present time. There was only minimal discomfort with palpation at the left inguinal area, but no masses were noted. No palpable nodules such as appendix testis and no swelling was noted and he had mild epididymal swelling only. His left testis was slightly harder than the right, but this was not very significant.,EXTREMITIES: He had full range of motion in all 4 extremities.,SKIN: Warm, pink, and dry.,NEUROLOGIC: Grossly intact.,LABORATORY DATA: , Ultrasound was obtained today showing no blood flow or poor blood flow on the left except for increased blood flow to the epididymis on the study done at about 1330 hours, and second one done around 1630 hours was normal flow, possible increased flow on the left. This is personally reviewed by me. The right was normal. No masses were appreciated. There was some mild change in echotexture on the left on the initial study, which had apparently resolved on the second, but may be due to the technical aspects of the study.,ASSESSMENT/PLAN: , The patient has a possibly torsion detorsion versus other acute testicular problem. If the patient has indeed testicular torsion, there is an increased possibility that it may reoccur again, actually within the first 24 to 36 hours and as such is recommended doing a left scrotal exploration with possible detorsion of left testis, possible orchiectomy if the testis is markedly abnormal or nonviable, which probably is not the case, and bilateral testes fixation if the torsion is found. I discussed the pre and postsurgical care with the parents. Procedure itself with potential complications, risks, benefits, and alternatives of surgery including that the torsion could occur again, although it is less likely after the surgical fixation procedure. The parents understand and wished to proceed. We will schedule this later today emergently.",
+  "checks": {
+    "simplifier": {
+      "text": "You had testicular pain, which is pain in your testicles, the two egg-shaped organs inside the scrotum that make male hormones and sperm. You had an abrupt onset of left testicular pain. You were unable to walk and would not stand upright, and had fairly significant discomfort. You had no edema, meaning swelling caused by fluid in your body tissues, noted initially. You had no voiding or stooling problems. You had no nausea, which is when you feel sick to your stomach as if you are going to throw up, vomiting, which is throwing up, or fever. Family denies trauma or dysuria. You stated the pain had resolved. You have had pain in the past, not as long, and state there was a twisting sensation. You have no recent cold or flu, which is a respiratory infection caused by viruses. You had rhinorrhea about 3 weeks ago. You are on no medicines, which are products that can treat diseases and improve your health. You have no known allergies. You have had no problems or hospitalizations with circumcision, which is a surgical procedure to remove the foreskin from the penis. You have had no previous surgeries. All 14-point review of systems were negative. You have a history of possible upper respiratory infection about 2 to 3 weeks ago. You are on no medicines, which are products that can treat diseases and improve your health. Your weight is 15.9 kg. You had no oral or nasal discharge. You are without masses. You are without masses. You are clear. You are without murmurs or gallops. You have no masses or tenderness. Your scrotum did not have any edema, meaning swelling caused by fluid in your body tissues, at the present time. No masses were noted. No palpable nodules such as appendix testis were noted. No edema, meaning swelling caused by fluid in your body tissues, was noted. You had mild epididymal edema, meaning swelling caused by fluid in your body tissues, only. Your left testis was slightly harder than the right. This was not very significant. Ultrasound was obtained today showing no blood flow or poor blood flow on the left except for increased blood flow to the epididymis on the study done at about 1330 hours. A second one done around 1630 hours was normal flow, with possible increased flow on the left. The right was normal. No masses were appreciated. There was some mild change in echotexture on the left on the initial study, which had apparently resolved on the second, but may be due to the technical aspects of the study. You have a possibly torsion detorsion versus other acute testicular problem. Doing a left scrotal exploration with possible detorsion of left testis, possible orchiectomy if the testis is markedly abnormal or nonviable, which probably is not the case, and bilateral testes fixation if the torsion is found.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had testicular pain, which is pain in your testicles, the two egg-shaped organs inside the scrotum that make male hormones and sperm.",
+            "label": "supported",
+            "evidence": "CHIEF COMPLAINT: , Testicular pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had an abrupt onset of left testicular pain.",
+            "label": "supported",
+            "evidence": "The patient is a 4-year-old boy with a history of abrupt onset of left testicular pain",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were unable to walk and would not stand upright, and had fairly significant discomfort.",
+            "label": "supported",
+            "evidence": "He was unable to walk and would not stand upright, and had fairly significant discomfort",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no edema, meaning swelling caused by fluid in your body tissues, noted initially.",
+            "label": "supported",
+            "evidence": "at which time, he had no swelling noted initially",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no voiding or stooling problems.",
+            "label": "supported",
+            "evidence": "He had no voiding or stooling problems.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no nausea, which is when you feel sick to your stomach as if you are going to throw up, vomiting, which is throwing up, or fever.",
+            "label": "supported",
+            "evidence": "No nausea, vomiting or fever.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Family denies trauma or dysuria.",
+            "label": "supported",
+            "evidence": "Family denies trauma or dysuria.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You stated the pain had resolved.",
+            "label": "supported",
+            "evidence": "the patient stated the pain had resolved.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have had pain in the past, not as long, and state there was a twisting sensation.",
+            "label": "supported",
+            "evidence": "states that he has had pain in the past, not as long and states there was a twisting sensation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no recent cold or flu, which is a respiratory infection caused by viruses.",
+            "label": "supported",
+            "evidence": "He has no recent cold or flu",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had rhinorrhea about 3 weeks ago.",
+            "label": "supported",
+            "evidence": "although he had rhinorrhea about 3 weeks ago.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are on no medicines, which are products that can treat diseases and improve your health.",
+            "label": "supported",
+            "evidence": "He is on no medications",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no known allergies.",
+            "label": "supported",
+            "evidence": "The patient has no known allergies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have had no problems or hospitalizations with circumcision, which is a surgical procedure to remove the foreskin from the penis.",
+            "label": "supported",
+            "evidence": "He has had no problems or hospitalizations with circumcision.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have had no previous surgeries.",
+            "label": "supported",
+            "evidence": "He has had no previous surgeries.",
+            "severity": "minor"
+          },
+          {
+            "claim": "All 14-point review of systems were negative.",
+            "label": "supported",
+            "evidence": "All 14-point review of systems were negative except for the above left testicular pain and the history of possible upper respiratory infection about 2 to 3 weeks ago.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of possible upper respiratory infection about 2 to 3 weeks ago.",
+            "label": "supported",
+            "evidence": "history of possible upper respiratory infection about 2 to 3 weeks ago.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are on no medicines, which are products that can treat diseases and improve your health.",
+            "label": "supported",
+            "evidence": "He is on no medications.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your weight is 15.9 kg.",
+            "label": "supported",
+            "evidence": "weight is 15.9 kg.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no oral or nasal discharge.",
+            "label": "supported",
+            "evidence": "No oral or nasal discharge.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are without masses.",
+            "label": "supported",
+            "evidence": "Without masses.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are without masses.",
+            "label": "supported",
+            "evidence": "Without masses.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are clear.",
+            "label": "supported",
+            "evidence": "LUNGS: Clear.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are without murmurs or gallops.",
+            "label": "supported",
+            "evidence": "CARDIAC: Without murmurs or gallops.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no masses or tenderness.",
+            "label": "supported",
+            "evidence": "No masses or tenderness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your scrotum did not have any edema, meaning swelling caused by fluid in your body tissues, at the present time.",
+            "label": "supported",
+            "evidence": "His scrotum did not have any swelling at the present time.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No masses were noted.",
+            "label": "supported",
+            "evidence": "no masses were noted.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No palpable nodules such as appendix testis were noted.",
+            "label": "supported",
+            "evidence": "No palpable nodules such as appendix testis",
+            "severity": "minor"
+          },
+          {
+            "claim": "No edema, meaning swelling caused by fluid in your body tissues, was noted.",
+            "label": "supported",
+            "evidence": "and no swelling was noted",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had mild epididymal edema, meaning swelling caused by fluid in your body tissues, only.",
+            "label": "supported",
+            "evidence": "and he had mild epididymal swelling only.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your left testis was slightly harder than the right.",
+            "label": "supported",
+            "evidence": "His left testis was slightly harder than the right,",
+            "severity": "minor"
+          },
+          {
+            "claim": "This was not very significant.",
+            "label": "supported",
+            "evidence": "this was not very significant.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Ultrasound was obtained today showing no blood flow or poor blood flow on the left except for increased blood flow to the epididymis on the study done at about 1330 hours.",
+            "label": "supported",
+            "evidence": "Ultrasound was obtained today showing no blood flow or poor blood flow on the left except for increased blood flow to the epididymis on the study done at about 1330 hours",
+            "severity": "minor"
+          },
+          {
+            "claim": "A second one done around 1630 hours was normal flow, with possible increased flow on the left.",
+            "label": "supported",
+            "evidence": "second one done around 1630 hours was normal flow, possible increased flow on the left.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The right was normal.",
+            "label": "supported",
+            "evidence": "The right was normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No masses were appreciated.",
+            "label": "supported",
+            "evidence": "No masses were appreciated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was some mild change in echotexture on the left on the initial study, which had apparently resolved on the second, but may be due to the technical aspects of the study.",
+            "label": "supported",
+            "evidence": "There was some mild change in echotexture on the left on the initial study, which had apparently resolved on the second, but may be due to the technical aspects of the study.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a possibly torsion detorsion versus other acute testicular problem.",
+            "label": "supported",
+            "evidence": "The patient has a possibly torsion detorsion versus other acute testicular problem.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Doing a left scrotal exploration with possible detorsion of left testis, possible orchiectomy if the testis is markedly abnormal or nonviable, which probably is not the case, and bilateral testes fixation if the torsion is found.",
+            "label": "supported",
+            "evidence": "recommended doing a left scrotal exploration with possible detorsion of left testis, possible orchiectomy if the testis is markedly abnormal or nonviable, which probably is not the case, and bilateral testes fixation if the torsion is found.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 39,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You had testicular pain. This is pain in your testicles, the two egg-shaped organs inside the scrotum that make male hormones and sperm. You had a sudden start of left testicular pain. You could not walk and would not stand up straight. You had fairly bad discomfort. You had no edema at first. Edema means swelling caused by fluid in your body tissues. You had no trouble with urination or bowel movements. You had no nausea, which is when you feel sick to your stomach as if you are going to throw up, vomiting, which is throwing up, or fever. Your family denies trauma or dysuria. You stated the pain had gone away. You have had pain in the past, not as long, and you state there was a twisting feeling. You have no recent cold or flu, which is a respiratory infection caused by viruses. You had rhinorrhea about 3 weeks ago. You take no medicines. Medicines are products that can treat diseases and improve your health. You have no known allergies. You have had no problems or hospitalizations with circumcision. Circumcision is a surgical procedure to remove the foreskin from the penis. You have had no past surgeries. All 14-point review of systems were negative. You have a history of a possible upper respiratory infection about 2 to 3 weeks ago. You take no medicines. Medicines are products that can treat diseases and improve your health. Your weight is 15.9 kg. You had no mouth or nose discharge. You have no masses. You have no masses. You are clear. You have no murmurs or gallops. You have no masses or tenderness. Your scrotum did not have any edema right now. Edema means swelling caused by fluid in your body tissues. No masses were seen. No palpable nodules such as appendix testis were seen. No edema was seen. Edema means swelling caused by fluid in your body tissues. You had mild epididymal edema only. Epididymal edema means swelling caused by fluid in your body tissues. Your left testicle was slightly harder than the right. This was not very significant. An ultrasound was done today. It showed no blood flow or poor blood flow on the left. The only exception was increased blood flow to the epididymis on the study done at about 1330 hours. A second ultrasound done around 1630 hours showed normal flow, with possible increased flow on the left. The right was normal. No masses were seen. There was some mild change in echotexture on the left on the first study. This had apparently gone away on the second study, but it may be due to the technical parts of the study. You have a possibly torsion detorsion or other acute testicular problem. You are having a left scrotal exploration with possible detorsion of the left testicle. You may need a possible orchiectomy if the testicle is very abnormal or cannot live, which probably is not the case. You will also have bilateral testes fixation if the torsion is found.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had testicular pain.",
+            "label": "supported",
+            "evidence": "Testicular pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is pain in your testicles, the two egg-shaped organs inside the scrotum that make male hormones and sperm.",
+            "label": "background",
+            "evidence": "Testicles, or testes, make male hormones and sperm. They are two egg-shaped organs inside the scrotum, the loose sac of skin behind the penis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a sudden start of left testicular pain.",
+            "label": "supported",
+            "evidence": "abrupt onset of left testicular pain",
+            "severity": "minor"
+          },
+          {
+            "claim": "You could not walk and would not stand up straight.",
+            "label": "supported",
+            "evidence": "He was unable to walk and would not stand upright",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had fairly bad discomfort.",
+            "label": "supported",
+            "evidence": "had fairly significant discomfort",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no edema at first.",
+            "label": "supported",
+            "evidence": "he had no swelling noted initially",
+            "severity": "minor"
+          },
+          {
+            "claim": "Edema means swelling caused by fluid in your body tissues.",
+            "label": "background",
+            "evidence": "Edema means swelling caused by fluid in your body's tissues.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no trouble with urination or bowel movements.",
+            "label": "supported",
+            "evidence": "He had no voiding or stooling problems.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no nausea, which is when you feel sick to your stomach as if you are going to throw up, vomiting, which is throwing up, or fever.",
+            "label": "supported",
+            "evidence": "No nausea, vomiting or fever.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your family denies trauma or dysuria.",
+            "label": "supported",
+            "evidence": "Family denies trauma or dysuria.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You stated the pain had gone away.",
+            "label": "supported",
+            "evidence": "the patient stated the pain had resolved.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have had pain in the past, not as long, and you state there was a twisting feeling.",
+            "label": "supported",
+            "evidence": "he has had pain in the past, not as long and states there was a twisting sensation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no recent cold or flu, which is a respiratory infection caused by viruses.",
+            "label": "supported",
+            "evidence": "He has no recent cold or flu",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had rhinorrhea about 3 weeks ago.",
+            "label": "supported",
+            "evidence": "although he had rhinorrhea about 3 weeks ago.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take no medicines.",
+            "label": "supported",
+            "evidence": "He is on no medications",
+            "severity": "minor"
+          },
+          {
+            "claim": "Medicines are products that can treat diseases and improve your health.",
+            "label": "background",
+            "evidence": "Medicines can treat diseases and improve your health.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no known allergies.",
+            "label": "supported",
+            "evidence": "The patient has no known allergies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have had no problems or hospitalizations with circumcision.",
+            "label": "supported",
+            "evidence": "He has had no problems or hospitalizations with circumcision.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Circumcision is a surgical procedure to remove the foreskin from the penis.",
+            "label": "background",
+            "evidence": "Circumcision is a surgical procedure to remove the foreskin from the penis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have had no past surgeries.",
+            "label": "supported",
+            "evidence": "He has had no previous surgeries.",
+            "severity": "minor"
+          },
+          {
+            "claim": "All 14-point review of systems were negative.",
+            "label": "supported",
+            "evidence": "All 14-point review of systems were negative",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of a possible upper respiratory infection about 2 to 3 weeks ago.",
+            "label": "supported",
+            "evidence": "history of possible upper respiratory infection about 2 to 3 weeks ago.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your weight is 15.9 kg.",
+            "label": "supported",
+            "evidence": "weight is 15.9 kg.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no mouth or nose discharge.",
+            "label": "supported",
+            "evidence": "No oral or nasal discharge.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no masses.",
+            "label": "supported",
+            "evidence": "Without masses.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are clear.",
+            "label": "supported",
+            "evidence": "Lungs: Clear.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no murmurs or gallops.",
+            "label": "supported",
+            "evidence": "Without murmurs or gallops.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no masses or tenderness.",
+            "label": "supported",
+            "evidence": "No masses or tenderness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your scrotum did not have any edema right now.",
+            "label": "supported",
+            "evidence": "His scrotum did not have any swelling at the present time.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No masses were seen.",
+            "label": "supported",
+            "evidence": "no masses were noted.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No palpable nodules such as appendix testis were seen.",
+            "label": "supported",
+            "evidence": "No palpable nodules such as appendix testis",
+            "severity": "minor"
+          },
+          {
+            "claim": "No edema was seen.",
+            "label": "supported",
+            "evidence": "and no swelling was noted",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had mild epididymal edema only.",
+            "label": "supported",
+            "evidence": "he had mild epididymal swelling only.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Epididymal edema means swelling caused by fluid in your body tissues.",
+            "label": "background",
+            "evidence": "Edema means swelling caused by fluid in your body's tissues.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your left testicle was slightly harder than the right.",
+            "label": "supported",
+            "evidence": "His left testis was slightly harder than the right",
+            "severity": "minor"
+          },
+          {
+            "claim": "This was not very significant.",
+            "label": "supported",
+            "evidence": "this was not very significant.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An ultrasound was done today.",
+            "label": "supported",
+            "evidence": "Ultrasound was obtained today",
+            "severity": "minor"
+          },
+          {
+            "claim": "It showed no blood flow or poor blood flow on the left.",
+            "label": "supported",
+            "evidence": "showing no blood flow or poor blood flow on the left",
+            "severity": "minor"
+          },
+          {
+            "claim": "The only exception was increased blood flow to the epididymis on the study done at about 1330 hours.",
+            "label": "supported",
+            "evidence": "except for increased blood flow to the epididymis on the study done at about 1330 hours",
+            "severity": "minor"
+          },
+          {
+            "claim": "A second ultrasound done around 1630 hours showed normal flow, with possible increased flow on the left.",
+            "label": "supported",
+            "evidence": "second one done around 1630 hours was normal flow, possible increased flow on the left.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The right was normal.",
+            "label": "supported",
+            "evidence": "The right was normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was some mild change in echotexture on the left on the first study.",
+            "label": "supported",
+            "evidence": "There was some mild change in echotexture on the left on the initial study",
+            "severity": "minor"
+          },
+          {
+            "claim": "This had apparently gone away on the second study, but it may be due to the technical parts of the study.",
+            "label": "supported",
+            "evidence": "which had apparently resolved on the second, but may be due to the technical aspects of the study.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a possibly torsion detorsion or other acute testicular problem.",
+            "label": "supported",
+            "evidence": "The patient has a possibly torsion detorsion versus other acute testicular problem.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are having a left scrotal exploration with possible detorsion of the left testicle.",
+            "label": "supported",
+            "evidence": "recommended doing a left scrotal exploration with possible detorsion of left testis",
+            "severity": "minor"
+          },
+          {
+            "claim": "You may need a possible orchiectomy if the testicle is very abnormal or cannot live, which probably is not the case.",
+            "label": "supported",
+            "evidence": "possible orchiectomy if the testis is markedly abnormal or nonviable, which probably is not the case",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will also have bilateral testes fixation if the torsion is found.",
+            "label": "supported",
+            "evidence": "and bilateral testes fixation if the torsion is found.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 39,
+        "addition_count": 5,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**Main Reason for Visit:**\nA 4-year-old boy came to the hospital because of sudden left-sided testicular pain that started at 11:30 this morning. The pain was so bad he could not walk or stand up straight. \n\n**What Happened:**\nThe pain started suddenly. At first, there was no swelling, but it hurt very much. He had no trouble peeing or pooping, and no nausea, vomiting, or fever. His family said there was no injury and no pain with urination. \n\nWhile waiting for an ultrasound (an imaging test that uses sound waves), the boy\u2019s mother said the pain suddenly went away. He has not had pain since then, but he mentioned having similar pain in the past that did not last as long, along with a feeling like something was twisting. He had a runny nose about 3 weeks ago, but no recent cold or flu. He takes no medicines. \n\n**Medical and Health History:**\n*   **Allergies:** None known.\n*   **Birth:** Born full-term with no problems during delivery or his circumcision.\n*   **Surgeries:** None.\n*   **Immunizations:** Up-to-date.\n*   **Family & Home:** Lives at home with both parents who speak Spanish. He does not go to school yet.\n\n**Physical Examination:**\n*   **Weight:** 15.9 kg (about 35 pounds).\n*   **General:** He is a cooperative little boy.\n*   **Head, Ears, Eyes, Nose, and Throat:** Normal, with no discharge.\n*   **Neck, Chest, and Lungs:** Normal, clear, and without lumps or masses.\n*   **Heart:** Normal sounds, with no murmurs or extra beats.\n*   **Belly (Abdomen):** Soft, with no lumps, masses, or tenderness.\n*   **Scrotum:** At the time of the exam, there was no swelling in the scrotum. Pressing lightly on the left groin area caused only a little bit of discomfort, and no lumps were felt. There was mild swelling in the epididymis (a tube attached to the testicle). The left testicle felt slightly harder than the right, but not by much.\n*   **Arms and Legs:** Normal movement in all four limbs.\n*   **Skin:** Warm, pink, and dry.\n*   **Nervous System:** Appears normal.\n\n**Test Results (Ultrasound):**\nAn ultrasound of the testicles was done. \n*   The first ultrasound, done at 1:30 PM, showed poor or no blood flow on the left side, except for increased blood flow to the epididymis. \n*   A second ultrasound, done at 4:30 PM, showed normal blood flow, possibly with increased flow on the left. \n*   The doctor reviewed these scans personally. The right testicle was normal. No lumps were found. There were some mild changes in how the left testicle tissue looked on the first scan, but that seemed to go away on the second scan (though it might have just been due to how the test was done).\n\n**Diagnosis and Plan:**\nThe doctor believes the patient may have had \"testicular torsion detorsion.\" This means the testicle may have twisted and then untwisted itself, or he had another sudden testicular problem. \n\nIf the testicle did twist (torsion), there is a high chance it could happen again, especially within the first 24 to 36 hours. Because of this, surgery is recommended. \n\nThe planned surgery includes:\n1.  **Left scrotal exploration:** Opening the scrotum to look at the testicle.\n2.  **Detorsion:** Untwisting the testicle if it is still twisted.\n3.  **Orchiectomy:** Removing the testicle if it is severely damaged and cannot be saved (though the doctor notes this is probably not the case).\n4.  **Bilateral testes fixation:** Stitched fixing of both testicles in place so they cannot twist again in the future.\n\nThe doctor discussed the surgery, including the care before and after, risks, benefits, and alternatives, with the parents. The parents understand the information and wish to move forward with the surgery. The surgery is scheduled as an emergency procedure for later today.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "A 4-year-old boy came to the hospital because of sudden left-sided testicular pain that started at 11:30 this morning.",
+            "label": "supported",
+            "evidence": "The patient is a 4-year-old boy with a history of abrupt onset of left testicular pain at 11:30 this morning.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The pain was so bad he could not walk or stand up straight.",
+            "label": "supported",
+            "evidence": "He was unable to walk and would not stand upright, and had fairly significant discomfort",
+            "severity": "minor"
+          },
+          {
+            "claim": "The pain started suddenly.",
+            "label": "supported",
+            "evidence": "abrupt onset of left testicular pain",
+            "severity": "minor"
+          },
+          {
+            "claim": "At first, there was no swelling, but it hurt very much.",
+            "label": "supported",
+            "evidence": "he had no swelling noted initially, but very painful.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He had no trouble peeing or pooping, and no nausea, vomiting, or fever.",
+            "label": "supported",
+            "evidence": "He had no voiding or stooling problems. No nausea, vomiting or fever.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His family said there was no injury and no pain with urination.",
+            "label": "supported",
+            "evidence": "Family denies trauma or dysuria.",
+            "severity": "minor"
+          },
+          {
+            "claim": "While waiting for an ultrasound (an imaging test that uses sound waves), the boy\u2019s mother said the pain suddenly went away.",
+            "label": "supported",
+            "evidence": "At that time, he was going to get an ultrasound done, but the mother said that all of sudden the patient stated the pain had resolved.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He has not had pain since then, but he mentioned having similar pain in the past that did not last as long, along with a feeling like something was twisting.",
+            "label": "supported",
+            "evidence": "He has not had any pain since but states that he has had pain in the past, not as long and states there was a twisting sensation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He had a runny nose about 3 weeks ago, but no recent cold or flu.",
+            "label": "supported",
+            "evidence": "He has no recent cold or flu, although he had rhinorrhea about 3 weeks ago.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He takes no medicines.",
+            "label": "supported",
+            "evidence": "He is on no medications",
+            "severity": "minor"
+          },
+          {
+            "claim": "Allergies: None known.",
+            "label": "supported",
+            "evidence": "The patient has no known allergies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Born full-term with no problems during delivery or his circumcision.",
+            "label": "supported",
+            "evidence": "He is term delivery via spontaneous vaginal delivery. He has had no problems or hospitalizations with circumcision.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Surgeries: None.",
+            "label": "supported",
+            "evidence": "He has had no previous surgeries.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Immunizations: Up-to-date.",
+            "label": "supported",
+            "evidence": "Up-to-date.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Family & Home: Lives at home with both parents who speak Spanish. He does not go to school yet.",
+            "label": "supported",
+            "evidence": "The patient lives at home with both parents who are Spanish speaking. He is not in school.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Weight: 15.9 kg (about 35 pounds).",
+            "label": "supported",
+            "evidence": "weight is 15.9 kg.",
+            "severity": "minor"
+          },
+          {
+            "claim": "General: He is a cooperative little boy.",
+            "label": "supported",
+            "evidence": "The patient is a cooperative little boy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Head, Ears, Eyes, Nose, and Throat: Normal, with no discharge.",
+            "label": "supported",
+            "evidence": "Normal head and neck exam. No oral or nasal discharge.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Neck, Chest, and Lungs: Normal, clear, and without lumps or masses.",
+            "label": "supported",
+            "evidence": "NECK: Without masses.,CHEST: Without masses.,LUNGS: Clear.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Heart: Normal sounds, with no murmurs or extra beats.",
+            "label": "supported",
+            "evidence": "CARDIAC: Without murmurs or gallops.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Belly (Abdomen): Soft, with no lumps, masses, or tenderness.",
+            "label": "supported",
+            "evidence": "ABDOMEN: Soft. No masses or tenderness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Scrotum: At the time of the exam, there was no swelling in the scrotum.",
+            "label": "supported",
+            "evidence": "His scrotum did not have any swelling at the present time.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Pressing lightly on the left groin area caused only a little bit of discomfort, and no lumps were felt.",
+            "label": "supported",
+            "evidence": "There was only minimal discomfort with palpation at the left inguinal area, but no masses were noted.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was mild swelling in the epididymis (a tube attached to the testicle).",
+            "label": "supported",
+            "evidence": "no swelling was noted and he had mild epididymal swelling only.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The left testicle felt slightly harder than the right, but not by much.",
+            "label": "supported",
+            "evidence": "His left testis was slightly harder than the right, but this was not very significant.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Arms and Legs: Normal movement in all four limbs.",
+            "label": "supported",
+            "evidence": "He had full range of motion in all 4 extremities.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Skin: Warm, pink, and dry.",
+            "label": "supported",
+            "evidence": "SKIN: Warm, pink, and dry.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Nervous System: Appears normal.",
+            "label": "supported",
+            "evidence": "NEUROLOGIC: Grossly intact.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An ultrasound of the testicles was done.",
+            "label": "supported",
+            "evidence": "Ultrasound was obtained today",
+            "severity": "minor"
+          },
+          {
+            "claim": "The first ultrasound, done at 1:30 PM, showed poor or no blood flow on the left side, except for increased blood flow to the epididymis.",
+            "label": "supported",
+            "evidence": "showing no blood flow or poor blood flow on the left except for increased blood flow to the epididymis on the study done at about 1330 hours",
+            "severity": "minor"
+          },
+          {
+            "claim": "A second ultrasound, done at 4:30 PM, showed normal blood flow, possibly with increased flow on the left.",
+            "label": "supported",
+            "evidence": "and second one done around 1630 hours was normal flow, possible increased flow on the left.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The doctor reviewed these scans personally.",
+            "label": "supported",
+            "evidence": "This is personally reviewed by me.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The right testicle was normal.",
+            "label": "supported",
+            "evidence": "The right was normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No lumps were found.",
+            "label": "supported",
+            "evidence": "No masses were appreciated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were some mild changes in how the left testicle tissue looked on the first scan, but that seemed to go away on the second scan (though it might have just been due to how the test was done).",
+            "label": "supported",
+            "evidence": "There was some mild change in echotexture on the left on the initial study, which had apparently resolved on the second, but may be due to the technical aspects of the study.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The doctor believes the patient may have had \"testicular torsion detorsion.\" This means the testicle may have twisted and then untwisted itself, or he had another sudden testicular problem.",
+            "label": "supported",
+            "evidence": "The patient has a possibly torsion detorsion versus other acute testicular problem.",
+            "severity": "minor"
+          },
+          {
+            "claim": "If the testicle did twist (torsion), there is a high chance it could happen again, especially within the first 24 to 36 hours.",
+            "label": "supported",
+            "evidence": "If the patient has indeed testicular torsion, there is an increased possibility that it may reoccur again, actually within the first 24 to 36 hours",
+            "severity": "minor"
+          },
+          {
+            "claim": "Because of this, surgery is recommended.",
+            "label": "supported",
+            "evidence": "and as such is recommended doing a left scrotal exploration",
+            "severity": "minor"
+          },
+          {
+            "claim": "Left scrotal exploration: Opening the scrotum to look at the testicle.",
+            "label": "supported",
+            "evidence": "doing a left scrotal exploration",
+            "severity": "minor"
+          },
+          {
+            "claim": "Detorsion: Untwisting the testicle if it is still twisted.",
+            "label": "supported",
+            "evidence": "with possible detorsion of left testis",
+            "severity": "minor"
+          },
+          {
+            "claim": "Orchiectomy: Removing the testicle if it is severely damaged and cannot be saved (though the doctor notes this is probably not the case).",
+            "label": "supported",
+            "evidence": "possible orchiectomy if the testis is markedly abnormal or nonviable, which probably is not the case",
+            "severity": "minor"
+          },
+          {
+            "claim": "Bilateral testes fixation: Stitched fixing of both testicles in place so they cannot twist again in the future.",
+            "label": "supported",
+            "evidence": "and bilateral testes fixation if the torsion is found.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The doctor discussed the surgery, including the care before and after, risks, benefits, and alternatives, with the parents.",
+            "label": "supported",
+            "evidence": "I discussed the pre and postsurgical care with the parents. Procedure itself with potential complications, risks, benefits, and alternatives of surgery",
+            "severity": "minor"
+          },
+          {
+            "claim": "The parents understand the information and wish to move forward with the surgery.",
+            "label": "supported",
+            "evidence": "The parents understand and wished to proceed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The surgery is scheduled as an emergency procedure for later today.",
+            "label": "supported",
+            "evidence": "We will schedule this later today emergently.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 39,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "ConnectError: [Errno 8] nodename nor servname provided, or not known | cause: ConnectError(gaierror(8, 'nodename nor servname provided, or not known'))",
+  "atoms": [
+    {
+      "text": "Testicular pain.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "Testicular pain.",
+      "fact_id": "F001",
+      "char_start": 19,
+      "char_end": 35
+    },
+    {
+      "text": "abrupt onset of left testicular pain",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "abrupt onset of left testicular pain",
+      "fact_id": "F002",
+      "char_start": 115,
+      "char_end": 151
+    },
+    {
+      "text": "He was unable to walk and would not stand upright, and had fairly significant discomfort",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "He was unable to walk and would not stand upright, and had fairly significant discomfort",
+      "fact_id": "F003",
+      "char_start": 175,
+      "char_end": 263
+    },
+    {
+      "text": "he had no swelling noted initially",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "he had no swelling noted initially",
+      "fact_id": "F004",
+      "char_start": 384,
+      "char_end": 418
+    },
+    {
+      "text": "He had no voiding or stooling problems.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "He had no voiding or stooling problems.",
+      "fact_id": "F005",
+      "char_start": 438,
+      "char_end": 477
+    },
+    {
+      "text": "No nausea, vomiting or fever.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No nausea, vomiting or fever.",
+      "fact_id": "F006",
+      "char_start": 478,
+      "char_end": 507
+    },
+    {
+      "text": "Family denies trauma or dysuria.",
+      "type": "symptom",
+      "assertion": "family",
+      "source_quote": "Family denies trauma or dysuria.",
+      "fact_id": "F007",
+      "char_start": 508,
+      "char_end": 540
+    },
+    {
+      "text": "the patient stated the pain had resolved.",
+      "type": "symptom",
+      "assertion": "past",
+      "source_quote": "the patient stated the pain had resolved.",
+      "fact_id": "F008",
+      "char_start": 634,
+      "char_end": 675
+    },
+    {
+      "text": "he has had pain in the past, not as long and states there was a twisting sensation.",
+      "type": "symptom",
+      "assertion": "past",
+      "source_quote": "he has had pain in the past, not as long and states there was a twisting sensation.",
+      "fact_id": "F009",
+      "char_start": 822,
+      "char_end": 905
+    },
+    {
+      "text": "He has no recent cold or flu",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "He has no recent cold or flu",
+      "fact_id": "F010",
+      "char_start": 906,
+      "char_end": 934
+    },
+    {
+      "text": "he had rhinorrhea about 3 weeks ago.",
+      "type": "symptom",
+      "assertion": "past",
+      "source_quote": "he had rhinorrhea about 3 weeks ago.",
+      "fact_id": "F011",
+      "char_start": 945,
+      "char_end": 981
+    },
+    {
+      "text": "He is on no medications",
+      "type": "medication",
+      "assertion": "absent",
+      "source_quote": "He is on no medications",
+      "fact_id": "F012",
+      "char_start": 982,
+      "char_end": 1005
+    },
+    {
+      "text": "The patient has no known allergies.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "The patient has no known allergies.",
+      "fact_id": "F013",
+      "char_start": 1060,
+      "char_end": 1095
+    },
+    {
+      "text": "He has had no problems or hospitalizations with circumcision.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "He has had no problems or hospitalizations with circumcision.",
+      "fact_id": "F014",
+      "char_start": 1150,
+      "char_end": 1211
+    },
+    {
+      "text": "He has had no previous surgeries.",
+      "type": "procedure",
+      "assertion": "absent",
+      "source_quote": "He has had no previous surgeries.",
+      "fact_id": "F015",
+      "char_start": 1237,
+      "char_end": 1270
+    },
+    {
+      "text": "All 14-point review of systems were negative",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "All 14-point review of systems were negative",
+      "fact_id": "F016",
+      "char_start": 1291,
+      "char_end": 1335
+    },
+    {
+      "text": "history of possible upper respiratory infection about 2 to 3 weeks ago.",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "history of possible upper respiratory infection about 2 to 3 weeks ago.",
+      "fact_id": "F017",
+      "char_start": 1386,
+      "char_end": 1457
+    },
+    {
+      "text": "He is on no medications.",
+      "type": "medication",
+      "assertion": "absent",
+      "source_quote": "He is on no medications.",
+      "fact_id": "F018",
+      "char_start": 1610,
+      "char_end": 1634
+    },
+    {
+      "text": "weight is 15.9 kg.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "weight is 15.9 kg.",
+      "fact_id": "F019",
+      "char_start": 1688,
+      "char_end": 1706
+    },
+    {
+      "text": "No oral or nasal discharge.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No oral or nasal discharge.",
+      "fact_id": "F020",
+      "char_start": 1791,
+      "char_end": 1818
+    },
+    {
+      "text": "Without masses.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Without masses.",
+      "fact_id": "F021",
+      "char_start": 1825,
+      "char_end": 1840
+    },
+    {
+      "text": "Without masses.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Without masses.",
+      "fact_id": "F022",
+      "char_start": 1848,
+      "char_end": 1863
+    },
+    {
+      "text": "Clear.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Clear.",
+      "fact_id": "F023",
+      "char_start": 1871,
+      "char_end": 1877
+    },
+    {
+      "text": "Without murmurs or gallops.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Without murmurs or gallops.",
+      "fact_id": "F024",
+      "char_start": 1887,
+      "char_end": 1914
+    },
+    {
+      "text": "No masses or tenderness.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No masses or tenderness.",
+      "fact_id": "F025",
+      "char_start": 1930,
+      "char_end": 1954
+    },
+    {
+      "text": "His scrotum did not have any swelling at the present time.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "His scrotum did not have any swelling at the present time.",
+      "fact_id": "F026",
+      "char_start": 1955,
+      "char_end": 2013
+    },
+    {
+      "text": "no masses were noted.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "no masses were noted.",
+      "fact_id": "F027",
+      "char_start": 2094,
+      "char_end": 2115
+    },
+    {
+      "text": "No palpable nodules such as appendix testis",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "No palpable nodules such as appendix testis",
+      "fact_id": "F028",
+      "char_start": 2116,
+      "char_end": 2159
+    },
+    {
+      "text": "no swelling was noted",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "no swelling was noted",
+      "fact_id": "F029",
+      "char_start": 2164,
+      "char_end": 2185
+    },
+    {
+      "text": "he had mild epididymal swelling only.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "he had mild epididymal swelling only.",
+      "fact_id": "F030",
+      "char_start": 2190,
+      "char_end": 2227
+    },
+    {
+      "text": "His left testis was slightly harder than the right",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "His left testis was slightly harder than the right",
+      "fact_id": "F031",
+      "char_start": 2228,
+      "char_end": 2278
+    },
+    {
+      "text": "this was not very significant.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "this was not very significant.",
+      "fact_id": "F032",
+      "char_start": 2284,
+      "char_end": 2314
+    },
+    {
+      "text": "Ultrasound was obtained today showing no blood flow or poor blood flow on the left except for increased blood flow to the epididymis on the study done at about 1330 hours",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Ultrasound was obtained today showing no blood flow or poor blood flow on the left except for increased blood flow to the epididymis on the study done at about 1330 hours",
+      "fact_id": "F033",
+      "char_start": 2452,
+      "char_end": 2622
+    },
+    {
+      "text": "second one done around 1630 hours was normal flow, possible increased flow on the left.",
+      "type": "lab_value",
+      "assertion": "possible",
+      "source_quote": "second one done around 1630 hours was normal flow, possible increased flow on the left.",
+      "fact_id": "F034",
+      "char_start": 2628,
+      "char_end": 2715
+    },
+    {
+      "text": "The right was normal.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "The right was normal.",
+      "fact_id": "F035",
+      "char_start": 2751,
+      "char_end": 2772
+    },
+    {
+      "text": "No masses were appreciated.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "No masses were appreciated.",
+      "fact_id": "F036",
+      "char_start": 2773,
+      "char_end": 2800
+    },
+    {
+      "text": "There was some mild change in echotexture on the left on the initial study, which had apparently resolved on the second, but may be due to the technical aspects of the study.",
+      "type": "lab_value",
+      "assertion": "possible",
+      "source_quote": "There was some mild change in echotexture on the left on the initial study, which had apparently resolved on the second, but may be due to the technical aspects of the study.",
+      "fact_id": "F037",
+      "char_start": 2801,
+      "char_end": 2975
+    },
+    {
+      "text": "The patient has a possibly torsion detorsion versus other acute testicular problem.",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "The patient has a possibly torsion detorsion versus other acute testicular problem.",
+      "fact_id": "F038",
+      "char_start": 2995,
+      "char_end": 3078
+    },
+    {
+      "text": "doing a left scrotal exploration with possible detorsion of left testis, possible orchiectomy if the testis is markedly abnormal or nonviable, which probably is not the case, and bilateral testes fixation if the torsion is found.",
+      "type": "procedure",
+      "assertion": "possible",
+      "source_quote": "is recommended doing a left scrotal exploration with possible detorsion of left testis, possible orchiectomy if the testis is markedly abnormal or nonviable, which probably is not the case, and bilateral testes fixation if the torsion is found.",
+      "fact_id": "F039",
+      "char_start": 3239,
+      "char_end": 3483
+    }
+  ],
+  "draft": {
+    "simplified_text": "You had testicular pain, which is pain in your testicles, the two egg-shaped organs inside the scrotum that make male hormones and sperm. You had an abrupt onset of left testicular pain. You were unable to walk and would not stand upright, and had fairly significant discomfort. You had no edema, meaning swelling caused by fluid in your body tissues, noted initially. You had no voiding or stooling problems. You had no nausea, which is when you feel sick to your stomach as if you are going to throw up, vomiting, which is throwing up, or fever. Family denies trauma or dysuria. You stated the pain had resolved. You have had pain in the past, not as long, and state there was a twisting sensation. You have no recent cold or flu, which is a respiratory infection caused by viruses. You had rhinorrhea about 3 weeks ago. You are on no medicines, which are products that can treat diseases and improve your health. You have no known allergies. You have had no problems or hospitalizations with circumcision, which is a surgical procedure to remove the foreskin from the penis. You have had no previous surgeries. All 14-point review of systems were negative. You have a history of possible upper respiratory infection about 2 to 3 weeks ago. You are on no medicines, which are products that can treat diseases and improve your health. Your weight is 15.9 kg. You had no oral or nasal discharge. You are without masses. You are without masses. You are clear. You are without murmurs or gallops. You have no masses or tenderness. Your scrotum did not have any edema, meaning swelling caused by fluid in your body tissues, at the present time. No masses were noted. No palpable nodules such as appendix testis were noted. No edema, meaning swelling caused by fluid in your body tissues, was noted. You had mild epididymal edema, meaning swelling caused by fluid in your body tissues, only. Your left testis was slightly harder than the right. This was not very significant. Ultrasound was obtained today showing no blood flow or poor blood flow on the left except for increased blood flow to the epididymis on the study done at about 1330 hours. A second one done around 1630 hours was normal flow, with possible increased flow on the left. The right was normal. No masses were appreciated. There was some mild change in echotexture on the left on the initial study, which had apparently resolved on the second, but may be due to the technical aspects of the study. You have a possibly torsion detorsion versus other acute testicular problem. Doing a left scrotal exploration with possible detorsion of left testis, possible orchiectomy if the testis is markedly abnormal or nonviable, which probably is not the case, and bilateral testes fixation if the torsion is found.",
+    "source_metadata": [
+      {
+        "title": "Testicular Disorders",
+        "url": "https://medlineplus.gov/testiculardisorders.html",
+        "section": "topic-summary",
+        "text": "Testicles, or testes, make male hormones and sperm. They are two egg-shaped organs inside the scrotum, the loose sac of skin behind the penis. It's easy to injure your testicles because they are not protected by bones or muscles. Men and boys should wear athletic supporters when they play sports. You should examine your testicles monthly and seek medical attention for lumps, redness, pain or other changes. Testicles can get inflamed or infected. They can also develop cancer. Testicular cancer is rare and highly treatable. It usually happens between the ages of 15 and 40."
+      },
+      {
+        "title": "Edema",
+        "url": "https://medlineplus.gov/edema.html",
+        "section": "topic-summary",
+        "text": "Edema means swelling caused by fluid in your body's tissues. It usually occurs in the feet, ankles and legs, but it can involve your entire body. Causes of edema include: Eating too much salt Sunburn Heart failure Kidney disease Liver problems from cirrhosis Pregnancy Problems with lymph nodes , especially after mastectomy Some medicines Standing or walking a lot when the weather is warm To keep swelling down, your health care provider may recommend keeping your legs raised when sitting, wearing support stockings, limiting how much salt you eat, or taking a medicine called a diuretic - also called a water pill."
+      },
+      {
+        "title": "Nausea and Vomiting",
+        "url": "https://medlineplus.gov/nauseaandvomiting.html",
+        "section": "topic-summary",
+        "text": "What are nausea and vomiting? Nausea is when you feel sick to your stomach, as if you are going to throw up. Vomiting is when you throw up. What causes nausea and vomiting? Nausea and vomiting can be symptoms of many different conditions, including: Morning sickness during pregnancy Gastroenteritis (infection of your intestines) and other infections Migraines Motion sickness Food poisoning Medicines, including those for cancer chemotherapy GERD (reflux) and ulcers Intestinal obstruction When do I need to see a health care provider for nausea and vomiting? Nausea and vomiting are common. They are usually not serious. However, you should contact your health care provider immediately if you have: A reason to think that your vomiting is from poisoning Vomited for longer than 24 hours Blood in the vomit Severe abdominal pain Severe headache and stiff neck Signs of dehydration , such as dry mouth, infrequent urination or dark urine How is the cause of nausea and vomiting diagnosed? Your health care provider will take your medical history, ask about your symptoms and do a physical exam. The provider will look for signs of dehydration."
+      },
+      {
+        "title": "Nausea and Vomiting",
+        "url": "https://medlineplus.gov/nauseaandvomiting.html",
+        "section": "topic-summary",
+        "text": "You may have some tests, including blood and urine tests. Women may also have a pregnancy test. What are the treatments for nausea and vomiting? Treatments for nausea and vomiting depend on the cause. You may get treatment for the underlying problem. There are some medicines that can treatment nausea and vomiting. For severe cases of vomiting, you may need extra fluids through an IV (intravenous). There are things that you can do to feel better: Get enough fluids, to avoid dehydration. If you are having trouble keeping liquids down, drink small amounts of clear liquids often. Eat bland foods; stay away from spicy, fatty, or salty foods Eat smaller meals more often Avoid strong smells, since they can sometimes trigger nausea and vomiting If you are pregnant and have morning sickness, eat crackers before you get out of bed in the morning"
+      },
+      {
+        "title": "Flu",
+        "url": "https://medlineplus.gov/flu.html",
+        "section": "topic-summary",
+        "text": "What is the flu? The flu, also called influenza, is a respiratory infection caused by viruses. Each year, millions of Americans get sick with the flu. Sometimes it causes mild illness. But it can also be serious or even deadly, especially for people over 65, newborn babies, and people with certain chronic illnesses. What causes the flu? The flu is caused by flu viruses that spread from person to person. When someone with the flu coughs, sneezes, or talks, they spray tiny droplets. These droplets can land in the mouths or noses of people who are nearby. Less often, a person may get flu by touching a surface or object that has flu virus on it and then touching their own mouth, nose, or possibly their eyes. What are the symptoms of the flu? Symptoms of the flu come on suddenly and may include: Fever or feeling feverish/chills Cough Sore throat Runny or stuffy nose Muscle or body aches Headaches Fatigue (tiredness) Some people may also have vomiting and diarrhea . This is more common in children. Sometimes people have trouble figuring out whether they have a cold or the flu."
+      },
+      {
+        "title": "Medicines",
+        "url": "https://medlineplus.gov/medicines.html",
+        "section": "topic-summary",
+        "text": "Medicines can treat diseases and improve your health. If you are like most people, you need to take medicine at some point in your life. You may need to take medicine every day, or you may only need to take medicine once in a while. Either way, you want to make sure that your medicines are safe, and that they will help you get better. In the United States, the Food and Drug Administration is in charge of ensuring that your prescription and over-the-counter medicines are safe and effective. There are always risks to taking medicines. It is important to think about these risks before you take a medicine. Even safe medicines can cause unwanted side effects or interactions with food, alcohol, or other medicines you may be taking. Some medicines may not be safe during pregnancy . To reduce the risk of reactions and make sure that you get better, it is important for you to take your medicines correctly . You should also be careful when giving medicines to children , since they can be more vulnerable to the effects of medicines."
+      },
+      {
+        "title": "Circumcision",
+        "url": "https://medlineplus.gov/circumcision.html",
+        "section": "topic-summary",
+        "text": "What is circumcision? Circumcision is a surgical procedure to remove the foreskin from the penis. The foreskin is the loose skin that covers the tip of the penis. In the United States, circumcision is often done before a new baby leaves the hospital. What should I consider when deciding whether to have my baby circumcised? As parents, it is your decision whether to have your baby circumcised. When making your decision, you should consider your own religious, cultural, and personal preferences, as well as the medical benefits and risks. You can discuss these with your baby's health care provider before you make a decision. What are the medical benefits of circumcision? The possible medical benefits of circumcision include: A lower risk of HIV and some other sexually transmitted infections (STIs). A slightly lower risk of urinary tract infections (UTIs) during the first year of life and penile cancer later in life. However, these conditions are rare in all males (circumcised or not). Prevention of certain penile problems, such as foreskin infections and phimosis, a condition in which the foreskin can't be retracted (pulled back). Easier hygiene. What are the risks of circumcision?"
+      },
+      {
+        "title": "Circumcision",
+        "url": "https://medlineplus.gov/circumcision.html",
+        "section": "topic-summary",
+        "text": "The risks of circumcision include: A low risk of bleeding, infection, or scarring. A very low risk of having too much or not enough skin cut off. Pain. You can ask the health care provider to put a numbing medicine on your baby's penis to lessen the pain. These risks are higher when circumcision is performed on older babies, boys, and men. What else do I need to know about circumcision? Premature babies and babies born with health problems should not be circumcised until they are healthy. If have your baby circumcised, ask their provider how to care for the penis as it heals. If your baby does not get circumcised, their provider can teach you how to keep your baby's penis clean. It's important to know that a newborn's foreskin may not retract completely. Over time, it retracts on its own."
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016",
+      "F017",
+      "F018",
+      "F019",
+      "F020",
+      "F021",
+      "F022",
+      "F023",
+      "F024",
+      "F025",
+      "F026",
+      "F027",
+      "F028",
+      "F029",
+      "F030",
+      "F031",
+      "F032",
+      "F033",
+      "F034",
+      "F035",
+      "F036",
+      "F037",
+      "F038",
+      "F039"
+    ],
+    "review_warnings": [
+      "F002: 'abrupt onset of left testicular pain' had no reference block and was paraphrased.",
+      "F003: 'unable to walk and would not stand upright' had no reference block and was paraphrased.",
+      "F003: 'fairly significant discomfort' had no reference block and was paraphrased.",
+      "F005: 'voiding or stooling problems' had no reference block and was paraphrased.",
+      "F006: 'fever' had no reference block and was paraphrased.",
+      "F007: 'dysuria' had no reference block and was paraphrased.",
+      "F007: 'painful urination' had no reference block and was paraphrased.",
+      "F007: lost the owner: the rewrite does not name the relative. Source wording used.",
+      "F008: 'pain had resolved' had no reference block and was paraphrased.",
+      "F009: 'pain in the past' had no reference block and was paraphrased.",
+      "F009: 'twisting sensation' had no reference block and was paraphrased.",
+      "F010: 'recent cold' had no reference block and was paraphrased.",
+      "F011: 'rhinorrhea about 3 weeks ago' had no reference block and was paraphrased.",
+      "F013: 'known allergies' had no reference block and was paraphrased.",
+      "F015: 'previous surgeries' had no reference block and was paraphrased.",
+      "F016: 'All 14-point review of systems were negative' had no reference block and was paraphrased.",
+      "F017: 'history of possible upper respiratory infection about 2 to 3 weeks ago' had no reference block and was paraphrased.",
+      "F019: 'weight is 15.9 kg' had no reference block and was paraphrased.",
+      "F020: 'oral or nasal discharge' had no reference block and was paraphrased.",
+      "F021: 'Without masses' had no reference block and was paraphrased.",
+      "F022: 'Without masses' had no reference block and was paraphrased.",
+      "F023: 'Clear' had no reference block and was paraphrased.",
+      "F024: 'Without murmurs or gallops' had no reference block and was paraphrased.",
+      "F025: 'No masses or tenderness' had no reference block and was paraphrased.",
+      "F027: 'no masses were noted' had no reference block and was paraphrased.",
+      "F028: 'No palpable nodules such as appendix testis' had no reference block and was paraphrased.",
+      "F030: 'epididymal' had no reference block and was paraphrased.",
+      "F031: 'left testis was slightly harder than the right' had no reference block and was paraphrased.",
+      "F032: 'this was not very significant' had no reference block and was paraphrased.",
+      "F033: 'Ultrasound was obtained today showing no blood flow or poor blood flow on the left except for increased blood flow to the epididymis on the study done at about 1330 hours' had no reference block and was paraphrased.",
+      "F034: 'second one done around 1630 hours was normal flow, possible increased flow on the left' had no reference block and was paraphrased.",
+      "F035: 'The right was normal' had no reference block and was paraphrased.",
+      "F036: 'No masses were appreciated' had no reference block and was paraphrased.",
+      "F037: 'mild change in echotexture on the left on the initial study, which had apparently resolved on the second, but may be due to the technical aspects of the study' had no reference block and was paraphrased.",
+      "F038: 'possibly torsion detorsion versus other acute testicular problem' had no reference block and was paraphrased.",
+      "F039: 'doing a left scrotal exploration with possible detorsion of left testis, possible orchiectomy if the testis is markedly abnormal or nonviable, which probably is not the case, and bilateral testes fixation if the torsion is found' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You had testicular pain. This is pain in your testicles, the two egg-shaped organs inside the scrotum that make male hormones and sperm. You had a sudden start of left testicular pain. You could not walk and would not stand up straight. You had fairly bad discomfort. You had no edema at first. Edema means swelling caused by fluid in your body tissues. You had no trouble with urination or bowel movements. You had no nausea, which is when you feel sick to your stomach as if you are going to throw up, vomiting, which is throwing up, or fever. Your family denies trauma or dysuria. You stated the pain had gone away. You have had pain in the past, not as long, and you state there was a twisting feeling. You have no recent cold or flu, which is a respiratory infection caused by viruses. You had rhinorrhea about 3 weeks ago. You take no medicines. Medicines are products that can treat diseases and improve your health. You have no known allergies. You have had no problems or hospitalizations with circumcision. Circumcision is a surgical procedure to remove the foreskin from the penis. You have had no past surgeries. All 14-point review of systems were negative. You have a history of a possible upper respiratory infection about 2 to 3 weeks ago. You take no medicines. Medicines are products that can treat diseases and improve your health. Your weight is 15.9 kg. You had no mouth or nose discharge. You have no masses. You have no masses. You are clear. You have no murmurs or gallops. You have no masses or tenderness. Your scrotum did not have any edema right now. Edema means swelling caused by fluid in your body tissues. No masses were seen. No palpable nodules such as appendix testis were seen. No edema was seen. Edema means swelling caused by fluid in your body tissues. You had mild epididymal edema only. Epididymal edema means swelling caused by fluid in your body tissues. Your left testicle was slightly harder than the right. This was not very significant. An ultrasound was done today. It showed no blood flow or poor blood flow on the left. The only exception was increased blood flow to the epididymis on the study done at about 1330 hours. A second ultrasound done around 1630 hours showed normal flow, with possible increased flow on the left. The right was normal. No masses were seen. There was some mild change in echotexture on the left on the first study. This had apparently gone away on the second study, but it may be due to the technical parts of the study. You have a possibly torsion detorsion or other acute testicular problem. You are having a left scrotal exploration with possible detorsion of the left testicle. You may need a possible orchiectomy if the testicle is very abnormal or cannot live, which probably is not the case. You will also have bilateral testes fixation if the torsion is found.",
+  "refiner": [],
+  "done": true
+}

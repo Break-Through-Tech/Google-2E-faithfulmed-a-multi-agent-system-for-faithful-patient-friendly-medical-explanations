@@ -1,0 +1,37 @@
+1. Biology (Basel). 2017 Feb 8;6(1):12. doi: 10.3390/biology6010012.
+
+The Consequences of Chromosome Segregation Errors in Mitosis and Meiosis.
+
+Potapova T(1), Gorbsky GJ(2).
+
+Author information:
+(1)Stowers Institute for Medical Research, Kansas City, MO 64110, USA. 
+tpo@stowers.org.
+(2)Cell Cycle and Cancer Biology Research Program, Oklahoma Medical Research 
+Foundation, Oklahoma City, OK 73104, USA. GJG@omrf.org.
+
+Mistakes during cell division frequently generate changes in chromosome content, 
+producing aneuploid or polyploid progeny cells. Polyploid cells may then undergo 
+abnormal division to generate aneuploid cells. Chromosome segregation errors may 
+also involve fragments of whole chromosomes. A major consequence of segregation 
+defects is change in the relative dosage of products from genes located on the 
+missegregated chromosomes. Abnormal expression of transcriptional regulators can 
+also impact genes on the properly segregated chromosomes. The consequences of 
+these perturbations in gene expression depend on the specific chromosomes 
+affected and on the interplay of the aneuploid phenotype with the environment. 
+Most often, these novel chromosome distributions are detrimental to the health 
+and survival of the organism. However, in a changed environment, alterations in 
+gene copy number may generate a more highly adapted phenotype. Chromosome 
+segregation errors also have important implications in human health. They may 
+promote drug resistance in pathogenic microorganisms. In cancer cells, they are 
+a source for genetic and phenotypic variability that may select for populations 
+with increased malignance and resistance to therapy. Lastly, chromosome 
+segregation errors during gamete formation in meiosis are a primary cause of 
+human birth defects and infertility. This review describes the consequences of 
+mitotic and meiotic errors focusing on novel concepts and human health.
+
+DOI: 10.3390/biology6010012
+PMCID: PMC5372005
+PMID: 28208750
+
+Conflict of interest statement: The authors declare no conflicts of interest.

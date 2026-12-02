@@ -1,0 +1,90 @@
+1. Mol Genet Genomic Med. 2020 Jan;8(1):e1023. doi: 10.1002/mgg3.1023. Epub 2019 
+Nov 27.
+
+Genetic and molecular mechanism for distinct clinical phenotypes conveyed by 
+allelic truncating mutations implicated in FBN1.
+
+Lin M(1)(2), Liu Z(3)(4), Liu G(1)(3), Zhao S(1)(3), Li C(5), Chen W(1)(2), 
+Coban Akdemir Z(6), Lin J(1)(2), Song X(6), Wang S(1)(3), Xu Q(3), Zhao Y(1), 
+Wang L(1)(2), Zhang Y(1)(2), Yan Z(1)(2), Liu S(1)(3), Liu J(3)(7), Chen Y(8), 
+Zuo Y(1)(3), Yang X(1)(3), Sun T(9), Yang XZ(9), Niu Y(9), Li X(9), You W(10), 
+Qiu B(9), Ding C(5), Liu P(6)(11), Zhang S(3)(12), Carvalho CMB(6), Posey JE(6), 
+Qiu G(1)(3)(13); Deciphering Disorders Involving Scoliosis and COmorbidities 
+(DISCO) study; Lupski JR(6)(14)(15)(16), Wu Z(3)(9)(13), Zhang J(1)(3)(13), Wu 
+N(1)(3)(6)(13)(6).
+
+Author information:
+(1)Department of Orthopedic Surgery, Peking Union Medical College Hospital, 
+Peking Union Medical College and Chinese Academy of Medical Sciences, Beijing, 
+China.
+(2)Graduate School of Peking Union Medical College, Chinese Academy of Medical 
+Sciences, Beijing, China.
+(3)Beijing Key Laboratory for Genetic Research of Skeletal Deformity, Beijing, 
+China.
+(4)Department of Neurosurgery, Xuanwu Hospital, Capital Medical University, 
+Beijing, China.
+(5)College of Life and Health Sciences, Northeastern University, ShenYang, 
+China.
+(6)Department of Molecular and Human Genetics, Baylor College of Medicine, 
+Houston, TX, USA.
+(7)Department of Breast Surgical Oncology, National Cancer Center /National 
+Clinical Research Center for Cancer/Cancer Hospital, Chinese Academy of Medical 
+Sciences and Peking Union Medical College, Beijing, China.
+(8)Department of Cardiovascular Surgery, Fuwai Hospital, National Center for 
+Cardiovascular Diseases, Chinese Academy of Medical Sciences and Peking Union 
+Medical College, Beijing, China.
+(9)Medical Research Center & Department of Central Laboratory, Peking Union 
+Medical College Hospital, Peking Union Medical College and Chinese Academy of 
+Medical Sciences, Beijing, China.
+(10)Amherst College, Amherst, MA, USA.
+(11)Baylor Genetics Laboratory, Houston, TX, USA.
+(12)Department of Cardiology, Peking Union Medical College Hospital, Peking 
+Union Medical College and Chinese Academy of Medical Sciences, Beijing, China.
+(13)Medical Research Center of Orthopedics, Chinese Academy of Medical Sciences, 
+Beijing, China.
+(14)Departments of Pediatrics, Baylor College of Medicine, Houston, TX, USA.
+(15)Texas Children's Hospital, Houston, TX, USA.
+(16)Human Genome Sequencing Center, Baylor College of Medicine, Houston, TX, 
+USA.
+
+BACKGROUND: The molecular and genetic mechanisms by which different single 
+nucleotide variant alleles in specific genes, or at the same genetic locus, 
+cause distinct disease phenotypes often remain unclear. Allelic truncating 
+mutations of FBN1 could cause either classical Marfan syndrome (MFS) or a more 
+complicated phenotype associated with Marfanoid-progeroid-lipodystrophy syndrome 
+(MPLS).
+METHODS: We investigated a small cohort, encompassing two classical MFS and one 
+MPLS subjects from China, whose clinical presentation included scoliosis 
+potentially requiring surgical intervention. Targeted next generation sequencing 
+was performed on all the participants. We analyzed the molecular diagnosis, 
+clinical features, and the potential molecular mechanism involved in the MPLS 
+subject in our cohort.
+RESULTS: We report a novel de novo FBN1 mutation for the first Chinese 
+subject with MPLS, a more complicated fibrillinopathy, and two subjects with 
+more classical MFS. We further predict that the MPLS truncating mutation, and 
+others previously reported, is prone to escape the nonsense-mediated decay 
+(NMD), while MFS mutations are predicted to be subjected to NMD. Also, the MPLS 
+mutation occurs within the glucogenic hormone asprosin domain of FBN1. In vitro 
+experiments showed that the single MPLS mutation p.Glu2759Cysfs*9 appears to 
+perturb proper FBN1 protein aggregation as compared with the classical MFS 
+mutation p.Tyr2596Thrfs*86. Both mutations appear to upregulate SMAD2 
+phosphorylation in vitro.
+CONCLUSION: We provide direct evidence that a dominant-negative interaction of 
+FBN1 potentially explains the complex MPLS phenotypes through genetic and 
+functional analysis. Our study expands the mutation spectrum of FBN1 and 
+highlights the potential molecular mechanism for MPLS.
+
+© 2019 The Authors. Molecular Genetics & Genomic Medicine published by Wiley 
+Periodicals, Inc.
+
+DOI: 10.1002/mgg3.1023
+PMCID: PMC6978264
+PMID: 31774634 [Indexed for MEDLINE]
+
+Conflict of interest statement: J.R.L has stock ownership in 23andMe, is a paid 
+consultant for Regeneron Pharmaceuticals, and is a co‐inventor on multiple the 
+United States and European patents related to molecular diagnostics for 
+inherited neuropathies, eye diseases, and bacterial genomic fingerprinting. The 
+Department of Molecular and Human Genetics at Baylor College of Medicine derives 
+revenue from the chromosomal microarray analysis and clinical exome sequencing 
+offered in the Baylor Genetics Laboratory (http://bmgl.com).

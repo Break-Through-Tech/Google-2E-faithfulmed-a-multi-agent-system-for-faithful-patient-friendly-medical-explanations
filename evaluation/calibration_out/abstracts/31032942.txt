@@ -1,0 +1,41 @@
+1. J Cell Physiol. 2019 Nov;234(11):21224-21234. doi: 10.1002/jcp.28728. Epub
+2019  Apr 29.
+
+Cannabidiol protects livers against nonalcoholic steatohepatitis induced by 
+high-fat high cholesterol diet via regulating NF-κB and NLRP3 inflammasome 
+pathway.
+
+Huang Y(1), Wan T(2), Pang N(1), Zhou Y(1), Jiang X(1), Li B(1), Gu Y(1), Huang 
+Y(3), Ye X(3), Lian H(3), Zhang Z(3), Yang L(1).
+
+Author information:
+(1)Guangdong Provincial Key Laboratory of Food, Department of Nutrition, 
+Nutrition and Health, School of Public Health, Sun Yat-sen University, 
+Guangzhou, Guangdong, People's Republic of China.
+(2)Department of Nutrition, Huizhou First People's Hospital, Huizhou, Guangdong, 
+People's Republic of China.
+(3)Department of Radiology, The Second Affiliated Hospital of Guangzhou Medical 
+University, Guangzhou, Guangdong, People's Republic of China.
+
+Cannabidiol (CBD), an abundant nonpsychoactive constituent of marijuana, has 
+been reported previously to protect against hepatic steatosis. In this study, we 
+studied further the functions and mechanisms of CBD on liver inflammation 
+induced by HFC diet. Mice feeding an HFC diet for 8 weeks were applied to test 
+the protective effect of CBD on livers. RAW264.7 cells were incubated with 
+LPS + ATP ± CBD to study the mechanisms of the effect of CBD against 
+inflammasome activation. We found that CBD alleviated liver inflammation induced 
+by HFC diet. CBD significantly inhibited the nuclear factor-κappa B (NF-κB) p65 
+nuclear translocation and the activation of nucleotide-binding domain like 
+receptor protein 3 (NLRP3) inflammasome both in vivo and in vitro studies, which 
+lead to the reduction of the expression of inflammation-related factors in our 
+studies. In addition, Inhibitor of activation of NF-κB partly suppressed the 
+NLRP3 inflammasome activation, while adding CBD further inhibited NF-κB 
+activation and correspondingly suppressed the NLRP3 inflammasome activation in 
+macrophages. In conclusion, the suppression of the activation of NLRP3 
+inflammasome through deactivation of NF-κB in macrophages by CBD might be one 
+mechanism of its anti-inflammatory function in the liver.
+
+© 2019 Wiley Periodicals, Inc.
+
+DOI: 10.1002/jcp.28728
+PMID: 31032942 [Indexed for MEDLINE]

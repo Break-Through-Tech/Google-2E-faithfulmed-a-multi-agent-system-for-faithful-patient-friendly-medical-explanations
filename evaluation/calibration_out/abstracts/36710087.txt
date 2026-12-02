@@ -1,0 +1,39 @@
+1. Rev Med Interne. 2023 Apr;44(4):158-163. doi: 10.1016/j.revmed.2023.01.008.
+Epub  2023 Jan 27.
+
+[Hypertension: Who to treat, to what extent and how?].
+
+[Article in French]
+
+Steichen O(1).
+
+Author information:
+(1)Sorbonne université, Inserm, institut Pierre-Louis d'épidémiologie et de 
+santé publique, équipe Sentinelles, 75012 Paris, France; Assistance 
+publique-Hôpitaux de Paris (AP-HP), Sorbonne université, CHU de Tenon, service 
+de médecine interne, 4, rue de la Chine, 75020 Paris, France. Electronic 
+address: olivier.steichen@aphp.fr.
+
+Hypertension is the modifiable risk factor causing the largest loss in healthy 
+life-years. The risk of cardiovascular events increases exponentially with the 
+level of blood pressure (BP), starting from 115mmHg for systolic BP. 
+Out-of-office BP measurements (self-measurements or ambulatory BP measurements) 
+are now preferred for the diagnosis and follow up. In the absence of a preferred 
+indication, antihypertensive treatment is based on thiazide diuretics, calcium 
+channel blockers, angiotensin-converting enzyme inhibitors and angiotensin 
+receptor blockers. These treatments are associated with a significant reduction 
+in morbidity and mortality in people with office BP ≥ 140/90mmHg 
+(self-measurements ≥ 135/85mmHg). For people at high cardiovascular risk, 
+especially those with a history of cardiovascular disease, starting the 
+treatment for an office BP ≥ 130/80mmHg is also beneficial 
+(self-measurements ≥ 130/80mmHg as well). It is now common to start treatment 
+with half-dose dual therapy, which is more effective and better tolerated than 
+full-dose monotherapy. The clinical effect is assessed at 4 weeks and 
+intensification, if required, is then usually done by switching to the same dual 
+therapy at full-dose for both components.
+
+Copyright © 2023 Société Nationale Française de Médecine Interne (SNFMI). 
+Published by Elsevier Masson SAS. All rights reserved.
+
+DOI: 10.1016/j.revmed.2023.01.008
+PMID: 36710087 [Indexed for MEDLINE]

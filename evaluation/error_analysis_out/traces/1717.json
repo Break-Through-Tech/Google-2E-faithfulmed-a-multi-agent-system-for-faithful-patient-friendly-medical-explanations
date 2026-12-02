@@ -1,0 +1,391 @@
+{
+  "id": "1717",
+  "note": "EXAM: , CT Abdomen and Pelvis with contrast ,REASON FOR EXAM:, Nausea, vomiting, diarrhea for one day. Fever. Right upper quadrant pain for one day. ,COMPARISON: , None. ,TECHNIQUE:, CT of the abdomen and pelvis performed without and with approximately 54 ml Isovue 300 contrast enhancement. ,CT ABDOMEN: , Lung bases are clear. The liver, gallbladder, spleen, pancreas, and bilateral adrenal/kidneys are unremarkable. The aorta is normal in caliber. There is no retroperitoneal lymphadenopathy. ,CT PELVIS: , The appendix is visualized along its length and is diffusely unremarkable with no surrounding inflammatory change. Per CT, the colon and small bowel are unremarkable. The bladder is distended. No free fluid/air. Visualized osseous structures demonstrate no definite evidence for acute fracture, malalignment, or dislocation.,IMPRESSION:,1. Unremarkable exam; specifically no evidence for acute appendicitis. ,2. No acute nephro-/ureterolithiasis. ,3. No secondary evidence for acute cholecystitis.,Results were communicated to the ER at the time of dictation.",
+  "checks": {
+    "simplifier": {
+      "text": "You have had nausea, vomiting, and diarrhea, which means loose, watery stools, for one day. You have a fever, which is a body temperature higher than normal. You have had right upper quadrant pain for one day. Your lung bases are clear. There is no retroperitoneal lymphadenopathy. There is no free fluid or air. There is specifically no evidence for acute appendicitis, which is inflammation of the appendix, a small, tube-like organ attached to the first part of the large intestine. There is no acute nephrolithiasis or ureterolithiasis. There is no secondary evidence for acute cholecystitis.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have had nausea, vomiting, and diarrhea, which means loose, watery stools, for one day.",
+            "label": "supported",
+            "evidence": "Nausea, vomiting, diarrhea for one day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a fever, which is a body temperature higher than normal.",
+            "label": "supported",
+            "evidence": "Fever.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have had right upper quadrant pain for one day.",
+            "label": "supported",
+            "evidence": "Right upper quadrant pain for one day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your lung bases are clear.",
+            "label": "supported",
+            "evidence": "Lung bases are clear.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no retroperitoneal lymphadenopathy.",
+            "label": "supported",
+            "evidence": "There is no retroperitoneal lymphadenopathy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no free fluid or air.",
+            "label": "supported",
+            "evidence": "No free fluid/air.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is specifically no evidence for acute appendicitis, which is inflammation of the appendix, a small, tube-like organ attached to the first part of the large intestine.",
+            "label": "supported",
+            "evidence": "specifically no evidence for acute appendicitis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no acute nephrolithiasis or ureterolithiasis.",
+            "label": "supported",
+            "evidence": "No acute nephro-/ureterolithiasis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no secondary evidence for acute cholecystitis.",
+            "label": "supported",
+            "evidence": "No secondary evidence for acute cholecystitis.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 9,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You have had nausea, vomiting, and diarrhea, meaning loose, watery stools, for one day. You have a fever, which is a body temperature higher than normal. You have had right upper quadrant pain for one day. Your lung bases are clear. There is no retroperitoneal lymphadenopathy. There is no free fluid or air. There is specifically no evidence for acute appendicitis, meaning inflammation of the appendix, a small, tube-like organ attached to the first part of the large intestine. There is no acute nephrolithiasis or ureterolithiasis. There is no secondary evidence for acute cholecystitis.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have had nausea, vomiting, and diarrhea, meaning loose, watery stools, for one day.",
+            "label": "supported",
+            "evidence": "Nausea, vomiting, diarrhea for one day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a fever, which is a body temperature higher than normal.",
+            "label": "supported",
+            "evidence": "Fever.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have had right upper quadrant pain for one day.",
+            "label": "supported",
+            "evidence": "Right upper quadrant pain for one day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your lung bases are clear.",
+            "label": "supported",
+            "evidence": "Lung bases are clear.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no retroperitoneal lymphadenopathy.",
+            "label": "supported",
+            "evidence": "There is no retroperitoneal lymphadenopathy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no free fluid or air.",
+            "label": "supported",
+            "evidence": "No free fluid/air.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is specifically no evidence for acute appendicitis, meaning inflammation of the appendix, a small, tube-like organ attached to the first part of the large intestine.",
+            "label": "supported",
+            "evidence": "specifically no evidence for acute appendicitis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no acute nephrolithiasis or ureterolithiasis.",
+            "label": "supported",
+            "evidence": "No acute nephro-/ureterolithiasis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no secondary evidence for acute cholecystitis.",
+            "label": "supported",
+            "evidence": "No secondary evidence for acute cholecystitis.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 9,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**Test Done:** A CT scan of your belly and pelvic area using a special contrast liquid (dye) to help see inside clearly.\n\n**Why You Had the Test:** You went to the emergency room with nausea, vomiting, diarrhea, fever, and pain in the upper right side of your belly for one day. \n\n**What the Scan Showed:**\n* **Belly area:** The bottom parts of your lungs are clear. Your liver, gallbladder, spleen, pancreas, adrenal glands, kidneys, and main blood vessel (aorta) all look normal with no signs of disease. There are no swollen lymph nodes in the back of your belly, and no abnormal fluid or air.\n* **Pelvic area:** Your appendix is fully seen and looks normal, with no signs of inflammation or infection (meaning you do not have appendicitis). Your large and small intestines look normal. Your bladder is full. Your pelvic bones show no signs of fresh breaks, out-of-place bones, or dislocations.\n\n**Main Conclusions:**\n1. The scan is normal. Specifically, there is no sign of appendicitis (an inflamed appendix).\n2. There are no kidney stones or stones stuck in the tubes leading from your kidneys (ureters).\n3. There are no signs of an inflamed gallbladder (cholecystitis).\n\nThese results were given to the emergency room right away when the report was made.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "A CT scan of your belly and pelvic area using a special contrast liquid (dye) to help see inside clearly.",
+            "label": "supported",
+            "evidence": "EXAM: , CT Abdomen and Pelvis with contrast",
+            "severity": "minor"
+          },
+          {
+            "claim": "You went to the emergency room with nausea, vomiting, diarrhea, fever, and pain in the upper right side of your belly for one day.",
+            "label": "supported",
+            "evidence": "REASON FOR EXAM:, Nausea, vomiting, diarrhea for one day. Fever. Right upper quadrant pain for one day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The bottom parts of your lungs are clear.",
+            "label": "supported",
+            "evidence": "Lung bases are clear.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your liver, gallbladder, spleen, pancreas, adrenal glands, kidneys, and main blood vessel (aorta) all look normal with no signs of disease.",
+            "label": "supported",
+            "evidence": "The liver, gallbladder, spleen, pancreas, and bilateral adrenal/kidneys are unremarkable. The aorta is normal in caliber.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There are no swollen lymph nodes in the back of your belly, and no abnormal fluid or air.",
+            "label": "unsupported",
+            "evidence": "There is no retroperitoneal lymphadenopathy. No free fluid/air.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your appendix is fully seen and looks normal, with no signs of inflammation or infection (meaning you do not have appendicitis).",
+            "label": "supported",
+            "evidence": "The appendix is visualized along its length and is diffusely unremarkable with no surrounding inflammatory change.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your large and small intestines look normal.",
+            "label": "supported",
+            "evidence": "Per CT, the colon and small bowel are unremarkable.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your bladder is full.",
+            "label": "supported",
+            "evidence": "The bladder is distended.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pelvic bones show no signs of fresh breaks, out-of-place bones, or dislocations.",
+            "label": "supported",
+            "evidence": "Visualized osseous structures demonstrate no definite evidence for acute fracture, malalignment, or dislocation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The scan is normal. Specifically, there is no sign of appendicitis (an inflamed appendix).",
+            "label": "supported",
+            "evidence": "IMPRESSION:,1. Unremarkable exam; specifically no evidence for acute appendicitis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There are no kidney stones or stones stuck in the tubes leading from your kidneys (ureters).",
+            "label": "supported",
+            "evidence": "2. No acute nephro-/ureterolithiasis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There are no signs of an inflamed gallbladder (cholecystitis).",
+            "label": "supported",
+            "evidence": "3. No secondary evidence for acute cholecystitis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "These results were given to the emergency room right away when the report was made.",
+            "label": "supported",
+            "evidence": "Results were communicated to the ER at the time of dictation.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9230769230769231,
+        "omission_count": 0,
+        "total_facts": 9,
+        "addition_count": 1,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "atoms": [
+    {
+      "text": "Nausea, vomiting, diarrhea for one day.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "Nausea, vomiting, diarrhea for one day.",
+      "fact_id": "F001",
+      "char_start": 63,
+      "char_end": 102
+    },
+    {
+      "text": "Fever.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "Fever.",
+      "fact_id": "F002",
+      "char_start": 103,
+      "char_end": 109
+    },
+    {
+      "text": "Right upper quadrant pain for one day.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "Right upper quadrant pain for one day.",
+      "fact_id": "F003",
+      "char_start": 110,
+      "char_end": 148
+    },
+    {
+      "text": "Lung bases are clear.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Lung bases are clear.",
+      "fact_id": "F004",
+      "char_start": 307,
+      "char_end": 328
+    },
+    {
+      "text": "There is no retroperitoneal lymphadenopathy.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "There is no retroperitoneal lymphadenopathy.",
+      "fact_id": "F005",
+      "char_start": 451,
+      "char_end": 495
+    },
+    {
+      "text": "No free fluid/air.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "No free fluid/air.",
+      "fact_id": "F006",
+      "char_start": 703,
+      "char_end": 721
+    },
+    {
+      "text": "specifically no evidence for acute appendicitis.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "specifically no evidence for acute appendicitis.",
+      "fact_id": "F007",
+      "char_start": 869,
+      "char_end": 917
+    },
+    {
+      "text": "No acute nephro-/ureterolithiasis.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "No acute nephro-/ureterolithiasis.",
+      "fact_id": "F008",
+      "char_start": 922,
+      "char_end": 956
+    },
+    {
+      "text": "No secondary evidence for acute cholecystitis.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "No secondary evidence for acute cholecystitis.",
+      "fact_id": "F009",
+      "char_start": 961,
+      "char_end": 1007
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have had nausea, vomiting, and diarrhea, which means loose, watery stools, for one day. You have a fever, which is a body temperature higher than normal. You have had right upper quadrant pain for one day. Your lung bases are clear. There is no retroperitoneal lymphadenopathy. There is no free fluid or air. There is specifically no evidence for acute appendicitis, which is inflammation of the appendix, a small, tube-like organ attached to the first part of the large intestine. There is no acute nephrolithiasis or ureterolithiasis. There is no secondary evidence for acute cholecystitis.",
+    "source_metadata": [
+      {
+        "title": "Diarrhea",
+        "url": "https://medlineplus.gov/diarrhea.html",
+        "section": "topic-summary",
+        "text": "What is diarrhea? Diarrhea is loose, watery stools (bowel movements). You have diarrhea if you have loose stools three or more times in one day. Acute diarrhea is diarrhea that lasts a short time. It is a common problem. It usually lasts about one or two days, but it may last longer. Then it goes away on its own. Diarrhea lasting more than a few days may be a sign of a more serious problem. Chronic diarrhea -- diarrhea that lasts at least four weeks -- can be a symptom of a chronic disease. Chronic diarrhea symptoms may be continual, or they may come and go. What causes diarrhea? The most common causes of diarrhea include: Bacteria from contaminated food or water Viruses such as the flu , norovirus , or rotavirus . Rotavirus is the most common cause of acute diarrhea in children. Parasites, which are tiny organisms found in contaminated food or water Medicines such as antibiotics, cancer drugs, and antacids that contain magnesium Food intolerances and sensitivities, which are problems digesting certain ingredients or foods. An example is lactose intolerance ."
+      },
+      {
+        "title": "Diarrhea",
+        "url": "https://medlineplus.gov/diarrhea.html",
+        "section": "topic-summary",
+        "text": "Diseases that affect the stomach, small intestine, or colon, such as Crohn's disease Problems with how the colon functions, such as irritable bowel syndrome Some people also get diarrhea after stomach surgery, because sometimes the surgeries can cause food to move through your digestive system more quickly. Sometimes no cause can be found. If your diarrhea goes away within a few days, finding the cause is usually not necessary. Who is at risk for diarrhea? People of all ages can get diarrhea. On average, adults In the United States have acute diarrhea once a year. Young children have it an average of twice a year. People who visit developing countries are at risk for traveler's diarrhea . It is caused by consuming contaminated food or water. What other symptoms might I have with diarrhea? Other possible symptoms of diarrhea include: Cramps or pain in the abdomen An urgent need to use the bathroom Loss of bowel control If a virus or bacteria is the cause of your diarrhea, you may also have a fever, chills, and bloody stools."
+      },
+      {
+        "title": "Diarrhea",
+        "url": "https://medlineplus.gov/diarrhea.html",
+        "section": "topic-summary",
+        "text": "Diarrhea can cause dehydration , which means that your body does not have enough fluid to work properly. Dehydration can be serious, especially for children, older adults, and people with weakened immune systems. When do I need to see a health care provider for diarrhea? Although it is usually not harmful, diarrhea can become dangerous or signal a more serious problem. Contact your health care provider if you have: Signs of dehydration Diarrhea for more than 2 days, if you are an adult. For children, contact the provider if it lasts more than 24 hours. Severe pain in your abdomen or rectum (for adults) A fever of 102 degrees or higher Stools containing blood or pus Stools that are black and tarry If children have diarrhea, parents or caregivers should not hesitate to call a health care provider. Diarrhea can be especially dangerous in newborns and infants. How is the cause of diarrhea diagnosed?"
+      },
+      {
+        "title": "Fever",
+        "url": "https://medlineplus.gov/fever.html",
+        "section": "topic-summary",
+        "text": "A fever is a body temperature that is higher than normal. A normal temperature can vary from person to person, but it is usually around 98.6 \u00b0F (37 \u00b0C). A fever is not a disease. It is usually a sign that your body is trying to fight an illness or infection. Infections cause most fevers. You get a fever because your body is trying to kill the virus or bacteria that caused the infection. Most of those bacteria and viruses do well when your body is at your normal temperature. But if you have a fever, it is harder for them to survive. Fever also activates your body's immune system. Other causes of fevers include: Medicines, including some antibiotics , blood pressure medicines , and anti-seizure medicines Heat illness Cancers Autoimmune diseases Some childhood vaccines Treatment depends on the cause of your fever. If the fever is very high, your health care provider may recommend taking an over-the-counter medicine such as acetaminophen or ibuprofen. Adults can also take aspirin, but children with fevers should not take aspirin. It is also important to drink enough liquids, to prevent dehydration ."
+      },
+      {
+        "title": "Appendicitis",
+        "url": "https://medlineplus.gov/appendicitis.html",
+        "section": "topic-summary",
+        "text": "The appendix is a small, tube-like organ attached to the first part of the large intestine. It is located in the lower right part of the abdomen. It has no known function. A blockage inside of the appendix causes appendicitis. The blockage leads to increased pressure, problems with blood flow, and inflammation. If the blockage is not treated, the appendix can burst and spread infection into the abdomen. This causes a condition called peritonitis . The main symptom is pain in the abdomen, often on the right side. It is usually sudden and gets worse over time. Other symptoms may include: Swelling in the abdomen Loss of appetite Nausea and vomiting Constipation or diarrhea Inability to pass gas Low fever Not everyone with appendicitis has all these symptoms. Appendicitis is a medical emergency. Treatment almost always involves removing the appendix. Anyone can get appendicitis, but it is more common among people 10 to 30 years old. NIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009"
+    ],
+    "review_warnings": [
+      "F001: 'nausea' had no reference block and was paraphrased.",
+      "F001: 'vomiting' had no reference block and was paraphrased.",
+      "F003: 'right upper quadrant pain' had no reference block and was paraphrased.",
+      "F004: 'lung bases are clear' had no reference block and was paraphrased.",
+      "F005: 'retroperitoneal lymphadenopathy' had no reference block and was paraphrased.",
+      "F006: 'free fluid/air' had no reference block and was paraphrased.",
+      "F007: 'acute appendicitis' had no reference block and was paraphrased.",
+      "F008: 'acute nephro-/ureterolithiasis' had no reference block and was paraphrased.",
+      "F009: 'secondary evidence for acute cholecystitis' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You have had nausea, vomiting, and diarrhea, meaning loose, watery stools, for one day. You have a fever, which is a body temperature higher than normal. You have had right upper quadrant pain for one day. Your lung bases are clear. There is no retroperitoneal lymphadenopathy. There is no free fluid or air. There is specifically no evidence for acute appendicitis, meaning inflammation of the appendix, a small, tube-like organ attached to the first part of the large intestine. There is no acute nephrolithiasis or ureterolithiasis. There is no secondary evidence for acute cholecystitis.",
+  "refiner": [],
+  "done": true
+}

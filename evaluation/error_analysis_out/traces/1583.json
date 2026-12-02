@@ -1,0 +1,1235 @@
+{
+  "id": "1583",
+  "note": "CC:, Left hemibody numbness.,HX:, This 44y/o RHF awoke on 7/29/93 with left hemibody numbness without tingling, weakness, ataxia, visual or mental status change. She had no progression of her symptoms until 7/7/93 when she notices her right hand was stiff and clumsy. She coincidentally began listing to the right when walking. She denied any recent colds/flu-like illness or history of multiple sclerosis. She denied symptoms of Lhermitte's or Uhthoff's phenomena.,MEDS:, none.,PMH:, 1)Bronchitis twice in past year (last 2 months ago).,FHX:, Father with HTN and h/o strokes at ages 45 and 80; now 82 years old. Mother has DM and is age 80.,SHX:, Denies Tobacco/ETOH/illicit drug use.,EXAM:, BP112/76 HR52 RR16 36.8C,MS: unremarkable.,CN: unremarkable.,Motor: 5/5 strength throughout except for slowing of right hand fine motor movement. There was mildly increased muscle tone in the RUE and RLE.,Sensory: decreased PP below T2 level on left and some dysesthesias below L1 on the left.,Coord: positive rebound in RUE.,Station/Gait: unremarkable.,Reflexes: 3+/3 throughout all four extremities. Plantar responses were flexor, bilaterally.,Rectal exam not done.,Gen exam reportedly \"normal.\",COURSE:, GS, CBC, PT, PTT, ESR, Serum SSA/SSB/dsDNA, B12 were all normal. MRI C-spine, 7/145/93, showed an area of decreased T1 and increased T2 signal at the C4-6 levels within the right lateral spinal cord. The lesion appeared intramedullary and eccentric, and peripherally enhanced with gadolinium. Lumbar puncture, 7/16/93, revealed the following CSF analysis results: RBC 0, WBC 1 (lymphocyte), Protein 28mg/dl, Glucose 62mg/dl, CSF Albumin 16 (normal 14-20), Serum Albumin 4520 (normal 3150-4500), CSF IgG 4.1mg/dl (normal 0-6.2), CSF IgG, % total CSF protein 15% (normal 1-14%), CSF IgG index 1.1 (normal 0-0.7), Oligoclonal bands were present. She was discharged home.,The patient claimed her symptoms resolved within one month. She did not return for a scheduled follow-up MRI C-spine.",
+  "checks": {
+    "simplifier": {
+      "text": "You had numbness on the left side of your body. You did not have tingling, weakness, ataxia, or changes in vision or mental status. Your symptoms did not progress until 7/7/93 when you noticed your right hand was stiff and clumsy. You also began leaning to the right when walking at the same time. You denied any recent colds or flu-like illness, and you denied a history of multiple sclerosis, which is a nervous system disease that affects your brain and spinal cord. You denied symptoms of Lhermitte's or Uhthoff's phenomena. You take none. You had bronchitis twice in the past year. Your father had HTN and a history of strokes at ages 45 and 80. Your mother has DM. You denied the use of tobacco, alcohol, or illicit drugs. Your blood pressure was BP112/76. Your heart rate was HR52. Your respiratory rate was RR16. Your temperature was 36.8C. You had 5/5 strength throughout, except for a slowing of fine motor movement in your right hand. You had mildly increased muscle tone in your right upper extremity and right lower extremity. You had decreased pinprick sensation below the T2 level on the left and some unusual sensations below L1 on the left. You had a positive rebound in your right upper extremity. You had 3+/3 reflexes throughout all four extremities. Your plantar responses were flexor on both sides. Your red blood cell count was 0. Your white blood cell count was 1, specifically a lymphocyte. Your protein level was 28mg/dl. Your glucose level was 62mg/dl. Your cerebrospinal fluid albumin was 16. Your serum albumin was 4520. Your cerebrospinal fluid immunoglobulin G was 4.1mg/dl. Your cerebrospinal fluid immunoglobulin G as a percentage of total cerebrospinal fluid protein was 15%. Your cerebrospinal fluid immunoglobulin G index was 1.1. Oligoclonal bands were present. Your symptoms resolved within one month in the past.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had numbness on the left side of your body.",
+            "label": "supported",
+            "evidence": "Left hemibody numbness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You did not have tingling, weakness, ataxia, or changes in vision or mental status.",
+            "label": "supported",
+            "evidence": "without tingling, weakness, ataxia, visual or mental status change.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your symptoms did not progress until 7/7/93 when you noticed your right hand was stiff and clumsy.",
+            "label": "supported",
+            "evidence": "She had no progression of her symptoms until 7/7/93 when she notices her right hand was stiff and clumsy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You also began leaning to the right when walking at the same time.",
+            "label": "supported",
+            "evidence": "She coincidentally began listing to the right when walking.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You denied any recent colds or flu-like illness, and you denied a history of multiple sclerosis, which is a nervous system disease that affects your brain and spinal cord.",
+            "label": "background",
+            "evidence": "Multiple sclerosis (MS) is a nervous system disease that affects your brain and spinal cord.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You denied symptoms of Lhermitte's or Uhthoff's phenomena.",
+            "label": "supported",
+            "evidence": "She denied symptoms of Lhermitte's or Uhthoff's phenomena.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take none.",
+            "label": "unsupported",
+            "evidence": "MEDS: none.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had bronchitis twice in the past year.",
+            "label": "supported",
+            "evidence": "1)Bronchitis twice in past year",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your father had HTN and a history of strokes at ages 45 and 80.",
+            "label": "supported",
+            "evidence": "Father with HTN and h/o strokes at ages 45 and 80;",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your mother has DM.",
+            "label": "supported",
+            "evidence": "Mother has DM",
+            "severity": "minor"
+          },
+          {
+            "claim": "You denied the use of tobacco, alcohol, or illicit drugs.",
+            "label": "supported",
+            "evidence": "Denies Tobacco/ETOH/illicit drug use.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood pressure was BP112/76.",
+            "label": "supported",
+            "evidence": "BP112/76",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your heart rate was HR52.",
+            "label": "supported",
+            "evidence": "HR52",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your respiratory rate was RR16.",
+            "label": "supported",
+            "evidence": "RR16",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your temperature was 36.8C.",
+            "label": "supported",
+            "evidence": "36.8C",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had 5/5 strength throughout, except for a slowing of fine motor movement in your right hand.",
+            "label": "supported",
+            "evidence": "5/5 strength throughout except for slowing of right hand fine motor movement.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had mildly increased muscle tone in your right upper extremity and right lower extremity.",
+            "label": "supported",
+            "evidence": "There was mildly increased muscle tone in the RUE and RLE.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had decreased pinprick sensation below the T2 level on the left and some unusual sensations below L1 on the left.",
+            "label": "supported",
+            "evidence": "decreased PP below T2 level on left and some dysesthesias below L1 on the left.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a positive rebound in your right upper extremity.",
+            "label": "supported",
+            "evidence": "positive rebound in RUE.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had 3+/3 reflexes throughout all four extremities.",
+            "label": "supported",
+            "evidence": "Reflexes: 3+/3 throughout all four extremities.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your plantar responses were flexor on both sides.",
+            "label": "supported",
+            "evidence": "Plantar responses were flexor, bilaterally.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your red blood cell count was 0.",
+            "label": "supported",
+            "evidence": "RBC 0",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your white blood cell count was 1, specifically a lymphocyte.",
+            "label": "supported",
+            "evidence": "WBC 1 (lymphocyte)",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your protein level was 28mg/dl.",
+            "label": "supported",
+            "evidence": "Protein 28mg/dl",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your glucose level was 62mg/dl.",
+            "label": "supported",
+            "evidence": "Glucose 62mg/dl",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your cerebrospinal fluid albumin was 16.",
+            "label": "supported",
+            "evidence": "CSF Albumin 16",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your serum albumin was 4520.",
+            "label": "supported",
+            "evidence": "Serum Albumin 4520",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your cerebrospinal fluid immunoglobulin G was 4.1mg/dl.",
+            "label": "supported",
+            "evidence": "CSF IgG 4.1mg/dl",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your cerebrospinal fluid immunoglobulin G as a percentage of total cerebrospinal fluid protein was 15%.",
+            "label": "supported",
+            "evidence": "CSF IgG, % total CSF protein 15%",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your cerebrospinal fluid immunoglobulin G index was 1.1.",
+            "label": "supported",
+            "evidence": "CSF IgG index 1.1",
+            "severity": "minor"
+          },
+          {
+            "claim": "Oligoclonal bands were present.",
+            "label": "supported",
+            "evidence": "Oligoclonal bands were present.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your symptoms resolved within one month in the past.",
+            "label": "supported",
+            "evidence": "The patient claimed her symptoms resolved within one month.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 8,
+            "fact": "Bronchitis twice in past year (last 2 months ago).",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 9,
+            "fact": "Father with HTN and h/o strokes at ages 45 and 80; now 82 years old.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 10,
+            "fact": "Mother has DM and is age 80.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 26,
+            "fact": "CSF Albumin 16 (normal 14-20)",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 27,
+            "fact": "Serum Albumin 4520 (normal 3150-4500)",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 28,
+            "fact": "CSF IgG 4.1mg/dl (normal 0-6.2)",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 29,
+            "fact": "CSF IgG, % total CSF protein 15% (normal 1-14%)",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 30,
+            "fact": "CSF IgG index 1.1 (normal 0-0.7)",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 0.96875,
+        "omission_count": 8,
+        "total_facts": 32,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          8,
+          9,
+          10,
+          26,
+          27,
+          28,
+          29,
+          30
+        ]
+      }
+    },
+    "readability": {
+      "text": "You had numbness on the left side of your body. You did not have tingling, weakness, ataxia, or changes in vision or mental status. Your symptoms did not get worse until 7/7/93. Then, you noticed your right hand was stiff and clumsy. At the same time, you began leaning to the right when you walked. \n\nYou said no to recent colds or flu-like illness. You also said no to a history of multiple sclerosis. This is a nervous system disease that affects your brain and spinal cord. You did not have symptoms of Lhermitte's or Uhthoff's phenomena. You take no drugs. You had bronchitis twice in the past year. \n\nYour father had high blood pressure. He also had strokes at ages 45 and 80. Your mother has diabetes. You do not use tobacco, alcohol, or street drugs. \n\nYour blood pressure was 112/76. Your heart rate was 52. Your breathing rate was 16. Your temperature was 36.8C. \n\nYou had 5/5 strength everywhere. The only exception was a slow fine motor movement in your right hand. You had mildly increased muscle tone in your right arm and right leg. You had less feeling for pinpricks below the T2 level on the left. You had strange feelings below L1 on the left. You had a positive rebound in your right arm. You had 3+/3 reflexes in all four arms and legs. Your bottom foot responses were flexor on both sides. \n\nYour red blood cell count was 0. Your white blood cell count was 1, and it was a lymphocyte. Your protein level was 28 mg/dl. Your sugar level was 62 mg/dl. Your spinal fluid albumin was 16. Your blood serum albumin was 4520. Your spinal fluid immunoglobulin G was 4.1 mg/dl. Your spinal fluid immunoglobulin G as a part of total spinal fluid protein was 15%. Your spinal fluid immunoglobulin G index was 1.1. Oligoclonal bands were present. Your past symptoms went away within one month.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had numbness on the left side of your body.",
+            "label": "supported",
+            "evidence": "Left hemibody numbness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You did not have tingling, weakness, ataxia, or changes in vision or mental status.",
+            "label": "supported",
+            "evidence": "without tingling, weakness, ataxia, visual or mental status change.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your symptoms did not get worse until 7/7/93.",
+            "label": "supported",
+            "evidence": "She had no progression of her symptoms until 7/7/93",
+            "severity": "minor"
+          },
+          {
+            "claim": "Then, you noticed your right hand was stiff and clumsy.",
+            "label": "supported",
+            "evidence": "when she notices her right hand was stiff and clumsy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "At the same time, you began leaning to the right when you walked.",
+            "label": "supported",
+            "evidence": "She coincidentally began listing to the right when walking.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You said no to recent colds or flu-like illness.",
+            "label": "supported",
+            "evidence": "She denied any recent colds/flu-like illness",
+            "severity": "minor"
+          },
+          {
+            "claim": "You also said no to a history of multiple sclerosis.",
+            "label": "supported",
+            "evidence": "or history of multiple sclerosis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a nervous system disease that affects your brain and spinal cord.",
+            "label": "background",
+            "evidence": "Multiple sclerosis (MS) is a nervous system disease that affects your brain and spinal cord.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You did not have symptoms of Lhermitte's or Uhthoff's phenomena.",
+            "label": "supported",
+            "evidence": "She denied symptoms of Lhermitte's or Uhthoff's phenomena.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take no drugs.",
+            "label": "supported",
+            "evidence": "none.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had bronchitis twice in the past year.",
+            "label": "supported",
+            "evidence": "Bronchitis twice in past year",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your father had high blood pressure.",
+            "label": "supported",
+            "evidence": "Father with HTN",
+            "severity": "minor"
+          },
+          {
+            "claim": "He also had strokes at ages 45 and 80.",
+            "label": "supported",
+            "evidence": "and h/o strokes at ages 45 and 80;",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your mother has diabetes.",
+            "label": "supported",
+            "evidence": "Mother has DM",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not use tobacco, alcohol, or street drugs.",
+            "label": "supported",
+            "evidence": "Denies Tobacco/ETOH/illicit drug use.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood pressure was 112/76.",
+            "label": "supported",
+            "evidence": "BP112/76",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your heart rate was 52.",
+            "label": "supported",
+            "evidence": "HR52",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your breathing rate was 16.",
+            "label": "supported",
+            "evidence": "RR16",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your temperature was 36.8C.",
+            "label": "supported",
+            "evidence": "36.8C",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had 5/5 strength everywhere.",
+            "label": "supported",
+            "evidence": "5/5 strength throughout",
+            "severity": "minor"
+          },
+          {
+            "claim": "The only exception was a slow fine motor movement in your right hand.",
+            "label": "supported",
+            "evidence": "except for slowing of right hand fine motor movement.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had mildly increased muscle tone in your right arm and right leg.",
+            "label": "supported",
+            "evidence": "There was mildly increased muscle tone in the RUE and RLE.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had less feeling for pinpricks below the T2 level on the left.",
+            "label": "supported",
+            "evidence": "decreased PP below T2 level on left",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had strange feelings below L1 on the left.",
+            "label": "supported",
+            "evidence": "and some dysesthesias below L1 on the left.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a positive rebound in your right arm.",
+            "label": "supported",
+            "evidence": "positive rebound in RUE.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had 3+/3 reflexes in all four arms and legs.",
+            "label": "supported",
+            "evidence": "3+/3 throughout all four extremities.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your bottom foot responses were flexor on both sides.",
+            "label": "supported",
+            "evidence": "Plantar responses were flexor, bilaterally.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your red blood cell count was 0.",
+            "label": "supported",
+            "evidence": "RBC 0",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your white blood cell count was 1, and it was a lymphocyte.",
+            "label": "supported",
+            "evidence": "WBC 1 (lymphocyte)",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your protein level was 28 mg/dl.",
+            "label": "supported",
+            "evidence": "Protein 28mg/dl",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your sugar level was 62 mg/dl.",
+            "label": "supported",
+            "evidence": "Glucose 62mg/dl",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your spinal fluid albumin was 16.",
+            "label": "supported",
+            "evidence": "CSF Albumin 16",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood serum albumin was 4520.",
+            "label": "supported",
+            "evidence": "Serum Albumin 4520",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your spinal fluid immunoglobulin G was 4.1 mg/dl.",
+            "label": "supported",
+            "evidence": "CSF IgG 4.1mg/dl",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your spinal fluid immunoglobulin G as a part of total spinal fluid protein was 15%.",
+            "label": "supported",
+            "evidence": "CSF IgG, % total CSF protein 15%",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your spinal fluid immunoglobulin G index was 1.1.",
+            "label": "supported",
+            "evidence": "CSF IgG index 1.1",
+            "severity": "minor"
+          },
+          {
+            "claim": "Oligoclonal bands were present.",
+            "label": "supported",
+            "evidence": "Oligoclonal bands were present.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your past symptoms went away within one month.",
+            "label": "supported",
+            "evidence": "The patient claimed her symptoms resolved within one month.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 8,
+            "fact": "Bronchitis twice in past year (last 2 months ago).",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 9,
+            "fact": "Father with HTN and h/o strokes at ages 45 and 80; now 82 years old.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 10,
+            "fact": "Mother has DM and is age 80.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 26,
+            "fact": "CSF Albumin 16 (normal 14-20)",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 27,
+            "fact": "Serum Albumin 4520 (normal 3150-4500)",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 28,
+            "fact": "CSF IgG 4.1mg/dl (normal 0-6.2)",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 29,
+            "fact": "CSF IgG, % total CSF protein 15% (normal 1-14%)",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 30,
+            "fact": "CSF IgG index 1.1 (normal 0-0.7)",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 8,
+        "total_facts": 32,
+        "addition_count": 1,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          8,
+          9,
+          10,
+          26,
+          27,
+          28,
+          29,
+          30
+        ]
+      }
+    },
+    "baseline": {
+      "text": "**Reason for Visit:** \nNumbness on the left side of the body.\n\n**History of the Problem:** \nA 44-year-old right-handed female woke up on July 29, 1993, with numbness on the entire left side of her body. She did not have tingling, weakness, trouble with balance, or changes in her vision or thinking. Her symptoms did not get worse until July 7, 1993 (note: date as written in source), when she noticed her right hand felt stiff and clumsy. At the same time, she started leaning to the right when she walked. She reported no recent colds or flu-like illnesses and no personal history of multiple sclerosis (a disease that affects the brain and spinal cord). She also reported no history of Lhermitte\u2019s sign (an electric shock sensation down the spine) or Uhthoff\u2019s phenomenon (worsening of symptoms with heat).\n\n**Current Medications:** \nNone.\n\n**Past Medical History:** \n1. Bronchitis (lung inflammation) twice in the past year, with the last episode 2 months ago.\n\n**Family Medical History:** \n* Father: Has high blood pressure and a history of strokes at ages 45 and 80; he is currently 82 years old.\n* Mother: Has diabetes and is 80 years old.\n\n**Social History:** \nDoes not use tobacco, alcohol, or illegal drugs.\n\n**Physical Exam:** \n* Blood Pressure: 112/76\n* Heart Rate: 52 beats per minute\n* Breathing Rate: 16 breaths per minute\n* Temperature: 36.8\u00b0C\n\n* **Mental Status:** Normal.\n* **Cranial Nerves (Nerves of the head and face):** Normal.\n* **Motor (Muscle Strength and Movement):** Muscle strength was normal (rated 5/5) everywhere, except for slowed fine motor movements in the right hand. Muscle tone was slightly increased in the right upper and right lower extremities.\n* **Sensory (Feeling):** Reduced pinprick sensation on the left side below the T2 level (upper chest area), and some abnormal or unpleasant sensations (dysesthesias) on the left side below the L1 level (lower back/groin area).\n* **Coordination:** Positive rebound test in the right upper extremity (difficulty stopping movement when resistance is suddenly released).\n* **Station and Gait (Standing and Walking):** Normal.\n* **Reflexes:** Brisk (rated 3+/3) in all four limbs. Plantar responses (toe reflexes when the sole of the foot is stroked) were normal (flexor) on both sides.\n* **Rectal Exam:** Not performed.\n* **General Exam:** Reported as \"normal.\"\n\n**Hospital Course and Test Results:** \nBlood tests (GS, CBC, PT, PTT, ESR, Serum SSA/SSB/dsDNA, and B12) were all normal. \n\nAn MRI scan of the neck spine (C-spine) on July 14, 1993, showed an abnormal area within the right side of the spinal cord at the C4-6 levels. This spot lit up when a contrast dye called gadolinium was used. \n\nA lumbar puncture (spinal tap) on July 16, 1993, showed:\n* Red Blood Cells: 0\n* White Blood Cells: 1 (a lymphocyte, which is a type of infection-fighting cell)\n* Protein: 28 mg/dl\n* Glucose (sugar): 62 mg/dl\n* Spinal Fluid Albumin: 16 (normal is 14\u201320)\n* Blood Albumin: 4520 (normal is 3150\u20134500)\n* Spinal Fluid IgG (an antibody): 4.1 mg/dl (normal is 0\u20136.2)\n* Spinal Fluid IgG as a percentage of total protein: 15% (normal is 1\u201314%)\n* Spinal Fluid IgG Index: 1.1 (normal is 0\u20130.7)\n* Oligoclonal bands (proteins that can indicate inflammation in the central nervous system): Present.\n\nThe patient was discharged to go home. \n\nThe patient stated that her symptoms went away within one month. She did not return for her scheduled follow-up MRI of the neck spine.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Numbness on the left side of the body.",
+            "label": "supported",
+            "evidence": "Left hemibody numbness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A 44-year-old right-handed female woke up on July 29, 1993, with numbness on the entire left side of her body.",
+            "label": "supported",
+            "evidence": "This 44y/o RHF awoke on 7/29/93 with left hemibody numbness",
+            "severity": "minor"
+          },
+          {
+            "claim": "She did not have tingling, weakness, trouble with balance, or changes in her vision or thinking.",
+            "label": "supported",
+            "evidence": "without tingling, weakness, ataxia, visual or mental status change.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her symptoms did not get worse until July 7, 1993 (note: date as written in source), when she noticed her right hand felt stiff and clumsy.",
+            "label": "supported",
+            "evidence": "She had no progression of her symptoms until 7/7/93 when she notices her right hand was stiff and clumsy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "At the same time, she started leaning to the right when she walked.",
+            "label": "supported",
+            "evidence": "She coincidentally began listing to the right when walking.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She reported no recent colds or flu-like illnesses and no personal history of multiple sclerosis (a disease that affects the brain and spinal cord).",
+            "label": "supported",
+            "evidence": "She denied any recent colds/flu-like illness or history of multiple sclerosis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She also reported no history of Lhermitte\u2019s sign (an electric shock sensation down the spine) or Uhthoff\u2019s phenomenon (worsening of symptoms with heat).",
+            "label": "supported",
+            "evidence": "She denied symptoms of Lhermitte's or Uhthoff's phenomena.",
+            "severity": "minor"
+          },
+          {
+            "claim": "None.",
+            "label": "supported",
+            "evidence": "none.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Bronchitis (lung inflammation) twice in the past year, with the last episode 2 months ago.",
+            "label": "supported",
+            "evidence": "Bronchitis twice in past year (last 2 months ago).",
+            "severity": "minor"
+          },
+          {
+            "claim": "Father: Has high blood pressure and a history of strokes at ages 45 and 80; he is currently 82 years old.",
+            "label": "supported",
+            "evidence": "Father with HTN and h/o strokes at ages 45 and 80; now 82 years old.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Mother: Has diabetes and is 80 years old.",
+            "label": "supported",
+            "evidence": "Mother has DM and is age 80.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Does not use tobacco, alcohol, or illegal drugs.",
+            "label": "supported",
+            "evidence": "Denies Tobacco/ETOH/illicit drug use.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Blood Pressure: 112/76",
+            "label": "supported",
+            "evidence": "BP112/76",
+            "severity": "minor"
+          },
+          {
+            "claim": "Heart Rate: 52 beats per minute",
+            "label": "supported",
+            "evidence": "HR52",
+            "severity": "minor"
+          },
+          {
+            "claim": "Breathing Rate: 16 breaths per minute",
+            "label": "supported",
+            "evidence": "RR16",
+            "severity": "minor"
+          },
+          {
+            "claim": "Temperature: 36.8\u00b0C",
+            "label": "supported",
+            "evidence": "36.8C",
+            "severity": "minor"
+          },
+          {
+            "claim": "Mental Status: Normal.",
+            "label": "supported",
+            "evidence": "MS: unremarkable.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Cranial Nerves (Nerves of the head and face): Normal.",
+            "label": "supported",
+            "evidence": "CN: unremarkable.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Muscle strength was normal (rated 5/5) everywhere, except for slowed fine motor movements in the right hand.",
+            "label": "supported",
+            "evidence": "5/5 strength throughout except for slowing of right hand fine motor movement.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Muscle tone was slightly increased in the right upper and right lower extremities.",
+            "label": "supported",
+            "evidence": "There was mildly increased muscle tone in the RUE and RLE.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Reduced pinprick sensation on the left side below the T2 level (upper chest area), and some abnormal or unpleasant sensations (dysesthesias) on the left side below the L1 level (lower back/groin area).",
+            "label": "supported",
+            "evidence": "decreased PP below T2 level on left and some dysesthesias below L1 on the left.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Positive rebound test in the right upper extremity (difficulty stopping movement when resistance is suddenly released).",
+            "label": "supported",
+            "evidence": "positive rebound in RUE.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Station and Gait (Standing and Walking): Normal.",
+            "label": "supported",
+            "evidence": "Station/Gait: unremarkable.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Brisk (rated 3+/3) in all four limbs.",
+            "label": "supported",
+            "evidence": "Reflexes: 3+/3 throughout all four extremities.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Plantar responses (toe reflexes when the sole of the foot is stroked) were normal (flexor) on both sides.",
+            "label": "supported",
+            "evidence": "Plantar responses were flexor, bilaterally.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Rectal Exam: Not performed.",
+            "label": "supported",
+            "evidence": "Rectal exam not done.",
+            "severity": "minor"
+          },
+          {
+            "claim": "General Exam: Reported as \"normal.\"",
+            "label": "supported",
+            "evidence": "Gen exam reportedly \"normal.\"",
+            "severity": "minor"
+          },
+          {
+            "claim": "Blood tests (GS, CBC, PT, PTT, ESR, Serum SSA/SSB/dsDNA, and B12) were all normal.",
+            "label": "supported",
+            "evidence": "GS, CBC, PT, PTT, ESR, Serum SSA/SSB/dsDNA, B12 were all normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An MRI scan of the neck spine (C-spine) on July 14, 1993, showed an abnormal area within the right side of the spinal cord at the C4-6 levels.",
+            "label": "supported",
+            "evidence": "MRI C-spine, 7/145/93, showed an area of decreased T1 and increased T2 signal at the C4-6 levels within the right lateral spinal cord.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This spot lit up when a contrast dye called gadolinium was used.",
+            "label": "supported",
+            "evidence": "The lesion appeared intramedullary and eccentric, and peripherally enhanced with gadolinium.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A lumbar puncture (spinal tap) on July 16, 1993, showed Red Blood Cells: 0",
+            "label": "supported",
+            "evidence": "Lumbar puncture, 7/16/93, revealed the following CSF analysis results: RBC 0",
+            "severity": "minor"
+          },
+          {
+            "claim": "White Blood Cells: 1 (a lymphocyte, which is a type of infection-fighting cell)",
+            "label": "supported",
+            "evidence": "WBC 1 (lymphocyte)",
+            "severity": "minor"
+          },
+          {
+            "claim": "Protein: 28 mg/dl",
+            "label": "supported",
+            "evidence": "Protein 28mg/dl",
+            "severity": "minor"
+          },
+          {
+            "claim": "Glucose (sugar): 62 mg/dl",
+            "label": "supported",
+            "evidence": "Glucose 62mg/dl",
+            "severity": "minor"
+          },
+          {
+            "claim": "Spinal Fluid Albumin: 16 (normal is 14\u201320)",
+            "label": "supported",
+            "evidence": "CSF Albumin 16 (normal 14-20)",
+            "severity": "minor"
+          },
+          {
+            "claim": "Blood Albumin: 4520 (normal is 3150\u20134500)",
+            "label": "supported",
+            "evidence": "Serum Albumin 4520 (normal 3150-4500)",
+            "severity": "minor"
+          },
+          {
+            "claim": "Spinal Fluid IgG (an antibody): 4.1 mg/dl (normal is 0\u20136.2)",
+            "label": "supported",
+            "evidence": "CSF IgG 4.1mg/dl (normal 0-6.2)",
+            "severity": "minor"
+          },
+          {
+            "claim": "Spinal Fluid IgG as a percentage of total protein: 15% (normal is 1\u201314%)",
+            "label": "supported",
+            "evidence": "CSF IgG, % total CSF protein 15% (normal 1-14%)",
+            "severity": "minor"
+          },
+          {
+            "claim": "Spinal Fluid IgG Index: 1.1 (normal is 0\u20130.7)",
+            "label": "supported",
+            "evidence": "CSF IgG index 1.1 (normal 0-0.7)",
+            "severity": "minor"
+          },
+          {
+            "claim": "Oligoclonal bands (proteins that can indicate inflammation in the central nervous system): Present.",
+            "label": "supported",
+            "evidence": "Oligoclonal bands were present.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient was discharged to go home.",
+            "label": "supported",
+            "evidence": "She was discharged home.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient stated that her symptoms went away within one month.",
+            "label": "supported",
+            "evidence": "The patient claimed her symptoms resolved within one month.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She did not return for her scheduled follow-up MRI of the neck spine.",
+            "label": "supported",
+            "evidence": "She did not return for a scheduled follow-up MRI C-spine.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 32,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "ValueError: Verifier validation failed: omissions reference unknown fact numbers | cause: None",
+  "atoms": [
+    {
+      "text": "Left hemibody numbness.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "Left hemibody numbness.",
+      "fact_id": "F001",
+      "char_start": 5,
+      "char_end": 28
+    },
+    {
+      "text": "without tingling, weakness, ataxia, visual or mental status change",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "without tingling, weakness, ataxia, visual or mental status change.",
+      "fact_id": "F002",
+      "char_start": 94,
+      "char_end": 161
+    },
+    {
+      "text": "She had no progression of her symptoms until 7/7/93 when she notices her right hand was stiff and clumsy.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "She had no progression of her symptoms until 7/7/93 when she notices her right hand was stiff and clumsy.",
+      "fact_id": "F003",
+      "char_start": 162,
+      "char_end": 267
+    },
+    {
+      "text": "She coincidentally began listing to the right when walking.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "She coincidentally began listing to the right when walking.",
+      "fact_id": "F004",
+      "char_start": 268,
+      "char_end": 327
+    },
+    {
+      "text": "She denied any recent colds/flu-like illness or history of multiple sclerosis.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "She denied any recent colds/flu-like illness or history of multiple sclerosis.",
+      "fact_id": "F005",
+      "char_start": 328,
+      "char_end": 406
+    },
+    {
+      "text": "She denied symptoms of Lhermitte's or Uhthoff's phenomena.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "She denied symptoms of Lhermitte's or Uhthoff's phenomena.",
+      "fact_id": "F006",
+      "char_start": 407,
+      "char_end": 465
+    },
+    {
+      "text": "none.",
+      "type": "medication",
+      "assertion": "absent",
+      "source_quote": "none.",
+      "fact_id": "F007",
+      "char_start": 473,
+      "char_end": 478
+    },
+    {
+      "text": "Bronchitis twice in past year",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "Bronchitis twice in past year",
+      "fact_id": "F008",
+      "char_start": 487,
+      "char_end": 516
+    },
+    {
+      "text": "Father with HTN and h/o strokes at ages 45 and 80",
+      "type": "diagnosis",
+      "assertion": "family",
+      "source_quote": "Father with HTN and h/o strokes at ages 45 and 80",
+      "fact_id": "F009",
+      "char_start": 544,
+      "char_end": 593
+    },
+    {
+      "text": "Mother has DM",
+      "type": "diagnosis",
+      "assertion": "family",
+      "source_quote": "Mother has DM",
+      "fact_id": "F010",
+      "char_start": 613,
+      "char_end": 626
+    },
+    {
+      "text": "Denies Tobacco/ETOH/illicit drug use.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "Denies Tobacco/ETOH/illicit drug use.",
+      "fact_id": "F011",
+      "char_start": 648,
+      "char_end": 685
+    },
+    {
+      "text": "BP112/76",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "BP112/76",
+      "fact_id": "F012",
+      "char_start": 693,
+      "char_end": 701
+    },
+    {
+      "text": "HR52",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "HR52",
+      "fact_id": "F013",
+      "char_start": 702,
+      "char_end": 706
+    },
+    {
+      "text": "RR16",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "RR16",
+      "fact_id": "F014",
+      "char_start": 707,
+      "char_end": 711
+    },
+    {
+      "text": "36.8C",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "36.8C",
+      "fact_id": "F015",
+      "char_start": 712,
+      "char_end": 717
+    },
+    {
+      "text": "5/5 strength throughout except for slowing of right hand fine motor movement.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "5/5 strength throughout except for slowing of right hand fine motor movement.",
+      "fact_id": "F016",
+      "char_start": 761,
+      "char_end": 838
+    },
+    {
+      "text": "There was mildly increased muscle tone in the RUE and RLE.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "There was mildly increased muscle tone in the RUE and RLE.",
+      "fact_id": "F017",
+      "char_start": 839,
+      "char_end": 897
+    },
+    {
+      "text": "decreased PP below T2 level on left and some dysesthesias below L1 on the left.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "decreased PP below T2 level on left and some dysesthesias below L1 on the left.",
+      "fact_id": "F018",
+      "char_start": 907,
+      "char_end": 986
+    },
+    {
+      "text": "positive rebound in RUE.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "positive rebound in RUE.",
+      "fact_id": "F019",
+      "char_start": 994,
+      "char_end": 1018
+    },
+    {
+      "text": "3+/3 throughout all four extremities.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "3+/3 throughout all four extremities.",
+      "fact_id": "F020",
+      "char_start": 1057,
+      "char_end": 1094
+    },
+    {
+      "text": "Plantar responses were flexor, bilaterally.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "Plantar responses were flexor, bilaterally.",
+      "fact_id": "F021",
+      "char_start": 1095,
+      "char_end": 1138
+    },
+    {
+      "text": "RBC 0",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "RBC 0",
+      "fact_id": "F022",
+      "char_start": 1564,
+      "char_end": 1569
+    },
+    {
+      "text": "WBC 1 (lymphocyte)",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "WBC 1 (lymphocyte)",
+      "fact_id": "F023",
+      "char_start": 1571,
+      "char_end": 1589
+    },
+    {
+      "text": "Protein 28mg/dl",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Protein 28mg/dl",
+      "fact_id": "F024",
+      "char_start": 1591,
+      "char_end": 1606
+    },
+    {
+      "text": "Glucose 62mg/dl",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Glucose 62mg/dl",
+      "fact_id": "F025",
+      "char_start": 1608,
+      "char_end": 1623
+    },
+    {
+      "text": "CSF Albumin 16",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "CSF Albumin 16",
+      "fact_id": "F026",
+      "char_start": 1625,
+      "char_end": 1639
+    },
+    {
+      "text": "Serum Albumin 4520",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Serum Albumin 4520",
+      "fact_id": "F027",
+      "char_start": 1656,
+      "char_end": 1674
+    },
+    {
+      "text": "CSF IgG 4.1mg/dl",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "CSF IgG 4.1mg/dl",
+      "fact_id": "F028",
+      "char_start": 1695,
+      "char_end": 1711
+    },
+    {
+      "text": "CSF IgG, % total CSF protein 15%",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "CSF IgG, % total CSF protein 15%",
+      "fact_id": "F029",
+      "char_start": 1728,
+      "char_end": 1760
+    },
+    {
+      "text": "CSF IgG index 1.1",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "CSF IgG index 1.1",
+      "fact_id": "F030",
+      "char_start": 1777,
+      "char_end": 1794
+    },
+    {
+      "text": "Oligoclonal bands were present.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Oligoclonal bands were present.",
+      "fact_id": "F031",
+      "char_start": 1811,
+      "char_end": 1842
+    },
+    {
+      "text": "her symptoms resolved within one month.",
+      "type": "symptom",
+      "assertion": "past",
+      "source_quote": "The patient claimed her symptoms resolved within one month.",
+      "fact_id": "F032",
+      "char_start": 1868,
+      "char_end": 1927
+    }
+  ],
+  "draft": {
+    "simplified_text": "You had numbness on the left side of your body. You did not have tingling, weakness, ataxia, or changes in vision or mental status. Your symptoms did not progress until 7/7/93 when you noticed your right hand was stiff and clumsy. You also began leaning to the right when walking at the same time. You denied any recent colds or flu-like illness, and you denied a history of multiple sclerosis, which is a nervous system disease that affects your brain and spinal cord. You denied symptoms of Lhermitte's or Uhthoff's phenomena. You take none. You had bronchitis twice in the past year. Your father had HTN and a history of strokes at ages 45 and 80. Your mother has DM. You denied the use of tobacco, alcohol, or illicit drugs. Your blood pressure was BP112/76. Your heart rate was HR52. Your respiratory rate was RR16. Your temperature was 36.8C. You had 5/5 strength throughout, except for a slowing of fine motor movement in your right hand. You had mildly increased muscle tone in your right upper extremity and right lower extremity. You had decreased pinprick sensation below the T2 level on the left and some unusual sensations below L1 on the left. You had a positive rebound in your right upper extremity. You had 3+/3 reflexes throughout all four extremities. Your plantar responses were flexor on both sides. Your red blood cell count was 0. Your white blood cell count was 1, specifically a lymphocyte. Your protein level was 28mg/dl. Your glucose level was 62mg/dl. Your cerebrospinal fluid albumin was 16. Your serum albumin was 4520. Your cerebrospinal fluid immunoglobulin G was 4.1mg/dl. Your cerebrospinal fluid immunoglobulin G as a percentage of total cerebrospinal fluid protein was 15%. Your cerebrospinal fluid immunoglobulin G index was 1.1. Oligoclonal bands were present. Your symptoms resolved within one month in the past.",
+    "source_metadata": [
+      {
+        "title": "Multiple Sclerosis",
+        "url": "https://medlineplus.gov/multiplesclerosis.html",
+        "section": "topic-summary",
+        "text": "Multiple sclerosis (MS) is a nervous system disease that affects your brain and spinal cord. It damages the myelin sheath, the material that surrounds and protects your nerve cells. This damage slows down or blocks messages between your brain and your body, leading to the symptoms of MS. They can include: Visual disturbances Muscle weakness Trouble with coordination and balance Sensations such as numbness, prickling, or \"pins and needles\" Thinking and memory problems No one knows what causes MS. It may be an autoimmune disease, which happens when your immune system attacks healthy cells in your body by mistake. Multiple sclerosis affects women more than men. It often begins between the ages of 20 and 40. Usually, the disease is mild, but some people lose the ability to write, speak, or walk. There is no specific test for MS. Doctors use a medical history, physical exam, neurological exam, MRI, and other tests to diagnose it. There is no cure for MS, but medicines may slow it down and help control symptoms. Physical and occupational therapy may also help. NIH: National Institute of Neurological Disorders and Stroke"
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016",
+      "F017",
+      "F018",
+      "F019",
+      "F020",
+      "F021",
+      "F022",
+      "F023",
+      "F024",
+      "F025",
+      "F026",
+      "F027",
+      "F028",
+      "F029",
+      "F030",
+      "F031",
+      "F032"
+    ],
+    "review_warnings": [
+      "F001: 'Left hemibody numbness' had no reference block and was paraphrased.",
+      "F002: 'ataxia' had no reference block and was paraphrased.",
+      "F005: 'colds/flu-like illness' had no reference block and was paraphrased.",
+      "F006: 'Lhermitte's or Uhthoff's phenomena' had no reference block and was paraphrased.",
+      "F008: 'Bronchitis' had no reference block and was paraphrased.",
+      "F009: 'HTN' had no reference block and was paraphrased.",
+      "F010: 'DM' had no reference block and was paraphrased.",
+      "F011: 'Tobacco/ETOH/illicit drug use' had no reference block and was paraphrased.",
+      "F012: 'BP' had no reference block and was paraphrased.",
+      "F013: 'HR' had no reference block and was paraphrased.",
+      "F014: 'RR' had no reference block and was paraphrased.",
+      "F017: 'RUE' had no reference block and was paraphrased.",
+      "F017: 'RLE' had no reference block and was paraphrased.",
+      "F018: 'PP' had no reference block and was paraphrased.",
+      "F018: 'dysesthesias' had no reference block and was paraphrased.",
+      "F019: 'rebound' had no reference block and was paraphrased.",
+      "F019: 'RUE' had no reference block and was paraphrased.",
+      "F021: 'Plantar responses' had no reference block and was paraphrased.",
+      "F021: 'flexor' had no reference block and was paraphrased.",
+      "F021: 'bilaterally' had no reference block and was paraphrased.",
+      "F022: 'RBC' had no reference block and was paraphrased.",
+      "F023: 'WBC' had no reference block and was paraphrased.",
+      "F023: 'lymphocyte' had no reference block and was paraphrased.",
+      "F024: 'Protein' had no reference block and was paraphrased.",
+      "F025: 'Glucose' had no reference block and was paraphrased.",
+      "F026: 'CSF Albumin' had no reference block and was paraphrased.",
+      "F027: 'Serum Albumin' had no reference block and was paraphrased.",
+      "F028: 'CSF IgG' had no reference block and was paraphrased.",
+      "F029: 'CSF IgG, % total CSF protein' had no reference block and was paraphrased.",
+      "F030: 'CSF IgG index' had no reference block and was paraphrased.",
+      "F031: 'Oligoclonal bands' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You had numbness on the left side of your body. You did not have tingling, weakness, ataxia, or changes in vision or mental status. Your symptoms did not get worse until 7/7/93. Then, you noticed your right hand was stiff and clumsy. At the same time, you began leaning to the right when you walked. \n\nYou said no to recent colds or flu-like illness. You also said no to a history of multiple sclerosis. This is a nervous system disease that affects your brain and spinal cord. You did not have symptoms of Lhermitte's or Uhthoff's phenomena. You take no drugs. You had bronchitis twice in the past year. \n\nYour father had high blood pressure. He also had strokes at ages 45 and 80. Your mother has diabetes. You do not use tobacco, alcohol, or street drugs. \n\nYour blood pressure was 112/76. Your heart rate was 52. Your breathing rate was 16. Your temperature was 36.8C. \n\nYou had 5/5 strength everywhere. The only exception was a slow fine motor movement in your right hand. You had mildly increased muscle tone in your right arm and right leg. You had less feeling for pinpricks below the T2 level on the left. You had strange feelings below L1 on the left. You had a positive rebound in your right arm. You had 3+/3 reflexes in all four arms and legs. Your bottom foot responses were flexor on both sides. \n\nYour red blood cell count was 0. Your white blood cell count was 1, and it was a lymphocyte. Your protein level was 28 mg/dl. Your sugar level was 62 mg/dl. Your spinal fluid albumin was 16. Your blood serum albumin was 4520. Your spinal fluid immunoglobulin G was 4.1 mg/dl. Your spinal fluid immunoglobulin G as a part of total spinal fluid protein was 15%. Your spinal fluid immunoglobulin G index was 1.1. Oligoclonal bands were present. Your past symptoms went away within one month.",
+  "refiner": [],
+  "done": true
+}

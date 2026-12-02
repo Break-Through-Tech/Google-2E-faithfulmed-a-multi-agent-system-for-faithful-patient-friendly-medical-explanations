@@ -1,0 +1,1136 @@
+{
+  "id": "2214",
+  "note": "REASON FOR CONSULTATION: , Left hip fracture.,HISTORY OF PRESENT ILLNESS: , The patient is a pleasant 53-year-old female with a known history of sciatica, apparently presented to the emergency room due to severe pain in the left lower extremity and unable to bear weight. History was obtained from the patient. As per the history, she reported that she has been having back pain with left leg pain since past 4 weeks. She has been using a walker for ambulation due to disabling pain in her left thigh and lower back. She was seen by her primary care physician and was scheduled to go for MRI yesterday. However, she was walking and her right foot got caught on some type of rug leading to place excessive weight on her left lower extremity to prevent her fall. Since then, she was unable to ambulate. The patient called paramedics and was brought to the emergency room. She denied any history of fall. She reported that she stepped the wrong way causing the pain to become worse. She is complaining of severe pain in her lower extremity and back pain. Denies any tingling or numbness. Denies any neurological symptoms. Denies any bowel or bladder incontinence.,X-rays were obtained which were remarkable for left hip fracture. Orthopedic consultation was called for further evaluation and management. On further interview with the patient, it is noted that she has a history of malignant melanoma, which was diagnosed approximately 4 to 5 years ago. She underwent surgery at that time and subsequently, she was noted to have a spread to the lymphatic system and lymph nodes for which she underwent surgery in 3/2008.,PAST MEDICAL HISTORY: , Sciatica and melanoma.,PAST SURGICAL HISTORY: ,As discussed above, surgery for melanoma and hysterectomy.,ALLERGIES: , NONE.,SOCIAL HISTORY: , Denies any tobacco or alcohol use. She is divorced with 2 children. She lives with her son.,PHYSICAL EXAMINATION:,GENERAL: The patient is well developed, well nourished in mild distress secondary to left lower extremity and back pain.,MUSCULOSKELETAL: Examination of the left lower extremity, there is presence of apparent shortening and external rotation deformity. Tenderness to palpation is present. Leg rolling is positive for severe pain in the left proximal hip. Further examination of the spine is incomplete secondary to severe leg pain. She is unable to perform a straight leg raising. EHL/EDL 5/5. 2+ pulses are present distally. Calf is soft and nontender. Homans sign is negative. Sensation to light touch is intact.,IMAGING:, AP view of the hip is reviewed. Only 1 limited view is obtained. This is a poor quality x-ray with a lot of soft tissue shadow. This x-ray is significant for basicervical-type femoral neck fracture. Lesser trochanter is intact. This is a high intertrochanteric fracture/basicervical. There is presence of lytic lesion around the femoral neck, which is not well delineated on this particular x-ray. We need to order repeat x-rays including AP pelvis, femur, and knee.,LABS:, Have been reviewed.,ASSESSMENT: , The patient is a 53-year-old female with probable pathological fracture of the left proximal femur.,DISCUSSION AND PLAN: , Nature and course of the diagnosis has been discussed with the patient. Based on her presentation without any history of obvious fall or trauma and past history of malignant melanoma, this appears to be a pathological fracture of the left proximal hip. At the present time, I would recommend obtaining a bone scan and repeat x-rays, which will include AP pelvis, femur, hip including knee. She denies any pain elsewhere. She does have a past history of back pain and sciatica, but at the present time, this appears to be a metastatic bone lesion with pathological fracture. I have discussed the case with Dr. X and recommended oncology consultation.,With the above fracture and presentation, she needs a left hip hemiarthroplasty versus calcar hemiarthroplasty, cemented type. Indication, risk, and benefits of left hip hemiarthroplasty has been discussed with the patient, which includes, but not limited to bleeding, infection, nerve injury, blood vessel injury, dislocation early and late, persistent pain, leg length discrepancy, myositis ossificans, intraoperative fracture, prosthetic fracture, need for conversion to total hip replacement surgery, revision surgery, DVT, pulmonary embolism, risk of anesthesia, need for blood transfusion, and cardiac arrest. She understands above and is willing to undergo further procedure. The goal and the functional outcome have been explained. Further plan will be discussed with her once we obtain the bone scan and the radiographic studies. We will also await for the oncology feedback and clearance.,Thank you very much for allowing me to participate in the care of this patient. I will continue to follow up.",
+  "checks": {
+    "simplifier": {
+      "text": "You have a left hip fracture, which is a broken bone. You have a past history of sciatica, which is pain, weakness, numbness, or tingling that can start in the lower back and extend down your leg. You have been having back pain, which can range from a dull ache to a sharp pain, with left leg pain since past 4 weeks. You denied any history of fall. You are complaining of severe pain in your lower extremity and back pain. You deny any tingling or numbness. You deny any neurological symptoms. You deny any bowel or bladder incontinence, which is the loss of bladder control, or being unable to control urination. You have a left hip fracture, which is a broken bone. You have a past history of malignant melanoma, which is the most serious type of skin cancer. The condition had spread in the past to the lymphatic system, a network of tissues and organs, and lymph nodes, which are glands found throughout the lymph vessels. You have a past history of sciatica, which is pain, weakness, numbness, or tingling that can start in the lower back and extend down your leg, and melanoma, which is the most serious type of skin cancer. You had surgery for melanoma, which is the most serious type of skin cancer, and hysterectomy, which is surgery to remove the uterus. You deny any tobacco or alcohol use. You have an apparent shortening and external rotation deformity. Tenderness to palpation is present. Leg rolling is positive for severe pain in the left proximal hip. Your EHL/EDL is 5/5. 2+ pulses are present distally. Homans sign is negative. Sensation to light touch is intact. You have a basicervical-type femoral neck fracture. Your lesser trochanter is intact. This is a high intertrochanteric fracture/basicervical. There is presence of lytic lesion around the femoral neck. probable pathological fracture of the left proximal femur. This appears to be a pathological fracture of the left proximal hip. You deny any pain elsewhere. You have a past history of back pain, which can range from a dull ache to a sharp pain, and sciatica, which is pain, weakness, numbness, or tingling that can start in the lower back and extend down your leg. This appears to be a metastatic bone lesion with pathological fracture.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have a left hip fracture, which is a broken bone.",
+            "label": "supported",
+            "evidence": "Left hip fracture.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a past history of sciatica, which is pain, weakness, numbness, or tingling that can start in the lower back and extend down your leg.",
+            "label": "unsupported",
+            "evidence": "Sciatica and melanoma. When you have sciatica, you have pain, weakness, numbness, or tingling. It can start in the lower back and extend down your leg to your calf, foot, or even your toes.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have been having back pain, which can range from a dull ache to a sharp pain, with left leg pain since past 4 weeks.",
+            "label": "supported",
+            "evidence": "she reported that she has been having back pain with left leg pain since past 4 weeks. Back pain can range from a dull, constant ache to a sudden, sharp pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You denied any history of fall.",
+            "label": "supported",
+            "evidence": "She denied any history of fall.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are complaining of severe pain in your lower extremity and back pain.",
+            "label": "supported",
+            "evidence": "She is complaining of severe pain in her lower extremity and back pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny any tingling or numbness.",
+            "label": "supported",
+            "evidence": "Denies any tingling or numbness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny any neurological symptoms.",
+            "label": "supported",
+            "evidence": "Denies any neurological symptoms.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny any bowel or bladder incontinence, which is the loss of bladder control, or being unable to control urination.",
+            "label": "unsupported",
+            "evidence": "Denies any bowel or bladder incontinence. Urinary incontinence (UI) is the loss of bladder control, or being unable to control urination.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a left hip fracture, which is a broken bone.",
+            "label": "supported",
+            "evidence": "Left hip fracture.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a past history of malignant melanoma, which is the most serious type of skin cancer.",
+            "label": "unsupported",
+            "evidence": "she has a history of malignant melanoma. Melanoma is the most serious type of skin cancer.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The condition had spread in the past to the lymphatic system, a network of tissues and organs, and lymph nodes, which are glands found throughout the lymph vessels.",
+            "label": "unsupported",
+            "evidence": "spread to the lymphatic system and lymph nodes. The lymphatic system is a network of tissues and organs. Lymph nodes - glands found throughout the lymph vessels.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a past history of sciatica, which is pain, weakness, numbness, or tingling that can start in the lower back and extend down your leg, and melanoma, which is the most serious type of skin cancer.",
+            "label": "unsupported",
+            "evidence": "Sciatica and melanoma. When you have sciatica, you have pain, weakness, numbness, or tingling. It can start in the lower back and extend down your leg to your calf, foot, or even your toes. Melanoma is the most serious type of skin cancer.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had surgery for melanoma, which is the most serious type of skin cancer, and hysterectomy, which is surgery to remove the uterus.",
+            "label": "unsupported",
+            "evidence": "surgery for melanoma and hysterectomy. Melanoma is the most serious type of skin cancer. A hysterectomy is surgery to remove the uterus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny any tobacco or alcohol use.",
+            "label": "supported",
+            "evidence": "Denies any tobacco or alcohol use.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have an apparent shortening and external rotation deformity.",
+            "label": "supported",
+            "evidence": "presence of apparent shortening and external rotation deformity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Tenderness to palpation is present.",
+            "label": "supported",
+            "evidence": "Tenderness to palpation is present.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Leg rolling is positive for severe pain in the left proximal hip.",
+            "label": "supported",
+            "evidence": "Leg rolling is positive for severe pain in the left proximal hip.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your EHL/EDL is 5/5.",
+            "label": "supported",
+            "evidence": "EHL/EDL 5/5.",
+            "severity": "minor"
+          },
+          {
+            "claim": "2+ pulses are present distally.",
+            "label": "supported",
+            "evidence": "2+ pulses are present distally.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Homans sign is negative.",
+            "label": "supported",
+            "evidence": "Homans sign is negative.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Sensation to light touch is intact.",
+            "label": "supported",
+            "evidence": "Sensation to light touch is intact.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a basicervical-type femoral neck fracture.",
+            "label": "supported",
+            "evidence": "significant for basicervical-type femoral neck fracture.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your lesser trochanter is intact.",
+            "label": "supported",
+            "evidence": "Lesser trochanter is intact.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a high intertrochanteric fracture/basicervical.",
+            "label": "supported",
+            "evidence": "This is a high intertrochanteric fracture/basicervical.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is presence of lytic lesion around the femoral neck.",
+            "label": "supported",
+            "evidence": "There is presence of lytic lesion around the femoral neck",
+            "severity": "minor"
+          },
+          {
+            "claim": "probable pathological fracture of the left proximal femur.",
+            "label": "supported",
+            "evidence": "probable pathological fracture of the left proximal femur.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This appears to be a pathological fracture of the left proximal hip.",
+            "label": "supported",
+            "evidence": "this appears to be a pathological fracture of the left proximal hip.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny any pain elsewhere.",
+            "label": "supported",
+            "evidence": "She denies any pain elsewhere.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a past history of back pain, which can range from a dull ache to a sharp pain, and sciatica, which is pain, weakness, numbness, or tingling that can start in the lower back and extend down your leg.",
+            "label": "unsupported",
+            "evidence": "She does have a past history of back pain and sciatica. Back pain can range from a dull, constant ache to a sudden, sharp pain. Sciatica... pain, weakness, numbness, or tingling... start in the lower back and extend down your leg",
+            "severity": "minor"
+          },
+          {
+            "claim": "This appears to be a metastatic bone lesion with pathological fracture.",
+            "label": "supported",
+            "evidence": "this appears to be a metastatic bone lesion with pathological fracture.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.7666666666666667,
+        "omission_count": 0,
+        "total_facts": 30,
+        "addition_count": 7,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You have a broken bone in your left hip. You have a past history of sciatica. Sciatica is pain, weakness, numbness, or tingling that can start in your lower back and go down your leg. You have had back pain and left leg pain for the past 4 weeks. Back pain can go from a dull ache to a sharp pain. You said no to any history of a fall. You complain of severe pain in your lower limb and back pain. You say no to any tingling or numbness. You say no to any nerve symptoms. You say no to any bowel or bladder loss of control. Bladder loss of control means you cannot control peeing. You have a left hip fracture, which is a broken bone. You have a past history of malignant melanoma. This is the most serious type of skin cancer. The disease spread in the past to your lymphatic system and lymph nodes. The lymphatic system is a network of tissues and organs. Lymph nodes are glands found all through your lymph vessels. You have a past history of sciatica and melanoma. Sciatica is pain, weakness, numbness, or tingling that can start in your lower back and go down your leg. Melanoma is the most serious type of skin cancer. You had surgery for melanoma and a hysterectomy. A hysterectomy is surgery to take out the uterus. You say no to using tobacco or alcohol. Your left leg looks shorter and turned out. It is sore when touched. Leg rolling shows severe pain in your upper left hip. Your EHL/EDL score is 5/5. You have 2+ pulses far down the leg. The Homans sign is negative. You can still feel light touch. You have a basicervical-type femoral neck fracture. Your lesser trochanter is intact. This is a high intertrochanteric fracture or basicervical fracture. There is a lytic lesion around the femoral neck. This is likely a pathological fracture of your upper left thigh bone. This looks like a pathological fracture of your upper left hip. You say no to pain in any other spot. You have a past history of back pain and sciatica. Back pain can go from a dull ache to a sharp pain. Sciatica is pain, weakness, numbness, or tingling that can start in your lower back and go down your leg. This looks like a metastatic bone lesion with a pathological fracture.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have a broken bone in your left hip.",
+            "label": "supported",
+            "evidence": "Left hip fracture.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a past history of sciatica.",
+            "label": "supported",
+            "evidence": "history of sciatica",
+            "severity": "minor"
+          },
+          {
+            "claim": "Sciatica is pain, weakness, numbness, or tingling that can start in your lower back and go down your leg.",
+            "label": "background",
+            "evidence": "When you have sciatica, you have pain, weakness, numbness, or tingling. It can start in the lower back and extend down your leg to your calf, foot, or even your toes.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have had back pain and left leg pain for the past 4 weeks.",
+            "label": "supported",
+            "evidence": "she reported that she has been having back pain with left leg pain since past 4 weeks.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Back pain can go from a dull ache to a sharp pain.",
+            "label": "background",
+            "evidence": "Back pain can range from a dull, constant ache to a sudden, sharp pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You said no to any history of a fall.",
+            "label": "supported",
+            "evidence": "She denied any history of fall.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You complain of severe pain in your lower limb and back pain.",
+            "label": "supported",
+            "evidence": "She is complaining of severe pain in her lower extremity and back pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You say no to any tingling or numbness.",
+            "label": "supported",
+            "evidence": "Denies any tingling or numbness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You say no to any nerve symptoms.",
+            "label": "supported",
+            "evidence": "Denies any neurological symptoms.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You say no to any bowel or bladder loss of control.",
+            "label": "supported",
+            "evidence": "Denies any bowel or bladder incontinence.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Bladder loss of control means you cannot control peeing.",
+            "label": "background",
+            "evidence": "Urinary incontinence (UI) is the loss of bladder control, or being unable to control urination.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a left hip fracture, which is a broken bone.",
+            "label": "supported",
+            "evidence": "X-rays were obtained which were remarkable for left hip fracture.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a past history of malignant melanoma.",
+            "label": "supported",
+            "evidence": "she has a history of malignant melanoma, which was diagnosed approximately 4 to 5 years ago.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is the most serious type of skin cancer.",
+            "label": "unsupported",
+            "evidence": "Melanoma is the most serious type of skin cancer.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The disease spread in the past to your lymphatic system and lymph nodes.",
+            "label": "supported",
+            "evidence": "subsequently, she was noted to have a spread to the lymphatic system and lymph nodes",
+            "severity": "minor"
+          },
+          {
+            "claim": "The lymphatic system is a network of tissues and organs.",
+            "label": "background",
+            "evidence": "The lymphatic system is a network of tissues and organs.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Lymph nodes are glands found all through your lymph vessels.",
+            "label": "background",
+            "evidence": "Lymph nodes - glands found throughout the lymph vessels.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a past history of sciatica and melanoma.",
+            "label": "supported",
+            "evidence": "Sciatica and melanoma.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had surgery for melanoma and a hysterectomy.",
+            "label": "supported",
+            "evidence": "surgery for melanoma and hysterectomy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A hysterectomy is surgery to take out the uterus.",
+            "label": "background",
+            "evidence": "A hysterectomy is surgery to remove the uterus (womb).",
+            "severity": "minor"
+          },
+          {
+            "claim": "You say no to using tobacco or alcohol.",
+            "label": "supported",
+            "evidence": "Denies any tobacco or alcohol use.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your left leg looks shorter and turned out.",
+            "label": "supported",
+            "evidence": "apparent shortening and external rotation deformity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It is sore when touched.",
+            "label": "supported",
+            "evidence": "Tenderness to palpation is present.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Leg rolling shows severe pain in your upper left hip.",
+            "label": "supported",
+            "evidence": "Leg rolling is positive for severe pain in the left proximal hip.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your EHL/EDL score is 5/5.",
+            "label": "supported",
+            "evidence": "EHL/EDL 5/5.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have 2+ pulses far down the leg.",
+            "label": "supported",
+            "evidence": "2+ pulses are present distally.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The Homans sign is negative.",
+            "label": "supported",
+            "evidence": "Homans sign is negative.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You can still feel light touch.",
+            "label": "supported",
+            "evidence": "Sensation to light touch is intact.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a basicervical-type femoral neck fracture.",
+            "label": "supported",
+            "evidence": "This x-ray is significant for basicervical-type femoral neck fracture.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your lesser trochanter is intact.",
+            "label": "supported",
+            "evidence": "Lesser trochanter is intact.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a high intertrochanteric fracture or basicervical fracture.",
+            "label": "supported",
+            "evidence": "This is a high intertrochanteric fracture/basicervical.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a lytic lesion around the femoral neck.",
+            "label": "supported",
+            "evidence": "There is presence of lytic lesion around the femoral neck,",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is likely a pathological fracture of your upper left thigh bone.",
+            "label": "supported",
+            "evidence": "probable pathological fracture of the left proximal femur.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This looks like a pathological fracture of your upper left hip.",
+            "label": "supported",
+            "evidence": "this appears to be a pathological fracture of the left proximal hip.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You say no to pain in any other spot.",
+            "label": "supported",
+            "evidence": "She denies any pain elsewhere.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a past history of back pain and sciatica.",
+            "label": "supported",
+            "evidence": "She does have a past history of back pain and sciatica,",
+            "severity": "minor"
+          },
+          {
+            "claim": "This looks like a metastatic bone lesion with a pathological fracture.",
+            "label": "supported",
+            "evidence": "this appears to be a metastatic bone lesion with pathological fracture.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 20,
+            "fact": "Homans sign is negative.",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 0.972972972972973,
+        "omission_count": 1,
+        "total_facts": 30,
+        "addition_count": 7,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          20
+        ]
+      }
+    },
+    "baseline": {
+      "text": "Reason for Visit: Left hip fracture.\n\nHistory of Current Illness: A 53-year-old woman with a history of sciatica came to the emergency room with severe left leg pain and an inability to put weight on her leg. She reported having back pain and left leg pain for the past 4 weeks, and had been using a walker because of disabling pain in her left thigh and lower back. She was scheduled for an MRI yesterday through her primary care doctor. \n\nWhile walking, her right foot caught on a rug, causing her to put too much weight on her left leg to keep from falling. Since then, she has not been able to walk. She called paramedics and came to the emergency room. She stated she did not fall, but stepped the wrong way, which made her pain worse. She has severe left leg and back pain, but no tingling, numbness, other nerve symptoms, or loss of bowel or bladder control. \n\nX-rays showed a left hip fracture, and an orthopedic (bone and joint) specialist was called to help evaluate and manage her care. \n\nDuring the interview, she mentioned a history of malignant melanoma (a type of skin cancer) diagnosed about 4 to 5 years ago. She had surgery then, and later found out the cancer had spread to her lymph nodes, leading to another surgery in March 2008.\n\nPast Medical History: Sciatica and melanoma.\n\nPast Surgical History: Surgeries for melanoma and a hysterectomy (removal of the uterus).\n\nAllergies: None.\n\nSocial History: Does not use tobacco or alcohol. She is divorced, has 2 children, and lives with her son.\n\nPhysical Examination:\n- General: Well-nourished woman in mild distress from left leg and back pain.\n- Muscles and Bones: Her left leg appeared shortened and turned outward. She had tenderness when touched, and rolling her leg caused severe pain in her upper left hip. Her spine could not be fully examined because of severe leg pain, and she could not lift her straight leg. Muscle strength in her foot was normal (5/5), pulses in her foot were normal (2+), her calf was soft and not tender, a test for blood clots in the calf (Homans sign) was negative, and light touch feeling was normal.\n\nImaging: An initial X-ray of the hip was of poor quality, but showed a specific type of upper hip fracture (a basicervical femoral neck fracture / high intertrochanteric fracture), with the lesser trochanter intact. It also hinted at an abnormal area (lytic lesion) around the femoral neck, though it was not clear on this X-ray. Better repeat X-rays of the pelvis, thigh bone (femur), and knee need to be ordered.\n\nLabs: Reviewed.\n\nAssessment: A 53-year-old woman with a likely pathological fracture of the upper left thigh bone (femur). A \"pathological fracture\" is a break in a bone that has been weakened by a disease, such as cancer.\n\nDiscussion and Plan: The diagnosis was discussed with the patient. Because she did not have a major fall or trauma, and has a history of melanoma, this looks like a pathological fracture of the upper left hip caused by a cancer that may have spread to the bone (metastatic bone lesion), rather than her past back pain and sciatica. \n\nThe immediate plan is to:\n- Order a bone scan and repeat X-rays of the pelvis, thigh bone, hip, and knee.\n- Consult with an oncology (cancer) specialist, which was discussed with Dr. X.\n- Await feedback and clearance from the oncology team.\n\nTreatment Options and Risks: \nThe patient may need a type of hip replacement surgery called a left hip hemiarthroplasty or calcar hemiarthroplasty (cemented type). The goals, expected outcomes, and risks of this surgery were discussed with the patient. \n\nRisks of surgery include:\n- Bleeding and infection\n- Nerve or blood vessel injury\n- Early or late dislocation of the hip\n- Ongoing, persistent pain\n- Legs being different lengths\n- Bone forming in muscle tissue (myositis ossificans)\n- Breaking the bone during surgery or breaking the artificial part (prosthesis)\n- Needing to convert to a total hip replacement or a revision surgery later\n- Blood clots in the legs (DVT) or lungs (pulmonary embolism)\n- Risks of anesthesia, needing a blood transfusion, and cardiac arrest\n\nThe patient understands these risks and is willing to have the procedure. Further plans will be decided after getting the bone scan, new X-rays, and feedback from the cancer specialist.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Reason for Visit: Left hip fracture.",
+            "label": "supported",
+            "evidence": "REASON FOR CONSULTATION: , Left hip fracture.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A 53-year-old woman with a history of sciatica came to the emergency room with severe left leg pain and an inability to put weight on her leg.",
+            "label": "supported",
+            "evidence": "The patient is a pleasant 53-year-old female with a known history of sciatica, apparently presented to the emergency room due to severe pain in the left lower extremity and unable to bear weight.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She reported having back pain and left leg pain for the past 4 weeks, and had been using a walker because of disabling pain in her left thigh and lower back.",
+            "label": "supported",
+            "evidence": "As per the history, she reported that she has been having back pain with left leg pain since past 4 weeks. She has been using a walker for ambulation due to disabling pain in her left thigh and lower back.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She was scheduled for an MRI yesterday through her primary care doctor.",
+            "label": "supported",
+            "evidence": "She was seen by her primary care physician and was scheduled to go for MRI yesterday.",
+            "severity": "minor"
+          },
+          {
+            "claim": "While walking, her right foot caught on a rug, causing her to put too much weight on her left leg to keep from falling.",
+            "label": "supported",
+            "evidence": "However, she was walking and her right foot got caught on some type of rug leading to place excessive weight on her left lower extremity to prevent her fall.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Since then, she has not been able to walk.",
+            "label": "supported",
+            "evidence": "Since then, she was unable to ambulate.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She called paramedics and came to the emergency room.",
+            "label": "supported",
+            "evidence": "The patient called paramedics and was brought to the emergency room.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She stated she did not fall, but stepped the wrong way, which made her pain worse.",
+            "label": "supported",
+            "evidence": "She denied any history of fall. She reported that she stepped the wrong way causing the pain to become worse.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She has severe left leg and back pain, but no tingling, numbness, other nerve symptoms, or loss of bowel or bladder control.",
+            "label": "supported",
+            "evidence": "She is complaining of severe pain in her lower extremity and back pain. Denies any tingling or numbness. Denies any neurological symptoms. Denies any bowel or bladder incontinence.",
+            "severity": "minor"
+          },
+          {
+            "claim": "X-rays showed a left hip fracture, and an orthopedic (bone and joint) specialist was called to help evaluate and manage her care.",
+            "label": "supported",
+            "evidence": "X-rays were obtained which were remarkable for left hip fracture. Orthopedic consultation was called for further evaluation and management.",
+            "severity": "minor"
+          },
+          {
+            "claim": "During the interview, she mentioned a history of malignant melanoma (a type of skin cancer) diagnosed about 4 to 5 years ago.",
+            "label": "supported",
+            "evidence": "On further interview with the patient, it is noted that she has a history of malignant melanoma, which was diagnosed approximately 4 to 5 years ago.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She had surgery then, and later found out the cancer had spread to her lymph nodes, leading to another surgery in March 2008.",
+            "label": "supported",
+            "evidence": "She underwent surgery at that time and subsequently, she was noted to have a spread to the lymphatic system and lymph nodes for which she underwent surgery in 3/2008.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Past Medical History: Sciatica and melanoma.",
+            "label": "supported",
+            "evidence": "PAST MEDICAL HISTORY: , Sciatica and melanoma.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Past Surgical History: Surgeries for melanoma and a hysterectomy (removal of the uterus).",
+            "label": "supported",
+            "evidence": "PAST SURGICAL HISTORY: ,As discussed above, surgery for melanoma and hysterectomy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Allergies: None.",
+            "label": "supported",
+            "evidence": "ALLERGIES: , NONE.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Social History: Does not use tobacco or alcohol. She is divorced, has 2 children, and lives with her son.",
+            "label": "supported",
+            "evidence": "SOCIAL HISTORY: , Denies any tobacco or alcohol use. She is divorced with 2 children. She lives with her son.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Physical Examination: General: Well-nourished woman in mild distress from left leg and back pain.",
+            "label": "supported",
+            "evidence": "GENERAL: The patient is well developed, well nourished in mild distress secondary to left lower extremity and back pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Muscles and Bones: Her left leg appeared shortened and turned outward.",
+            "label": "supported",
+            "evidence": "MUSCULOSKELETAL: Examination of the left lower extremity, there is presence of apparent shortening and external rotation deformity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She had tenderness when touched, and rolling her leg caused severe pain in her upper left hip.",
+            "label": "supported",
+            "evidence": "Tenderness to palpation is present. Leg rolling is positive for severe pain in the left proximal hip.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her spine could not be fully examined because of severe leg pain, and she could not lift her straight leg.",
+            "label": "supported",
+            "evidence": "Further examination of the spine is incomplete secondary to severe leg pain. She is unable to perform a straight leg raising.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Muscle strength in her foot was normal (5/5), pulses in her foot were normal (2+), her calf was soft and not tender, a test for blood clots in the calf (Homans sign) was negative, and light touch feeling was normal.",
+            "label": "supported",
+            "evidence": "EHL/EDL 5/5. 2+ pulses are present distally. Calf is soft and nontender. Homans sign is negative. Sensation to light touch is intact.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Imaging: An initial X-ray of the hip was of poor quality, but showed a specific type of upper hip fracture (a basicervical femoral neck fracture / high intertrochanteric fracture), with the lesser trochanter intact.",
+            "label": "supported",
+            "evidence": "This is a poor quality x-ray with a lot of soft tissue shadow. This x-ray is significant for basicervical-type femoral neck fracture. Lesser trochanter is intact. This is a high intertrochanteric fracture/basicervical.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It also hinted at an abnormal area (lytic lesion) around the femoral neck, though it was not clear on this X-ray.",
+            "label": "supported",
+            "evidence": "There is presence of lytic lesion around the femoral neck, which is not well delineated on this particular x-ray.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Better repeat X-rays of the pelvis, thigh bone (femur), and knee need to be ordered.",
+            "label": "supported",
+            "evidence": "We need to order repeat x-rays including AP pelvis, femur, and knee.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Labs: Reviewed.",
+            "label": "unsupported",
+            "evidence": "LABS: , Have been reviewed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Assessment: A 53-year-old woman with a likely pathological fracture of the upper left thigh bone (femur).",
+            "label": "supported",
+            "evidence": "ASSESSMENT: , The patient is a 53-year-old female with probable pathological fracture of the left proximal femur.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A \"pathological fracture\" is a break in a bone that has been weakened by a disease, such as cancer.",
+            "label": "background",
+            "evidence": "Osteoporosis of the hip causes weak bones that break easily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Discussion and Plan: The diagnosis was discussed with the patient.",
+            "label": "supported",
+            "evidence": "DISCUSSION AND PLAN: , Nature and course of the diagnosis has been discussed with the patient.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Because she did not have a major fall or trauma, and has a history of melanoma, this looks like a pathological fracture of the upper left hip caused by a cancer that may have spread to the bone (metastatic bone lesion), rather than her past back pain and sciatica.",
+            "label": "supported",
+            "evidence": "Based on her presentation without any history of obvious fall or trauma and past history of malignant melanoma, this appears to be a pathological fracture of the left proximal hip. She does have a past history of back pain and sciatica, but at the present time, this appears to be a metastatic bone lesion with pathological fracture.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The immediate plan is to: - Order a bone scan and repeat X-rays of the pelvis, thigh bone, hip, and knee. - Consult with an oncology (cancer) specialist, which was discussed with Dr. X. - Await feedback and clearance from the oncology team.",
+            "label": "supported",
+            "evidence": "At the present time, I would recommend obtaining a bone scan and repeat x-rays, which will include AP pelvis, femur, hip including knee. I have discussed the case with Dr. X and recommended oncology consultation. We will also await for the oncology feedback and clearance.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Treatment Options and Risks: The patient may need a type of hip replacement surgery called a left hip hemiarthroplasty or calcar hemiarthroplasty (cemented type).",
+            "label": "supported",
+            "evidence": "With the above fracture and presentation, she needs a left hip hemiarthroplasty versus calcar hemiarthroplasty, cemented type.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The goals, expected outcomes, and risks of this surgery were discussed with the patient.",
+            "label": "supported",
+            "evidence": "Indication, risk, and benefits of left hip hemiarthroplasty has been discussed with the patient... The goal and the functional outcome have been explained.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Risks of surgery include: - Bleeding and infection - Nerve or blood vessel injury - Early or late dislocation of the hip - Ongoing, persistent pain - Legs being different lengths - Bone forming in muscle tissue (myositis ossificans) - Breaking the bone during surgery or breaking the artificial part (prosthesis) - Needing to convert to a total hip replacement or a revision surgery later - Blood clots in the legs (DVT) or lungs (pulmonary embolism) - Risks of anesthesia, needing a blood transfusion, and cardiac arrest",
+            "label": "supported",
+            "evidence": "which includes, but not limited to bleeding, infection, nerve injury, blood vessel injury, dislocation early and late, persistent pain, leg length discrepancy, myositis ossificans, intraoperative fracture, prosthetic fracture, need for conversion to total hip replacement surgery, revision surgery, DVT, pulmonary embolism, risk of anesthesia, need for blood transfusion, and cardiac arrest.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient understands these risks and is willing to have the procedure.",
+            "label": "supported",
+            "evidence": "She understands above and is willing to undergo further procedure.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Further plans will be decided after getting the bone scan, new X-rays, and feedback from the cancer specialist.",
+            "label": "supported",
+            "evidence": "Further plan will be discussed with her once we obtain the bone scan and the radiographic studies. We will also await for the oncology feedback and clearance.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9714285714285714,
+        "omission_count": 0,
+        "total_facts": 30,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "atoms": [
+    {
+      "text": "Left hip fracture.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Left hip fracture.",
+      "fact_id": "F001",
+      "char_start": 27,
+      "char_end": 45
+    },
+    {
+      "text": "history of sciatica",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "history of sciatica",
+      "fact_id": "F002",
+      "char_start": 134,
+      "char_end": 153
+    },
+    {
+      "text": "she has been having back pain with left leg pain since past 4 weeks.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "she has been having back pain with left leg pain since past 4 weeks.",
+      "fact_id": "F003",
+      "char_start": 349,
+      "char_end": 417
+    },
+    {
+      "text": "She denied any history of fall.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "She denied any history of fall.",
+      "fact_id": "F004",
+      "char_start": 870,
+      "char_end": 901
+    },
+    {
+      "text": "She is complaining of severe pain in her lower extremity and back pain.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "She is complaining of severe pain in her lower extremity and back pain.",
+      "fact_id": "F005",
+      "char_start": 980,
+      "char_end": 1051
+    },
+    {
+      "text": "Denies any tingling or numbness.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "Denies any tingling or numbness.",
+      "fact_id": "F006",
+      "char_start": 1052,
+      "char_end": 1084
+    },
+    {
+      "text": "Denies any neurological symptoms.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "Denies any neurological symptoms.",
+      "fact_id": "F007",
+      "char_start": 1085,
+      "char_end": 1118
+    },
+    {
+      "text": "Denies any bowel or bladder incontinence.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "Denies any bowel or bladder incontinence.",
+      "fact_id": "F008",
+      "char_start": 1119,
+      "char_end": 1160
+    },
+    {
+      "text": "left hip fracture.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "remarkable for left hip fracture.",
+      "fact_id": "F009",
+      "char_start": 1193,
+      "char_end": 1226
+    },
+    {
+      "text": "history of malignant melanoma",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "history of malignant melanoma",
+      "fact_id": "F010",
+      "char_start": 1367,
+      "char_end": 1396
+    },
+    {
+      "text": "spread to the lymphatic system and lymph nodes",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "noted to have a spread to the lymphatic system and lymph nodes",
+      "fact_id": "F011",
+      "char_start": 1511,
+      "char_end": 1573
+    },
+    {
+      "text": "Sciatica and melanoma.",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "Sciatica and melanoma.",
+      "fact_id": "F012",
+      "char_start": 1641,
+      "char_end": 1663
+    },
+    {
+      "text": "surgery for melanoma and hysterectomy.",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "surgery for melanoma and hysterectomy.",
+      "fact_id": "F013",
+      "char_start": 1708,
+      "char_end": 1746
+    },
+    {
+      "text": "Denies any tobacco or alcohol use.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "Denies any tobacco or alcohol use.",
+      "fact_id": "F014",
+      "char_start": 1784,
+      "char_end": 1818
+    },
+    {
+      "text": "presence of apparent shortening and external rotation deformity.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "presence of apparent shortening and external rotation deformity.",
+      "fact_id": "F015",
+      "char_start": 2086,
+      "char_end": 2150
+    },
+    {
+      "text": "Tenderness to palpation is present.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "Tenderness to palpation is present.",
+      "fact_id": "F016",
+      "char_start": 2151,
+      "char_end": 2186
+    },
+    {
+      "text": "Leg rolling is positive for severe pain in the left proximal hip.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "Leg rolling is positive for severe pain in the left proximal hip.",
+      "fact_id": "F017",
+      "char_start": 2187,
+      "char_end": 2252
+    },
+    {
+      "text": "EHL/EDL 5/5.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "EHL/EDL 5/5.",
+      "fact_id": "F018",
+      "char_start": 2379,
+      "char_end": 2391
+    },
+    {
+      "text": "2+ pulses are present distally.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "2+ pulses are present distally.",
+      "fact_id": "F019",
+      "char_start": 2392,
+      "char_end": 2423
+    },
+    {
+      "text": "Homans sign is negative.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Homans sign is negative.",
+      "fact_id": "F021",
+      "char_start": 2452,
+      "char_end": 2476
+    },
+    {
+      "text": "Sensation to light touch is intact.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "Sensation to light touch is intact.",
+      "fact_id": "F022",
+      "char_start": 2477,
+      "char_end": 2512
+    },
+    {
+      "text": "basicervical-type femoral neck fracture.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "significant for basicervical-type femoral neck fracture.",
+      "fact_id": "F023",
+      "char_start": 2665,
+      "char_end": 2721
+    },
+    {
+      "text": "Lesser trochanter is intact.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Lesser trochanter is intact.",
+      "fact_id": "F024",
+      "char_start": 2722,
+      "char_end": 2750
+    },
+    {
+      "text": "This is a high intertrochanteric fracture/basicervical.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "This is a high intertrochanteric fracture/basicervical.",
+      "fact_id": "F025",
+      "char_start": 2751,
+      "char_end": 2806
+    },
+    {
+      "text": "There is presence of lytic lesion around the femoral neck",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "There is presence of lytic lesion around the femoral neck",
+      "fact_id": "F026",
+      "char_start": 2807,
+      "char_end": 2864
+    },
+    {
+      "text": "probable pathological fracture of the left proximal femur.",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "probable pathological fracture of the left proximal femur.",
+      "fact_id": "F027",
+      "char_start": 3072,
+      "char_end": 3130
+    },
+    {
+      "text": "this appears to be a pathological fracture of the left proximal hip.",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "this appears to be a pathological fracture of the left proximal hip.",
+      "fact_id": "F028",
+      "char_start": 3338,
+      "char_end": 3406
+    },
+    {
+      "text": "She denies any pain elsewhere.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "She denies any pain elsewhere.",
+      "fact_id": "F029",
+      "char_start": 3544,
+      "char_end": 3574
+    },
+    {
+      "text": "past history of back pain and sciatica",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "She does have a past history of back pain and sciatica",
+      "fact_id": "F030",
+      "char_start": 3575,
+      "char_end": 3629
+    },
+    {
+      "text": "this appears to be a metastatic bone lesion with pathological fracture.",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "this appears to be a metastatic bone lesion with pathological fracture.",
+      "fact_id": "F031",
+      "char_start": 3656,
+      "char_end": 3727
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have a left hip fracture, which is a broken bone. You have a past history of sciatica, which is pain, weakness, numbness, or tingling that can start in the lower back and extend down your leg. You have been having back pain, which can range from a dull ache to a sharp pain, with left leg pain since past 4 weeks. You denied any history of fall. You are complaining of severe pain in your lower extremity and back pain. You deny any tingling or numbness. You deny any neurological symptoms. You deny any bowel or bladder incontinence, which is the loss of bladder control, or being unable to control urination. You have a left hip fracture, which is a broken bone. You have a past history of malignant melanoma, which is the most serious type of skin cancer. The condition had spread in the past to the lymphatic system, a network of tissues and organs, and lymph nodes, which are glands found throughout the lymph vessels. You have a past history of sciatica, which is pain, weakness, numbness, or tingling that can start in the lower back and extend down your leg, and melanoma, which is the most serious type of skin cancer. You had surgery for melanoma, which is the most serious type of skin cancer, and hysterectomy, which is surgery to remove the uterus. You deny any tobacco or alcohol use. You have an apparent shortening and external rotation deformity. Tenderness to palpation is present. Leg rolling is positive for severe pain in the left proximal hip. Your EHL/EDL is 5/5. 2+ pulses are present distally. Homans sign is negative. Sensation to light touch is intact. You have a basicervical-type femoral neck fracture. Your lesser trochanter is intact. This is a high intertrochanteric fracture/basicervical. There is presence of lytic lesion around the femoral neck. probable pathological fracture of the left proximal femur. This appears to be a pathological fracture of the left proximal hip. You deny any pain elsewhere. You have a past history of back pain, which can range from a dull ache to a sharp pain, and sciatica, which is pain, weakness, numbness, or tingling that can start in the lower back and extend down your leg. This appears to be a metastatic bone lesion with pathological fracture.",
+    "source_metadata": [
+      {
+        "title": "Hip Injuries and Disorders",
+        "url": "https://medlineplus.gov/hipinjuriesanddisorders.html",
+        "section": "topic-summary",
+        "text": "However, playing sports, running, overuse, or falling can sometimes lead to hip injuries such as: Strains Bursitis Dislocations Fractures (broken bones) Certain diseases also lead to hip injuries or problems. Osteoarthritis can cause pain and limited motion. Osteoporosis of the hip causes weak bones that break easily. Both of these are common in older people. Another problem is hip dysplasia, where the ball at the end of the femur is loose in the hip socket. It can cause hip dislocation. Babies who have hip dysplasia are usually born with it, but sometimes they develop it later. Treatment for hip disorders may include rest, medicines, physical therapy, or surgery, including hip replacement ."
+      },
+      {
+        "title": "Sciatica",
+        "url": "https://medlineplus.gov/sciatica.html",
+        "section": "topic-summary",
+        "text": "Sciatica is a symptom of a problem with the sciatic nerve, the largest nerve in the body. It controls muscles in the back of your knee and lower leg and provides feeling to the back of your thigh, part of your lower leg, and the sole of your foot. When you have sciatica, you have pain, weakness, numbness, or tingling. It can start in the lower back and extend down your leg to your calf, foot, or even your toes. It's usually on only one side of your body. Causes of sciatica include: A ruptured intervertebral disk Narrowing of the spinal canal that puts pressure on the nerve, called spinal stenosis An injury such as a pelvic fracture. In many cases no cause can be found. Sometimes sciatica goes away on its own. Treatment, if needed, depends on the cause of the problem. It may include exercises, medicines, and surgery."
+      },
+      {
+        "title": "Back Pain",
+        "url": "https://medlineplus.gov/backpain.html",
+        "section": "topic-summary",
+        "text": "If you've ever groaned, \"Oh, my aching back!\", you are not alone. Back pain is one of the most common medical problems, affecting 8 out of 10 people at some point during their lives. Back pain can range from a dull, constant ache to a sudden, sharp pain. Acute back pain comes on suddenly and usually lasts from a few days to a few weeks. Back pain is called chronic if it lasts for more than three months. Most back pain goes away on its own, though it may take awhile. Taking over-the-counter pain relievers and resting can help. However, staying in bed for more than 1 or 2 days can make it worse. If your back pain is severe or doesn't improve after three days, you should call your health care provider. You should also get medical attention if you have back pain following an injury . Treatment for back pain depends on what kind of pain you have, and what is causing it. It may include hot or cold packs, exercise, medicines, injections, complementary treatments, and sometimes surgery. NIH: National Institute of Arthritis and Musculoskeletal and Skin Diseases"
+      },
+      {
+        "title": "Urinary Incontinence",
+        "url": "https://medlineplus.gov/urinaryincontinence.html",
+        "section": "topic-summary",
+        "text": "What is urinary incontinence (UI)? Urinary incontinence (UI) is the loss of bladder control, or being unable to control urination. It is a common condition. It can range from being a minor problem to something that greatly affects your daily life. In any case, it can get better with proper treatment. What are the types of urinary incontinence (UI)? There are several different types of UI. Each type has different symptoms and causes: Stress incontinence happens when stress or pressure on your bladder causes you to leak urine. This could be due to coughing, sneezing, laughing, lifting something heavy, or physical activity. Causes include weak pelvic floor muscles and the bladder being out of its normal position. Urge, or urgency, incontinence happens when you have a strong urge (need) to urinate, and some urine leaks out before you can make it to the toilet. It is often related to an overactive bladder . Urge incontinence is most common in older people. It can sometimes be a sign of a urinary tract infection (UTI) . It can also happen in some neurological conditions , such as multiple sclerosis and spinal cord injuries ."
+      },
+      {
+        "title": "Urinary Incontinence",
+        "url": "https://medlineplus.gov/urinaryincontinence.html",
+        "section": "topic-summary",
+        "text": "Overflow incontinence happens when your bladder doesn't empty all the way. This causes too much urine to stay in your bladder. Your bladder gets too full, and you leak urine. This form of UI is most common in men. Some of the causes include tumors, kidney stones , diabetes , and certain medicines. Functional incontinence happens when a physical or mental disability , trouble speaking , or some other problem keeps you from getting to the toilet in time. For example, someone with arthritis may have trouble unbuttoning his or her pants, or a person with Alzheimer's disease may not realize they need to plan to use the toilet. Mixed incontinence means that you have more than one type of incontinence. It's usually a combination of stress and urge incontinence. Transient incontinence is urine leakage that is caused by a temporary (transient) situation such as an infection or new medicine. Once the cause is removed, the incontinence goes away. Bedwetting refers to urine leakage during sleep. This is most common in children, but adults can also have it. Bedwetting is normal for many children. It is more common in boys."
+      },
+      {
+        "title": "Urinary Incontinence",
+        "url": "https://medlineplus.gov/urinaryincontinence.html",
+        "section": "topic-summary",
+        "text": "Are a man with prostate problems Have certain health problems, such as diabetes, obesity , or long-lasting constipation Are a smoker Have a birth defect that affects the structure of your urinary tract In children, bedwetting is more common in younger children, boys, and those whose parents wet the bed when they were children. How is urinary incontinence (UI) diagnosed? Your health care provider may use many tools to make a diagnosis: A medical history, which includes asking about your symptoms. Your provider may ask you to keep a bladder diary for a few days before your appointment. The bladder diary includes how much and when you drink liquids, when and how much you urinate, and whether you leak urine. A physical exam, which can include a rectal exam. Women may also get a pelvic exam. Urine and/or blood tests Bladder function tests Imaging tests What are the treatments for urinary incontinence (UI)? Treatment depends on the type and cause of your UI. You may need a combination of treatments."
+      },
+      {
+        "title": "Melanoma",
+        "url": "https://medlineplus.gov/melanoma.html",
+        "section": "topic-summary",
+        "text": "Melanoma is the most serious type of skin cancer . Often the first sign of melanoma is a change in the size, shape, color, or feel of a mole. Most melanomas have a black or black-blue area. Melanoma may also appear as a new mole. It may be black, abnormal, or \"ugly looking.\" Thinking of \"ABCDE\" can help you remember what to watch for: Asymmetry - the shape of one half does not match the other Border - the edges are ragged, blurred or irregular Color - the color is uneven and may include shades of black, brown and tan Diameter - there is a change in size, usually an increase Evolving - the mole has changed over the past few weeks or months Surgery is the first treatment of all stages of melanoma. Other treatments include chemotherapy and radiation, biologic, and targeted therapies. Biologic therapy boosts your body's own ability to fight cancer. Targeted therapy uses substances that attack cancer cells without harming normal cells. NIH: National Cancer Institute"
+      },
+      {
+        "title": "Lymphatic Diseases",
+        "url": "https://medlineplus.gov/lymphaticdiseases.html",
+        "section": "topic-summary",
+        "text": "The lymphatic system is a network of tissues and organs. It is made up of: Lymph - a fluid that contains white blood cells that defend against germs Lymph vessels - vessels that carry lymph throughout your body. They are different from blood vessels. Lymph nodes - glands found throughout the lymph vessels. Along with your spleen , these nodes are where white blood cells fight infection. Your bone marrow and thymus produce the cells in lymph. They are part of the system, too. The lymphatic system clears away infection and keeps your body fluids in balance. If it's not working properly, fluid builds in your tissues and causes swelling, called lymphedema . Other lymphatic system problems can include infections, blockage, and cancer ."
+      },
+      {
+        "title": "Hysterectomy",
+        "url": "https://medlineplus.gov/hysterectomy.html",
+        "section": "topic-summary",
+        "text": "What is a hysterectomy? A hysterectomy is surgery to remove the uterus (womb). The uterus is the place where a fetus grows during pregnancy. A hysterectomy treats problems like heavy bleeding, pain, or cancer in the uterus. After a hysterectomy, you no longer have menstrual periods and can't become pregnant. Sometimes the surgery also removes the ovaries and fallopian tubes. If you have both ovaries taken out, menopause symptoms will usually begin. What conditions does a hysterectomy treat? Hysterectomy is a major surgery. Your health care provider may suggest other treatment options first. These might include medicine, hormone therapy, or procedures to remove fibroids or stop heavy bleeding. Sometimes these won't help, or surgery might be the only option, depending on the condition that needs to be treated. Your provider might recommend a hysterectomy if you have: Fibroids , if you are near or past menopause, have large fibroids or very heavy bleeding. Endometriosis , that hasn't been cured by medicine or surgery. Uterine prolapse , which can happen after several vaginal births, menopause, or because of obesity. It is when the uterus drops into the vagina."
+      },
+      {
+        "title": "Hysterectomy",
+        "url": "https://medlineplus.gov/hysterectomy.html",
+        "section": "topic-summary",
+        "text": "Cancer , of the uterus , cervix , ovaries , or endometrium (the lining of the uterus). Vaginal bleeding , that is heavy or unusual and persists despite treatment. Chronic pelvic pain , which starts in the uterus. A hysterectomy is a last resort since it doesn't fix some pelvic pain. Adenomyosis , is a thickening of the walls of the uterus. A hysterectomy is only considered if pain is severe and no other treatments have worked. What are the different types of hysterectomies? Your provider will discuss the type of hysterectomy you need, depending on your condition. The different types of surgeries include: A total hysterectomy is the most common type and involves the removal of all the uterus, including the cervix. The ovaries and fallopian tubes may or may not be removed. A partial (subtotal or supracervical) hysterectomy removes just the upper part of the uterus. The cervix is left in place, and your ovaries may or may not be removed A radical hysterectomy removes all the uterus, cervix, and tissue on both sides of the cervix and the upper part of the vagina."
+      },
+      {
+        "title": "Hysterectomy",
+        "url": "https://medlineplus.gov/hysterectomy.html",
+        "section": "topic-summary",
+        "text": "This is most often used to treat certain types of cancer, such as cervical cancer. The fallopian tubes and ovaries may or may not be removed. What methods are used for a hysterectomy? A hysterectomy may be done several different ways. Your provider will determine the best method for the surgery based on your general health, the reason for the surgery, and other factors. Methods to perform a hysterectomy include: Abdominal hysterectomy. A cut is made in your lower abdomen (belly). Your provider may recommend this method if you have a large uterus or to check other pelvic organs for signs of disease. This surgery has a longer recovery time than the others. Vaginal hysterectomy. A small cut is made in your vagina. This may not be an option if you have very large fibroids. Laparoscopic hysterectomy. Uses an instrument with a thin, lighted tube and an attached camera. This helps your provider see your pelvic organs. Small cuts are made in either your abdomen (belly) or vagina. This is not an option for all types of uterine fibroids. Robotic surgery."
+      },
+      {
+        "title": "Alcohol",
+        "url": "https://medlineplus.gov/alcohol.html",
+        "section": "topic-summary",
+        "text": "Some people should not drink alcohol at all, including those who: Are in recovery from an alcohol use disorder (AUD) Are unable to control the amount they drink Are under age 21 Are pregnant or trying to become pregnant Are taking medicines that can interact with alcohol Have medical conditions that can get worse if you drink alcohol Are planning on driving Will be operating machinery or doing activities that require skill, coordination, and alertness If you have questions about whether it is safe for you to drink, talk with your health care provider. What is excessive drinking? Excessive drinking includes binge drinking and heavy alcohol use: Binge drinking is drinking so much at once that your blood alcohol concentration (BAC) level is 0.08% or more: For men, this usually happens after having 5 or more drinks within a few hours. For women, it is usually after about 4 or more drinks within a few hours. Heavy alcohol use means: For men, having more than 5 drinks on any day or more than 15 drinks per week."
+      },
+      {
+        "title": "Pregnancy and Substance Use",
+        "url": "https://medlineplus.gov/pregnancyandsubstanceuse.html",
+        "section": "topic-summary",
+        "text": "During pregnancy , there are many things you can do to keep yourself and your baby healthy. They include getting regular prenatal care , eating healthy , and staying active. But it's also very important to avoid substances that could be harmful to you and your baby, such as tobacco, alcohol, and drugs. Tobacco Smoking during pregnancy passes nicotine, carbon monoxide , and many other harmful chemicals to your baby. Nicotine is not only a health danger for you, but it can also damage your developing baby's brain and lungs. Carbon monoxide can keep the developing baby from getting enough oxygen. If you smoke while pregnant, it raises the risk of your baby being born too small , too early , or with birth defects . During the first year of life, there is a higher risk of your baby dying from sudden infant death syndrome (SIDS). And later in life, your child may be more likely to have health problems, such as asthma and obesity . Other tobacco products, including e-cigarettes , also contain nicotine and are not safe to use during pregnancy."
+      },
+      {
+        "title": "Alcohol Use Disorder (AUD) Treatment",
+        "url": "https://medlineplus.gov/alcoholusedisorderaudtreatment.html",
+        "section": "topic-summary",
+        "text": "What is an alcohol use disorder? An alcohol use disorder (AUD) is drinking that causes distress and harm. It is a medical condition in which you: Drink alcohol compulsively Can't control how much you drink Feel anxious, irritable, and/or stressed when you are not drinking An AUD can range from mild to severe, depending on the symptoms. Severe AUD is sometimes called alcoholism or alcohol dependence. What are the treatments for alcohol use disorder? Most people with an alcohol use disorder can benefit from some form of treatment. Medical treatments include medicines and behavioral therapies. For many people, using both types gives them the best results. People who are getting treatment for AUD may also find it helpful to go to a support group such as Alcoholics Anonymous (AA). If you have an AUD and a mental illness, it is important to get treatment for both. Some people may need intensive treatment for AUD. They may go to a residential treatment center for rehabilitation (rehab). Treatment there is highly structured. It usually includes several different kinds of behavioral therapies."
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016",
+      "F017",
+      "F018",
+      "F019",
+      "F021",
+      "F022",
+      "F023",
+      "F024",
+      "F025",
+      "F026",
+      "F027",
+      "F028",
+      "F029",
+      "F030",
+      "F031"
+    ],
+    "review_warnings": [
+      "F004: 'history of fall' had no reference block and was paraphrased.",
+      "F005: 'lower extremity' had no reference block and was paraphrased.",
+      "F006: 'tingling' had no reference block and was paraphrased.",
+      "F006: 'numbness' had no reference block and was paraphrased.",
+      "F007: 'neurological symptoms' had no reference block and was paraphrased.",
+      "F008: 'bowel' had no reference block and was paraphrased.",
+      "F010: 'malignant' had no reference block and was paraphrased.",
+      "F014: 'tobacco' had no reference block and was paraphrased.",
+      "F015: 'apparent shortening' had no reference block and was paraphrased.",
+      "F015: 'external rotation deformity' had no reference block and was paraphrased.",
+      "F016: 'Tenderness to palpation' had no reference block and was paraphrased.",
+      "F017: 'Leg rolling' had no reference block and was paraphrased.",
+      "F017: 'proximal hip' had no reference block and was paraphrased.",
+      "F018: 'EHL/EDL' had no reference block and was paraphrased.",
+      "F019: 'pulses' had no reference block and was paraphrased.",
+      "F019: 'distally' had no reference block and was paraphrased.",
+      "F021: 'Homans sign' had no reference block and was paraphrased.",
+      "F022: 'Sensation to light touch' had no reference block and was paraphrased.",
+      "F022: 'intact' had no reference block and was paraphrased.",
+      "F023: 'basicervical-type' had no reference block and was paraphrased.",
+      "F023: 'femoral neck fracture' had no reference block and was paraphrased.",
+      "F024: 'Lesser trochanter' had no reference block and was paraphrased.",
+      "F024: 'intact' had no reference block and was paraphrased.",
+      "F025: 'high intertrochanteric fracture' had no reference block and was paraphrased.",
+      "F025: 'basicervical' had no reference block and was paraphrased.",
+      "F026: 'lytic lesion' had no reference block and was paraphrased.",
+      "F026: 'femoral neck' had no reference block and was paraphrased.",
+      "F027: 'pathological fracture' had no reference block and was paraphrased.",
+      "F027: 'proximal femur' had no reference block and was paraphrased.",
+      "F027: lost the uncertainty: a possible fact became certain. Source wording used.",
+      "F028: 'pathological fracture' had no reference block and was paraphrased.",
+      "F028: 'left proximal hip' had no reference block and was paraphrased.",
+      "F029: 'pain elsewhere' had no reference block and was paraphrased.",
+      "F031: 'metastatic bone lesion' had no reference block and was paraphrased.",
+      "F031: 'pathological fracture' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You have a broken bone in your left hip. You have a past history of sciatica. Sciatica is pain, weakness, numbness, or tingling that can start in your lower back and go down your leg. You have had back pain and left leg pain for the past 4 weeks. Back pain can go from a dull ache to a sharp pain. You said no to any history of a fall. You complain of severe pain in your lower limb and back pain. You say no to any tingling or numbness. You say no to any nerve symptoms. You say no to any bowel or bladder loss of control. Bladder loss of control means you cannot control peeing. You have a left hip fracture, which is a broken bone. You have a past history of malignant melanoma. This is the most serious type of skin cancer. The disease spread in the past to your lymphatic system and lymph nodes. The lymphatic system is a network of tissues and organs. Lymph nodes are glands found all through your lymph vessels. You have a past history of sciatica and melanoma. Sciatica is pain, weakness, numbness, or tingling that can start in your lower back and go down your leg. Melanoma is the most serious type of skin cancer. You had surgery for melanoma and a hysterectomy. A hysterectomy is surgery to take out the uterus. You say no to using tobacco or alcohol. Your left leg looks shorter and turned out. It is sore when touched. Leg rolling shows severe pain in your upper left hip. Your EHL/EDL score is 5/5. You have 2+ pulses far down the leg. The Homans sign is negative. You can still feel light touch. You have a basicervical-type femoral neck fracture. Your lesser trochanter is intact. This is a high intertrochanteric fracture or basicervical fracture. There is a lytic lesion around the femoral neck. This is likely a pathological fracture of your upper left thigh bone. This looks like a pathological fracture of your upper left hip. You say no to pain in any other spot. You have a past history of back pain and sciatica. Back pain can go from a dull ache to a sharp pain. Sciatica is pain, weakness, numbness, or tingling that can start in your lower back and go down your leg. This looks like a metastatic bone lesion with a pathological fracture.",
+  "refiner": [],
+  "done": true
+}

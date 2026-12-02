@@ -1,0 +1,55 @@
+1. Int J Cardiol. 2016 Jan 15;203:318-24. doi: 10.1016/j.ijcard.2015.10.118. Epub
+ 2015 Oct 17.
+
+Isolated negative T waves in the general population is a powerful predicting 
+factor of cardiac mortality and coronary heart disease.
+
+Rollin A(1), Maury P(2), Kee F(3), Montaye M(4), Haas B(5), Yarnell J(3), 
+Arveiler D(6), Amouyel P(4), Evans A(3), Ducimetière P(7), Ferrières J(1), 
+Ruidavets JB(8).
+
+Author information:
+(1)Department of Cardiology B, Toulouse University Hospital (CHU), Toulouse, 
+France; Department of Epidemiology, Health Economics and Public Health, UMR1027 
+INSERM-University of Toulouse III, Toulouse University Hospital (CHU), Toulouse, 
+France.
+(2)Department of Cardiology B, Toulouse University Hospital (CHU), Toulouse, 
+France.
+(3)UK Clinical Research Collaboration (UKCRC) Centre of Excellence for Public 
+Health Research (NI), Queen's University of Belfast, Belfast, Ireland.
+(4)Department of Epidemiology and Public Health, INSERM UMR744, Pasteur 
+Institute of Lille, University Lille Nord de France - UDSL, Lille, France.
+(5)Department of Epidemiology and Public Health, EA 3430, FMTS, University of 
+Strasbourg, Strasbourg, France.
+(6)Department of Epidemiology and Public Health, EA 3430, FMTS, University of 
+Strasbourg, Strasbourg, France; Department of Public Health, Strasbourg 
+University Hospital, Strasbourg, France.
+(7)Université Paris Sud-XI, Villejuif, France.
+(8)Department of Epidemiology, Health Economics and Public Health, UMR1027 
+INSERM-University of Toulouse III, Toulouse University Hospital (CHU), Toulouse, 
+France. Electronic address: jean-bernard.ruidavets@univ-tlse3.fr.
+
+BACKGROUND: Isolated negative T waves (INTW) are considered a common and minor 
+electrocardiographic (ECG) abnormality. However, few recent studies have 
+associated the presence of INTW with an increased risk of all-causes and 
+cardiovascular mortalities. The aim was to evaluate the predictive value of INTW 
+for coronary heart disease (CHD) and all-cause mortality.
+METHODS: Between 1991 and 1994, 12-lead ECGs were recorded in a sample of 10,600 
+men (PRIME Study). Among them, 1284 (12.1%) were excluded because of major ECG 
+abnormalities at entry according to Minnesota code, a history of CHD or likely 
+ischemic chest pain on the Rose Questionnaire. INTW were found in 256 subjects 
+(2.74%). The primary outcome was myocardial infarction and angina pectoris after 
+a 10 year follow-up (9.6 ± 1.4). Secondary outcome was all causes of death.
+RESULTS: After multivariate adjustment, INTW < 1 mm in anterior or inferior 
+leads was associated with a higher risk of angina pectoris [HR 3.04 95% CI 
+(1.13-8.22) and HR 3.67 95% CI (1.35-9.96) respectively] and INTW ≥ 1 mm in 
+lateral or anterior leads were associated with a higher incidence of myocardial 
+infarction [HR 2.75, 95% CI (1.29-5.88) and HR 3.20 95% CI (1.68-6.09) 
+respectively]. The association of INTW ≥ 1 mm in leads V1 to V5 with mortality 
+remained highly significant [HR 3.17 95% CI (1.77-5.65)] after multivariate 
+adjustment.
+CONCLUSIONS: In middle-age men, INTW is associated with a 2 to 3-fold higher 
+risk of death, myocardial infarction and angina pectoris.
+
+DOI: 10.1016/j.ijcard.2015.10.118
+PMID: 26523363 [Indexed for MEDLINE]

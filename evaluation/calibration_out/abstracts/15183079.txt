@@ -1,0 +1,41 @@
+1. Life Sci. 2004 Jul 2;75(7):881-91. doi: 10.1016/j.lfs.2004.04.004.
+
+Amlodipine decreases fibrosis and cardiac hypertrophy in spontaneously 
+hypertensive rats: persistent effects after withdrawal.
+
+Sevilla MA(1), Voces F, Carrón R, Guerrero EI, Ardanaz N, San Román L, Arévalo 
+MA, Montero MJ.
+
+Author information:
+(1)Laboratorio de Farmacognosia y Farmacología, Facultad de Farmacia, 
+Departamento de Fisiología y Farmacología, Universidad de Salamanca, Campus 
+Miguel de Unamuno, Salamanca 37007, Spain.
+
+Our objective was to examine the effect of chronic treatment with amlodipine on 
+blood pressure, left ventricular hypertrophy, and fibrosis in spontaneously 
+hypertensive rats and the persistence of such an effect after drug withdrawal. 
+We investigated the effects of treatment with 2, 8 and 20 mg/kg/day of 
+amlodipine given orally for six months and at three months after drug 
+withdrawal. Systolic blood pressure was measured using the tail-cuff method. At 
+the end of the study period, the heart was excised, the left ventricle was 
+isolated, and the left ventricle weight/body weight ratio was calculated as a 
+left ventricular hypertrophy index. Fibrosis, expressed as collagen volume 
+fraction, was evaluated using an automated image-analysis system on sections 
+stained with Sirius red. Age-matched untreated Wistar-Kyoto and SHR were used as 
+normotensive and hypertensive controls, respectively. Systolic blood pressure 
+was reduced in the treated SHR in a dose-dependent way and after amlodipine 
+withdrawal it increased progressively, without reaching the values of the 
+hypertensive controls. Cardiac hypertrophy was reduced by 8 and 20 mg/kg/day 
+amlodipine, but when treatment was withdrawn only the group treated with 8 
+mg/kg/day maintained significant differences versus the hypertensive controls. 
+All three doses of amlodipine reduced cardiac fibrosis and this regression 
+persisted with the two highest doses after three months without treatment. We 
+concluded that antihypertensive treatment with amlodipine is accompanied by a 
+reduction in left ventricular hypertrophy and regression in collagen deposition. 
+Treatment was more effective in preventing fibrosis than in preventing 
+ventricular hypertrophy after drug withdrawal.
+
+Copyright 2004 Elsevier Inc.
+
+DOI: 10.1016/j.lfs.2004.04.004
+PMID: 15183079 [Indexed for MEDLINE]

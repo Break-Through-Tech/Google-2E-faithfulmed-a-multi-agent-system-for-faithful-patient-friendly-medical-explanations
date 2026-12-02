@@ -1,0 +1,774 @@
+{
+  "id": "751",
+  "note": "CLINICAL INDICATION: ,Normal stress test.,PROCEDURES PERFORMED:,1. Left heart cath.,2. Selective coronary angiography.,3. LV gram.,4. Right femoral arteriogram.,5. Mynx closure device.,PROCEDURE IN DETAIL: , The patient was explained about all the risks, benefits, and alternatives of this procedure. The patient agreed to proceed and informed consent was signed.,Both groins were prepped and draped in the usual sterile fashion. After local anesthesia with 2% lidocaine, a 6-French sheath was inserted in the right femoral artery. Left and right coronary angiography was performed using 6-French JL4 and 6-French 3DRC catheters. Then, LV gram was performed using 6-French pigtail catheter. Post LV gram, LV-to-aortic gradient was obtained. Then, the right femoral arteriogram was performed. Then, the Mynx closure device was used for hemostasis. There were no complications.,HEMODYNAMICS: , LVEDP was 9. There was no LV-to-aortic gradient.,CORONARY ANGIOGRAPHY:,1. Left main is normal. It bifurcates into LAD and left circumflex.,2. Proximal LAD at the origin of big diagonal, there is 50% to 60% calcified lesion present. Rest of the LAD free of disease.,3. Left circumflex is a large vessel and with minor plaque.,4. Right coronary is dominant and also has proximal 40% stenosis.,SUMMARY:,1. Nonobstructive coronary artery disease, LAD proximal at the origin of big diagonal has 50% to 60% stenosis, which is calcified.,2. RCA has 40% proximal stenosis.,3. Normal LV systolic function with LV ejection fraction of 60%.,PLAN: , We will treat with medical therapy. If the patient becomes symptomatic, we will repeat stress test. If there is ischemic event, the patient will need surgery for the LAD lesion. For the time being, we will continue with the medical therapy.,",
+  "checks": {
+    "simplifier": {
+      "text": "Your stress test, which looks at how your heart works during physical stress, was normal. You had a left heart cath, which is a procedure where a provider puts a tube into a blood vessel and threads it to your heart. You had selective coronary angiography. You had an LV gram. You had a right femoral arteriogram. You had a Mynx closure device. There were no complications. Your LVEDP was 9. There was no LV-to-aortic gradient. Your left main is normal. At your proximal LAD at the origin of big diagonal, there is a 50% to 60% calcified lesion present. The rest of the LAD is free of disease. Your left circumflex is a large vessel and has minor plaque. Your right coronary is dominant and also has a proximal 40% stenosis. You have nonobstructive coronary artery disease, which means a large coronary artery is narrowed by less than 50%, and your LAD proximal at the origin of big diagonal has a 50% to 60% stenosis that is calcified. Your RCA has a 40% proximal stenosis. You have normal LV systolic function with an LV ejection fraction of 60%. You will be treated with medical therapy. If you become symptomatic, your stress test will be repeated. If there is an ischemic event, you might need surgery for the LAD lesion. For the time being, you will continue with the medical therapy.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Your stress test, which looks at how your heart works during physical stress, was normal.",
+            "label": "supported",
+            "evidence": "Normal stress test.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a left heart cath, which is a procedure where a provider puts a tube into a blood vessel and threads it to your heart.",
+            "label": "supported",
+            "evidence": "1. Left heart cath.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had selective coronary angiography.",
+            "label": "supported",
+            "evidence": "2. Selective coronary angiography.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had an LV gram.",
+            "label": "supported",
+            "evidence": "3. LV gram.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a right femoral arteriogram.",
+            "label": "supported",
+            "evidence": "4. Right femoral arteriogram.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a Mynx closure device.",
+            "label": "supported",
+            "evidence": "5. Mynx closure device.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were no complications.",
+            "label": "supported",
+            "evidence": "There were no complications.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your LVEDP was 9.",
+            "label": "supported",
+            "evidence": "LVEDP was 9.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no LV-to-aortic gradient.",
+            "label": "supported",
+            "evidence": "There was no LV-to-aortic gradient.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your left main is normal.",
+            "label": "supported",
+            "evidence": "1. Left main is normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "At your proximal LAD at the origin of big diagonal, there is a 50% to 60% calcified lesion present.",
+            "label": "supported",
+            "evidence": "2. Proximal LAD at the origin of big diagonal, there is 50% to 60% calcified lesion present.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The rest of the LAD is free of disease.",
+            "label": "supported",
+            "evidence": "Rest of the LAD free of disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your left circumflex is a large vessel and has minor plaque.",
+            "label": "supported",
+            "evidence": "3. Left circumflex is a large vessel and with minor plaque.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your right coronary is dominant and also has a proximal 40% stenosis.",
+            "label": "supported",
+            "evidence": "4. Right coronary is dominant and also has proximal 40% stenosis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have nonobstructive coronary artery disease, which means a large coronary artery is narrowed by less than 50%, and your LAD proximal at the origin of big diagonal has a 50% to 60% stenosis that is calcified.",
+            "label": "supported",
+            "evidence": "1. Nonobstructive coronary artery disease, LAD proximal at the origin of big diagonal has 50% to 60% stenosis, which is calcified.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your RCA has a 40% proximal stenosis.",
+            "label": "supported",
+            "evidence": "2. RCA has 40% proximal stenosis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have normal LV systolic function with an LV ejection fraction of 60%.",
+            "label": "supported",
+            "evidence": "3. Normal LV systolic function with LV ejection fraction of 60%.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will be treated with medical therapy.",
+            "label": "supported",
+            "evidence": "We will treat with medical therapy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "If you become symptomatic, your stress test will be repeated.",
+            "label": "supported",
+            "evidence": "If the patient becomes symptomatic, we will repeat stress test.",
+            "severity": "minor"
+          },
+          {
+            "claim": "If there is an ischemic event, you might need surgery for the LAD lesion.",
+            "label": "supported",
+            "evidence": "If there is ischemic event, the patient will need surgery for the LAD lesion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "For the time being, you will continue with the medical therapy.",
+            "label": "supported",
+            "evidence": "For the time being, we will continue with the medical therapy.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 21,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "Your stress test was normal. It checked how your heart works when you are under physical stress. You had a left heart cath. This is a procedure where a provider puts a tube into a blood vessel and threads it to your heart. You had selective coronary angiography. You had an LV gram. You had a right femoral arteriogram. You had a Mynx closure device. There were no problems. Your LVEDP was 9. There was no LV-to-aortic gradient. Your left main is normal. \n\nAt your proximal LAD at the origin of big diagonal, there is a 50% to 60% calcified lesion present. The rest of the LAD has no disease. Your left circumflex is a large vessel and has minor plaque. Your right coronary is dominant and also has a proximal 40% stenosis. \n\nYou have nonobstructive coronary artery disease. This means a large coronary artery is narrowed by less than 50%. Your LAD proximal at the origin of big diagonal has a 50% to 60% stenosis that is calcified. Your RCA has a 40% proximal stenosis. You have normal LV systolic function with an LV ejection fraction of 60%. \n\nYou will be treated with medical therapy. If you get symptoms, your stress test will be repeated. If there is an ischemic event, you might need surgery for the LAD lesion. For now, you will keep taking your medical therapy.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Your stress test was normal.",
+            "label": "supported",
+            "evidence": "CLINICAL INDICATION: ,Normal stress test.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It checked how your heart works when you are under physical stress.",
+            "label": "background",
+            "evidence": "Stress testing looks at how your heart works during physical stress.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a left heart cath.",
+            "label": "supported",
+            "evidence": "1. Left heart cath.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a procedure where a provider puts a tube into a blood vessel and threads it to your heart.",
+            "label": "background",
+            "evidence": "For the procedure, your provider puts a catheter (a long, thin, flexible tube) into a blood vessel in your arm, groin, or neck, and threads it to your heart.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had selective coronary angiography.",
+            "label": "supported",
+            "evidence": "2. Selective coronary angiography.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had an LV gram.",
+            "label": "supported",
+            "evidence": "3. LV gram.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a right femoral arteriogram.",
+            "label": "supported",
+            "evidence": "4. Right femoral arteriogram.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a Mynx closure device.",
+            "label": "supported",
+            "evidence": "5. Mynx closure device.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were no problems.",
+            "label": "supported",
+            "evidence": "There were no complications.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your LVEDP was 9.",
+            "label": "supported",
+            "evidence": "LVEDP was 9.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no LV-to-aortic gradient.",
+            "label": "supported",
+            "evidence": "There was no LV-to-aortic gradient.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your left main is normal.",
+            "label": "supported",
+            "evidence": "1. Left main is normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "At your proximal LAD at the origin of big diagonal, there is a 50% to 60% calcified lesion present.",
+            "label": "supported",
+            "evidence": "2. Proximal LAD at the origin of big diagonal, there is 50% to 60% calcified lesion present.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The rest of the LAD has no disease.",
+            "label": "supported",
+            "evidence": "Rest of the LAD free of disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your left circumflex is a large vessel and has minor plaque.",
+            "label": "supported",
+            "evidence": "3. Left circumflex is a large vessel and with minor plaque.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your right coronary is dominant and also has a proximal 40% stenosis.",
+            "label": "supported",
+            "evidence": "4. Right coronary is dominant and also has proximal 40% stenosis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have nonobstructive coronary artery disease.",
+            "label": "supported",
+            "evidence": "1. Nonobstructive coronary artery disease",
+            "severity": "minor"
+          },
+          {
+            "claim": "This means a large coronary artery is narrowed by less than 50%.",
+            "label": "background",
+            "evidence": "Nonobstructive CAD is when a large coronary artery is narrowed by less than 50%.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your LAD proximal at the origin of big diagonal has a 50% to 60% stenosis that is calcified.",
+            "label": "supported",
+            "evidence": "LAD proximal at the origin of big diagonal has 50% to 60% stenosis, which is calcified.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your RCA has a 40% proximal stenosis.",
+            "label": "supported",
+            "evidence": "2. RCA has 40% proximal stenosis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have normal LV systolic function with an LV ejection fraction of 60%.",
+            "label": "supported",
+            "evidence": "3. Normal LV systolic function with LV ejection fraction of 60%.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will be treated with medical therapy.",
+            "label": "supported",
+            "evidence": "We will treat with medical therapy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "If you get symptoms, your stress test will be repeated.",
+            "label": "supported",
+            "evidence": "If the patient becomes symptomatic, we will repeat stress test.",
+            "severity": "minor"
+          },
+          {
+            "claim": "If there is an ischemic event, you might need surgery for the LAD lesion.",
+            "label": "supported",
+            "evidence": "If there is ischemic event, the patient will need surgery for the LAD lesion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "For now, you will keep taking your medical therapy.",
+            "label": "supported",
+            "evidence": "For the time being, we will continue with the medical therapy.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 21,
+        "addition_count": 3,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**Why You Had the Test**\nYour stress test was normal, and doctors performed a heart procedure to look closer at your heart. \n\n**What Was Done**\nThe patient was told about the risks, benefits, and choices for the procedure and agreed to go ahead by signing a consent form. \n\nDoctors cleaned and prepped both groin areas. They numbed the skin with a medicine called lidocaine and placed a small tube (sheath) into the right groin artery. Special thin tubes (catheters) were used to take pictures of your heart arteries (coronary angiography). Pictures of the main pumping chamber of your heart (LV gram) were also taken, along with a measurement of pressures in the heart. \n\nAfterward, an X-ray picture of the right groin artery was taken. A special tool called a Mynx closure device was used to seal the artery and stop the bleeding. The procedure was done without any complications.\n\n**What the Pictures Showed**\n* **Coronary Arteries (Heart Blood Vessels):** \n  * The main left artery is normal and splits into two branches.\n  * One branch (the LAD) has a 50% to 60% narrowed spot (stenosis) that has calcium buildup near the start of a large side branch. The rest of this artery is free of disease.\n  * The other main branch (left circumflex) is a large blood vessel with a small amount of plaque.\n  * The right coronary artery (RCA) is dominant and has a 40% narrowed spot near the beginning.\n* **Overall Summary:** \n  * You have mild, non-blocking (nonobstructive) heart disease, including a 50% to 60% narrowed and calcified spot in the LAD artery and a 40% narrowed spot in the right coronary artery.\n  * Your heart's pumping function (left ventricular systolic function) is normal, with an ejection fraction of 60%. (An ejection fraction is the percentage of blood pumped out of the heart's main chamber with each beat; 60% is normal.)\n* **Pressures:** The pressure inside your main heart chamber (LVEDP) was 9, and there was no abnormal pressure difference between the heart chamber and the main aorta artery.\n\n**Plan**\n* You will be treated with medicine (medical therapy) for now.\n* If you develop symptoms, you will need to repeat a stress test. \n* If a stress test shows your heart muscle is not getting enough blood (an ischemic event), you will need surgery for the narrowed LAD artery. \n* For now, the plan is to continue with medication.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Your stress test was normal, and doctors performed a heart procedure to look closer at your heart.",
+            "label": "supported",
+            "evidence": "CLINICAL INDICATION: ,Normal stress test.,PROCEDURES PERFORMED:,1. Left heart cath.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient was told about the risks, benefits, and choices for the procedure and agreed to go ahead by signing a consent form.",
+            "label": "supported",
+            "evidence": "The patient was explained about all the risks, benefits, and alternatives of this procedure. The patient agreed to proceed and informed consent was signed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Doctors cleaned and prepped both groin areas.",
+            "label": "supported",
+            "evidence": "Both groins were prepped and draped in the usual sterile fashion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "They numbed the skin with a medicine called lidocaine and placed a small tube (sheath) into the right groin artery.",
+            "label": "supported",
+            "evidence": "After local anesthesia with 2% lidocaine, a 6-French sheath was inserted in the right femoral artery.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Special thin tubes (catheters) were used to take pictures of your heart arteries (coronary angiography).",
+            "label": "supported",
+            "evidence": "Left and right coronary angiography was performed using 6-French JL4 and 6-French 3DRC catheters.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Pictures of the main pumping chamber of your heart (LV gram) were also taken, along with a measurement of pressures in the heart.",
+            "label": "supported",
+            "evidence": "Then, LV gram was performed using 6-French pigtail catheter. Post LV gram, LV-to-aortic gradient was obtained.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Afterward, an X-ray picture of the right groin artery was taken.",
+            "label": "supported",
+            "evidence": "Then, the right femoral arteriogram was performed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A special tool called a Mynx closure device was used to seal the artery and stop the bleeding.",
+            "label": "supported",
+            "evidence": "Then, the Mynx closure device was used for hemostasis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The procedure was done without any complications.",
+            "label": "supported",
+            "evidence": "There were no complications.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The main left artery is normal and splits into two branches.",
+            "label": "supported",
+            "evidence": "1. Left main is normal. It bifurcates into LAD and left circumflex.",
+            "severity": "minor"
+          },
+          {
+            "claim": "One branch (the LAD) has a 50% to 60% narrowed spot (stenosis) that has calcium buildup near the start of a large side branch.",
+            "label": "supported",
+            "evidence": "2. Proximal LAD at the origin of big diagonal, there is 50% to 60% calcified lesion present.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The rest of this artery is free of disease.",
+            "label": "supported",
+            "evidence": "Rest of the LAD free of disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The other main branch (left circumflex) is a large blood vessel with a small amount of plaque.",
+            "label": "supported",
+            "evidence": "3. Left circumflex is a large vessel and with minor plaque.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The right coronary artery (RCA) is dominant and has a 40% narrowed spot near the beginning.",
+            "label": "supported",
+            "evidence": "4. Right coronary is dominant and also has proximal 40% stenosis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have mild, non-blocking (nonobstructive) heart disease, including a 50% to 60% narrowed and calcified spot in the LAD artery and a 40% narrowed spot in the right coronary artery.",
+            "label": "supported",
+            "evidence": "1. Nonobstructive coronary artery disease, LAD proximal at the origin of big diagonal has 50% to 60% stenosis, which is calcified.,2. RCA has 40% proximal stenosis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your heart's pumping function (left ventricular systolic function) is normal, with an ejection fraction of 60%.",
+            "label": "supported",
+            "evidence": "3. Normal LV systolic function with LV ejection fraction of 60%.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An ejection fraction is the percentage of blood pumped out of the heart's main chamber with each beat; 60% is normal.",
+            "label": "unsupported",
+            "evidence": "",
+            "severity": "minor"
+          },
+          {
+            "claim": "The pressure inside your main heart chamber (LVEDP) was 9, and there was no abnormal pressure difference between the heart chamber and the main aorta artery.",
+            "label": "supported",
+            "evidence": "HEMODYNAMICS: , LVEDP was 9. There was no LV-to-aortic gradient.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will be treated with medicine (medical therapy) for now.",
+            "label": "supported",
+            "evidence": "PLAN: , We will treat with medical therapy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "If you develop symptoms, you will need to repeat a stress test.",
+            "label": "supported",
+            "evidence": "If the patient becomes symptomatic, we will repeat stress test.",
+            "severity": "minor"
+          },
+          {
+            "claim": "If a stress test shows your heart muscle is not getting enough blood (an ischemic event), you will need surgery for the narrowed LAD artery.",
+            "label": "supported",
+            "evidence": "If there is ischemic event, the patient will need surgery for the LAD lesion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "For now, the plan is to continue with medication.",
+            "label": "supported",
+            "evidence": "For the time being, we will continue with the medical therapy.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9545454545454546,
+        "omission_count": 0,
+        "total_facts": 21,
+        "addition_count": 1,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "ConnectError: [Errno 8] nodename nor servname provided, or not known | cause: ConnectError(gaierror(8, 'nodename nor servname provided, or not known'))",
+  "atoms": [
+    {
+      "text": "Normal stress test.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Normal stress test.",
+      "fact_id": "F001",
+      "char_start": 22,
+      "char_end": 41
+    },
+    {
+      "text": "Left heart cath.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Left heart cath.",
+      "fact_id": "F002",
+      "char_start": 67,
+      "char_end": 83
+    },
+    {
+      "text": "Selective coronary angiography.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Selective coronary angiography.",
+      "fact_id": "F003",
+      "char_start": 87,
+      "char_end": 118
+    },
+    {
+      "text": "LV gram.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "LV gram.",
+      "fact_id": "F004",
+      "char_start": 122,
+      "char_end": 130
+    },
+    {
+      "text": "Right femoral arteriogram.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Right femoral arteriogram.",
+      "fact_id": "F005",
+      "char_start": 134,
+      "char_end": 160
+    },
+    {
+      "text": "Mynx closure device.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Mynx closure device.",
+      "fact_id": "F006",
+      "char_start": 164,
+      "char_end": 184
+    },
+    {
+      "text": "There were no complications.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "There were no complications.",
+      "fact_id": "F007",
+      "char_start": 847,
+      "char_end": 875
+    },
+    {
+      "text": "LVEDP was 9.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "LVEDP was 9.",
+      "fact_id": "F008",
+      "char_start": 892,
+      "char_end": 904
+    },
+    {
+      "text": "There was no LV-to-aortic gradient.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "There was no LV-to-aortic gradient.",
+      "fact_id": "F009",
+      "char_start": 905,
+      "char_end": 940
+    },
+    {
+      "text": "Left main is normal.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Left main is normal.",
+      "fact_id": "F010",
+      "char_start": 966,
+      "char_end": 986
+    },
+    {
+      "text": "Proximal LAD at the origin of big diagonal, there is 50% to 60% calcified lesion present.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Proximal LAD at the origin of big diagonal, there is 50% to 60% calcified lesion present.",
+      "fact_id": "F011",
+      "char_start": 1034,
+      "char_end": 1123
+    },
+    {
+      "text": "Rest of the LAD free of disease.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Rest of the LAD free of disease.",
+      "fact_id": "F012",
+      "char_start": 1124,
+      "char_end": 1156
+    },
+    {
+      "text": "Left circumflex is a large vessel and with minor plaque.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Left circumflex is a large vessel and with minor plaque.",
+      "fact_id": "F013",
+      "char_start": 1160,
+      "char_end": 1216
+    },
+    {
+      "text": "Right coronary is dominant and also has proximal 40% stenosis.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Right coronary is dominant and also has proximal 40% stenosis.",
+      "fact_id": "F014",
+      "char_start": 1220,
+      "char_end": 1282
+    },
+    {
+      "text": "Nonobstructive coronary artery disease, LAD proximal at the origin of big diagonal has 50% to 60% stenosis, which is calcified.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Nonobstructive coronary artery disease, LAD proximal at the origin of big diagonal has 50% to 60% stenosis, which is calcified.",
+      "fact_id": "F015",
+      "char_start": 1295,
+      "char_end": 1422
+    },
+    {
+      "text": "RCA has 40% proximal stenosis.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "RCA has 40% proximal stenosis.",
+      "fact_id": "F016",
+      "char_start": 1426,
+      "char_end": 1456
+    },
+    {
+      "text": "Normal LV systolic function with LV ejection fraction of 60%.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Normal LV systolic function with LV ejection fraction of 60%.",
+      "fact_id": "F017",
+      "char_start": 1460,
+      "char_end": 1521
+    },
+    {
+      "text": "We will treat with medical therapy.",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "We will treat with medical therapy.",
+      "fact_id": "F018",
+      "char_start": 1530,
+      "char_end": 1565
+    },
+    {
+      "text": "If the patient becomes symptomatic, we will repeat stress test.",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "If the patient becomes symptomatic, we will repeat stress test.",
+      "fact_id": "F019",
+      "char_start": 1566,
+      "char_end": 1629
+    },
+    {
+      "text": "If there is ischemic event, the patient will need surgery for the LAD lesion.",
+      "type": "procedure",
+      "assertion": "possible",
+      "source_quote": "If there is ischemic event, the patient will need surgery for the LAD lesion.",
+      "fact_id": "F020",
+      "char_start": 1630,
+      "char_end": 1707
+    },
+    {
+      "text": "For the time being, we will continue with the medical therapy.",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "For the time being, we will continue with the medical therapy.",
+      "fact_id": "F021",
+      "char_start": 1708,
+      "char_end": 1770
+    }
+  ],
+  "draft": {
+    "simplified_text": "Your stress test, which looks at how your heart works during physical stress, was normal. You had a left heart cath, which is a procedure where a provider puts a tube into a blood vessel and threads it to your heart. You had selective coronary angiography. You had an LV gram. You had a right femoral arteriogram. You had a Mynx closure device. There were no complications. Your LVEDP was 9. There was no LV-to-aortic gradient. Your left main is normal. At your proximal LAD at the origin of big diagonal, there is a 50% to 60% calcified lesion present. The rest of the LAD is free of disease. Your left circumflex is a large vessel and has minor plaque. Your right coronary is dominant and also has a proximal 40% stenosis. You have nonobstructive coronary artery disease, which means a large coronary artery is narrowed by less than 50%, and your LAD proximal at the origin of big diagonal has a 50% to 60% stenosis that is calcified. Your RCA has a 40% proximal stenosis. You have normal LV systolic function with an LV ejection fraction of 60%. You will be treated with medical therapy. If you become symptomatic, your stress test will be repeated. If there is an ischemic event, you might need surgery for the LAD lesion. For the time being, you will continue with the medical therapy.",
+    "source_metadata": [
+      {
+        "title": "Heart Health Tests",
+        "url": "https://medlineplus.gov/hearthealthtests.html",
+        "section": "topic-summary",
+        "text": "Wires connect the electrodes to a machine that records your heart's electrical activity. Stress Testing Stress testing looks at how your heart works during physical stress. It can help to diagnose coronary artery disease, and to check how severe it is. It can also check for other problems, including heart valve disease and heart failure. For the test, you exercise (or are given medicine if you are unable to exercise) to make your heart work hard and beat fast. While this is happening, you get an EKG and blood pressure monitoring. Before or after the test, you might also have an echocardiogram, or other imaging tests such as a nuclear scan . For the nuclear scan, you get an injection of a tracer (a radioactive substance), which travels to your heart. Special cameras detect the energy from the tracer to craeate pictures of your heart. You have pictures taken after you exercise, and then after you rest. NIH: National Heart, Lung, and Blood Institute"
+      },
+      {
+        "title": "Heart Health Tests",
+        "url": "https://medlineplus.gov/hearthealthtests.html",
+        "section": "topic-summary",
+        "text": "Heart diseases are the number one killer in the United States. They are also a major cause of disability . If you do have heart disease, it is important to find it early, when it is easier to treat. Blood tests and heart health tests can help find heart diseases or identify problems that can lead to heart diseases. There are several different types of heart health tests. Your health care provider will decide which test or tests you need, based on your symptoms (if any), risk factors , and medical history. Cardiac Catheterization Cardiac catheterization is a medical procedure used to diagnose and treat some heart conditions. For the procedure, your provider puts a catheter (a long, thin, flexible tube) into a blood vessel in your arm, groin, or neck, and threads it to your heart. The provider can use the catheter to: Do a coronary angiography. This involves putting a special type of dye in the catheter, so the dye can flow through your bloodstream to your heart. Then your provider takes x-rays of your heart."
+      },
+      {
+        "title": "Heart Health Tests",
+        "url": "https://medlineplus.gov/hearthealthtests.html",
+        "section": "topic-summary",
+        "text": "It can reveal signs of heart failure , as well as lung disorders and other causes of symptoms not related to heart disease. Coronary Angiography Coronary angiography (angiogram) is a procedure that uses contrast dye and x-ray pictures to look at the insides of your arteries. It can show whether plaque is blocking your arteries and how severe the blockage is. Providers use this procedure to diagnose heart diseases after chest pain , sudden cardiac arrest (SCA), or abnormal results from other heart tests such as an EKG or a stress test. You usually have a cardiac catheterization to inject the dye into your coronary arteries. Then the provider will take special x-rays while the dye is flowing through your coronary arteries. The dye lets your provider study the flow of blood through your heart and blood vessels. Echocardiography Echocardiography, or echo, is a painless test that uses sound waves to create moving pictures of your heart. The pictures show the size and shape of your heart. They also show how well your heart's chambers and valves are working."
+      },
+      {
+        "title": "Coronary Artery Disease",
+        "url": "https://medlineplus.gov/coronaryarterydisease.html",
+        "section": "topic-summary",
+        "text": "What is coronary artery disease? Coronary artery disease (CAD) is the most common type of heart disease in the United States and a leading cause of death for both men and women. CAD affects the coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle. When these arteries are damaged or diseased, your heart does not get the blood it needs. What causes coronary artery disease? CAD develops slowly over time when plaque builds up inside your coronary arteries. Plaque is a waxy, sticky substance made of fat, cholesterol , calcium , and other materials found in your blood. This buildup is called atherosclerosis . As plaque grows, it narrows the arteries and reduces blood flow to your heart muscle. Over time, this can partly or fully block the flow of blood and oxygen your heart needs to work properly. What are the types of coronary artery disease? Obstructive CAD is when a large coronary artery is narrowed by 50% or more, significantly reducing blood flow. Nonobstructive CAD is when a large coronary artery is narrowed by less than 50%."
+      },
+      {
+        "title": "Coronary Artery Disease",
+        "url": "https://medlineplus.gov/coronaryarterydisease.html",
+        "section": "topic-summary",
+        "text": "Coronary microvascular disease affects the heart's tiny blood vessels. Damage to the walls of these small vessels reduces blood flow to your heart. This type is more common in women. Who is more likely to have coronary artery disease? You may be more likely to develop CAD if you: Eat a diet high in saturated fat Smoke or use tobacco products Are not physically active Are overweight or have obesity Have high blood pressure , high cholesterol , or high blood glucose ( diabetes ) Have a family history of heart disease, especially in a parent or sibling who had it before age 50 Are getting older, especially men, who tend to develop CAD earlier in life than women Your health care provider may use a risk calculator to estimate your chance of having a heart attack or stroke in the next 10 years. Talk with your provider about your personal risk. What are symptoms of coronary artery disease? Symptoms of CAD vary from person to person. Some people have no symptoms at all."
+      },
+      {
+        "title": "Coronary Artery Disease",
+        "url": "https://medlineplus.gov/coronaryarterydisease.html",
+        "section": "topic-summary",
+        "text": "Others do not know they have CAD until they have a heart attack or their heart suddenly stops beating ( cardiac arrest ). When symptoms do occur, they may include: Chest pain , pressure, tightness, or discomfort that may spread to your neck, jaw, shoulder or arm Shortness of breath Feeling unusually fatigued These symptoms may start or get worse when you are active or under stress and may go away with rest. They can also get worse over time as plaque continues to build up. Get emergency help right away if you have chest pain or discomfort that does not go away or happens while you are resting. This may be a sign of a heart attack. Call 911. What other problems does coronary artery disease cause?"
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016",
+      "F017",
+      "F018",
+      "F019",
+      "F020",
+      "F021"
+    ],
+    "review_warnings": [
+      "F003: 'Selective coronary angiography' had no reference block and was paraphrased.",
+      "F004: 'LV gram' had no reference block and was paraphrased.",
+      "F005: 'right femoral arteriogram' had no reference block and was paraphrased.",
+      "F006: 'Mynx closure device' had no reference block and was paraphrased.",
+      "F007: 'complications' had no reference block and was paraphrased.",
+      "F008: 'LVEDP' had no reference block and was paraphrased.",
+      "F009: 'LV-to-aortic gradient' had no reference block and was paraphrased.",
+      "F010: 'left main' had no reference block and was paraphrased.",
+      "F011: 'proximal LAD' had no reference block and was paraphrased.",
+      "F011: 'origin of big diagonal' had no reference block and was paraphrased.",
+      "F011: '50% to 60% calcified lesion' had no reference block and was paraphrased.",
+      "F012: 'LAD' had no reference block and was paraphrased.",
+      "F013: 'left circumflex' had no reference block and was paraphrased.",
+      "F013: 'minor plaque' had no reference block and was paraphrased.",
+      "F014: 'right coronary' had no reference block and was paraphrased.",
+      "F014: 'dominant' had no reference block and was paraphrased.",
+      "F014: 'proximal 40% stenosis' had no reference block and was paraphrased.",
+      "F015: 'LAD proximal at the origin of big diagonal' had no reference block and was paraphrased.",
+      "F015: '50% to 60% stenosis' had no reference block and was paraphrased.",
+      "F015: 'calcified' had no reference block and was paraphrased.",
+      "F016: 'RCA' had no reference block and was paraphrased.",
+      "F016: '40% proximal stenosis' had no reference block and was paraphrased.",
+      "F017: 'LV systolic function' had no reference block and was paraphrased.",
+      "F017: 'LV ejection fraction' had no reference block and was paraphrased.",
+      "F018: 'medical therapy' had no reference block and was paraphrased.",
+      "F019: 'symptomatic' had no reference block and was paraphrased.",
+      "F019: 'stress test' had no reference block and was paraphrased.",
+      "F020: 'ischemic event' had no reference block and was paraphrased.",
+      "F020: 'surgery' had no reference block and was paraphrased.",
+      "F020: 'LAD lesion' had no reference block and was paraphrased.",
+      "F021: 'medical therapy' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "Your stress test was normal. It checked how your heart works when you are under physical stress. You had a left heart cath. This is a procedure where a provider puts a tube into a blood vessel and threads it to your heart. You had selective coronary angiography. You had an LV gram. You had a right femoral arteriogram. You had a Mynx closure device. There were no problems. Your LVEDP was 9. There was no LV-to-aortic gradient. Your left main is normal. \n\nAt your proximal LAD at the origin of big diagonal, there is a 50% to 60% calcified lesion present. The rest of the LAD has no disease. Your left circumflex is a large vessel and has minor plaque. Your right coronary is dominant and also has a proximal 40% stenosis. \n\nYou have nonobstructive coronary artery disease. This means a large coronary artery is narrowed by less than 50%. Your LAD proximal at the origin of big diagonal has a 50% to 60% stenosis that is calcified. Your RCA has a 40% proximal stenosis. You have normal LV systolic function with an LV ejection fraction of 60%. \n\nYou will be treated with medical therapy. If you get symptoms, your stress test will be repeated. If there is an ischemic event, you might need surgery for the LAD lesion. For now, you will keep taking your medical therapy.",
+  "refiner": [],
+  "done": true
+}

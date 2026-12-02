@@ -1,0 +1,1774 @@
+{
+  "id": "2769",
+  "note": "CHIEF COMPLAINT: , Severe back pain and sleepiness.,The patient is not a good historian and history was obtained from the patient's husband at bedside.,HISTORY OF PRESENT ILLNESS: ,The patient is a 76-year-old obese Caucasian female with past medical conditions that includes hypertension, history of urinary incontinence, dementia, and chronic back pain, basically brought by the husband to the emergency room because of having excruciating back pain. As per the husband, the patient has this back pain for about almost 1 year and seeing Dr. X in Neurosurgery and had an epidural injection x2, and then the patient's pain somewhat got better between, but last time the patient went to see Dr. X, the patient given injection and the patient passed out, so the doctor stopped giving any other epidural injection. The patient has severe pain and all in all, the patient cries at home. As per the husband, the patient woke up in the morning with severe pain, unable to eat, drink today, and crying in the morning, so brought her to the emergency room for further evaluation. The patient denied any history of fever, cough, chest pain, diarrhea, dysuria or polyuria. While I was examining the patient, the patient explained about possible diagnosis and treatment plan and possible nursing home discharge for pain control. The patient passed out for about 3 to 4 minutes, unable to respond to even painful stimuli. The patient's heart rate went down to 50s and blood pressure was 92 systolic, so the patient was later on given IV fluid and blood pressure checked. The patient woke up after 5 to 6 minutes, so the patient was later on evaluated for admission because of near syncopal episode.,PAST MEDICAL CONDITIONS:, Include hypertension, dementia, urinary incontinence, chronic back pain, and degenerative joint disease of the spine. No history of diabetes, stroke or coronary artery disease.,SURGICAL HISTORY: , Include left total hip replacement many years ago, history of hysterectomy, and appendectomy in the young age.,ALLERGIES: , DENIED.,CURRENT MEDICATIONS: , According to the list shows the patient takes hydrocodone 10/325 mg every 6 hours, Flexeril 10 mg p.o. at bedtime, and Xanax 0.25 mg p.o. 4 times a day. The patient also takes Neurontin 200 mg 3 times a day, propranolol 10 mg twice a day, oxybutynin 5 mg p.o. twice a day, Namenda 10 mg p.o. daily, and Aricept 10 mg p.o. daily.,SOCIAL HISTORY: , She lives with her husband, usually walks with a walker and wheelchair-bound, does not walk much as per the husband knows. No history of alcohol abuse or smoking.,PHYSICAL EXAMINATION:,GENERAL: Currently lying in the bed without apparent distress, very lethargic.,VITAL SIGNS: Pulse rate of 55, blood pressure is 92/52, after IV fluid came up to 105/58.,CHEST: Shows bilateral air entry present, clear to auscultate.,HEART: S1 and S2 regular.,ABDOMEN: Soft, nondistended, and nontender.,EXTREMITIES: Shows the patient's straight leg raising to be only up to 30% causing the patient severe back pain.,IMAGING: , The patient's x-ray of the lumbosacral spine done shows there is a L1 compression fracture with some osteophyte formation in the lumbar spine suggestive of degenerative joint disease.,LABORATORY DATA: , The patient's lab test is not done currently, but previous lab test done in 3/2009 seems to be in acceptable range.,IMPRESSION: , The patient, because of near syncopal episode and polypharmacy, almost passed out for about 3 to 4 minutes in front of me with a low blood pressure.,1. Vasovagal syncope versus polypharmacy because of 3 to 4 medications and muscle relaxants.,2. Osteoporosis of the spine with L1 compression fracture causing the patient severe pain.,3. Hypertension, now hypotension.,4. Incontinence of the bladder.,5. Dementia, most likely Alzheimer type.,PLAN AND SUGGESTION: , Initial plan was to send the patient to the nursing home, but because of the patient's low blood pressure and heart rate low, we will admit the patient to DOU for 23-hour observation, start the patient on IV fluid, normal saline, 20 mEq KCl, and Protonix 40 mg, and we will also continue the patient's Namenda and Aricept. I will hold the patient's hydrocodone. I will hold the Flexeril and I will also hold gabapentin at this moment. We will give the patient's pain control with Percocet and very minimal morphine sulfate as needed. Also give the patient calcium with vitamin D and physical therapy. We will also order a blood test and further management will be based on the patient's all test results. I also explained to the husband that tomorrow if the patient is better and more alert and awake, then we will send her to the nursing care versus home, it depends on the pain control.",
+  "checks": {
+    "simplifier": {
+      "text": "You have severe back pain, which is pain that can range from a dull ache to sharp pain, and sleepiness. You have high blood pressure, which is the force of your blood pushing against your artery walls. You have a past history of urinary incontinence, which is the loss of bladder control. You have dementia, which is a loss of mental functions that affects your daily life and activities. You have chronic back pain, which is pain in your back lasting for more than three months. You denied any history of fever, cough, chest pain, diarrhea, dysuria, or polyuria. You have hypertension, dementia, urinary incontinence, chronic back pain, and degenerative joint disease of the spine. You have no history of diabetes, stroke, or coronary artery disease. You had a left total hip replacement, which is surgery to remove damaged cartilage and bone from your hip joint and replace them with new, man-made parts, many years ago. You have a history of a hysterectomy, which is surgery to remove the uterus. You had an appendectomy in your young age. You have no allergies. You take hydrocodone 10/325 mg every 6 hours. You take Flexeril 10 mg by mouth at bedtime. You take Xanax 0.25 mg by mouth 4 times a day. You take Neurontin 200 mg 3 times a day. You take propranolol 10 mg twice a day. You take oxybutynin 5 mg by mouth twice a day. You take Namenda 10 mg by mouth daily. You take Aricept 10 mg by mouth daily. You have no history of alcohol abuse or smoking. You are very lethargic. Your pulse rate, which is how many times your heart beats in a period of time, is 55. Your blood pressure, which is the force of your blood pushing against your artery walls, is 92/52. After intravenous fluid, your blood pressure came up to 105/58. You have a possible diagnosis of vasovagal syncope versus polypharmacy. You have osteoporosis of the spine, which is a disease in which your bones become weak and are likely to fracture, with an L1 compression fracture. You have high blood pressure, and now low blood pressure. You have incontinence of the bladder, which is the loss of bladder control. You have a possible diagnosis of dementia, most likely Alzheimer type. You are admitted to DOU for 23-hour observation. You are started on intravenous fluid, normal saline, 20 mEq KCl, and Protonix 40 mg. You continue your Namenda and Aricept. Your hydrocodone was held in the past. Your Flexeril was held in the past. Your gabapentin was held in the past at that moment. You are given pain control with Percocet and very minimal morphine sulfate as needed. You take calcium with vitamin D, which is important to your body because it helps your body absorb calcium. You are receiving physical therapy.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have severe back pain, which is pain that can range from a dull ache to sharp pain, and sleepiness.",
+            "label": "supported",
+            "evidence": "Severe back pain and sleepiness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have high blood pressure, which is the force of your blood pushing against your artery walls.",
+            "label": "supported",
+            "evidence": "Include hypertension",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a past history of urinary incontinence, which is the loss of bladder control.",
+            "label": "supported",
+            "evidence": "history of urinary incontinence",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have dementia, which is a loss of mental functions that affects your daily life and activities.",
+            "label": "supported",
+            "evidence": "dementia",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have chronic back pain, which is pain in your back lasting for more than three months.",
+            "label": "supported",
+            "evidence": "chronic back pain",
+            "severity": "minor"
+          },
+          {
+            "claim": "You denied any history of fever, cough, chest pain, diarrhea, dysuria, or polyuria.",
+            "label": "supported",
+            "evidence": "The patient denied any history of fever, cough, chest pain, diarrhea, dysuria or polyuria.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have hypertension, dementia, urinary incontinence, chronic back pain, and degenerative joint disease of the spine.",
+            "label": "supported",
+            "evidence": "Include hypertension, dementia, urinary incontinence, chronic back pain, and degenerative joint disease of the spine.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no history of diabetes, stroke, or coronary artery disease.",
+            "label": "supported",
+            "evidence": "No history of diabetes, stroke or coronary artery disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a left total hip replacement, which is surgery to remove damaged cartilage and bone from your hip joint and replace them with new, man-made parts, many years ago.",
+            "label": "supported",
+            "evidence": "Include left total hip replacement many years ago",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of a hysterectomy, which is surgery to remove the uterus.",
+            "label": "supported",
+            "evidence": "history of hysterectomy",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had an appendectomy in your young age.",
+            "label": "supported",
+            "evidence": "appendectomy in the young age.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no allergies.",
+            "label": "supported",
+            "evidence": "ALLERGIES: , DENIED.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take hydrocodone 10/325 mg every 6 hours.",
+            "label": "supported",
+            "evidence": "takes hydrocodone 10/325 mg every 6 hours",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Flexeril 10 mg by mouth at bedtime.",
+            "label": "supported",
+            "evidence": "Flexeril 10 mg p.o. at bedtime",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Xanax 0.25 mg by mouth 4 times a day.",
+            "label": "supported",
+            "evidence": "Xanax 0.25 mg p.o. 4 times a day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Neurontin 200 mg 3 times a day.",
+            "label": "supported",
+            "evidence": "Neurontin 200 mg 3 times a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take propranolol 10 mg twice a day.",
+            "label": "supported",
+            "evidence": "propranolol 10 mg twice a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take oxybutynin 5 mg by mouth twice a day.",
+            "label": "supported",
+            "evidence": "oxybutynin 5 mg p.o. twice a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Namenda 10 mg by mouth daily.",
+            "label": "supported",
+            "evidence": "Namenda 10 mg p.o. daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Aricept 10 mg by mouth daily.",
+            "label": "supported",
+            "evidence": "Aricept 10 mg p.o. daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no history of alcohol abuse or smoking.",
+            "label": "supported",
+            "evidence": "No history of alcohol abuse or smoking.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are very lethargic.",
+            "label": "supported",
+            "evidence": "very lethargic.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pulse rate, which is how many times your heart beats in a period of time, is 55.",
+            "label": "supported",
+            "evidence": "Pulse rate of 55",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood pressure, which is the force of your blood pushing against your artery walls, is 92/52.",
+            "label": "supported",
+            "evidence": "blood pressure is 92/52",
+            "severity": "minor"
+          },
+          {
+            "claim": "After intravenous fluid, your blood pressure came up to 105/58.",
+            "label": "supported",
+            "evidence": "after IV fluid came up to 105/58.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a possible diagnosis of vasovagal syncope versus polypharmacy.",
+            "label": "supported",
+            "evidence": "1. Vasovagal syncope versus polypharmacy",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have osteoporosis of the spine, which is a disease in which your bones become weak and are likely to fracture, with an L1 compression fracture.",
+            "label": "supported",
+            "evidence": "2. Osteoporosis of the spine with L1 compression fracture",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have high blood pressure, and now low blood pressure.",
+            "label": "supported",
+            "evidence": "3. Hypertension, now hypotension.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have incontinence of the bladder, which is the loss of bladder control.",
+            "label": "supported",
+            "evidence": "4. Incontinence of the bladder.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a possible diagnosis of dementia, most likely Alzheimer type.",
+            "label": "supported",
+            "evidence": "5. Dementia, most likely Alzheimer type.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are admitted to DOU for 23-hour observation.",
+            "label": "supported",
+            "evidence": "admit the patient to DOU for 23-hour observation",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are started on intravenous fluid, normal saline, 20 mEq KCl, and Protonix 40 mg.",
+            "label": "supported",
+            "evidence": "start the patient on IV fluid, normal saline, 20 mEq KCl, and Protonix 40 mg",
+            "severity": "minor"
+          },
+          {
+            "claim": "You continue your Namenda and Aricept.",
+            "label": "supported",
+            "evidence": "continue the patient's Namenda and Aricept.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your hydrocodone was held in the past.",
+            "label": "distorted",
+            "evidence": "I will hold the patient's hydrocodone.",
+            "severity": "major"
+          },
+          {
+            "claim": "Your Flexeril was held in the past.",
+            "label": "distorted",
+            "evidence": "I will hold the Flexeril",
+            "severity": "major"
+          },
+          {
+            "claim": "Your gabapentin was held in the past at that moment.",
+            "label": "distorted",
+            "evidence": "I will also hold gabapentin at this moment.",
+            "severity": "major"
+          },
+          {
+            "claim": "You are given pain control with Percocet and very minimal morphine sulfate as needed.",
+            "label": "supported",
+            "evidence": "give the patient's pain control with Percocet and very minimal morphine sulfate as needed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take calcium with vitamin D, which is important to your body because it helps your body absorb calcium.",
+            "label": "supported",
+            "evidence": "give the patient calcium with vitamin D",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are receiving physical therapy.",
+            "label": "supported",
+            "evidence": "physical therapy.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9230769230769231,
+        "omission_count": 0,
+        "total_facts": 39,
+        "addition_count": 0,
+        "hallucination": true,
+        "needs_revision": true,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You have severe back pain. This is pain that can range from a dull ache to sharp pain. You also have sleepiness. You have high blood pressure, which is the force of your blood pushing against your artery walls. You have a past history of urinary incontinence, which is the loss of bladder control. You have dementia, which is a loss of mental functions that affects your daily life and activities. You have chronic back pain, which is pain in your back lasting for more than three months. \n\nYou denied any history of fever, cough, chest pain, diarrhea, dysuria, or polyuria. You have hypertension, dementia, urinary incontinence, chronic back pain, and degenerative joint disease of the spine. You have no history of diabetes, stroke, or coronary artery disease. You had a left total hip replacement, which is surgery to remove damaged cartilage and bone from your hip joint and replace them with new, man-made parts, many years ago. You have a history of a hysterectomy, which is surgery to remove the uterus. You had an appendectomy in your young age. You have no allergies. \n\nYou take hydrocodone 10/325 mg every 6 hours. You take Flexeril 10 mg by mouth at bedtime. You take Xanax 0.25 mg by mouth 4 times a day. You take Neurontin 200 mg 3 times a day. You take propranolol 10 mg twice a day. You take oxybutynin 5 mg by mouth twice a day. You take Namenda 10 mg by mouth daily. You take Aricept 10 mg by mouth daily. You have no history of alcohol abuse or smoking. \n\nYou are very lethargic. Your pulse rate, which is how many times your heart beats in a period of time, is 55. Your blood pressure, which is the force of your blood pushing against your artery walls, is 92/52. After intravenous fluid, your blood pressure came up to 105/58. \n\nYou have a possible diagnosis of vasovagal syncope versus polypharmacy. You have osteoporosis of the spine, which is a disease in which your bones become weak and are likely to fracture, with an L1 compression fracture. You have high blood pressure, and now low blood pressure. You have incontinence of the bladder, which is the loss of bladder control. You have a possible diagnosis of dementia, most likely Alzheimer type. \n\nYou are admitted to DOU for 23-hour observation. You are started on intravenous fluid, normal saline, 20 mEq KCl, and Protonix 40 mg. You continue your Namenda and Aricept. Your hydrocodone was held in the past. Your Flexeril was held in the past. Your gabapentin was held in the past at that moment. You are given pain control with Percocet and very minimal morphine sulfate as needed. You take calcium with vitamin D, which is important to your body because it helps your body absorb calcium. You are receiving physical therapy.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have severe back pain.",
+            "label": "supported",
+            "evidence": "Severe back pain and sleepiness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is pain that can range from a dull ache to sharp pain.",
+            "label": "background",
+            "evidence": "Back pain can range from a dull, constant ache to a sudden, sharp pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You also have sleepiness.",
+            "label": "supported",
+            "evidence": "Severe back pain and sleepiness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have high blood pressure, which is the force of your blood pushing against your artery walls.",
+            "label": "supported",
+            "evidence": "hypertension",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a past history of urinary incontinence, which is the loss of bladder control.",
+            "label": "supported",
+            "evidence": "history of urinary incontinence",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have dementia, which is a loss of mental functions that affects your daily life and activities.",
+            "label": "supported",
+            "evidence": "dementia",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have chronic back pain, which is pain in your back lasting for more than three months.",
+            "label": "supported",
+            "evidence": "chronic back pain",
+            "severity": "minor"
+          },
+          {
+            "claim": "You denied any history of fever, cough, chest pain, diarrhea, dysuria, or polyuria.",
+            "label": "supported",
+            "evidence": "The patient denied any history of fever, cough, chest pain, diarrhea, dysuria or polyuria.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have hypertension, dementia, urinary incontinence, chronic back pain, and degenerative joint disease of the spine.",
+            "label": "supported",
+            "evidence": "Include hypertension, dementia, urinary incontinence, chronic back pain, and degenerative joint disease of the spine.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no history of diabetes, stroke, or coronary artery disease.",
+            "label": "supported",
+            "evidence": "No history of diabetes, stroke or coronary artery disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a left total hip replacement, which is surgery to remove damaged cartilage and bone from your hip joint and replace them with new, man-made parts, many years ago.",
+            "label": "supported",
+            "evidence": "Include left total hip replacement many years ago",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of a hysterectomy, which is surgery to remove the uterus.",
+            "label": "supported",
+            "evidence": "history of hysterectomy",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had an appendectomy in your young age.",
+            "label": "supported",
+            "evidence": "appendectomy in the young age.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no allergies.",
+            "label": "supported",
+            "evidence": "ALLERGIES: , DENIED.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take hydrocodone 10/325 mg every 6 hours.",
+            "label": "supported",
+            "evidence": "hydrocodone 10/325 mg every 6 hours",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Flexeril 10 mg by mouth at bedtime.",
+            "label": "supported",
+            "evidence": "Flexeril 10 mg p.o. at bedtime",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Xanax 0.25 mg by mouth 4 times a day.",
+            "label": "supported",
+            "evidence": "Xanax 0.25 mg p.o. 4 times a day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Neurontin 200 mg 3 times a day.",
+            "label": "supported",
+            "evidence": "Neurontin 200 mg 3 times a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take propranolol 10 mg twice a day.",
+            "label": "supported",
+            "evidence": "propranolol 10 mg twice a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take oxybutynin 5 mg by mouth twice a day.",
+            "label": "supported",
+            "evidence": "oxybutynin 5 mg p.o. twice a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Namenda 10 mg by mouth daily.",
+            "label": "supported",
+            "evidence": "Namenda 10 mg p.o. daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Aricept 10 mg by mouth daily.",
+            "label": "supported",
+            "evidence": "Aricept 10 mg p.o. daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no history of alcohol abuse or smoking.",
+            "label": "supported",
+            "evidence": "No history of alcohol abuse or smoking.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are very lethargic.",
+            "label": "supported",
+            "evidence": "very lethargic.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pulse rate, which is how many times your heart beats in a period of time, is 55.",
+            "label": "supported",
+            "evidence": "Pulse rate of 55",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood pressure, which is the force of your blood pushing against your artery walls, is 92/52.",
+            "label": "supported",
+            "evidence": "blood pressure is 92/52",
+            "severity": "minor"
+          },
+          {
+            "claim": "After intravenous fluid, your blood pressure came up to 105/58.",
+            "label": "supported",
+            "evidence": "after IV fluid came up to 105/58.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a possible diagnosis of vasovagal syncope versus polypharmacy.",
+            "label": "supported",
+            "evidence": "Vasovagal syncope versus polypharmacy",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have osteoporosis of the spine, which is a disease in which your bones become weak and are likely to fracture, with an L1 compression fracture.",
+            "label": "supported",
+            "evidence": "Osteoporosis of the spine with L1 compression fracture",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have high blood pressure, and now low blood pressure.",
+            "label": "supported",
+            "evidence": "Hypertension, now hypotension.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have incontinence of the bladder, which is the loss of bladder control.",
+            "label": "supported",
+            "evidence": "Incontinence of the bladder.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a possible diagnosis of dementia, most likely Alzheimer type.",
+            "label": "supported",
+            "evidence": "Dementia, most likely Alzheimer type.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are admitted to DOU for 23-hour observation.",
+            "label": "supported",
+            "evidence": "admit the patient to DOU for 23-hour observation",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are started on intravenous fluid, normal saline, 20 mEq KCl, and Protonix 40 mg.",
+            "label": "supported",
+            "evidence": "start the patient on IV fluid, normal saline, 20 mEq KCl, and Protonix 40 mg",
+            "severity": "minor"
+          },
+          {
+            "claim": "You continue your Namenda and Aricept.",
+            "label": "supported",
+            "evidence": "continue the patient's Namenda and Aricept.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your hydrocodone was held in the past.",
+            "label": "distorted",
+            "evidence": "I will hold the patient's hydrocodone.",
+            "severity": "major"
+          },
+          {
+            "claim": "Your Flexeril was held in the past.",
+            "label": "distorted",
+            "evidence": "I will hold the Flexeril",
+            "severity": "major"
+          },
+          {
+            "claim": "Your gabapentin was held in the past at that moment.",
+            "label": "distorted",
+            "evidence": "I will also hold gabapentin at this moment.",
+            "severity": "major"
+          },
+          {
+            "claim": "You are given pain control with Percocet and very minimal morphine sulfate as needed.",
+            "label": "supported",
+            "evidence": "give the patient's pain control with Percocet and very minimal morphine sulfate as needed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take calcium with vitamin D, which is important to your body because it helps your body absorb calcium.",
+            "label": "supported",
+            "evidence": "calcium with vitamin D",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are receiving physical therapy.",
+            "label": "supported",
+            "evidence": "physical therapy.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 23,
+            "fact": "Pulse rate of 55",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 0.926829268292683,
+        "omission_count": 1,
+        "total_facts": 39,
+        "addition_count": 1,
+        "hallucination": true,
+        "needs_revision": true,
+        "false_coverage": [
+          23
+        ]
+      }
+    },
+    "refiner_1": {
+      "text": "You have severe back pain. This is pain that can range from a dull ache to sharp pain. You also have sleepiness. You have high blood pressure, which is the force of your blood pushing against your artery walls. You have a past history of urinary incontinence, which is the loss of bladder control. You have dementia, which is a loss of mental functions that affects your daily life and activities. You have chronic back pain, which is pain in your back lasting for more than three months.\n\nYou denied any history of fever, cough, chest pain, diarrhea, dysuria, or polyuria. You have hypertension, dementia, urinary incontinence, chronic back pain, and degenerative joint disease of the spine. You have no history of diabetes, stroke, or coronary artery disease. You had a left total hip replacement, which is surgery to remove damaged cartilage and bone from your hip joint and replace them with new, man-made parts, many years ago. You have a history of a hysterectomy, which is surgery to remove the uterus. You had an appendectomy in your young age. You have no allergies.\n\nYou take hydrocodone 10/325 mg every 6 hours. You take Flexeril 10 mg by mouth at bedtime. You take Xanax 0.25 mg by mouth 4 times a day. You take Neurontin 200 mg 3 times a day. You take propranolol 10 mg twice a day. You take oxybutynin 5 mg by mouth twice a day. You take Namenda 10 mg by mouth daily. You take Aricept 10 mg by mouth daily. You have no history of alcohol abuse or smoking.\n\nYou are very lethargic. Your pulse rate, which is how many times your heart beats in a period of time, is 55. Your blood pressure, which is the force of your blood pushing against your artery walls, is 92/52. After intravenous fluid, your blood pressure came up to 105/58.\n\nYou have a possible diagnosis of vasovagal syncope versus polypharmacy. You have osteoporosis of the spine, which is a disease in which your bones become weak and are likely to fracture, with an L1 compression fracture. You have high blood pressure, and now low blood pressure. You have incontinence of the bladder, which is the loss of bladder control. You have a possible diagnosis of dementia, most likely Alzheimer type.\n\nYou are admitted to DOU for 23-hour observation. You are started on intravenous fluid, normal saline, 20 mEq KCl, and Protonix 40 mg. You continue your Namenda and Aricept. Your hydrocodone is being held. Your Flexeril is being held. Your gabapentin is being held at this moment. You are given pain control with Percocet and very minimal morphine sulfate as needed. You take calcium with vitamin D, which is important to your body because it helps your body absorb calcium. You are receiving physical therapy.\nYour pulse rate is 55.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have severe back pain.",
+            "label": "supported",
+            "evidence": "Severe back pain and sleepiness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is pain that can range from a dull ache to sharp pain.",
+            "label": "background",
+            "evidence": "Back pain can range from a dull, constant ache to a sudden, sharp pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You also have sleepiness.",
+            "label": "supported",
+            "evidence": "Severe back pain and sleepiness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have high blood pressure, which is the force of your blood pushing against your artery walls.",
+            "label": "supported",
+            "evidence": "The patient is a 76-year-old obese Caucasian female with past medical conditions that includes hypertension...",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a past history of urinary incontinence, which is the loss of bladder control.",
+            "label": "supported",
+            "evidence": "history of urinary incontinence",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have dementia, which is a loss of mental functions that affects your daily life and activities.",
+            "label": "supported",
+            "evidence": "dementia",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have chronic back pain, which is pain in your back lasting for more than three months.",
+            "label": "supported",
+            "evidence": "chronic back pain",
+            "severity": "minor"
+          },
+          {
+            "claim": "You denied any history of fever, cough, chest pain, diarrhea, dysuria, or polyuria.",
+            "label": "supported",
+            "evidence": "The patient denied any history of fever, cough, chest pain, diarrhea, dysuria or polyuria.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have hypertension, dementia, urinary incontinence, chronic back pain, and degenerative joint disease of the spine.",
+            "label": "supported",
+            "evidence": "Include hypertension, dementia, urinary incontinence, chronic back pain, and degenerative joint disease of the spine.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no history of diabetes, stroke, or coronary artery disease.",
+            "label": "supported",
+            "evidence": "No history of diabetes, stroke or coronary artery disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a left total hip replacement, which is surgery to remove damaged cartilage and bone from your hip joint and replace them with new, man-made parts, many years ago.",
+            "label": "supported",
+            "evidence": "Include left total hip replacement many years ago",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of a hysterectomy, which is surgery to remove the uterus.",
+            "label": "supported",
+            "evidence": "history of hysterectomy",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had an appendectomy in your young age.",
+            "label": "supported",
+            "evidence": "appendectomy in the young age.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no allergies.",
+            "label": "supported",
+            "evidence": "ALLERGIES: , DENIED.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take hydrocodone 10/325 mg every 6 hours.",
+            "label": "supported",
+            "evidence": "hydrocodone 10/325 mg every 6 hours",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Flexeril 10 mg by mouth at bedtime.",
+            "label": "supported",
+            "evidence": "Flexeril 10 mg p.o. at bedtime",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Xanax 0.25 mg by mouth 4 times a day.",
+            "label": "supported",
+            "evidence": "Xanax 0.25 mg p.o. 4 times a day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Neurontin 200 mg 3 times a day.",
+            "label": "supported",
+            "evidence": "Neurontin 200 mg 3 times a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take propranolol 10 mg twice a day.",
+            "label": "supported",
+            "evidence": "propranolol 10 mg twice a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take oxybutynin 5 mg by mouth twice a day.",
+            "label": "supported",
+            "evidence": "oxybutynin 5 mg p.o. twice a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Namenda 10 mg by mouth daily.",
+            "label": "supported",
+            "evidence": "Namenda 10 mg p.o. daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Aricept 10 mg by mouth daily.",
+            "label": "supported",
+            "evidence": "Aricept 10 mg p.o. daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no history of alcohol abuse or smoking.",
+            "label": "supported",
+            "evidence": "No history of alcohol abuse or smoking.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are very lethargic.",
+            "label": "supported",
+            "evidence": "very lethargic.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pulse rate, which is how many times your heart beats in a period of time, is 55.",
+            "label": "supported",
+            "evidence": "Pulse rate of 55",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood pressure, which is the force of your blood pushing against your artery walls, is 92/52.",
+            "label": "supported",
+            "evidence": "blood pressure is 92/52",
+            "severity": "minor"
+          },
+          {
+            "claim": "After intravenous fluid, your blood pressure came up to 105/58.",
+            "label": "supported",
+            "evidence": "after IV fluid came up to 105/58.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a possible diagnosis of vasovagal syncope versus polypharmacy.",
+            "label": "supported",
+            "evidence": "1. Vasovagal syncope versus polypharmacy",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have osteoporosis of the spine, which is a disease in which your bones become weak and are likely to fracture, with an L1 compression fracture.",
+            "label": "supported",
+            "evidence": "2. Osteoporosis of the spine with L1 compression fracture",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have high blood pressure, and now low blood pressure.",
+            "label": "supported",
+            "evidence": "3. Hypertension, now hypotension.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have incontinence of the bladder, which is the loss of bladder control.",
+            "label": "supported",
+            "evidence": "4. Incontinence of the bladder.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a possible diagnosis of dementia, most likely Alzheimer type.",
+            "label": "supported",
+            "evidence": "5. Dementia, most likely Alzheimer type.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are admitted to DOU for 23-hour observation.",
+            "label": "supported",
+            "evidence": "admit the patient to DOU for 23-hour observation",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are started on intravenous fluid, normal saline, 20 mEq KCl, and Protonix 40 mg.",
+            "label": "supported",
+            "evidence": "start the patient on IV fluid, normal saline, 20 mEq KCl, and Protonix 40 mg",
+            "severity": "minor"
+          },
+          {
+            "claim": "You continue your Namenda and Aricept.",
+            "label": "supported",
+            "evidence": "continue the patient's Namenda and Aricept.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your hydrocodone is being held.",
+            "label": "supported",
+            "evidence": "I will hold the patient's hydrocodone.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your Flexeril is being held.",
+            "label": "supported",
+            "evidence": "I will hold the Flexeril",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your gabapentin is being held at this moment.",
+            "label": "supported",
+            "evidence": "I will also hold gabapentin at this moment.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are given pain control with Percocet and very minimal morphine sulfate as needed.",
+            "label": "supported",
+            "evidence": "give the patient's pain control with Percocet and very minimal morphine sulfate as needed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take calcium with vitamin D, which is important to your body because it helps your body absorb calcium.",
+            "label": "supported",
+            "evidence": "give the patient calcium with vitamin D",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are receiving physical therapy.",
+            "label": "supported",
+            "evidence": "and physical therapy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pulse rate is 55.",
+            "label": "supported",
+            "evidence": "Pulse rate of 55",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 39,
+        "addition_count": 1,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**Why the Patient Came to the Emergency Room**\nA 76-year-old woman was brought to the emergency room by her husband because of severe, long-term back pain. The pain has lasted for almost a year. She has been seeing a neurosurgeon, Dr. X, and had two epidural injections (pain medicine shots in the spine). The pain improved somewhat between shots, but during her last visit, she passed out when she was given an injection, so the doctor stopped giving them. \n\nOn the day of the visit, she woke up with severe pain, was crying at home, and could not eat or drink. She had no fever, cough, chest pain, diarrhea, or trouble urinating. \n\nWhile being examined in the hospital, she passed out for 3 to 4 minutes and did not respond even to painful touch. Her heart rate dropped to the 50s, and her blood pressure dropped to 92 (systolic). She was given IV (intravenous) fluids through a needle in her vein, and her blood pressure improved. She woke up after 5 to 6 minutes. Because she almost fainted, she was evaluated to be admitted to the hospital.\n\n**Medical History**\n* **Past medical conditions:** High blood pressure, dementia (likely Alzheimer's type), trouble controlling the bladder (urinary incontinence), long-term back pain, and degenerative joint disease (wear-and-tear arthritis) of the spine. She does not have diabetes, a history of stroke, or coronary artery disease.\n* **Past surgeries:** Left total hip replacement many years ago, hysterectomy (removal of the uterus), and an appendix removal when she was young.\n* **Allergies:** None.\n* **Current medicines:** \n  * Hydrocodone (10/325 mg every 6 hours)\n  * Flexeril (muscle relaxant, 10 mg at bedtime)\n  * Xanax (0.25 mg 4 times a day)\n  * Neurontin/gabapentin (200 mg 3 times a day)\n  * Propranolol (blood pressure medicine, 10 mg twice a day)\n  * Oxybutynin (5 mg twice a day)\n  * Namenda (10 mg daily)\n  * Aricept (10 mg daily)\n* **Social history:** She lives with her husband, uses a walker, and spends most of her time in a wheelchair. She does not walk much, and she does not smoke or drink alcohol.\n\n**Physical Exam and Tests**\n* **General:** Lying in bed, very sleepy (lethargic), but not in apparent distress.\n* **Vital signs:** Pulse rate of 55. Blood pressure was low at 92/52, but came up to 105/58 after IV fluids.\n* **Chest, Heart, and Abdomen:** Her lungs had normal air entry and were clear. Her heart beat with a regular rhythm. Her belly was soft, not swollen, and not tender.\n* **Extremities (Arms and Legs):** When doctors tried to raise her leg straight, she could only lift it 30% of the way because it caused her severe back pain.\n* **Imaging:** An X-ray of her lower back (lumbosacral spine) showed a fracture (break) in the L1 bone of the spine due to bone compression, along with bone spurs (osteophytes) from arthritis.\n* **Labs:** Blood tests were not done during this visit, but a previous test from March 2009 was in the acceptable range. New blood tests have been ordered.\n\n**Doctor's Impressions (Diagnoses)**\nThe doctor believes her near-fainting episode and low blood pressure were likely caused by a combination of a fainting reflex (vasovagal syncope) and taking too many medications and muscle relaxants (polypharmacy). Her diagnoses include:\n1. Near-fainting episode related to a fainting reflex or too many medications.\n2. Osteoporosis (weak bones) of the spine with an L1 compression fracture causing severe pain.\n3. High blood pressure that is currently running low (hypotension).\n4. Bladder incontinence.\n5. Dementia, most likely Alzheimer's type.\n\n**Plan and Treatment**\nInitially, the plan was to send her to a nursing home, but because of her low heart rate and low blood pressure, she will be admitted to the DOU (observation unit) for 23 hours. \n\n* **Medicines to start:** IV normal saline fluids, potassium (20 mEq KCl), Protonix (40 mg), calcium with vitamin D, and physical therapy. \n* **Medicines to continue:** Namenda, Aricept, and pain control using Percocet and very small amounts of morphine sulfate as needed.\n* **Medicines to hold (stop temporarily):** Hydrocodone, Flexeril, and gabapentin (Neurontin).\n* **Next steps:** Blood tests will be done, and further care will depend on the test results. The doctor discussed with the husband that if the patient is better, more alert, and awake tomorrow, she may be sent to a nursing care facility or home, depending on how well her pain is controlled.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "A 76-year-old woman was brought to the emergency room by her husband because of severe, long-term back pain.",
+            "label": "supported",
+            "evidence": "The patient is a 76-year-old obese Caucasian female with past medical conditions that includes hypertension, history of urinary incontinence, dementia, and chronic back pain, basically brought by the husband to the emergency room because of having excruciating back pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The pain has lasted for almost a year.",
+            "label": "supported",
+            "evidence": "As per the husband, the patient has this back pain for about almost 1 year",
+            "severity": "minor"
+          },
+          {
+            "claim": "She has been seeing a neurosurgeon, Dr. X, and had two epidural injections (pain medicine shots in the spine).",
+            "label": "supported",
+            "evidence": "seeing Dr. X in Neurosurgery and had an epidural injection x2",
+            "severity": "minor"
+          },
+          {
+            "claim": "The pain improved somewhat between shots, but during her last visit, she passed out when she was given an injection, so the doctor stopped giving them.",
+            "label": "supported",
+            "evidence": "and then the patient's pain somewhat got better between, but last time the patient went to see Dr. X, the patient given injection and the patient passed out, so the doctor stopped giving any other epidural injection.",
+            "severity": "minor"
+          },
+          {
+            "claim": "On the day of the visit, she woke up with severe pain, was crying at home, and could not eat or drink.",
+            "label": "supported",
+            "evidence": "As per the husband, the patient woke up in the morning with severe pain, unable to eat, drink today, and crying in the morning, so brought her to the emergency room for further evaluation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She had no fever, cough, chest pain, diarrhea, or trouble urinating.",
+            "label": "supported",
+            "evidence": "The patient denied any history of fever, cough, chest pain, diarrhea, dysuria or polyuria.",
+            "severity": "minor"
+          },
+          {
+            "claim": "While being examined in the hospital, she passed out for 3 to 4 minutes and did not respond even to painful touch.",
+            "label": "supported",
+            "evidence": "The patient passed out for about 3 to 4 minutes, unable to respond to even painful stimuli.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her heart rate dropped to the 50s, and her blood pressure dropped to 92 (systolic).",
+            "label": "supported",
+            "evidence": "The patient's heart rate went down to 50s and blood pressure was 92 systolic",
+            "severity": "minor"
+          },
+          {
+            "claim": "She was given IV (intravenous) fluids through a needle in her vein, and her blood pressure improved.",
+            "label": "supported",
+            "evidence": "so the patient was later on given IV fluid and blood pressure checked.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She woke up after 5 to 6 minutes.",
+            "label": "supported",
+            "evidence": "The patient woke up after 5 to 6 minutes",
+            "severity": "minor"
+          },
+          {
+            "claim": "Because she almost fainted, she was evaluated to be admitted to the hospital.",
+            "label": "supported",
+            "evidence": "so the patient was later on evaluated for admission because of near syncopal episode.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Past medical conditions: High blood pressure, dementia (likely Alzheimer's type), trouble controlling the bladder (urinary incontinence), long-term back pain, and degenerative joint disease (wear-and-tear arthritis) of the spine.",
+            "label": "unsupported",
+            "evidence": "PAST MEDICAL CONDITIONS: Include hypertension, dementia, urinary incontinence, chronic back pain, and degenerative joint disease of the spine.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She does not have diabetes, a history of stroke, or coronary artery disease.",
+            "label": "supported",
+            "evidence": "No history of diabetes, stroke or coronary artery disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Past surgeries: Left total hip replacement many years ago, hysterectomy (removal of the uterus), and an appendix removal when she was young.",
+            "label": "unsupported",
+            "evidence": "SURGICAL HISTORY: Include left total hip replacement many years ago, history of hysterectomy, and appendectomy in the young age.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Allergies: None.",
+            "label": "unsupported",
+            "evidence": "ALLERGIES: DENIED.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Current medicines: Hydrocodone (10/325 mg every 6 hours)",
+            "label": "supported",
+            "evidence": "According to the list shows the patient takes hydrocodone 10/325 mg every 6 hours",
+            "severity": "minor"
+          },
+          {
+            "claim": "Flexeril (muscle relaxant, 10 mg at bedtime)",
+            "label": "supported",
+            "evidence": "Flexeril 10 mg p.o. at bedtime",
+            "severity": "minor"
+          },
+          {
+            "claim": "Xanax (0.25 mg 4 times a day)",
+            "label": "supported",
+            "evidence": "Xanax 0.25 mg p.o. 4 times a day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Neurontin/gabapentin (200 mg 3 times a day)",
+            "label": "supported",
+            "evidence": "The patient also takes Neurontin 200 mg 3 times a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "Propranolol (blood pressure medicine, 10 mg twice a day)",
+            "label": "supported",
+            "evidence": "propranolol 10 mg twice a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "Oxybutynin (5 mg twice a day)",
+            "label": "supported",
+            "evidence": "oxybutynin 5 mg p.o. twice a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "Namenda (10 mg daily)",
+            "label": "supported",
+            "evidence": "Namenda 10 mg p.o. daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "Aricept (10 mg daily)",
+            "label": "supported",
+            "evidence": "Aricept 10 mg p.o. daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Social history: She lives with her husband, uses a walker, and spends most of her time in a wheelchair.",
+            "label": "supported",
+            "evidence": "She lives with her husband, usually walks with a walker and wheelchair-bound",
+            "severity": "minor"
+          },
+          {
+            "claim": "She does not walk much, and she does not smoke or drink alcohol.",
+            "label": "supported",
+            "evidence": "does not walk much as per the husband knows. No history of alcohol abuse or smoking.",
+            "severity": "minor"
+          },
+          {
+            "claim": "General: Lying in bed, very sleepy (lethargic), but not in apparent distress.",
+            "label": "supported",
+            "evidence": "GENERAL: Currently lying in the bed without apparent distress, very lethargic.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Vital signs: Pulse rate of 55. Blood pressure was low at 92/52, but came up to 105/58 after IV fluids.",
+            "label": "supported",
+            "evidence": "VITAL SIGNS: Pulse rate of 55, blood pressure is 92/52, after IV fluid came up to 105/58.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Chest, Heart, and Abdomen: Her lungs had normal air entry and were clear. Her heart beat with a regular rhythm. Her belly was soft, not swollen, and not tender.",
+            "label": "supported",
+            "evidence": "CHEST: Shows bilateral air entry present, clear to auscultate.,HEART: S1 and S2 regular.,ABDOMEN: Soft, nondistended, and nontender.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Extremities (Arms and Legs): When doctors tried to raise her leg straight, she could only lift it 30% of the way because it caused her severe back pain.",
+            "label": "supported",
+            "evidence": "EXTREMITIES: Shows the patient's straight leg raising to be only up to 30% causing the patient severe back pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Imaging: An X-ray of her lower back (lumbosacral spine) showed a fracture (break) in the L1 bone of the spine due to bone compression, along with bone spurs (osteophytes) from arthritis.",
+            "label": "unsupported",
+            "evidence": "IMAGING: The patient's x-ray of the lumbosacral spine done shows there is a L1 compression fracture with some osteophyte formation in the lumbar spine suggestive of degenerative joint disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Labs: Blood tests were not done during this visit, but a previous test from March 2009 was in the acceptable range. New blood tests have been ordered.",
+            "label": "unsupported",
+            "evidence": "LABORATORY DATA: The patient's lab test is not done currently, but previous lab test done in 3/2009 seems to be in acceptable range... Also order the patient a blood test",
+            "severity": "minor"
+          },
+          {
+            "claim": "The doctor believes her near-fainting episode and low blood pressure were likely caused by a combination of a fainting reflex (vasovagal syncope) and taking too many medications and muscle relaxants (polypharmacy).",
+            "label": "unsupported",
+            "evidence": "IMPRESSION: The patient, because of near syncopal episode and polypharmacy, almost passed out for about 3 to 4 minutes in front of me with a low blood pressure.,1. Vasovagal syncope versus polypharmacy because of 3 to 4 medications and muscle relaxants.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her diagnoses include: Near-fainting episode related to a fainting reflex or too many medications.",
+            "label": "supported",
+            "evidence": "1. Vasovagal syncope versus polypharmacy because of 3 to 4 medications and muscle relaxants.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Osteoporosis (weak bones) of the spine with an L1 compression fracture causing severe pain.",
+            "label": "supported",
+            "evidence": "2. Osteoporosis of the spine with L1 compression fracture causing the patient severe pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "High blood pressure that is currently running low (hypotension).",
+            "label": "supported",
+            "evidence": "3. Hypertension, now hypotension.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Bladder incontinence.",
+            "label": "supported",
+            "evidence": "4. Incontinence of the bladder.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Dementia, most likely Alzheimer's type.",
+            "label": "supported",
+            "evidence": "5. Dementia, most likely Alzheimer type.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Initially, the plan was to send her to a nursing home, but because of her low heart rate and low blood pressure, she will be admitted to the DOU (observation unit) for 23 hours.",
+            "label": "unsupported",
+            "evidence": "PLAN AND SUGGESTION: Initial plan was to send the patient to the nursing home, but because of the patient's low blood pressure and heart rate low, we will admit the patient to DOU for 23-hour observation",
+            "severity": "minor"
+          },
+          {
+            "claim": "Medicines to start: IV normal saline fluids, potassium (20 mEq KCl), Protonix (40 mg), calcium with vitamin D, and physical therapy.",
+            "label": "supported",
+            "evidence": "start the patient on IV fluid, normal saline, 20 mEq KCl, and Protonix 40 mg... Also give the patient calcium with vitamin D and physical therapy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Medicines to continue: Namenda, Aricept, and pain control using Percocet and very small amounts of morphine sulfate as needed.",
+            "label": "supported",
+            "evidence": "we will also continue the patient's Namenda and Aricept... We will give the patient's pain control with Percocet and very minimal morphine sulfate as needed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Medicines to hold (stop temporarily): Hydrocodone, Flexeril, and gabapentin (Neurontin).",
+            "label": "supported",
+            "evidence": "I will hold the patient's hydrocodone. I will hold the Flexeril and I will also hold gabapentin at this moment.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Next steps: Blood tests will be done, and further care will depend on the test results.",
+            "label": "supported",
+            "evidence": "We will also order a blood test and further management will be based on the patient's all test results.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The doctor discussed with the husband that if the patient is better, more alert, and awake tomorrow, she may be sent to a nursing care facility or home, depending on how well her pain is controlled.",
+            "label": "supported",
+            "evidence": "I also explained to the husband that tomorrow if the patient is better and more alert and awake, then we will send her to the nursing care versus home, it depends on the pain control.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.8372093023255814,
+        "omission_count": 0,
+        "total_facts": 39,
+        "addition_count": 7,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "atoms": [
+    {
+      "text": "Severe back pain and sleepiness.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "Severe back pain and sleepiness.",
+      "fact_id": "F001",
+      "char_start": 19,
+      "char_end": 51
+    },
+    {
+      "text": "hypertension",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "hypertension",
+      "fact_id": "F002",
+      "char_start": 276,
+      "char_end": 288
+    },
+    {
+      "text": "history of urinary incontinence",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "history of urinary incontinence",
+      "fact_id": "F003",
+      "char_start": 290,
+      "char_end": 321
+    },
+    {
+      "text": "dementia",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "dementia",
+      "fact_id": "F004",
+      "char_start": 323,
+      "char_end": 331
+    },
+    {
+      "text": "chronic back pain",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "chronic back pain",
+      "fact_id": "F005",
+      "char_start": 337,
+      "char_end": 354
+    },
+    {
+      "text": "The patient denied any history of fever, cough, chest pain, diarrhea, dysuria or polyuria.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "The patient denied any history of fever, cough, chest pain, diarrhea, dysuria or polyuria.",
+      "fact_id": "F006",
+      "char_start": 1072,
+      "char_end": 1162
+    },
+    {
+      "text": "hypertension, dementia, urinary incontinence, chronic back pain, and degenerative joint disease of the spine",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Include hypertension, dementia, urinary incontinence, chronic back pain, and degenerative joint disease of the spine.",
+      "fact_id": "F007",
+      "char_start": 1713,
+      "char_end": 1830
+    },
+    {
+      "text": "No history of diabetes, stroke or coronary artery disease.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "No history of diabetes, stroke or coronary artery disease.",
+      "fact_id": "F008",
+      "char_start": 1831,
+      "char_end": 1889
+    },
+    {
+      "text": "left total hip replacement many years ago",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "Include left total hip replacement many years ago",
+      "fact_id": "F009",
+      "char_start": 1910,
+      "char_end": 1959
+    },
+    {
+      "text": "history of hysterectomy",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "history of hysterectomy",
+      "fact_id": "F010",
+      "char_start": 1961,
+      "char_end": 1984
+    },
+    {
+      "text": "appendectomy in the young age",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "appendectomy in the young age.",
+      "fact_id": "F011",
+      "char_start": 1990,
+      "char_end": 2020
+    },
+    {
+      "text": "ALLERGIES: , DENIED.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "ALLERGIES: , DENIED.",
+      "fact_id": "F012",
+      "char_start": 2021,
+      "char_end": 2041
+    },
+    {
+      "text": "hydrocodone 10/325 mg every 6 hours",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "hydrocodone 10/325 mg every 6 hours",
+      "fact_id": "F013",
+      "char_start": 2111,
+      "char_end": 2146
+    },
+    {
+      "text": "Flexeril 10 mg p.o. at bedtime",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Flexeril 10 mg p.o. at bedtime",
+      "fact_id": "F014",
+      "char_start": 2148,
+      "char_end": 2178
+    },
+    {
+      "text": "Xanax 0.25 mg p.o. 4 times a day",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Xanax 0.25 mg p.o. 4 times a day.",
+      "fact_id": "F015",
+      "char_start": 2184,
+      "char_end": 2217
+    },
+    {
+      "text": "Neurontin 200 mg 3 times a day",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Neurontin 200 mg 3 times a day",
+      "fact_id": "F016",
+      "char_start": 2241,
+      "char_end": 2271
+    },
+    {
+      "text": "propranolol 10 mg twice a day",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "propranolol 10 mg twice a day",
+      "fact_id": "F017",
+      "char_start": 2273,
+      "char_end": 2302
+    },
+    {
+      "text": "oxybutynin 5 mg p.o. twice a day",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "oxybutynin 5 mg p.o. twice a day",
+      "fact_id": "F018",
+      "char_start": 2304,
+      "char_end": 2336
+    },
+    {
+      "text": "Namenda 10 mg p.o. daily",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Namenda 10 mg p.o. daily",
+      "fact_id": "F019",
+      "char_start": 2338,
+      "char_end": 2362
+    },
+    {
+      "text": "Aricept 10 mg p.o. daily",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Aricept 10 mg p.o. daily.",
+      "fact_id": "F020",
+      "char_start": 2368,
+      "char_end": 2393
+    },
+    {
+      "text": "No history of alcohol abuse or smoking.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "No history of alcohol abuse or smoking.",
+      "fact_id": "F021",
+      "char_start": 2535,
+      "char_end": 2574
+    },
+    {
+      "text": "very lethargic",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "very lethargic.",
+      "fact_id": "F022",
+      "char_start": 2660,
+      "char_end": 2675
+    },
+    {
+      "text": "Pulse rate of 55",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Pulse rate of 55",
+      "fact_id": "F023",
+      "char_start": 2689,
+      "char_end": 2705
+    },
+    {
+      "text": "blood pressure is 92/52",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "blood pressure is 92/52",
+      "fact_id": "F024",
+      "char_start": 2707,
+      "char_end": 2730
+    },
+    {
+      "text": "after IV fluid came up to 105/58",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "after IV fluid came up to 105/58.",
+      "fact_id": "F025",
+      "char_start": 2732,
+      "char_end": 2765
+    },
+    {
+      "text": "Vasovagal syncope versus polypharmacy",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "Vasovagal syncope versus polypharmacy",
+      "fact_id": "F026",
+      "char_start": 3508,
+      "char_end": 3545
+    },
+    {
+      "text": "Osteoporosis of the spine with L1 compression fracture",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Osteoporosis of the spine with L1 compression fracture",
+      "fact_id": "F027",
+      "char_start": 3601,
+      "char_end": 3655
+    },
+    {
+      "text": "Hypertension, now hypotension",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Hypertension, now hypotension.",
+      "fact_id": "F028",
+      "char_start": 3692,
+      "char_end": 3722
+    },
+    {
+      "text": "Incontinence of the bladder",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Incontinence of the bladder.",
+      "fact_id": "F029",
+      "char_start": 3726,
+      "char_end": 3754
+    },
+    {
+      "text": "Dementia, most likely Alzheimer type",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "Dementia, most likely Alzheimer type.",
+      "fact_id": "F030",
+      "char_start": 3758,
+      "char_end": 3795
+    },
+    {
+      "text": "admit the patient to DOU for 23-hour observation",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "we will admit the patient to DOU for 23-hour observation",
+      "fact_id": "F031",
+      "char_start": 3945,
+      "char_end": 4001
+    },
+    {
+      "text": "start the patient on IV fluid, normal saline, 20 mEq KCl, and Protonix 40 mg",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "start the patient on IV fluid, normal saline, 20 mEq KCl, and Protonix 40 mg",
+      "fact_id": "F032",
+      "char_start": 4003,
+      "char_end": 4079
+    },
+    {
+      "text": "continue the patient's Namenda and Aricept",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "we will also continue the patient's Namenda and Aricept.",
+      "fact_id": "F033",
+      "char_start": 4085,
+      "char_end": 4141
+    },
+    {
+      "text": "hold the patient's hydrocodone",
+      "type": "medication",
+      "assertion": "past",
+      "source_quote": "I will hold the patient's hydrocodone.",
+      "fact_id": "F034",
+      "char_start": 4142,
+      "char_end": 4180
+    },
+    {
+      "text": "hold the Flexeril",
+      "type": "medication",
+      "assertion": "past",
+      "source_quote": "I will hold the Flexeril",
+      "fact_id": "F035",
+      "char_start": 4181,
+      "char_end": 4205
+    },
+    {
+      "text": "hold gabapentin at this moment",
+      "type": "medication",
+      "assertion": "past",
+      "source_quote": "I will also hold gabapentin at this moment.",
+      "fact_id": "F036",
+      "char_start": 4210,
+      "char_end": 4253
+    },
+    {
+      "text": "give the patient's pain control with Percocet and very minimal morphine sulfate as needed",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "We will give the patient's pain control with Percocet and very minimal morphine sulfate as needed.",
+      "fact_id": "F037",
+      "char_start": 4254,
+      "char_end": 4352
+    },
+    {
+      "text": "calcium with vitamin D",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Also give the patient calcium with vitamin D",
+      "fact_id": "F038",
+      "char_start": 4353,
+      "char_end": 4397
+    },
+    {
+      "text": "physical therapy",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "and physical therapy.",
+      "fact_id": "F039",
+      "char_start": 4398,
+      "char_end": 4419
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have severe back pain, which is pain that can range from a dull ache to sharp pain, and sleepiness. You have high blood pressure, which is the force of your blood pushing against your artery walls. You have a past history of urinary incontinence, which is the loss of bladder control. You have dementia, which is a loss of mental functions that affects your daily life and activities. You have chronic back pain, which is pain in your back lasting for more than three months. You denied any history of fever, cough, chest pain, diarrhea, dysuria, or polyuria. You have hypertension, dementia, urinary incontinence, chronic back pain, and degenerative joint disease of the spine. You have no history of diabetes, stroke, or coronary artery disease. You had a left total hip replacement, which is surgery to remove damaged cartilage and bone from your hip joint and replace them with new, man-made parts, many years ago. You have a history of a hysterectomy, which is surgery to remove the uterus. You had an appendectomy in your young age. You have no allergies. You take hydrocodone 10/325 mg every 6 hours. You take Flexeril 10 mg by mouth at bedtime. You take Xanax 0.25 mg by mouth 4 times a day. You take Neurontin 200 mg 3 times a day. You take propranolol 10 mg twice a day. You take oxybutynin 5 mg by mouth twice a day. You take Namenda 10 mg by mouth daily. You take Aricept 10 mg by mouth daily. You have no history of alcohol abuse or smoking. You are very lethargic. Your pulse rate, which is how many times your heart beats in a period of time, is 55. Your blood pressure, which is the force of your blood pushing against your artery walls, is 92/52. After intravenous fluid, your blood pressure came up to 105/58. You have a possible diagnosis of vasovagal syncope versus polypharmacy. You have osteoporosis of the spine, which is a disease in which your bones become weak and are likely to fracture, with an L1 compression fracture. You have high blood pressure, and now low blood pressure. You have incontinence of the bladder, which is the loss of bladder control. You have a possible diagnosis of dementia, most likely Alzheimer type. You are admitted to DOU for 23-hour observation. You are started on intravenous fluid, normal saline, 20 mEq KCl, and Protonix 40 mg. You continue your Namenda and Aricept. Your hydrocodone was held in the past. Your Flexeril was held in the past. Your gabapentin was held in the past at that moment. You are given pain control with Percocet and very minimal morphine sulfate as needed. You take calcium with vitamin D, which is important to your body because it helps your body absorb calcium. You are receiving physical therapy.",
+    "source_metadata": [
+      {
+        "title": "Back Pain",
+        "url": "https://medlineplus.gov/backpain.html",
+        "section": "topic-summary",
+        "text": "If you've ever groaned, \"Oh, my aching back!\", you are not alone. Back pain is one of the most common medical problems, affecting 8 out of 10 people at some point during their lives. Back pain can range from a dull, constant ache to a sudden, sharp pain. Acute back pain comes on suddenly and usually lasts from a few days to a few weeks. Back pain is called chronic if it lasts for more than three months. Most back pain goes away on its own, though it may take awhile. Taking over-the-counter pain relievers and resting can help. However, staying in bed for more than 1 or 2 days can make it worse. If your back pain is severe or doesn't improve after three days, you should call your health care provider. You should also get medical attention if you have back pain following an injury . Treatment for back pain depends on what kind of pain you have, and what is causing it. It may include hot or cold packs, exercise, medicines, injections, complementary treatments, and sometimes surgery. NIH: National Institute of Arthritis and Musculoskeletal and Skin Diseases"
+      },
+      {
+        "title": "High Blood Pressure",
+        "url": "https://medlineplus.gov/highbloodpressure.html",
+        "section": "topic-summary",
+        "text": "What is blood pressure? Blood pressure is the force of your blood pushing against the walls of your arteries. Each time your heart beats, it pumps blood into the arteries. Your blood pressure is highest when your heart beats, pumping the blood. This is called systolic pressure. When your heart is at rest, between beats, your blood pressure falls. This is called diastolic pressure. Your blood pressure reading uses these two numbers. Usually the systolic number comes before or above the diastolic number. For example, 120/80 means a systolic of 120 and a diastolic of 80. How is high blood pressure diagnosed? High blood pressure usually has no symptoms. So the only way to find out if you have it is to get regular blood pressure checks from your health care provider. Your provider will use a gauge, a stethoscope or electronic sensor, and a blood pressure cuff. They will take two or more readings at separate appointments before making a diagnosis."
+      },
+      {
+        "title": "High Blood Pressure",
+        "url": "https://medlineplus.gov/highbloodpressure.html",
+        "section": "topic-summary",
+        "text": "Blood Pressure Category Systolic Blood Pressure Diastolic Blood Pressure Normal Less than 120 and Less than 80 Elevated 120 - 129 and Less than 80 High Blood Pressure Stage 1 130 - 139 or 80 - 89 High Blood Pressure Stage 2 140 or higher or 90 or higher Hypertensive Crisis (dangerously high blood pressure - seek medical care right away) Higher than 180 and Higher than 120 For children and teens, the health care provider compares the blood pressure reading to what is normal for other kids who are the same age, height, and sex. What are the different types of high blood pressure? There are two main types of high blood pressure: Primary, or essential, high blood pressure. This is the most common type of high blood pressure. For most people who get this kind of blood pressure, it develops over time as you get older. Secondary high blood pressure. This is caused by another medical condition or use of certain medicines. It usually gets better after you treat that condition or stop taking the medicines that are causing it. Why do I need to worry about high blood pressure?"
+      },
+      {
+        "title": "High Blood Pressure",
+        "url": "https://medlineplus.gov/highbloodpressure.html",
+        "section": "topic-summary",
+        "text": "When your blood pressure stays high over time, it causes the heart to pump harder and work overtime, possibly leading to serious health problems such as heart attack , stroke , heart failure , and kidney failure . What are the treatments for high blood pressure? Treatments for high blood pressure include heart-healthy lifestyle changes and medicines . You will work with your provider to come up with a treatment plan. It may include only the lifestyle changes. These changes, such as heart-healthy eating and exercise, can be very effective. But sometimes the changes do not control or lower your high blood pressure. Then you may need to take medicine. There are different types of blood pressure medicines. Some people need to take more than one type. If your high blood pressure is caused by another medical condition or medicine, treating that condition or stopping the medicine may lower your blood pressure. NIH: National Heart, Lung, and Blood Institute"
+      },
+      {
+        "title": "Urinary Incontinence",
+        "url": "https://medlineplus.gov/urinaryincontinence.html",
+        "section": "topic-summary",
+        "text": "What is urinary incontinence (UI)? Urinary incontinence (UI) is the loss of bladder control, or being unable to control urination. It is a common condition. It can range from being a minor problem to something that greatly affects your daily life. In any case, it can get better with proper treatment. What are the types of urinary incontinence (UI)? There are several different types of UI. Each type has different symptoms and causes: Stress incontinence happens when stress or pressure on your bladder causes you to leak urine. This could be due to coughing, sneezing, laughing, lifting something heavy, or physical activity. Causes include weak pelvic floor muscles and the bladder being out of its normal position. Urge, or urgency, incontinence happens when you have a strong urge (need) to urinate, and some urine leaks out before you can make it to the toilet. It is often related to an overactive bladder . Urge incontinence is most common in older people. It can sometimes be a sign of a urinary tract infection (UTI) . It can also happen in some neurological conditions , such as multiple sclerosis and spinal cord injuries ."
+      },
+      {
+        "title": "Urinary Incontinence",
+        "url": "https://medlineplus.gov/urinaryincontinence.html",
+        "section": "topic-summary",
+        "text": "Overflow incontinence happens when your bladder doesn't empty all the way. This causes too much urine to stay in your bladder. Your bladder gets too full, and you leak urine. This form of UI is most common in men. Some of the causes include tumors, kidney stones , diabetes , and certain medicines. Functional incontinence happens when a physical or mental disability , trouble speaking , or some other problem keeps you from getting to the toilet in time. For example, someone with arthritis may have trouble unbuttoning his or her pants, or a person with Alzheimer's disease may not realize they need to plan to use the toilet. Mixed incontinence means that you have more than one type of incontinence. It's usually a combination of stress and urge incontinence. Transient incontinence is urine leakage that is caused by a temporary (transient) situation such as an infection or new medicine. Once the cause is removed, the incontinence goes away. Bedwetting refers to urine leakage during sleep. This is most common in children, but adults can also have it. Bedwetting is normal for many children. It is more common in boys."
+      },
+      {
+        "title": "Urinary Incontinence",
+        "url": "https://medlineplus.gov/urinaryincontinence.html",
+        "section": "topic-summary",
+        "text": "Bedwetting is often not considered a health problem, especially when it runs in the family. But if it still happens often at age 5 and older, it may be because of a bladder control problem. This problem could be caused by slow physical development, an illness, making too much urine at night, or another problem. Sometimes there is more than one cause. In adults, the causes include some medicines, caffeine , and alcohol . It can also be caused by certain health problems, such as diabetes insipidus , a urinary tract infection (UTI), kidney stones, enlarged prostate (BPH), and sleep apnea . Who is at risk for urinary incontinence (UI)? In adults, you are at higher risk of developing UI if you: Are female, especially after going through pregnancy, childbirth, and/or menopause Are older. As you age, your urinary tract muscles weaken, making it harder to hold in urine."
+      },
+      {
+        "title": "Dementia",
+        "url": "https://medlineplus.gov/dementia.html",
+        "section": "topic-summary",
+        "text": "What is dementia? Dementia is a loss of mental functions that is severe enough to affect your daily life and activities. These functions include: Memory Language skills Visual perception (your ability to make sense of what you see) Problem solving Trouble with everyday tasks The ability to focus and pay attention It is normal to become a bit more forgetful as you age. But dementia is not a normal part of aging. It is a serious disorder that interferes with your daily life. What are the types of dementia? The most common types of dementia are known as neurodegenerative disorders. These are diseases in which the cells of the brain stop working or die. They include: Alzheimer's disease , which is the most common form of dementia among older people. People with Alzheimer's have plaques and tangles in their brain. These are abnormal buildups of different proteins. Beta-amyloid protein clumps up and forms plaques in between your brain cells. Tau protein builds up and forms tangles inside the nerve cells of your brain. There is also a loss of connection between nerve cells in the brain."
+      },
+      {
+        "title": "Dementia",
+        "url": "https://medlineplus.gov/dementia.html",
+        "section": "topic-summary",
+        "text": "Lewy body dementia , which causes movement symptoms along with dementia. Lewy bodies are abnormal deposits of a protein in the brain. Frontotemporal disorders, which cause changes to certain parts of the brain: Changes in the frontal lobe lead to behavioral symptoms Changes in the temporal lobe lead to language and emotional disorders Vascular dementia, which involves changes to the brain's blood supply. It is often caused by a stroke or atherosclerosis (hardening of the arteries) in the brain. Mixed dementia, which is a combination of two or more types of dementia. For example, some people have both Alzheimer's disease and vascular dementia. Other conditions can cause dementia or dementia-like symptoms, including: Creutzfeldt-Jakob disease , a rare brain disorder Huntington's disease , an inherited, progressive brain disease Chronic traumatic encephalopathy (CTE), caused by repeated traumatic brain injury HIV-associated dementia (HAD) Who is at risk for dementia? Certain factors can raise your risk for developing dementia, including: Aging. This is the biggest risk factor for dementia. Smoking Uncontrolled diabetes High blood pressure Drinking too much alcohol Having close family members who have dementia What are the symptoms of dementia?"
+      },
+      {
+        "title": "Dementia",
+        "url": "https://medlineplus.gov/dementia.html",
+        "section": "topic-summary",
+        "text": "The symptoms of dementia can vary, depending on which parts of the brain are affected. Often, forgetfulness is the first symptom. Dementia also causes problems with the ability to think, problem solve, and reason. For example, people with dementia may: Get lost in a familiar neighborhood Use unusual words to refer to familiar objects Forget the name of a close family member or friend Forget old memories Need help doing tasks that they used to do by themselves Some people with dementia cannot control their emotions and their personalities may change. They may become apathetic, meaning that they are no longer interested in normal daily activities or events. They may lose their inhibitions and stop caring about other peoples' feelings. Certain types of dementia can also cause problems with balance and movement. The stages of dementia range from mild to severe. In the mildest stage, it is just beginning to affect a person's functioning. In the most severe stage, the person is completely dependent on others for care. How is dementia diagnosed?"
+      },
+      {
+        "title": "Osteoarthritis",
+        "url": "https://medlineplus.gov/osteoarthritis.html",
+        "section": "topic-summary",
+        "text": "What is osteoarthritis? Osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints, usually in the hands, knees, hips, neck, and lower back. It's the most common type of arthritis. In a healthy joint, the ends of the bones are covered with a smooth, slippery tissue called cartilage. The cartilage pads the bones and helps them glide easily when you move the joint. With osteoarthritis, the cartilage breaks down and becomes rough. Sometimes, all the cartilage wears away and the bones rub together. Bumps of extra bone called bone spurs may grow in the joint area. There is no cure for osteoarthritis. It usually gets worse slowly. But there's a lot you can do to manage the symptoms. What are the symptoms of osteoarthritis? Osteoarthritis affects people in different ways, and not everyone has pain. The most common symptoms are: Pain when you move, which often gets better with rest Stiffness, especially for the first 30 minutes after you get up from resting Swollen joints, especially after using the joint a lot Less movement in the joint than normal A joint that feels loose or unstable What causes osteoarthritis?"
+      },
+      {
+        "title": "Osteoarthritis",
+        "url": "https://medlineplus.gov/osteoarthritis.html",
+        "section": "topic-summary",
+        "text": "Researchers aren't sure what causes osteoarthritis. They think that it could be caused by a combination of factors in the body and the environment. Your chance of developing osteoarthritis increases with age. They also know that some people are more likely to develop it than others. Who is more likely to develop osteoarthritis? Things that make you more likely to develop osteoarthritis include: Aging. Osteoarthritis can happen at any age, but the chance of getting it increases in middle-aged adults and older. After age 50, it is more common in women than in men. Being overweight. Extra weight puts more stress on your joints. Having a past injury or surgery on a joint. This is often the cause of osteoarthritis in younger adults. Doing a lot of activities that overuse the joint. This includes sports with a lot of jumping, twisting, running, or throwing. Having a joint that doesn't line up correctly. A family history of osteoarthritis. Some people inherit genetic changes that increase their chance of developing osteoarthritis. How is osteoarthritis diagnosed? There is no specific test for osteoarthritis."
+      },
+      {
+        "title": "Osteoarthritis",
+        "url": "https://medlineplus.gov/osteoarthritis.html",
+        "section": "topic-summary",
+        "text": "To find out if you have osteoarthritis, your provider: Will ask about your symptoms and medical history Will do a physical exam May use x-rays or other imaging tests to look at your joints May order lab tests to make sure that a different problem isn't causing your symptoms What are the treatments for osteoarthritis? The goal of treating osteoarthritis is to ease your pain, help you move better, and stop it from getting worse."
+      },
+      {
+        "title": "Coronary Artery Disease",
+        "url": "https://medlineplus.gov/coronaryarterydisease.html",
+        "section": "topic-summary",
+        "text": "What is coronary artery disease? Coronary artery disease (CAD) is the most common type of heart disease in the United States and a leading cause of death for both men and women. CAD affects the coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle. When these arteries are damaged or diseased, your heart does not get the blood it needs. What causes coronary artery disease? CAD develops slowly over time when plaque builds up inside your coronary arteries. Plaque is a waxy, sticky substance made of fat, cholesterol , calcium , and other materials found in your blood. This buildup is called atherosclerosis . As plaque grows, it narrows the arteries and reduces blood flow to your heart muscle. Over time, this can partly or fully block the flow of blood and oxygen your heart needs to work properly. What are the types of coronary artery disease? Obstructive CAD is when a large coronary artery is narrowed by 50% or more, significantly reducing blood flow. Nonobstructive CAD is when a large coronary artery is narrowed by less than 50%."
+      },
+      {
+        "title": "Coronary Artery Disease",
+        "url": "https://medlineplus.gov/coronaryarterydisease.html",
+        "section": "topic-summary",
+        "text": "Coronary microvascular disease affects the heart's tiny blood vessels. Damage to the walls of these small vessels reduces blood flow to your heart. This type is more common in women. Who is more likely to have coronary artery disease? You may be more likely to develop CAD if you: Eat a diet high in saturated fat Smoke or use tobacco products Are not physically active Are overweight or have obesity Have high blood pressure , high cholesterol , or high blood glucose ( diabetes ) Have a family history of heart disease, especially in a parent or sibling who had it before age 50 Are getting older, especially men, who tend to develop CAD earlier in life than women Your health care provider may use a risk calculator to estimate your chance of having a heart attack or stroke in the next 10 years. Talk with your provider about your personal risk. What are symptoms of coronary artery disease? Symptoms of CAD vary from person to person. Some people have no symptoms at all."
+      },
+      {
+        "title": "Coronary Artery Disease",
+        "url": "https://medlineplus.gov/coronaryarterydisease.html",
+        "section": "topic-summary",
+        "text": "Others do not know they have CAD until they have a heart attack or their heart suddenly stops beating ( cardiac arrest ). When symptoms do occur, they may include: Chest pain , pressure, tightness, or discomfort that may spread to your neck, jaw, shoulder or arm Shortness of breath Feeling unusually fatigued These symptoms may start or get worse when you are active or under stress and may go away with rest. They can also get worse over time as plaque continues to build up. Get emergency help right away if you have chest pain or discomfort that does not go away or happens while you are resting. This may be a sign of a heart attack. Call 911. What other problems does coronary artery disease cause?"
+      },
+      {
+        "title": "Hip Replacement",
+        "url": "https://medlineplus.gov/hipreplacement.html",
+        "section": "topic-summary",
+        "text": "Hip replacement is surgery for people with severe hip damage. The most common cause of damage is osteoarthritis . Osteoarthritis causes pain, swelling, and reduced motion in your joints. It can interfere with your daily activities. If other treatments such as physical therapy, pain medicines, and exercise haven't helped, hip replacement surgery might be an option for you. During a hip replacement operation, the surgeon removes damaged cartilage and bone from your hip joint and replaces them with new, man-made parts. A hip replacement can: Relieve pain Help your hip joint work better Improve walking and other movements The most common problem after surgery is hip dislocation. Because a man-made hip is smaller than the original joint, the ball can come out of its socket. The surgery can also cause blood clots and infections. With a hip replacement, you might need to avoid certain activities, such as jogging and high-impact sports. NIH: National Institute of Arthritis and Musculoskeletal and Skin Diseases"
+      },
+      {
+        "title": "Hysterectomy",
+        "url": "https://medlineplus.gov/hysterectomy.html",
+        "section": "topic-summary",
+        "text": "What is a hysterectomy? A hysterectomy is surgery to remove the uterus (womb). The uterus is the place where a fetus grows during pregnancy. A hysterectomy treats problems like heavy bleeding, pain, or cancer in the uterus. After a hysterectomy, you no longer have menstrual periods and can't become pregnant. Sometimes the surgery also removes the ovaries and fallopian tubes. If you have both ovaries taken out, menopause symptoms will usually begin. What conditions does a hysterectomy treat? Hysterectomy is a major surgery. Your health care provider may suggest other treatment options first. These might include medicine, hormone therapy, or procedures to remove fibroids or stop heavy bleeding. Sometimes these won't help, or surgery might be the only option, depending on the condition that needs to be treated. Your provider might recommend a hysterectomy if you have: Fibroids , if you are near or past menopause, have large fibroids or very heavy bleeding. Endometriosis , that hasn't been cured by medicine or surgery. Uterine prolapse , which can happen after several vaginal births, menopause, or because of obesity. It is when the uterus drops into the vagina."
+      },
+      {
+        "title": "Hysterectomy",
+        "url": "https://medlineplus.gov/hysterectomy.html",
+        "section": "topic-summary",
+        "text": "Cancer , of the uterus , cervix , ovaries , or endometrium (the lining of the uterus). Vaginal bleeding , that is heavy or unusual and persists despite treatment. Chronic pelvic pain , which starts in the uterus. A hysterectomy is a last resort since it doesn't fix some pelvic pain. Adenomyosis , is a thickening of the walls of the uterus. A hysterectomy is only considered if pain is severe and no other treatments have worked. What are the different types of hysterectomies? Your provider will discuss the type of hysterectomy you need, depending on your condition. The different types of surgeries include: A total hysterectomy is the most common type and involves the removal of all the uterus, including the cervix. The ovaries and fallopian tubes may or may not be removed. A partial (subtotal or supracervical) hysterectomy removes just the upper part of the uterus. The cervix is left in place, and your ovaries may or may not be removed A radical hysterectomy removes all the uterus, cervix, and tissue on both sides of the cervix and the upper part of the vagina."
+      },
+      {
+        "title": "Hysterectomy",
+        "url": "https://medlineplus.gov/hysterectomy.html",
+        "section": "topic-summary",
+        "text": "This is most often used to treat certain types of cancer, such as cervical cancer. The fallopian tubes and ovaries may or may not be removed. What methods are used for a hysterectomy? A hysterectomy may be done several different ways. Your provider will determine the best method for the surgery based on your general health, the reason for the surgery, and other factors. Methods to perform a hysterectomy include: Abdominal hysterectomy. A cut is made in your lower abdomen (belly). Your provider may recommend this method if you have a large uterus or to check other pelvic organs for signs of disease. This surgery has a longer recovery time than the others. Vaginal hysterectomy. A small cut is made in your vagina. This may not be an option if you have very large fibroids. Laparoscopic hysterectomy. Uses an instrument with a thin, lighted tube and an attached camera. This helps your provider see your pelvic organs. Small cuts are made in either your abdomen (belly) or vagina. This is not an option for all types of uterine fibroids. Robotic surgery."
+      },
+      {
+        "title": "Alcohol Use Disorder (AUD)",
+        "url": "https://medlineplus.gov/alcoholusedisorderaud.html",
+        "section": "topic-summary",
+        "text": "What is alcohol use disorder (AUD)? For most adults, moderate alcohol use is probably not harmful. Your risk of developing an alcohol use disorder (AUD) depends on how much, how often, and how quickly you drink alcohol. Alcohol misuse means that drinking causes distress and harm. Over time alcohol misuse can increase your risk of AUD. AUD can range from mild to severe, depending on the symptoms. Severe AUD is sometimes called alcoholism or alcohol dependence. AUD is a disease that causes: Craving - a strong need to drink Loss of control - not being able to stop drinking once you've started Negative emotional state - feeling anxious and irritable when you are not drinking What is binge drinking? Binge drinking is a type of alcohol misuse. It means drinking so much at once that your blood alcohol concentration (BAC) level is 0.08% or more. For a man, this usually happens after having 5 or more drinks within a few hours. For a woman, it is after about 4 or more drinks within a few hours. Not everyone who binge drinks has an AUD, but they are at higher risk for getting one."
+      },
+      {
+        "title": "Alcohol Use Disorder (AUD)",
+        "url": "https://medlineplus.gov/alcoholusedisorderaud.html",
+        "section": "topic-summary",
+        "text": "What are the dangers of too much alcohol? Too much alcohol is dangerous. Heavy drinking can increase the risk of certain cancers. It may lead to liver diseases , such as alcohol-associated liver disease (ALD) and cirrhosis . It can also cause damage to the brain and other organs. Drinking during pregnancy can harm your fetus . Alcohol also increases the risk of death from car crashes, injuries, homicide, and suicide. How do I know if I have an alcohol use disorder (AUD)? You may have an AUD if you can answer yes to two or more of these questions: In the past year, have you: Ended up drinking more or for a longer time than you had planned to? Wanted to cut down or stop drinking, or tried to, but couldn't? Spent a lot of your time drinking or recovering from drinking? Felt a strong need to drink? Found that drinking - or being sick from drinking - often interfered with your family life, job, or school? Kept drinking even though it was causing trouble with your family or friends?"
+      },
+      {
+        "title": "Alcohol Use Disorder (AUD)",
+        "url": "https://medlineplus.gov/alcoholusedisorderaud.html",
+        "section": "topic-summary",
+        "text": "Given up or cut back on activities that you enjoyed just so you could drink? Gotten into dangerous situations while drinking or after drinking? Some examples are driving drunk and having unsafe sex. Kept drinking even though it was making you feel depressed or anxious? Or when it was adding to another health problem? Had to drink more and more to feel the effects of the alcohol? Had withdrawal symptoms when the alcohol was wearing off? They include trouble sleeping, shakiness, irritability, anxiety , depression , restlessness, nausea , and sweating . In severe cases, you could have a fever , seizures , or hallucinations. If you have any of these symptoms, your drinking may already be a cause for concern. The more symptoms you have, the more serious the problem is. What should I do if I think that I might have an alcohol use disorder (AUD)? If you think you might have an AUD, see your health care provider for an evaluation. Your provider can help make a treatment plan , prescribe medicines, and if needed, give you treatment referrals. NIH: National Institute on Alcohol Abuse and Alcoholism"
+      },
+      {
+        "title": "Heart Rate",
+        "url": "https://www.nhlbi.nih.gov/health-topics/how-heart-works",
+        "section": "definition",
+        "text": "Heart rate, or pulse, is how many times your heart beats in a period of time \u2014 usually a minute. The usual pulse for an adult is 60 to 100 beats per minute after resting for at least 10 minutes."
+      },
+      {
+        "title": "Low Blood Pressure",
+        "url": "https://medlineplus.gov/lowbloodpressure.html",
+        "section": "topic-summary",
+        "text": "You've probably heard that high blood pressure is a problem. Sometimes blood pressure that is too low can also cause problems. Blood pressure is the force of your blood pushing against the walls of your arteries. Each time your heart beats, it pumps out blood into the arteries. Your blood pressure is highest when your heart beats, pumping the blood. This is called systolic pressure. When your heart is at rest, between beats, your blood pressure falls. This is the diastolic pressure. Your blood pressure reading uses these two numbers. Usually they're written one above or before the other, such as 120/80. If your blood pressure reading is 90/60 or lower, you have low blood pressure. Some people have low blood pressure all the time. They have no symptoms and their low readings are normal for them. In other people, blood pressure drops below normal because of a medical condition or certain medicines. Some people may have symptoms of low blood pressure when standing up too quickly. Low blood pressure is a problem only if it causes dizziness , fainting or in extreme cases, shock . NIH: National Heart, Lung, and Blood Institute"
+      },
+      {
+        "title": "Osteoporosis",
+        "url": "https://medlineplus.gov/osteoporosis.html",
+        "section": "topic-summary",
+        "text": "What is osteoporosis? Osteoporosis is a disease in which your bones become weak and are likely to fracture (break). The disease can develop when your bone mineral density and bone mass decrease. It can also happen if the structure and strength of your bones change. Osteoporosis is called a \"silent\" disease because it doesn't usually cause symptoms. You may not even know you have the disease until you break a bone. This could happen with any bone, but it's most common in the bones of your hip, vertebrae in the spine, and wrist. What causes osteoporosis? Your bones are made of living tissue. To keep them strong, your body breaks down old bone and replaces it with new bone. Osteoporosis develops when more bone is broken down than replaced. You lose bone mass and changes happen in the structure of your bone tissue. This can happen as you get older. Other risk factors can also lead to the development of osteoporosis or increase your chance of developing the disease. Who is more likely to develop osteoporosis?"
+      },
+      {
+        "title": "Osteoporosis",
+        "url": "https://medlineplus.gov/osteoporosis.html",
+        "section": "topic-summary",
+        "text": "Anyone can develop osteoporosis, but you are more likely to develop it if you have one or more risk factors: Your sex. Osteoporosis is more common in women, especially after menopause (postmenopausal). Your age. Your risk increases as you get older. It is most common in people over age 50. Your body size. It is more common in people who are slim and thin boned. Your race: White and Asian women are at highest risk. African American and Mexican American women have a lower risk. White men are at higher risk than African American and Mexican American men. Family history. Your risk of osteoporosis may be higher if one of your parents has osteoporosis or broke their hip. Changes to hormones . Low levels of certain hormones can increase your chance of developing osteoporosis. Diet. A diet that is low in calcium and/or vitamin D or does not include enough protein can raise your risk."
+      },
+      {
+        "title": "Osteoporosis",
+        "url": "https://medlineplus.gov/osteoporosis.html",
+        "section": "topic-summary",
+        "text": "Long-term use of certain medicines, such as: Corticosteroids Proton pump inhibitors (which treat GERD ) Medicines to treat epilepsy Having other medical conditions, such as: Endocrine diseases Certain digestive diseases Rheumatoid arthritis Certain types of cancer HIV Anorexia nervosa, a type of eating disorder Your lifestyle. Certain lifestyle factors can contribute to bone loss, such as: Smoking tobacco Long-term heavy alcohol use Physical inactivity or prolonged periods of bedrest What are the symptoms of osteoporosis? Osteoporosis usually doesn't cause symptoms. You may not know that you have it until you break a bone. How is osteoporosis diagnosed? Health care providers often diagnose osteoporosis during routine screening for the disease. The U.S. Preventive Services Task Force recommends screening for: Women age 65 and older Postmenopausal women under age 65 who have factors that increase the chance of developing osteoporosis For men, it isn't clear yet whether regular screening is helpful. More research is needed to know for sure."
+      },
+      {
+        "title": "Vitamin D",
+        "url": "https://medlineplus.gov/vitamind.html",
+        "section": "topic-summary",
+        "text": "Why do I need vitamin D? Vitamins are substances that your body needs to grow and develop normally. Vitamin D is important to your body because: It helps your body absorb calcium . Calcium is one of the main building blocks of bone. A lack of vitamin D can lead to bone diseases such as osteoporosis or rickets . It also has a role in your nerve, muscle, and immune systems: Your muscles need it to move Your nerves need it to carry messages between your brain and your body Your immune system needs vitamin D to fight off bacteria and viruses How do I get vitamin D? You can get vitamin D in three ways: through your skin, from your diet, and from supplements. Your body forms vitamin D naturally after exposure to sunlight . However, too much sun exposure can lead to skin aging and skin cancer . So many people try to get their vitamin D from other sources. Very few foods naturally contain vitamin D. Most people get vitamin D in their diet from foods that are fortified. This means that vitamin D is added to the food."
+      },
+      {
+        "title": "Vitamin D",
+        "url": "https://medlineplus.gov/vitamind.html",
+        "section": "definition",
+        "text": "Vitamin D helps your body absorb calcium. Calcium is one of the main building blocks of bone. A lack of vitamin D can lead to bone diseases such as osteoporosis or rickets. Vitamin D also has a role in your nerve, muscle, and immune systems. You can get vitamin D in three ways: through your skin (from sunlight), from your diet, and from supplements. Your body forms vitamin D naturally after exposure to sunlight. However, too much sun exposure can lead to skin aging and skin cancer, so many people try to get their vitamin D from other sources. Vitamin D-rich foods include egg yolks, saltwater fish, and liver. Some other foods, like milk and cereal, often have added vitamin D. You can also take vitamin D supplements. Check with your health care provider to see how much you should take."
+      },
+      {
+        "title": "Vitamin D",
+        "url": "https://medlineplus.gov/vitamind.html",
+        "section": "topic-summary",
+        "text": "These foods may include milk, cereal, and yogurt. Foods that naturally have vitamin D include egg yolks, saltwater fish, and liver. Vitamin D is available in supplements. It is also included in many multivitamins. The two forms of vitamin D in supplements are D2 and D3. Both types increase vitamin D in your blood, but D3 might raise it higher and for longer than D2. Vitamin D is fat soluble. You can absorb it better when you take your supplements with a meal or snack that includes some fat. How much vitamin D do I need? The amount of vitamin D you need each day depends on your age."
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016",
+      "F017",
+      "F018",
+      "F019",
+      "F020",
+      "F021",
+      "F022",
+      "F023",
+      "F024",
+      "F025",
+      "F026",
+      "F027",
+      "F028",
+      "F029",
+      "F030",
+      "F031",
+      "F032",
+      "F033",
+      "F034",
+      "F035",
+      "F036",
+      "F037",
+      "F038",
+      "F039"
+    ],
+    "review_warnings": [
+      "F001: 'sleepiness' had no reference block and was paraphrased.",
+      "F006: 'fever' had no reference block and was paraphrased.",
+      "F006: 'cough' had no reference block and was paraphrased.",
+      "F006: 'diarrhea' had no reference block and was paraphrased.",
+      "F006: 'dysuria' had no reference block and was paraphrased.",
+      "F006: 'polyuria' had no reference block and was paraphrased.",
+      "F007: 'degenerative joint disease of the spine' had no reference block and was paraphrased.",
+      "F008: 'diabetes' had no reference block and was paraphrased.",
+      "F008: 'stroke' had no reference block and was paraphrased.",
+      "F009: 'left' had no reference block and was paraphrased.",
+      "F011: 'appendectomy' had no reference block and was paraphrased.",
+      "F011: 'in the young age' had no reference block and was paraphrased.",
+      "F012: 'allergies' had no reference block and was paraphrased.",
+      "F013: 'hydrocodone' had no reference block and was paraphrased.",
+      "F014: 'Flexeril' had no reference block and was paraphrased.",
+      "F014: 'by mouth' had no reference block and was paraphrased.",
+      "F014: 'at bedtime' had no reference block and was paraphrased.",
+      "F015: 'Xanax' had no reference block and was paraphrased.",
+      "F015: 'by mouth' had no reference block and was paraphrased.",
+      "F016: 'Neurontin' had no reference block and was paraphrased.",
+      "F017: 'propranolol' had no reference block and was paraphrased.",
+      "F018: 'oxybutynin' had no reference block and was paraphrased.",
+      "F018: 'by mouth' had no reference block and was paraphrased.",
+      "F019: 'Namenda' had no reference block and was paraphrased.",
+      "F019: 'by mouth' had no reference block and was paraphrased.",
+      "F019: 'daily' had no reference block and was paraphrased.",
+      "F020: 'Aricept' had no reference block and was paraphrased.",
+      "F020: 'by mouth' had no reference block and was paraphrased.",
+      "F020: 'daily' had no reference block and was paraphrased.",
+      "F021: 'alcohol abuse' had no reference block and was paraphrased.",
+      "F021: 'smoking' had no reference block and was paraphrased.",
+      "F022: 'very lethargic' had no reference block and was paraphrased.",
+      "F025: 'intravenous fluid' had no reference block and was paraphrased.",
+      "F026: 'vasovagal syncope' had no reference block and was paraphrased.",
+      "F026: 'polypharmacy' had no reference block and was paraphrased.",
+      "F027: 'L1 compression fracture' had no reference block and was paraphrased.",
+      "F028: 'low blood pressure' had no reference block and was paraphrased.",
+      "F030: 'Alzheimer type' had no reference block and was paraphrased.",
+      "F031: 'DOU' had no reference block and was paraphrased.",
+      "F031: '23-hour observation' had no reference block and was paraphrased.",
+      "F032: 'intravenous fluid' had no reference block and was paraphrased.",
+      "F032: 'normal saline' had no reference block and was paraphrased.",
+      "F032: '20 mEq KCl' had no reference block and was paraphrased.",
+      "F032: 'Protonix 40 mg' had no reference block and was paraphrased.",
+      "F033: 'Namenda' had no reference block and was paraphrased.",
+      "F033: 'Aricept' had no reference block and was paraphrased.",
+      "F037: 'pain control' had no reference block and was paraphrased.",
+      "F037: 'Percocet' had no reference block and was paraphrased.",
+      "F037: 'morphine sulfate' had no reference block and was paraphrased.",
+      "F037: 'as needed' had no reference block and was paraphrased.",
+      "F038: 'calcium' had no reference block and was paraphrased.",
+      "F039: 'physical therapy' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You have severe back pain. This is pain that can range from a dull ache to sharp pain. You also have sleepiness. You have high blood pressure, which is the force of your blood pushing against your artery walls. You have a past history of urinary incontinence, which is the loss of bladder control. You have dementia, which is a loss of mental functions that affects your daily life and activities. You have chronic back pain, which is pain in your back lasting for more than three months. \n\nYou denied any history of fever, cough, chest pain, diarrhea, dysuria, or polyuria. You have hypertension, dementia, urinary incontinence, chronic back pain, and degenerative joint disease of the spine. You have no history of diabetes, stroke, or coronary artery disease. You had a left total hip replacement, which is surgery to remove damaged cartilage and bone from your hip joint and replace them with new, man-made parts, many years ago. You have a history of a hysterectomy, which is surgery to remove the uterus. You had an appendectomy in your young age. You have no allergies. \n\nYou take hydrocodone 10/325 mg every 6 hours. You take Flexeril 10 mg by mouth at bedtime. You take Xanax 0.25 mg by mouth 4 times a day. You take Neurontin 200 mg 3 times a day. You take propranolol 10 mg twice a day. You take oxybutynin 5 mg by mouth twice a day. You take Namenda 10 mg by mouth daily. You take Aricept 10 mg by mouth daily. You have no history of alcohol abuse or smoking. \n\nYou are very lethargic. Your pulse rate, which is how many times your heart beats in a period of time, is 55. Your blood pressure, which is the force of your blood pushing against your artery walls, is 92/52. After intravenous fluid, your blood pressure came up to 105/58. \n\nYou have a possible diagnosis of vasovagal syncope versus polypharmacy. You have osteoporosis of the spine, which is a disease in which your bones become weak and are likely to fracture, with an L1 compression fracture. You have high blood pressure, and now low blood pressure. You have incontinence of the bladder, which is the loss of bladder control. You have a possible diagnosis of dementia, most likely Alzheimer type. \n\nYou are admitted to DOU for 23-hour observation. You are started on intravenous fluid, normal saline, 20 mEq KCl, and Protonix 40 mg. You continue your Namenda and Aricept. Your hydrocodone was held in the past. Your Flexeril was held in the past. Your gabapentin was held in the past at that moment. You are given pain control with Percocet and very minimal morphine sulfate as needed. You take calcium with vitamin D, which is important to your body because it helps your body absorb calcium. You are receiving physical therapy.",
+  "refiner": [
+    {
+      "changes": [
+        {
+          "problem_id": "C36",
+          "old_text": "Your hydrocodone was held in the past.",
+          "new_text": "Your hydrocodone is being held."
+        },
+        {
+          "problem_id": "C37",
+          "old_text": "Your Flexeril was held in the past.",
+          "new_text": "Your Flexeril is being held."
+        },
+        {
+          "problem_id": "C38",
+          "old_text": "Your gabapentin was held in the past at that moment.",
+          "new_text": "Your gabapentin is being held at this moment."
+        },
+        {
+          "problem_id": "F23",
+          "old_text": "",
+          "new_text": "Your pulse rate is 55."
+        }
+      ],
+      "unresolved": [],
+      "text": "You have severe back pain. This is pain that can range from a dull ache to sharp pain. You also have sleepiness. You have high blood pressure, which is the force of your blood pushing against your artery walls. You have a past history of urinary incontinence, which is the loss of bladder control. You have dementia, which is a loss of mental functions that affects your daily life and activities. You have chronic back pain, which is pain in your back lasting for more than three months.\n\nYou denied any history of fever, cough, chest pain, diarrhea, dysuria, or polyuria. You have hypertension, dementia, urinary incontinence, chronic back pain, and degenerative joint disease of the spine. You have no history of diabetes, stroke, or coronary artery disease. You had a left total hip replacement, which is surgery to remove damaged cartilage and bone from your hip joint and replace them with new, man-made parts, many years ago. You have a history of a hysterectomy, which is surgery to remove the uterus. You had an appendectomy in your young age. You have no allergies.\n\nYou take hydrocodone 10/325 mg every 6 hours. You take Flexeril 10 mg by mouth at bedtime. You take Xanax 0.25 mg by mouth 4 times a day. You take Neurontin 200 mg 3 times a day. You take propranolol 10 mg twice a day. You take oxybutynin 5 mg by mouth twice a day. You take Namenda 10 mg by mouth daily. You take Aricept 10 mg by mouth daily. You have no history of alcohol abuse or smoking.\n\nYou are very lethargic. Your pulse rate, which is how many times your heart beats in a period of time, is 55. Your blood pressure, which is the force of your blood pushing against your artery walls, is 92/52. After intravenous fluid, your blood pressure came up to 105/58.\n\nYou have a possible diagnosis of vasovagal syncope versus polypharmacy. You have osteoporosis of the spine, which is a disease in which your bones become weak and are likely to fracture, with an L1 compression fracture. You have high blood pressure, and now low blood pressure. You have incontinence of the bladder, which is the loss of bladder control. You have a possible diagnosis of dementia, most likely Alzheimer type.\n\nYou are admitted to DOU for 23-hour observation. You are started on intravenous fluid, normal saline, 20 mEq KCl, and Protonix 40 mg. You continue your Namenda and Aricept. Your hydrocodone is being held. Your Flexeril is being held. Your gabapentin is being held at this moment. You are given pain control with Percocet and very minimal morphine sulfate as needed. You take calcium with vitamin D, which is important to your body because it helps your body absorb calcium. You are receiving physical therapy.\nYour pulse rate is 55."
+    }
+  ],
+  "done": true
+}

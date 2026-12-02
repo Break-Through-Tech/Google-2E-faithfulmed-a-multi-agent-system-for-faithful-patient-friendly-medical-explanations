@@ -1,0 +1,36 @@
+1. J Back Musculoskelet Rehabil. 2012;25(4):215-23. doi: 10.3233/BMR-2012-0339.
+
+The pain provocation-based straight leg raise test for diagnosis of lumbar disc 
+herniation, lumbar radiculopathy, and/or sciatica: a systematic review of 
+clinical utility.
+
+Scaia V(1), Baxter D, Cook C.
+
+Author information:
+(1)Divisionof Physical Therapy,WalshUniversity, 2020 East Maple Street, North 
+Canton, OH 44720, USA.
+
+PURPOSE: The purpose of this study was to investigate the diagnostic accuracy of 
+a finding of pain during the straight leg raise test for lumbar disc herniation, 
+lumbar radiculopathy, and/or sciatica.
+PATIENTS AND METHODS: The systematic review followed the PRISMA guidelines and 
+captured articles that had variable designs, standardized reference standards, 
+described an index test of a pain response, and that reported both sensitivity 
+and specificity for the straight leg raise test. Each article specified that a 
+positive straight leg raise test was one in which the subject felt pain during 
+the administration of the test, and was assessed for quality using the QUADAS 
+tool. Sensitivities and specificities were evaluated along with positive and 
+negative likelihood ratios.
+RESULTS: The systematic review and hand search identified 7 articles for 
+inclusion; three of these articles were rated as high quality using QUADAS 
+scores. Sensitivity and specificity varied among the 7 studies with 4 suggesting 
+that a pain response SLR is sensitive whereas 3 suggested it is a specific 
+measure.
+CONCLUSIONS: Variability in reference standard may partly explain the 
+inconsistencies in the diagnostic accuracy findings. Further, pain that is not 
+specific to lumbar radiculopathy, such as that associated with hamstring 
+tightness, may also lead to false positives for the SLR; and may inflate the 
+sensitivity of the test.
+
+DOI: 10.3233/BMR-2012-0339
+PMID: 23220802 [Indexed for MEDLINE]

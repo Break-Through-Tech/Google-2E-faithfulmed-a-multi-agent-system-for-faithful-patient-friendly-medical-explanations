@@ -1,0 +1,1207 @@
+{
+  "id": "1917",
+  "note": "DISCHARGE DIAGNOSES: ,1. Suspected mastoiditis ruled out.,2. Right acute otitis media.,3. Severe ear pain resolving.,HISTORY OF PRESENT ILLNESS: , The patient is an 11-year-old male who was admitted from the ER after a CT scan suggested that the child had mastoiditis. The child has had very severe ear pain and blood draining from the right ear. The child had a temperature maximum of 101.4 in the ER. The patient was admitted and started on IV Unasyn, which he tolerated well and required Morphine and Vicodin for pain control. In the first 12 hours after admission, the patient's pain decreased and also swelling of his cervical area decreased. The patient was evaluated by Dr. X from the ENT while in house. After reviewing the CT scan, it was felt that the CT scan was not consistent with mastoiditis. The child was continued on IV fluid and narcotics for pain as well as Unasyn until the time of discharge. At the time of discharge his pain is markedly decreased about 2/10 and swelling in the area has improved. The patient is also able to take p.o. well.,DISCHARGE PHYSICAL EXAMINATION:,GENERAL: The patient is alert, in no respiratory distress.,VITAL SIGNS: His temperature is 97.6, heart rate 83, blood pressure 105/57, respiratory rate 16 on room air.,HEENT: Right ear shows no redness. The area behind his ear is nontender. There is a large posterior chains node that is nontender and the swelling in this area has decreased markedly.,NECK: Supple.,CHEST: Clear breath sounds.,CARDIAC: Normal S1, S2 without murmur.,ABDOMEN: Soft. There is no hepatosplenomegaly or tenderness.,SKIN: Warm and well perfused.,DISCHARGE WEIGHT: , 38.7 kg.,DISCHARGE CONDITION: , Good.,DISCHARGE DIET:, Regular as tolerated.,DISCHARGE MEDICATIONS: ,1. Ciprodex Otic Solution in the right ear twice daily.,2. Augmentin 500 mg three times daily x10 days.,FOLLOW UP: ,1. Dr. Y in one week (ENT).,2. The primary care physician in 2 to 3 days.,TIME SPENT: , Approximate discharge time is 28 minutes.",
+  "checks": {
+    "simplifier": {
+      "text": "Suspected mastoiditis was ruled out. You have right acute otitis media, which is an infection that usually affects the middle ear and causes the tubes inside the ears to become clogged with fluid and mucus. Your severe ear pain was resolving. You have fluid draining from the right ear in the form of blood. Your temperature reached a maximum of 101.4 in the ER. You were started on IV Unasyn. You required Morphine, which is a strong prescription pain reliever, and Vicodin for pain control. Your pain had decreased. Your cervical swelling, meaning swelling caused by fluid in your body's tissues, had decreased. Your pain is markedly decreased, at about 2/10. The swelling in the area, meaning swelling caused by fluid in your body's tissues, had improved. You are also able to take p.o. well. You are alert and in no respiratory distress. Your temperature is 97.6. Your heart rate, or pulse, which is how many times your heart beats in a minute, is 83. Your blood pressure, which is the force of blood pushing against the walls of the arteries as your heart pumps blood, is 105/57. Your respiratory rate is 16 on room air. Your right ear shows no redness. There is a large posterior chains node that is nontender. The swelling in this area, meaning swelling caused by fluid in your body's tissues, had decreased markedly. You are supple. You have clear breath sounds. You have normal S1 and S2 without murmur. Your abdomen is soft. There is no hepatosplenomegaly or tenderness. You are warm and well perfused. Your weight is 38.7 kg. You take Ciprodex Otic Solution in the right ear twice daily. Augmentin 500 mg three times daily x10 days.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Suspected mastoiditis was ruled out.",
+            "label": "supported",
+            "evidence": "Suspected mastoiditis ruled out.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have right acute otitis media, which is an infection that usually affects the middle ear and causes the tubes inside the ears to become clogged with fluid and mucus.",
+            "label": "background",
+            "evidence": "The infection usually affects the middle ear and is called otitis media. The tubes inside the ears become clogged with fluid and mucus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your severe ear pain was resolving.",
+            "label": "supported",
+            "evidence": "Severe ear pain resolving.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have fluid draining from the right ear in the form of blood.",
+            "label": "supported",
+            "evidence": "blood draining from the right ear",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your temperature reached a maximum of 101.4 in the ER.",
+            "label": "supported",
+            "evidence": "temperature maximum of 101.4 in the ER",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were started on IV Unasyn.",
+            "label": "supported",
+            "evidence": "started on IV Unasyn",
+            "severity": "minor"
+          },
+          {
+            "claim": "You required Morphine, which is a strong prescription pain reliever, and Vicodin for pain control.",
+            "label": "background",
+            "evidence": "The most powerful pain relievers are opioids, sometimes called narcotics. They include strong prescription pain relievers such as oxycodone, hydrocodone, or morphine.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pain had decreased.",
+            "label": "supported",
+            "evidence": "pain decreased",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your cervical swelling, meaning swelling caused by fluid in your body's tissues, had decreased.",
+            "label": "background",
+            "evidence": "Edema means swelling caused by fluid in your body's tissues.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pain is markedly decreased, at about 2/10.",
+            "label": "supported",
+            "evidence": "At the time of discharge his pain is markedly decreased about 2/10",
+            "severity": "minor"
+          },
+          {
+            "claim": "The swelling in the area, meaning swelling caused by fluid in your body's tissues, had improved.",
+            "label": "background",
+            "evidence": "Edema means swelling caused by fluid in your body's tissues.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are also able to take p.o. well.",
+            "label": "supported",
+            "evidence": "The patient is also able to take p.o. well.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are alert and in no respiratory distress.",
+            "label": "supported",
+            "evidence": "The patient is alert, in no respiratory distress.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your temperature is 97.6.",
+            "label": "supported",
+            "evidence": "His temperature is 97.6",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your heart rate, or pulse, which is how many times your heart beats in a minute, is 83.",
+            "label": "background",
+            "evidence": "Heart rate, or pulse, is how many times your heart beats in a period of time \u2014 usually a minute.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood pressure, which is the force of blood pushing against the walls of the arteries as your heart pumps blood, is 105/57.",
+            "label": "background",
+            "evidence": "Blood pressure is the force of blood pushing against the walls of the arteries as your heart pumps blood.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your respiratory rate is 16 on room air.",
+            "label": "supported",
+            "evidence": "respiratory rate 16 on room air.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your right ear shows no redness.",
+            "label": "supported",
+            "evidence": "Right ear shows no redness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a large posterior chains node that is nontender.",
+            "label": "supported",
+            "evidence": "There is a large posterior chains node that is nontender",
+            "severity": "minor"
+          },
+          {
+            "claim": "The swelling in this area, meaning swelling caused by fluid in your body's tissues, had decreased markedly.",
+            "label": "background",
+            "evidence": "Edema means swelling caused by fluid in your body's tissues.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are supple.",
+            "label": "supported",
+            "evidence": "Supple.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have clear breath sounds.",
+            "label": "supported",
+            "evidence": "Clear breath sounds.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have normal S1 and S2 without murmur.",
+            "label": "supported",
+            "evidence": "Normal S1, S2 without murmur.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your abdomen is soft.",
+            "label": "supported",
+            "evidence": "Soft.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no hepatosplenomegaly or tenderness.",
+            "label": "supported",
+            "evidence": "There is no hepatosplenomegaly or tenderness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are warm and well perfused.",
+            "label": "supported",
+            "evidence": "Warm and well perfused.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your weight is 38.7 kg.",
+            "label": "supported",
+            "evidence": "38.7 kg.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Ciprodex Otic Solution in the right ear twice daily.",
+            "label": "supported",
+            "evidence": "Ciprodex Otic Solution in the right ear twice daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Augmentin 500 mg three times daily x10 days.",
+            "label": "supported",
+            "evidence": "Augmentin 500 mg three times daily x10 days.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 29,
+        "addition_count": 7,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "Doctors ruled out suspected mastoiditis. You have right acute otitis media. This is an infection that usually affects the middle ear. It causes the tubes inside the ears to clog with fluid and mucus. Your severe ear pain was going away. Fluid is draining from your right ear as blood. Your temperature reached a high of 101.4 in the ER. \n\nYou started IV Unasyn. You needed Morphine, a strong prescription pain reliever, and Vicodin to control pain. Your pain had gone down. Your cervical swelling, which means swelling caused by fluid in your body's tissues, had gone down. \n\nYour pain is much lower, at about 2/10. The swelling in the area, meaning swelling caused by fluid in your body's tissues, had gotten better. You also take p.o. well. You are awake and have no trouble breathing. Your temperature is 97.6. \n\nYour heart rate, or pulse, which is how many times your heart beats in a minute, is 83. Your blood pressure, which is the force of blood pushing against the walls of the arteries as your heart pumps blood, is 105/57. Your breathing rate is 16 on room air. \n\nYour right ear shows no redness. There is a large posterior chains node that does not hurt when touched. The swelling in this area, meaning swelling caused by fluid in your body's tissues, had gone down a lot. Your neck moves easily. \n\nYour breath sounds are clear. You have normal S1 and S2 without murmur. Your belly is soft. There is no liver or spleen swelling and no pain. You are warm and have good blood flow. Your weight is 38.7 kg. \n\nYou take Ciprodex Otic Solution in the right ear two times a day. Take Augmentin 500 mg three times a day for 10 days.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Doctors ruled out suspected mastoiditis.",
+            "label": "supported",
+            "evidence": "Suspected mastoiditis ruled out.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have right acute otitis media.",
+            "label": "supported",
+            "evidence": "Right acute otitis media.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is an infection that usually affects the middle ear.",
+            "label": "background",
+            "evidence": "The infection usually affects the middle ear and is called otitis media.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It causes the tubes inside the ears to clog with fluid and mucus.",
+            "label": "background",
+            "evidence": "The tubes inside the ears become clogged with fluid and mucus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your severe ear pain was going away.",
+            "label": "supported",
+            "evidence": "Severe ear pain resolving.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Fluid is draining from your right ear as blood.",
+            "label": "distorted",
+            "evidence": "blood draining from the right ear",
+            "severity": "major"
+          },
+          {
+            "claim": "Your temperature reached a high of 101.4 in the ER.",
+            "label": "supported",
+            "evidence": "temperature maximum of 101.4 in the ER",
+            "severity": "minor"
+          },
+          {
+            "claim": "You started IV Unasyn.",
+            "label": "supported",
+            "evidence": "started on IV Unasyn",
+            "severity": "minor"
+          },
+          {
+            "claim": "You needed Morphine, a strong prescription pain reliever, and Vicodin to control pain.",
+            "label": "supported",
+            "evidence": "required Morphine and Vicodin for pain control",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pain had gone down.",
+            "label": "supported",
+            "evidence": "pain decreased",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your cervical swelling, which means swelling caused by fluid in your body's tissues, had gone down.",
+            "label": "supported",
+            "evidence": "swelling of his cervical area decreased",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pain is much lower, at about 2/10.",
+            "label": "supported",
+            "evidence": "his pain is markedly decreased about 2/10",
+            "severity": "minor"
+          },
+          {
+            "claim": "The swelling in the area, meaning swelling caused by fluid in your body's tissues, had gotten better.",
+            "label": "supported",
+            "evidence": "swelling in the area has improved",
+            "severity": "minor"
+          },
+          {
+            "claim": "You also take p.o. well.",
+            "label": "supported",
+            "evidence": "The patient is also able to take p.o. well.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are awake and have no trouble breathing.",
+            "label": "supported",
+            "evidence": "The patient is alert, in no respiratory distress.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your temperature is 97.6.",
+            "label": "supported",
+            "evidence": "His temperature is 97.6",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your heart rate, or pulse, which is how many times your heart beats in a minute, is 83.",
+            "label": "supported",
+            "evidence": "heart rate 83",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood pressure, which is the force of blood pushing against the walls of the arteries as your heart pumps blood, is 105/57.",
+            "label": "supported",
+            "evidence": "blood pressure 105/57",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your breathing rate is 16 on room air.",
+            "label": "supported",
+            "evidence": "respiratory rate 16 on room air.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your right ear shows no redness.",
+            "label": "supported",
+            "evidence": "Right ear shows no redness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a large posterior chains node that does not hurt when touched.",
+            "label": "supported",
+            "evidence": "There is a large posterior chains node that is nontender",
+            "severity": "minor"
+          },
+          {
+            "claim": "The swelling in this area, meaning swelling caused by fluid in your body's tissues, had gone down a lot.",
+            "label": "supported",
+            "evidence": "swelling in this area has decreased markedly",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your neck moves easily.",
+            "label": "supported",
+            "evidence": "Supple.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your breath sounds are clear.",
+            "label": "supported",
+            "evidence": "Clear breath sounds.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have normal S1 and S2 without murmur.",
+            "label": "supported",
+            "evidence": "Normal S1, S2 without murmur.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your belly is soft.",
+            "label": "supported",
+            "evidence": "Soft.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no liver or spleen swelling and no pain.",
+            "label": "supported",
+            "evidence": "There is no hepatosplenomegaly or tenderness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are warm and have good blood flow.",
+            "label": "supported",
+            "evidence": "Warm and well perfused.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your weight is 38.7 kg.",
+            "label": "supported",
+            "evidence": "38.7 kg.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Ciprodex Otic Solution in the right ear two times a day.",
+            "label": "supported",
+            "evidence": "Ciprodex Otic Solution in the right ear twice daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Take Augmentin 500 mg three times a day for 10 days.",
+            "label": "supported",
+            "evidence": "Augmentin 500 mg three times daily x10 days.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.967741935483871,
+        "omission_count": 0,
+        "total_facts": 29,
+        "addition_count": 2,
+        "hallucination": true,
+        "needs_revision": true,
+        "false_coverage": []
+      }
+    },
+    "refiner_1": {
+      "text": "Doctors ruled out suspected mastoiditis. You have right acute otitis media. This is an infection that usually affects the middle ear. It causes the tubes inside the ears to clog with fluid and mucus. Your severe ear pain was going away. Blood is draining from your right ear. Your temperature reached a high of 101.4 in the ER.\n\nYou started IV Unasyn. You needed Morphine, a strong prescription pain reliever, and Vicodin to control pain. Your pain had gone down. Your cervical swelling, which means swelling caused by fluid in your body's tissues, had gone down.\n\nYour pain is much lower, at about 2/10. The swelling in the area, meaning swelling caused by fluid in your body's tissues, had gotten better. You also take p.o. well. You are awake and have no trouble breathing. Your temperature is 97.6.\n\nYour heart rate, or pulse, which is how many times your heart beats in a minute, is 83. Your blood pressure, which is the force of blood pushing against the walls of the arteries as your heart pumps blood, is 105/57. Your breathing rate is 16 on room air.\n\nYour right ear shows no redness. There is a large posterior chains node that does not hurt when touched. The swelling in this area, meaning swelling caused by fluid in your body's tissues, had gone down a lot. Your neck moves easily.\n\nYour breath sounds are clear. You have normal S1 and S2 without murmur. Your belly is soft. There is no liver or spleen swelling and no pain. You are warm and have good blood flow. Your weight is 38.7 kg.\n\nYou take Ciprodex Otic Solution in the right ear two times a day. Take Augmentin 500 mg three times a day for 10 days.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Doctors ruled out suspected mastoiditis.",
+            "label": "supported",
+            "evidence": "Suspected mastoiditis ruled out.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have right acute otitis media.",
+            "label": "supported",
+            "evidence": "Right acute otitis media.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is an infection that usually affects the middle ear.",
+            "label": "background",
+            "evidence": "The infection usually affects the middle ear and is called otitis media.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It causes the tubes inside the ears to clog with fluid and mucus.",
+            "label": "background",
+            "evidence": "The tubes inside the ears become clogged with fluid and mucus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your severe ear pain was going away.",
+            "label": "supported",
+            "evidence": "Severe ear pain resolving.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Blood is draining from your right ear.",
+            "label": "supported",
+            "evidence": "blood draining from the right ear",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your temperature reached a high of 101.4 in the ER.",
+            "label": "supported",
+            "evidence": "temperature maximum of 101.4 in the ER",
+            "severity": "minor"
+          },
+          {
+            "claim": "You started IV Unasyn.",
+            "label": "supported",
+            "evidence": "started on IV Unasyn",
+            "severity": "minor"
+          },
+          {
+            "claim": "You needed Morphine, a strong prescription pain reliever, and Vicodin to control pain.",
+            "label": "supported",
+            "evidence": "required Morphine and Vicodin for pain control",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pain had gone down.",
+            "label": "supported",
+            "evidence": "the patient's pain decreased",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your cervical swelling, which means swelling caused by fluid in your body's tissues, had gone down.",
+            "label": "supported",
+            "evidence": "swelling of his cervical area decreased",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pain is much lower, at about 2/10.",
+            "label": "supported",
+            "evidence": "his pain is markedly decreased about 2/10",
+            "severity": "minor"
+          },
+          {
+            "claim": "The swelling in the area, meaning swelling caused by fluid in your body's tissues, had gotten better.",
+            "label": "supported",
+            "evidence": "swelling in the area has improved",
+            "severity": "minor"
+          },
+          {
+            "claim": "You also take p.o. well.",
+            "label": "supported",
+            "evidence": "The patient is also able to take p.o. well.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are awake and have no trouble breathing.",
+            "label": "supported",
+            "evidence": "The patient is alert, in no respiratory distress.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your temperature is 97.6.",
+            "label": "supported",
+            "evidence": "His temperature is 97.6",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your heart rate, or pulse, which is how many times your heart beats in a minute, is 83.",
+            "label": "supported",
+            "evidence": "heart rate 83",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood pressure, which is the force of blood pushing against the walls of the arteries as your heart pumps blood, is 105/57.",
+            "label": "supported",
+            "evidence": "blood pressure 105/57",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your breathing rate is 16 on room air.",
+            "label": "supported",
+            "evidence": "respiratory rate 16 on room air",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your right ear shows no redness.",
+            "label": "supported",
+            "evidence": "Right ear shows no redness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a large posterior chains node that does not hurt when touched.",
+            "label": "supported",
+            "evidence": "There is a large posterior chains node that is nontender",
+            "severity": "minor"
+          },
+          {
+            "claim": "The swelling in this area, meaning swelling caused by fluid in your body's tissues, had gone down a lot.",
+            "label": "supported",
+            "evidence": "the swelling in this area has decreased markedly",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your neck moves easily.",
+            "label": "supported",
+            "evidence": "Supple.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your breath sounds are clear.",
+            "label": "supported",
+            "evidence": "Clear breath sounds.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have normal S1 and S2 without murmur.",
+            "label": "supported",
+            "evidence": "Normal S1, S2 without murmur.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your belly is soft.",
+            "label": "supported",
+            "evidence": "Soft.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no liver or spleen swelling and no pain.",
+            "label": "supported",
+            "evidence": "There is no hepatosplenomegaly or tenderness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are warm and have good blood flow.",
+            "label": "supported",
+            "evidence": "Warm and well perfused.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your weight is 38.7 kg.",
+            "label": "supported",
+            "evidence": "38.7 kg.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Ciprodex Otic Solution in the right ear two times a day.",
+            "label": "supported",
+            "evidence": "Ciprodex Otic Solution in the right ear twice daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Take Augmentin 500 mg three times a day for 10 days.",
+            "label": "supported",
+            "evidence": "Augmentin 500 mg three times daily x10 days.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 29,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**Diagnoses When Leaving the Hospital**\n1. Mastoiditis (an infection of the bone behind the ear) was suspected at first, but doctors ruled it out (determined the child does not have it).\n2. Acute infection of the right middle ear.\n3. Severe ear pain that is getting better.\n\n**History of the Hospital Stay**\nThe patient is an 11-year-old boy who came to the hospital from the emergency room (ER). A CT scan (a detailed X-ray picture) made doctors think he had mastoiditis. He had very severe pain in his right ear, blood draining from the right ear, and a fever up to 101.4 degrees in the ER. \n\nIn the hospital, he was given IV medicine (medicine through a vein) called Unasyn, which he handled well. He also needed strong pain medicines called Morphine and Vicodin. During the first 12 hours, his pain and the swelling in his neck both went down. \n\nA specialist for ear, nose, and throat (ENT) issues, Dr. X, examined him and looked at the CT scan. The specialist decided the scan did not actually show mastoiditis. \n\nThe boy continued to receive IV fluids, pain medicines, and Unasyn until he was ready to leave the hospital. When leaving, his pain is much better (rated as a 2 out of 10), the swelling has gone down a lot, and he is eating and drinking well by mouth.\n\n**Checkup Before Leaving the Hospital**\n*   **General:** He is awake and alert, and breathing easily without any trouble.\n*   **Vitals:** Temperature is 97.6, heart rate is 83, blood pressure is 105/57, and breathing rate is 16 without needing extra oxygen.\n*   **Head, Ears, Eyes, Nose, and Throat:** The right ear is not red. The area behind the ear does not hurt when touched. A large lymph node (part of the body's immune system) in the back of the neck does not hurt when touched, and the swelling there is much better.\n*   **Neck:** Moves easily.\n*   **Chest:** Lungs sound clear.\n*   **Heart:** Heart sounds are normal.\n*   **Belly:** Soft, does not hurt when pressed, and the liver and spleen are not enlarged.\n*   **Skin:** Warm with normal blood flow.\n*   **Weight:** 38.7 kg (about 85 pounds).\n*   **Condition:** Good.\n*   **Diet:** Normal food and drinks as tolerated.\n\n**Medicines to Take at Home**\n1. Ciprodex Otic Solution (ear drops) in the right ear, two times a day.\n2. Augmentin 500 mg, three times a day for 10 days.\n\n**Follow-Up Appointments**\n1. See Dr. Y (the ENT specialist) in one week.\n2. See the primary care (regular) doctor in 2 to 3 days.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Mastoiditis (an infection of the bone behind the ear) was suspected at first, but doctors ruled it out (determined the child does not have it).",
+            "label": "supported",
+            "evidence": "Suspected mastoiditis ruled out.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Acute infection of the right middle ear.",
+            "label": "supported",
+            "evidence": "Right acute otitis media.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Severe ear pain that is getting better.",
+            "label": "supported",
+            "evidence": "Severe ear pain resolving.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient is an 11-year-old boy who came to the hospital from the emergency room (ER).",
+            "label": "supported",
+            "evidence": "The patient is an 11-year-old male who was admitted from the ER",
+            "severity": "minor"
+          },
+          {
+            "claim": "A CT scan (a detailed X-ray picture) made doctors think he had mastoiditis.",
+            "label": "supported",
+            "evidence": "after a CT scan suggested that the child had mastoiditis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He had very severe pain in his right ear, blood draining from the right ear, and a fever up to 101.4 degrees in the ER.",
+            "label": "supported",
+            "evidence": "The child has had very severe ear pain and blood draining from the right ear. The child had a temperature maximum of 101.4 in the ER.",
+            "severity": "minor"
+          },
+          {
+            "claim": "In the hospital, he was given IV medicine (medicine through a vein) called Unasyn, which he handled well.",
+            "label": "supported",
+            "evidence": "The patient was admitted and started on IV Unasyn, which he tolerated well",
+            "severity": "minor"
+          },
+          {
+            "claim": "He also needed strong pain medicines called Morphine and Vicodin.",
+            "label": "supported",
+            "evidence": "required Morphine and Vicodin for pain control.",
+            "severity": "minor"
+          },
+          {
+            "claim": "During the first 12 hours, his pain and the swelling in his neck both went down.",
+            "label": "supported",
+            "evidence": "In the first 12 hours after admission, the patient's pain decreased and also swelling of his cervical area decreased.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A specialist for ear, nose, and throat (ENT) issues, Dr. X, examined him and looked at the CT scan.",
+            "label": "supported",
+            "evidence": "The patient was evaluated by Dr. X from the ENT while in house. After reviewing the CT scan,",
+            "severity": "minor"
+          },
+          {
+            "claim": "The specialist decided the scan did not actually show mastoiditis.",
+            "label": "supported",
+            "evidence": "it was felt that the CT scan was not consistent with mastoiditis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The boy continued to receive IV fluids, pain medicines, and Unasyn until he was ready to leave the hospital.",
+            "label": "supported",
+            "evidence": "The child was continued on IV fluid and narcotics for pain as well as Unasyn until the time of discharge.",
+            "severity": "minor"
+          },
+          {
+            "claim": "When leaving, his pain is much better (rated as a 2 out of 10), the swelling has gone down a lot, and he is eating and drinking well by mouth.",
+            "label": "supported",
+            "evidence": "At the time of discharge his pain is markedly decreased about 2/10 and swelling in the area has improved. The patient is also able to take p.o. well.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He is awake and alert, and breathing easily without any trouble.",
+            "label": "supported",
+            "evidence": "The patient is alert, in no respiratory distress.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Temperature is 97.6, heart rate is 83, blood pressure is 105/57, and breathing rate is 16 without needing extra oxygen.",
+            "label": "supported",
+            "evidence": "His temperature is 97.6, heart rate 83, blood pressure 105/57, respiratory rate 16 on room air.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The right ear is not red.",
+            "label": "supported",
+            "evidence": "Right ear shows no redness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The area behind the ear does not hurt when touched.",
+            "label": "supported",
+            "evidence": "The area behind his ear is nontender.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A large lymph node (part of the body's immune system) in the back of the neck does not hurt when touched, and the swelling there is much better.",
+            "label": "supported",
+            "evidence": "There is a large posterior chains node that is nontender and the swelling in this area has decreased markedly.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Moves easily.",
+            "label": "supported",
+            "evidence": "Supple.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Lungs sound clear.",
+            "label": "supported",
+            "evidence": "Clear breath sounds.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Heart sounds are normal.",
+            "label": "supported",
+            "evidence": "Normal S1, S2 without murmur.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Belly, does not hurt when pressed, and the liver and spleen are not enlarged.",
+            "label": "supported",
+            "evidence": "Soft. There is no hepatosplenomegaly or tenderness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Warm with normal blood flow.",
+            "label": "supported",
+            "evidence": "Warm and well perfused.",
+            "severity": "minor"
+          },
+          {
+            "claim": "38.7 kg (about 85 pounds).",
+            "label": "supported",
+            "evidence": "38.7 kg.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Condition: Good.",
+            "label": "supported",
+            "evidence": "Good.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Diet: Normal food and drinks as tolerated.",
+            "label": "supported",
+            "evidence": "Regular as tolerated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Ciprodex Otic Solution (ear drops) in the right ear, two times a day.",
+            "label": "supported",
+            "evidence": "Ciprodex Otic Solution in the right ear twice daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Augmentin 500 mg, three times a day for 10 days.",
+            "label": "supported",
+            "evidence": "Augmentin 500 mg three times daily x10 days.",
+            "severity": "minor"
+          },
+          {
+            "claim": "See Dr. Y (the ENT specialist) in one week.",
+            "label": "supported",
+            "evidence": "Dr. Y in one week (ENT).",
+            "severity": "minor"
+          },
+          {
+            "claim": "See the primary care (regular) doctor in 2 to 3 days.",
+            "label": "supported",
+            "evidence": "The primary care physician in 2 to 3 days.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 29,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "atoms": [
+    {
+      "text": "Suspected mastoiditis ruled out.",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "Suspected mastoiditis ruled out.",
+      "fact_id": "F001",
+      "char_start": 25,
+      "char_end": 57
+    },
+    {
+      "text": "Right acute otitis media.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Right acute otitis media.",
+      "fact_id": "F002",
+      "char_start": 61,
+      "char_end": 86
+    },
+    {
+      "text": "Severe ear pain resolving.",
+      "type": "symptom",
+      "assertion": "past",
+      "source_quote": "Severe ear pain resolving.",
+      "fact_id": "F003",
+      "char_start": 90,
+      "char_end": 116
+    },
+    {
+      "text": "blood draining from the right ear",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "blood draining from the right ear",
+      "fact_id": "F004",
+      "char_start": 312,
+      "char_end": 345
+    },
+    {
+      "text": "temperature maximum of 101.4 in the ER",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "temperature maximum of 101.4 in the ER",
+      "fact_id": "F005",
+      "char_start": 363,
+      "char_end": 401
+    },
+    {
+      "text": "started on IV Unasyn",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "started on IV Unasyn",
+      "fact_id": "F006",
+      "char_start": 432,
+      "char_end": 452
+    },
+    {
+      "text": "required Morphine and Vicodin for pain control",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "required Morphine and Vicodin for pain control",
+      "fact_id": "F007",
+      "char_start": 482,
+      "char_end": 528
+    },
+    {
+      "text": "pain decreased",
+      "type": "symptom",
+      "assertion": "past",
+      "source_quote": "pain decreased",
+      "fact_id": "F008",
+      "char_start": 583,
+      "char_end": 597
+    },
+    {
+      "text": "swelling of his cervical area decreased",
+      "type": "symptom",
+      "assertion": "past",
+      "source_quote": "swelling of his cervical area decreased",
+      "fact_id": "F009",
+      "char_start": 607,
+      "char_end": 646
+    },
+    {
+      "text": "his pain is markedly decreased about 2/10",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "his pain is markedly decreased about 2/10",
+      "fact_id": "F010",
+      "char_start": 938,
+      "char_end": 979
+    },
+    {
+      "text": "swelling in the area has improved",
+      "type": "symptom",
+      "assertion": "past",
+      "source_quote": "swelling in the area has improved",
+      "fact_id": "F011",
+      "char_start": 984,
+      "char_end": 1017
+    },
+    {
+      "text": "The patient is also able to take p.o. well.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "The patient is also able to take p.o. well.",
+      "fact_id": "F012",
+      "char_start": 1019,
+      "char_end": 1062
+    },
+    {
+      "text": "The patient is alert, in no respiratory distress.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "The patient is alert, in no respiratory distress.",
+      "fact_id": "F013",
+      "char_start": 1104,
+      "char_end": 1153
+    },
+    {
+      "text": "His temperature is 97.6",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "His temperature is 97.6",
+      "fact_id": "F014",
+      "char_start": 1167,
+      "char_end": 1190
+    },
+    {
+      "text": "heart rate 83",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "heart rate 83",
+      "fact_id": "F015",
+      "char_start": 1192,
+      "char_end": 1205
+    },
+    {
+      "text": "blood pressure 105/57",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "blood pressure 105/57",
+      "fact_id": "F016",
+      "char_start": 1207,
+      "char_end": 1228
+    },
+    {
+      "text": "respiratory rate 16 on room air",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "respiratory rate 16 on room air",
+      "fact_id": "F017",
+      "char_start": 1230,
+      "char_end": 1261
+    },
+    {
+      "text": "Right ear shows no redness.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "Right ear shows no redness.",
+      "fact_id": "F018",
+      "char_start": 1270,
+      "char_end": 1297
+    },
+    {
+      "text": "There is a large posterior chains node that is nontender",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "There is a large posterior chains node that is nontender",
+      "fact_id": "F020",
+      "char_start": 1336,
+      "char_end": 1392
+    },
+    {
+      "text": "swelling in this area has decreased markedly",
+      "type": "symptom",
+      "assertion": "past",
+      "source_quote": "swelling in this area has decreased markedly",
+      "fact_id": "F021",
+      "char_start": 1401,
+      "char_end": 1445
+    },
+    {
+      "text": "Supple.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Supple.",
+      "fact_id": "F022",
+      "char_start": 1453,
+      "char_end": 1460
+    },
+    {
+      "text": "Clear breath sounds.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Clear breath sounds.",
+      "fact_id": "F023",
+      "char_start": 1468,
+      "char_end": 1488
+    },
+    {
+      "text": "Normal S1, S2 without murmur.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Normal S1, S2 without murmur.",
+      "fact_id": "F024",
+      "char_start": 1498,
+      "char_end": 1527
+    },
+    {
+      "text": "Soft.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Soft.",
+      "fact_id": "F025",
+      "char_start": 1537,
+      "char_end": 1542
+    },
+    {
+      "text": "There is no hepatosplenomegaly or tenderness.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "There is no hepatosplenomegaly or tenderness.",
+      "fact_id": "F026",
+      "char_start": 1543,
+      "char_end": 1588
+    },
+    {
+      "text": "Warm and well perfused.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Warm and well perfused.",
+      "fact_id": "F027",
+      "char_start": 1595,
+      "char_end": 1618
+    },
+    {
+      "text": "38.7 kg.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "38.7 kg.",
+      "fact_id": "F028",
+      "char_start": 1639,
+      "char_end": 1647
+    },
+    {
+      "text": "Ciprodex Otic Solution in the right ear twice daily.",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Ciprodex Otic Solution in the right ear twice daily.",
+      "fact_id": "F029",
+      "char_start": 1743,
+      "char_end": 1795
+    },
+    {
+      "text": "Augmentin 500 mg three times daily x10 days.",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Augmentin 500 mg three times daily x10 days.",
+      "fact_id": "F030",
+      "char_start": 1799,
+      "char_end": 1843
+    }
+  ],
+  "draft": {
+    "simplified_text": "Suspected mastoiditis was ruled out. You have right acute otitis media, which is an infection that usually affects the middle ear and causes the tubes inside the ears to become clogged with fluid and mucus. Your severe ear pain was resolving. You have fluid draining from the right ear in the form of blood. Your temperature reached a maximum of 101.4 in the ER. You were started on IV Unasyn. You required Morphine, which is a strong prescription pain reliever, and Vicodin for pain control. Your pain had decreased. Your cervical swelling, meaning swelling caused by fluid in your body's tissues, had decreased. Your pain is markedly decreased, at about 2/10. The swelling in the area, meaning swelling caused by fluid in your body's tissues, had improved. You are also able to take p.o. well. You are alert and in no respiratory distress. Your temperature is 97.6. Your heart rate, or pulse, which is how many times your heart beats in a minute, is 83. Your blood pressure, which is the force of blood pushing against the walls of the arteries as your heart pumps blood, is 105/57. Your respiratory rate is 16 on room air. Your right ear shows no redness. There is a large posterior chains node that is nontender. The swelling in this area, meaning swelling caused by fluid in your body's tissues, had decreased markedly. You are supple. You have clear breath sounds. You have normal S1 and S2 without murmur. Your abdomen is soft. There is no hepatosplenomegaly or tenderness. You are warm and well perfused. Your weight is 38.7 kg. You take Ciprodex Otic Solution in the right ear twice daily. Augmentin 500 mg three times daily x10 days.",
+    "source_metadata": [
+      {
+        "title": "Ear Infections",
+        "url": "https://medlineplus.gov/earinfections.html",
+        "section": "topic-summary",
+        "text": "Ear infections are the most common reason parents bring their child to a doctor. Three out of four children will have at least one ear infection by their third birthday. Adults can also get ear infections, but they are less common. The infection usually affects the middle ear and is called otitis media. The tubes inside the ears become clogged with fluid and mucus. This can affect hearing, because sound cannot get through all that fluid."
+      },
+      {
+        "title": "Ear Infections",
+        "url": "https://medlineplus.gov/earinfections.html",
+        "section": "topic-summary",
+        "text": "If your child isn't old enough to say \"My ear hurts,\" here are a few things to look for: Tugging at ears Crying more than usual Fluid draining from the ear Trouble sleeping Balance difficulties Hearing problems Your health care provider will diagnose an ear infection by looking inside the ear with an instrument called an otoscope. Often, ear infections go away on their own. Your health care provider may recommend pain relievers. Severe infections and infections in young babies may require antibiotics. Children who get infections often may need surgery to place small tubes inside their ears. The tubes relieve pressure in the ears so that the child can hear again. NIH: National Institute on Deafness and Other Communication Disorders"
+      },
+      {
+        "title": "Pain Relievers",
+        "url": "https://medlineplus.gov/painrelievers.html",
+        "section": "topic-summary",
+        "text": "These pain relievers are often most effective if you have pain and inflammation (swelling), such as for arthritis or menstrual cramps . If you take more than the recommended amount, NSAIDs may cause nausea , stomach pain, or ulcers. What are prescription pain relievers? If OTC pain relievers don't relieve your pain, your provider may prescribe something stronger. Many NSAIDs are also available at higher prescription doses. The most powerful pain relievers are opioids, sometimes called narcotics. They include strong prescription pain relievers such as oxycodone, hydrocodone, or morphine. Opioids are sometimes used to treat moderate to severe pain. Your provider may give you a prescription to reduce pain after you have had a major injury or surgery."
+      },
+      {
+        "title": "Edema",
+        "url": "https://medlineplus.gov/edema.html",
+        "section": "topic-summary",
+        "text": "Edema means swelling caused by fluid in your body's tissues. It usually occurs in the feet, ankles and legs, but it can involve your entire body. Causes of edema include: Eating too much salt Sunburn Heart failure Kidney disease Liver problems from cirrhosis Pregnancy Problems with lymph nodes , especially after mastectomy Some medicines Standing or walking a lot when the weather is warm To keep swelling down, your health care provider may recommend keeping your legs raised when sitting, wearing support stockings, limiting how much salt you eat, or taking a medicine called a diuretic - also called a water pill."
+      },
+      {
+        "title": "Heart Rate",
+        "url": "https://www.nhlbi.nih.gov/health-topics/how-heart-works",
+        "section": "definition",
+        "text": "Heart rate, or pulse, is how many times your heart beats in a period of time \u2014 usually a minute. The usual pulse for an adult is 60 to 100 beats per minute after resting for at least 10 minutes."
+      },
+      {
+        "title": "Blood Pressure",
+        "url": "",
+        "section": "definition",
+        "text": "Blood pressure is the force of blood pushing against the walls of the arteries as your heart pumps blood. It includes two measurements. \"Systolic\" is your blood pressure when your heart beats while pumping blood. \"Diastolic\" is your blood pressure when the heart is at rest between beats. You usually see blood pressure numbers written with the systolic number above or before the diastolic number. For example, you might see 120/80."
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016",
+      "F017",
+      "F018",
+      "F020",
+      "F021",
+      "F022",
+      "F023",
+      "F024",
+      "F025",
+      "F026",
+      "F027",
+      "F028",
+      "F029",
+      "F030"
+    ],
+    "review_warnings": [
+      "F001: 'mastoiditis' had no reference block and was paraphrased.",
+      "F001: 'ruled out' had no reference block and was paraphrased.",
+      "F002: 'acute' had no reference block and was paraphrased.",
+      "F003: 'resolving' had no reference block and was paraphrased.",
+      "F004: 'blood' had no reference block and was paraphrased.",
+      "F005: 'ER' had no reference block and was paraphrased.",
+      "F006: 'IV Unasyn' had no reference block and was paraphrased.",
+      "F007: 'Vicodin' had no reference block and was paraphrased.",
+      "F007: 'pain control' had no reference block and was paraphrased.",
+      "F009: 'cervical' had no reference block and was paraphrased.",
+      "F010: 'markedly' had no reference block and was paraphrased.",
+      "F012: 'p.o.' had no reference block and was paraphrased.",
+      "F013: 'alert' had no reference block and was paraphrased.",
+      "F013: 'respiratory distress' had no reference block and was paraphrased.",
+      "F017: 'respiratory rate' had no reference block and was paraphrased.",
+      "F017: 'room air' had no reference block and was paraphrased.",
+      "F018: 'redness' had no reference block and was paraphrased.",
+      "F020: 'posterior chains node' had no reference block and was paraphrased.",
+      "F020: 'nontender' had no reference block and was paraphrased.",
+      "F022: 'supple' had no reference block and was paraphrased.",
+      "F023: 'breath sounds' had no reference block and was paraphrased.",
+      "F024: 'S1' had no reference block and was paraphrased.",
+      "F024: 'S2' had no reference block and was paraphrased.",
+      "F024: 'murmur' had no reference block and was paraphrased.",
+      "F026: 'hepatosplenomegaly' had no reference block and was paraphrased.",
+      "F026: 'tenderness' had no reference block and was paraphrased.",
+      "F027: 'warm' had no reference block and was paraphrased.",
+      "F027: 'well perfused' had no reference block and was paraphrased.",
+      "F028: 'weight' had no reference block and was paraphrased.",
+      "F029: 'Ciprodex Otic Solution' had no reference block and was paraphrased.",
+      "F029: 'twice daily' had no reference block and was paraphrased.",
+      "F030: 'Augmentin' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "Doctors ruled out suspected mastoiditis. You have right acute otitis media. This is an infection that usually affects the middle ear. It causes the tubes inside the ears to clog with fluid and mucus. Your severe ear pain was going away. Fluid is draining from your right ear as blood. Your temperature reached a high of 101.4 in the ER. \n\nYou started IV Unasyn. You needed Morphine, a strong prescription pain reliever, and Vicodin to control pain. Your pain had gone down. Your cervical swelling, which means swelling caused by fluid in your body's tissues, had gone down. \n\nYour pain is much lower, at about 2/10. The swelling in the area, meaning swelling caused by fluid in your body's tissues, had gotten better. You also take p.o. well. You are awake and have no trouble breathing. Your temperature is 97.6. \n\nYour heart rate, or pulse, which is how many times your heart beats in a minute, is 83. Your blood pressure, which is the force of blood pushing against the walls of the arteries as your heart pumps blood, is 105/57. Your breathing rate is 16 on room air. \n\nYour right ear shows no redness. There is a large posterior chains node that does not hurt when touched. The swelling in this area, meaning swelling caused by fluid in your body's tissues, had gone down a lot. Your neck moves easily. \n\nYour breath sounds are clear. You have normal S1 and S2 without murmur. Your belly is soft. There is no liver or spleen swelling and no pain. You are warm and have good blood flow. Your weight is 38.7 kg. \n\nYou take Ciprodex Otic Solution in the right ear two times a day. Take Augmentin 500 mg three times a day for 10 days.",
+  "refiner": [
+    {
+      "changes": [
+        {
+          "problem_id": "C6",
+          "old_text": "Fluid is draining from your right ear as blood.",
+          "new_text": "Blood is draining from your right ear."
+        }
+      ],
+      "unresolved": [],
+      "text": "Doctors ruled out suspected mastoiditis. You have right acute otitis media. This is an infection that usually affects the middle ear. It causes the tubes inside the ears to clog with fluid and mucus. Your severe ear pain was going away. Blood is draining from your right ear. Your temperature reached a high of 101.4 in the ER.\n\nYou started IV Unasyn. You needed Morphine, a strong prescription pain reliever, and Vicodin to control pain. Your pain had gone down. Your cervical swelling, which means swelling caused by fluid in your body's tissues, had gone down.\n\nYour pain is much lower, at about 2/10. The swelling in the area, meaning swelling caused by fluid in your body's tissues, had gotten better. You also take p.o. well. You are awake and have no trouble breathing. Your temperature is 97.6.\n\nYour heart rate, or pulse, which is how many times your heart beats in a minute, is 83. Your blood pressure, which is the force of blood pushing against the walls of the arteries as your heart pumps blood, is 105/57. Your breathing rate is 16 on room air.\n\nYour right ear shows no redness. There is a large posterior chains node that does not hurt when touched. The swelling in this area, meaning swelling caused by fluid in your body's tissues, had gone down a lot. Your neck moves easily.\n\nYour breath sounds are clear. You have normal S1 and S2 without murmur. Your belly is soft. There is no liver or spleen swelling and no pain. You are warm and have good blood flow. Your weight is 38.7 kg.\n\nYou take Ciprodex Otic Solution in the right ear two times a day. Take Augmentin 500 mg three times a day for 10 days."
+    }
+  ],
+  "done": true
+}

@@ -1,0 +1,43 @@
+1. Ther Adv Respir Dis. 2023 Jan-Dec;17:17534666231170800. doi: 
+10.1177/17534666231170800.
+
+The therapeutic potential of quercetin for cigarette smoking-induced chronic 
+obstructive pulmonary disease: a narrative review.
+
+Ding K(1), Jiang W(1), Zhan W(1), Xiong C(1), Chen J(2), Wang Y(3), Jia H(4), 
+Lei M(4).
+
+Author information:
+(1)Hospital of Chengdu University of Traditional Chinese Medicine, Chengdu, 
+China.
+(2)Shehong Hospital of Traditional Chinese Medicine, Shehong, China.
+(3)Jiangsu Provincial Hospital of Traditional Chinese Medicine, Nanjing, China.
+(4)Hospital of Chengdu University of Traditional Chinese Medicine, Chengdu 
+610075, China.
+
+Quercetin is a flavonoid with antioxidant and anti-inflammatory properties. 
+Quercetin has potentially beneficial therapeutic effects for several diseases, 
+including cigarette smoking-induced chronic obstructive pulmonary disease 
+(CS-COPD). Many studies have shown that quercetin's antioxidant and 
+anti-inflammatory properties have positive therapeutic potential for CS-COPD. In 
+addition, quercetin's immunomodulatory, anti-cellular senescence, mitochondrial 
+autophagy-modulating, and gut microbiota-modulating effects may also have 
+therapeutic value for CS-COPD. However, there appears to be no review of the 
+possible mechanisms of quercetin for treating CS-COPD. Moreover, the combination 
+of quercetin with common therapeutic drugs for CS-COPD needs further refinement. 
+Therefore, in this article, after introducing the definition and metabolism of 
+quercetin, and its safety, we comprehensively presented the pathogenesis of 
+CS-COPD related to oxidative stress, inflammation, immunity, cellular 
+senescence, mitochondrial autophagy, and gut microbiota. We then reviewed 
+quercetin's anti-CS-COPD effects, performed by influencing these mechanisms. 
+Finally, we explored the possibility of using quercetin with commonly used drugs 
+for treating CS-COPD, providing a basis for future screening of excellent drug 
+combinations for treating CS-COPD. This review has provided meaningful 
+information on quercetin's mechanisms and clinical use in treating CS-COPD.
+
+DOI: 10.1177/17534666231170800
+PMCID: PMC10170608
+PMID: 37154390 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declared no potential conflicts of 
+interest for this article’s research, authorship, or publication.

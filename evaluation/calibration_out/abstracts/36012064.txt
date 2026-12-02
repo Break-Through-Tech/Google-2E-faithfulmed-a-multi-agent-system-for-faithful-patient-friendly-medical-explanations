@@ -1,0 +1,43 @@
+1. Int J Environ Res Public Health. 2022 Aug 22;19(16):10429. doi: 
+10.3390/ijerph191610429.
+
+Ketogenic Diet Benefits to Weight Loss, Glycemic Control, and Lipid Profiles in 
+Overweight Patients with Type 2 Diabetes Mellitus: A Meta-Analysis of Randomized 
+Controlled Trails.
+
+Zhou C(1), Wang M(2), Liang J(3), He G(4), Chen N(3).
+
+Author information:
+(1)School of Journalism and Communication, Wuhan Sports University, Wuhan 
+430079, China.
+(2)Reproductive Medicine Center, Tongji Hospital, Tongji Medical College, 
+Huazhong University of Science and Technology, Wuhan 430030, China.
+(3)Tianjiu Research and Development Center for Exercise Nutrition and Foods, 
+Hubei Key Laboratory of Exercise Training and Monitoring, College of Health 
+Science, Wuhan Sports University, Wuhan 430079, China.
+(4)School of Economics and Management, Wuhan Sports University, Wuhan 430079, 
+China.
+
+A ketogenic diet, characterized by low calories with high levels of fat, 
+adequate levels of protein, and low levels of carbohydrates, has beneficial 
+effects on body weight control in overweight patients. In the present study, a 
+meta-analysis was conducted to investigate the role of a ketogenic diet in body 
+weight control and glycemic management in overweight patients with type 2 
+diabetes mellitus (T2DM). In summary, we systematically reviewed articles from 
+the Embase, PubMed, Web of Science and Cochrane Library databases and obtained 
+eight randomized controlled trials for meta-analysis. The results show that a 
+ketogenic diet had significantly beneficial effects on the loss of body weight 
+(SMD, -5.63, p = 0.008), the reduction of waist circumference (SMD, -2.32, p = 
+0.04), lowering glycated hemoglobin (SMD, -0.38, p = 0.0008) and triglycerides 
+(SMD, -0.36, p = 0.0001), and increasing high-density lipoproteins (SMD, 0.28, p 
+= 0.003). Overall, these results suggest that a ketogenic diet may be an 
+effective dietary intervention for body weight and glycemic control, as well as 
+improved lipid profiles in overweight patients with T2DM. Hence, a ketogenic 
+diet can be recommended for the therapeutic intervention of overweight patients 
+with T2DM.
+
+DOI: 10.3390/ijerph191610429
+PMCID: PMC9408028
+PMID: 36012064 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare no conflict of interest.

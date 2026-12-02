@@ -1,0 +1,41 @@
+1. Surg Endosc. 2020 Sep;34(9):3883-3887. doi: 10.1007/s00464-019-07154-6. Epub 
+2019 Oct 4.
+
+Short- and long-term outcomes of intraoperative spillage during laparoscopic 
+removal of benign ovarian cysts.
+
+Hizkiyahu R(1), Yahav L(2), Yakovi S(3), Davidesko S(3), Abecassis A(3), 
+Weintraub AY(2).
+
+Author information:
+(1)Departments of Obstetrics and Gynecology "B", Soroka University Medical 
+Center, School of Medicine, Faculty of Health Sciences, Ben Gurion University of 
+the Negev, Beersheba, Israel. ranithizk@gmail.com.
+(2)Departments of Obstetrics and Gynecology "A", Soroka University Medical 
+Center, School of Medicine, Faculty of Health Sciences, Ben Gurion University of 
+the Negev, Beersheba, Israel.
+(3)Departments of Obstetrics and Gynecology "B", Soroka University Medical 
+Center, School of Medicine, Faculty of Health Sciences, Ben Gurion University of 
+the Negev, Beersheba, Israel.
+
+BACKGROUND: To compare the short- and long-term outcomes in patients with and 
+without intraoperative spillage from benign adnexal masses during laparoscopic 
+removal.
+METHODS: We conducted a retrospective analysis of all cases of laparoscopic 
+removal of ovarian cysts (cystectomy or adnexectomy) in our institution between 
+the years 2013 and 2017, excluding malignant lesions.
+RESULTS: During the study period, 186 cases of ovarian cyst removal were 
+identified. Intraoperative ovarian cyst spillage (IOCS) occurred in 104 cases 
+(study group), while in the remaining 82 cases no spillage was reported (control 
+group). Baseline clinical characteristics were comparable between groups. Large 
+cyst diameter and intraperitoneal adhesions were significantly associated with 
+the occurrence of IOCS (P  = 0.008 and < 0.001, respectively). The use of an 
+endoscopic retrieval bag was significantly inversely associated with IOCS. 
+Postoperative complications (pain score, hospital stay, febrile illness and 
+recurrence of ovarian cyst) were comparable between groups.
+CONCLUSIONS: IOCS during laparoscopic cystectomy is associated with larger cyst 
+diameter and intraperitoneal adhesions, but not with adverse short- or long-term 
+outcomes nor with recurrence rates.
+
+DOI: 10.1007/s00464-019-07154-6
+PMID: 31586249 [Indexed for MEDLINE]

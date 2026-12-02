@@ -1,0 +1,42 @@
+1. Drugs Aging. 2005;22(1):55-68. doi: 10.2165/00002512-200522010-00004.
+
+Postural blood pressure changes and orthostatic hypotension in the elderly 
+patient: impact of antihypertensive medications.
+
+Hajjar I(1).
+
+Author information:
+(1)Division of Geriatrics, Department of Internal Medicine, Palmetto Health 
+Richland and University of South Carolina, Columbia, South Carolina 29203, USA. 
+ihab.hajjar@palmettohealth.org
+
+With age our ability to maintain haemodynamic homeostasis during position 
+changes becomes less effective. This predisposes elderly patients to significant 
+changes in blood pressure upon standing and orthostatic hypotension (OH). The 
+prevalence of OH varies according to the population being studied. A range of 
+between 5% and 60% has been reported with the lower rate in elderly individuals 
+living in the community and higher rates in those living in an institution or in 
+the acute-care setting. Multiple factors have been linked to OH including age, 
+bed rest, low body mass index and medications. Although antihypertensive 
+medications can theoretically, as a group, worsen OH, the majority of 
+cross-sectional studies have found no association. In addition, prospective 
+randomised trials have demonstrated an improvement in postural blood pressure 
+(PBP) changes with antihypertensive medications. When considering the individual 
+classes, peripheral vasodilators, specifically alpha-adrenoceptor antagonists 
+and nondihydropyridine calcium channel antagonists, can exacerbate PBP changes 
+and lead to OH. ACE inhibitors, angiotensin-receptor antagonists and 
+beta-adrenoceptor antagonists with intrinsic sympathomimetic activity are less 
+likely to worsen OH. Careful management of electrolyte disturbance can decrease 
+the risk of developing OH with diuretic use. With the aging population, this 
+problem will be encountered by the clinicians at a much higher rate. A detailed 
+patient history, an accurate orthostatic blood pressure measurement and careful 
+evaluation of the autonomic nervous system can provide clinical guidance for 
+management of OH. In hypertensive individuals with no pre-treatment OH, the use 
+of antihypertensive medication can be safe and lead to a low risk of developing 
+OH. In individuals with pre-treatment OH or who develop OH while on 
+antihypertensive medications avoidance of the classes that may exacerbate OH and 
+a judicious use of antihypertensive classes that may improve PBP changes may be 
+safe and adequate treatment.
+
+DOI: 10.2165/00002512-200522010-00004
+PMID: 15663349 [Indexed for MEDLINE]

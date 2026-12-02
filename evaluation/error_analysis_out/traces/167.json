@@ -1,0 +1,354 @@
+{
+  "id": "167",
+  "note": "PROCEDURES:,1. Release of ventral chordee.,2. Circumcision.,3. Repair of partial duplication of urethral meatus.,INDICATIONS: , The patient is an 11-month-old baby boy who presented for evaluation of a duplicated urethral meatus as well as ventral chordee and dorsal prepuce hooding. He is here electively for surgical correction.,DESCRIPTION OF PROCEDURE: , The patient was brought back into operating room 35. After successful induction of general endotracheal anesthetic, giving the patient, preoperative antibiotics and after completing a preoperative time out, the patient was prepped and draped in the usual sterile fashion.,A holding stitch was placed in the glans penis. At this point, we probed both urethral meatus. Using the Crede maneuver, we could see urine clearly coming out of the lower, the more ventral meatus. At this point, we cannulated this with a 6-French hypospadias catheter. We attempted to cannulate the dorsal opening, however, we were unsuccessful. We then attempted to place lacrimal probes and were also unsuccessful indicating this was incomplete duplication. At this point, we identified the band connecting both the urethral meatus and incised it with tenotomy scissors. We sutured both meatus together such that there was one meatus at the normal position at the tip of the glans.,At this point, we made a circumcising incision around the penis and degloved the penis in its entirety relieving all chordee. Once all the chordee had been adequately released, we turned our attention to the circumcision. Excessive dorsal foreskin was removed from the skin and glans. Mucosal cuts were reapproximated with interrupted 5-0 chromic suture. Dermabond was placed over this and bacitracin was placed on this once dry. This ended the procedure. ,DRAINS:, None.,ESTIMATED BLOOD LOSS: , Minimal.,URINE OUTPUT: ,Unrecorded.,COMPLICATIONS: , None apparent.,DISPOSITION: ,The patient will now go under the care of Dr. XYZ, Plastic Surgery, for excision of scalp hemangioma.",
+  "checks": {
+    "simplifier": {
+      "text": "You had a release of ventral chordee, which is a surgery to straighten the penis. You had a circumcision, which is a surgical procedure to remove the foreskin from the penis. You had a repair of partial duplication of urethral meatus, which is a surgery to fix a partially doubled opening where urine leaves the body. You are an 11-month-old baby boy who presented for evaluation of a duplicated urethral meatus, which means a doubled opening where urine leaves the body. You had ventral chordee, which is a condition where the penis curves downward. You had dorsal prepuce hooding, which is a hood-like appearance of the foreskin on the upper side of the penis. You had no drains. You had no apparent complications.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had a release of ventral chordee, which is a surgery to straighten the penis.",
+            "label": "supported",
+            "evidence": "Release of ventral chordee",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a circumcision, which is a surgical procedure to remove the foreskin from the penis.",
+            "label": "supported",
+            "evidence": "Circumcision",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a repair of partial duplication of urethral meatus, which is a surgery to fix a partially doubled opening where urine leaves the body.",
+            "label": "supported",
+            "evidence": "Repair of partial duplication of urethral meatus",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are an 11-month-old baby boy who presented for evaluation of a duplicated urethral meatus, which means a doubled opening where urine leaves the body.",
+            "label": "supported",
+            "evidence": "The patient is an 11-month-old baby boy who presented for evaluation of a duplicated urethral meatus",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had ventral chordee, which is a condition where the penis curves downward.",
+            "label": "supported",
+            "evidence": "ventral chordee",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had dorsal prepuce hooding, which is a hood-like appearance of the foreskin on the upper side of the penis.",
+            "label": "supported",
+            "evidence": "dorsal prepuce hooding",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no drains.",
+            "label": "unsupported",
+            "evidence": "DRAINS: None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no apparent complications.",
+            "label": "unsupported",
+            "evidence": "COMPLICATIONS: None apparent.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.75,
+        "omission_count": 0,
+        "total_facts": 8,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You are an 11-month-old baby boy. You came in because you had a duplicated urethral meatus. This means you had a doubled opening where urine leaves the body. \n\nYou had surgery to straighten your penis, which is called a release of ventral chordee. You had a condition where your penis curved downward, which is called ventral chordee. \n\nYou had a circumcision, which removes the foreskin from the penis. You had dorsal prepuce hooding, which is when the foreskin looks like a hood on the upper side of the penis. \n\nYou had a repair of partial duplication of urethral meatus. This is surgery to fix a partially doubled opening where urine leaves the body. \n\nYou had no drains. You had no apparent complications.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You are an 11-month-old baby boy.",
+            "label": "supported",
+            "evidence": "The patient is an 11-month-old baby boy",
+            "severity": "minor"
+          },
+          {
+            "claim": "You came in because you had a duplicated urethral meatus.",
+            "label": "supported",
+            "evidence": "who presented for evaluation of a duplicated urethral meatus",
+            "severity": "minor"
+          },
+          {
+            "claim": "This means you had a doubled opening where urine leaves the body.",
+            "label": "unsupported",
+            "evidence": "",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had surgery to straighten your penis, which is called a release of ventral chordee.",
+            "label": "supported",
+            "evidence": "1. Release of ventral chordee.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a condition where your penis curved downward, which is called ventral chordee.",
+            "label": "unsupported",
+            "evidence": "",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a circumcision, which removes the foreskin from the penis.",
+            "label": "supported",
+            "evidence": "2. Circumcision.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had dorsal prepuce hooding, which is when the foreskin looks like a hood on the upper side of the penis.",
+            "label": "supported",
+            "evidence": "dorsal prepuce hooding",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a repair of partial duplication of urethral meatus.",
+            "label": "supported",
+            "evidence": "3. Repair of partial duplication of urethral meatus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is surgery to fix a partially doubled opening where urine leaves the body.",
+            "label": "unsupported",
+            "evidence": "",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no drains.",
+            "label": "supported",
+            "evidence": "DRAINS:, None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no apparent complications.",
+            "label": "supported",
+            "evidence": "COMPLICATIONS: , None apparent.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.7272727272727273,
+        "omission_count": 0,
+        "total_facts": 8,
+        "addition_count": 3,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "An 11-month-old baby boy had elective surgery to fix a bent penis, a hooded foreskin, and an extra, partially formed pee opening (urethral meatus). \n\nDuring the surgery, the baby was given general anesthesia to help him sleep and pain medicine (antibiotics) beforehand. Doctors checked both pee openings. Urine came out of the lower opening, and a small tube was placed inside it. The upper opening could not be completely entered with probes, which showed that the extra opening was incomplete. \n\nDoctors cut the band connecting the two pee openings and sewed them together into one single opening in the normal spot at the tip of the penis. Next, the doctors made a cut around the penis and removed the skin covering to straighten out the bend (chordee). They then performed a circumcision, removing the extra foreskin from the top. The skin edges were stitched together, and surgical glue (Dermabond) and antibiotic ointment (bacitracin) were applied.\n\nNo drains were used, blood loss was minimal, urine output was not recorded, and there were no apparent complications. After this surgery, the baby was scheduled to go under the care of Dr. XYZ in Plastic Surgery to have a growth on his scalp (scalp hemangioma) removed.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "An 11-month-old baby boy had elective surgery to fix a bent penis, a hooded foreskin, and an extra, partially formed pee opening (urethral meatus).",
+            "label": "supported",
+            "evidence": "The patient is an 11-month-old baby boy who presented for evaluation of a duplicated urethral meatus as well as ventral chordee and dorsal prepuce hooding. He is here electively for surgical correction.",
+            "severity": "minor"
+          },
+          {
+            "claim": "During the surgery, the baby was given general anesthesia to help him sleep and pain medicine (antibiotics) beforehand.",
+            "label": "distorted",
+            "evidence": "After successful induction of general endotracheal anesthetic, giving the patient, preoperative antibiotics",
+            "severity": "major"
+          },
+          {
+            "claim": "Doctors checked both pee openings.",
+            "label": "supported",
+            "evidence": "At this point, we probed both urethral meatus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Urine came out of the lower opening, and a small tube was placed inside it.",
+            "label": "supported",
+            "evidence": "Using the Crede maneuver, we could see urine clearly coming out of the lower, the more ventral meatus. At this point, we cannulated this with a 6-French hypospadias catheter.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The upper opening could not be completely entered with probes, which showed that the extra opening was incomplete.",
+            "label": "supported",
+            "evidence": "We attempted to cannulate the dorsal opening, however, we were unsuccessful. We then attempted to place lacrimal probes and were also unsuccessful indicating this was incomplete duplication.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Doctors cut the band connecting the two pee openings and sewed them together into one single opening in the normal spot at the tip of the penis.",
+            "label": "supported",
+            "evidence": "At this point, we identified the band connecting both the urethral meatus and incised it with tenotomy scissors. We sutured both meatus together such that there was one meatus at the normal position at the tip of the glans.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Next, the doctors made a cut around the penis and removed the skin covering to straighten out the bend (chordee).",
+            "label": "supported",
+            "evidence": "At this point, we made a circumcising incision around the penis and degloved the penis in its entirety relieving all chordee.",
+            "severity": "minor"
+          },
+          {
+            "claim": "They then performed a circumcision, removing the extra foreskin from the top.",
+            "label": "supported",
+            "evidence": "Once all the chordee had been adequately released, we turned our attention to the circumcision. Excessive dorsal foreskin was removed from the skin and glans.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The skin edges were stitched together, and surgical glue (Dermabond) and antibiotic ointment (bacitracin) were applied.",
+            "label": "supported",
+            "evidence": "Mucosal cuts were reapproximated with interrupted 5-0 chromic suture. Dermabond was placed over this and bacitracin was placed on this once dry.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No drains were used, blood loss was minimal, urine output was not recorded, and there were no apparent complications.",
+            "label": "supported",
+            "evidence": "DRAINS:, None.,ESTIMATED BLOOD LOSS: , Minimal.,URINE OUTPUT: ,Unrecorded.,COMPLICATIONS: , None apparent.",
+            "severity": "minor"
+          },
+          {
+            "claim": "After this surgery, the baby was scheduled to go under the care of Dr. XYZ in Plastic Surgery to have a growth on his scalp (scalp hemangioma) removed.",
+            "label": "supported",
+            "evidence": "The patient will now go under the care of Dr. XYZ, Plastic Surgery, for excision of scalp hemangioma.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9090909090909091,
+        "omission_count": 0,
+        "total_facts": 8,
+        "addition_count": 0,
+        "hallucination": true,
+        "needs_revision": true,
+        "false_coverage": []
+      }
+    }
+  },
+  "atoms": [
+    {
+      "text": "Release of ventral chordee.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Release of ventral chordee.",
+      "fact_id": "F001",
+      "char_start": 15,
+      "char_end": 42
+    },
+    {
+      "text": "Circumcision.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Circumcision.",
+      "fact_id": "F002",
+      "char_start": 46,
+      "char_end": 59
+    },
+    {
+      "text": "Repair of partial duplication of urethral meatus.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Repair of partial duplication of urethral meatus.",
+      "fact_id": "F003",
+      "char_start": 63,
+      "char_end": 112
+    },
+    {
+      "text": "The patient is an 11-month-old baby boy who presented for evaluation of a duplicated urethral meatus",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "The patient is an 11-month-old baby boy who presented for evaluation of a duplicated urethral meatus",
+      "fact_id": "F004",
+      "char_start": 128,
+      "char_end": 228
+    },
+    {
+      "text": "ventral chordee",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "as well as ventral chordee",
+      "fact_id": "F005",
+      "char_start": 229,
+      "char_end": 255
+    },
+    {
+      "text": "dorsal prepuce hooding.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "and dorsal prepuce hooding.",
+      "fact_id": "F006",
+      "char_start": 256,
+      "char_end": 283
+    },
+    {
+      "text": "DRAINS:, None.",
+      "type": "procedure",
+      "assertion": "absent",
+      "source_quote": "DRAINS:, None.",
+      "fact_id": "F007",
+      "char_start": 1773,
+      "char_end": 1787
+    },
+    {
+      "text": "COMPLICATIONS: , None apparent.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "COMPLICATIONS: , None apparent.",
+      "fact_id": "F008",
+      "char_start": 1848,
+      "char_end": 1879
+    }
+  ],
+  "draft": {
+    "simplified_text": "You had a release of ventral chordee, which is a surgery to straighten the penis. You had a circumcision, which is a surgical procedure to remove the foreskin from the penis. You had a repair of partial duplication of urethral meatus, which is a surgery to fix a partially doubled opening where urine leaves the body. You are an 11-month-old baby boy who presented for evaluation of a duplicated urethral meatus, which means a doubled opening where urine leaves the body. You had ventral chordee, which is a condition where the penis curves downward. You had dorsal prepuce hooding, which is a hood-like appearance of the foreskin on the upper side of the penis. You had no drains. You had no apparent complications.",
+    "source_metadata": [
+      {
+        "title": "Circumcision",
+        "url": "https://medlineplus.gov/circumcision.html",
+        "section": "topic-summary",
+        "text": "What is circumcision? Circumcision is a surgical procedure to remove the foreskin from the penis. The foreskin is the loose skin that covers the tip of the penis. In the United States, circumcision is often done before a new baby leaves the hospital. What should I consider when deciding whether to have my baby circumcised? As parents, it is your decision whether to have your baby circumcised. When making your decision, you should consider your own religious, cultural, and personal preferences, as well as the medical benefits and risks. You can discuss these with your baby's health care provider before you make a decision. What are the medical benefits of circumcision? The possible medical benefits of circumcision include: A lower risk of HIV and some other sexually transmitted infections (STIs). A slightly lower risk of urinary tract infections (UTIs) during the first year of life and penile cancer later in life. However, these conditions are rare in all males (circumcised or not). Prevention of certain penile problems, such as foreskin infections and phimosis, a condition in which the foreskin can't be retracted (pulled back). Easier hygiene. What are the risks of circumcision?"
+      },
+      {
+        "title": "Circumcision",
+        "url": "https://medlineplus.gov/circumcision.html",
+        "section": "topic-summary",
+        "text": "The risks of circumcision include: A low risk of bleeding, infection, or scarring. A very low risk of having too much or not enough skin cut off. Pain. You can ask the health care provider to put a numbing medicine on your baby's penis to lessen the pain. These risks are higher when circumcision is performed on older babies, boys, and men. What else do I need to know about circumcision? Premature babies and babies born with health problems should not be circumcised until they are healthy. If have your baby circumcised, ask their provider how to care for the penis as it heals. If your baby does not get circumcised, their provider can teach you how to keep your baby's penis clean. It's important to know that a newborn's foreskin may not retract completely. Over time, it retracts on its own."
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008"
+    ],
+    "review_warnings": [
+      "F001: 'Release of ventral chordee' had no reference block and was paraphrased.",
+      "F003: 'Repair of partial duplication of urethral meatus' had no reference block and was paraphrased.",
+      "F004: 'duplicated urethral meatus' had no reference block and was paraphrased.",
+      "F005: 'ventral chordee' had no reference block and was paraphrased.",
+      "F006: 'dorsal prepuce hooding' had no reference block and was paraphrased.",
+      "F007: 'DRAINS' had no reference block and was paraphrased.",
+      "F008: 'COMPLICATIONS' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You are an 11-month-old baby boy. You came in because you had a duplicated urethral meatus. This means you had a doubled opening where urine leaves the body. \n\nYou had surgery to straighten your penis, which is called a release of ventral chordee. You had a condition where your penis curved downward, which is called ventral chordee. \n\nYou had a circumcision, which removes the foreskin from the penis. You had dorsal prepuce hooding, which is when the foreskin looks like a hood on the upper side of the penis. \n\nYou had a repair of partial duplication of urethral meatus. This is surgery to fix a partially doubled opening where urine leaves the body. \n\nYou had no drains. You had no apparent complications.",
+  "refiner": [],
+  "done": true
+}

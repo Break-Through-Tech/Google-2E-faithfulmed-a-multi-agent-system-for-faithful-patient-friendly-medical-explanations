@@ -1,0 +1,40 @@
+1. Pain Med. 2018 Jul 1;19(7):1373-1381. doi: 10.1093/pm/pnx236.
+
+Lumbar Disc Herniation, the Association Between Quantitative Sensorial Test and 
+Magnetic Resonance Imaging Findings.
+
+Erbüyün SC(1), Ovalı GY(2), Özyurt B(3), Yentür EA(1).
+
+Author information:
+(1)Department of Anesthesiology.
+(2)Department of Radiology.
+(3)Public Health, School of Medicine, Celal Bayar University, Manisa, Turkey.
+
+OBJECTIVE: Quantitative sensorial tests (QST) are used for evaluating specific 
+sensorial nerve function. In this study, QST and magnetic resonance imaging 
+(MRI) findings are compared in lumbar disc herniation patients, and the accuracy 
+of QST data was investigated.
+MATERIAL AND METHODS: Sixty-four patients between 18 and 70 years of age 
+suffering from radicular pain with positive Lasegue's test were included in this 
+study. Specific criteria included complaints due to L5 discopathy. MRI findings 
+were classified according to the Pfirmann grading system, and QST was applied to 
+the L5 dermatoma of both symptomatic and nonsymptomatic legs of all patients. 
+Vibration detection threshold, heat detection threshold, cold detection 
+threshold, and heat pain detection threshold values were obtained, and MRI 
+findings were classified according to the Pfirmann grading system.
+RESULTS: When we compared the symptomatic and nonsymptomatic legs of 
+participants, there were significant differences by means of all QST parameters 
+(0 = 0.00). In a comparison of the QST and MRI Pfirmann grading systems, there 
+is also a strong parallel statistical correlation between the Pfirmann grade and 
+QST parameters (P < 0.05).
+CONCLUSIONS: According to the results of our study, QST has an additive effect 
+to MRI for nerve root compression evaluation in the clinical basis, which might 
+enable more sensitive diagnosis and treatment protocol. QST can also be an 
+alternative method for evaluation of nerve root compression in patients who have 
+contraindications for MRI.
+
+© 2017 American Academy of Pain Medicine. All rights reserved. For permissions, 
+please e-mail: journals.permissions@oup.com.
+
+DOI: 10.1093/pm/pnx236
+PMID: 29126222 [Indexed for MEDLINE]

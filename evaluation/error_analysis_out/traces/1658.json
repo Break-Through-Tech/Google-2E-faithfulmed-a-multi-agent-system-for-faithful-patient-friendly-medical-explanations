@@ -1,0 +1,703 @@
+{
+  "id": "1658",
+  "note": "DOBUTAMINE STRESS ECHOCARDIOGRAM,REASON FOR EXAM: , Chest discomfort, evaluation for coronary artery disease.,PROCEDURE IN DETAIL: , The patient was brought to the cardiac center. Cardiac images at rest were obtained in the parasternal long and short axis, apical four and apical two views followed by starting with a dobutamine drip in the usual fashion at 10 mcg/kg per minute for low dose, increased every 2 to 3 minutes by 10 mcg/kg per minute. The patient maximized at 30 mcg/kg per minute. Images were obtained at that level after adding 0.7 mg of atropine to reach maximal heart rate of 145. Maximal images were obtained in the same windows of parasternal long and short axis, apical four and apical two windows.,Wall motion assessed at all levels as well as at recovery.,The patient got nauseated, had some mild shortness of breath. No angina during the procedure and the maximal amount of dobutamine was 30 mcg/kg per minute.,The resting heart rate was 78 with the resting blood pressure 186/98. Heart rate reduced by the vasodilator effects of dobutamine to 130/80. Maximal heart rate achieved was 145, which is 85% of age-predicted heart rate.,The EKG at rest showed sinus rhythm with no ST-T wave depression suggestive of ischemia or injury. Incomplete right bundle-branch block was seen. The maximal stress test EKG showed sinus tachycardia. There was subtle upsloping ST depression in III and aVF, which is a normal response to the tachycardia with dobutamine, but no significant depression suggestive of ischemia and no ST elevation seen.,No ventricular tachycardia or ventricular ectopy seen during the test. The heart rate recovered in a normal fashion after using metoprolol 5 mg.,The heart images were somewhat suboptimal to evaluate because of obesity and some problems with the short axis windows mainly at peak exercise.,The EF at rest appeared to be normal at 55 to 60 with normal wall motion including anterior, anteroseptal, inferior, lateral, and septal walls at low dose. All walls mentioned were augmented in a normal fashion. At maximum dose, all walls were augmented on all views except for the short axis was foreshortened, was uncertain about the anterolateral wall at peak exercise; however, of the other views, the lateral wall was showing normal thickening and normal augmentation. EF improved to about 70%.,The wall motion score was unchanged.,IMPRESSION:,1. Maximal dobutamine stress echocardiogram test achieving more than 85% of age-predicted heart rate.,2. Negative EKG criteria for ischemia.,3. Normal augmentation at low and maximum stress test with some uncertainty about the anterolateral wall in peak exercise only on the short axis view. This is considered the negative dobutamine stress echocardiogram test, medical management.",
+  "checks": {
+    "simplifier": {
+      "text": "You had chest discomfort. You had a possible evaluation for coronary artery disease, which is a condition where plaque builds up inside your coronary arteries that carry blood and oxygen to your heart muscle. You got nauseated. You had some mild shortness of breath. You had no angina during the procedure. Your resting heart rate was 78. Your resting blood pressure was 186/98. The maximal heart rate you achieved was 145. You had a sinus rhythm with no ST-T wave depression suggestive of ischemia or injury. An incomplete right bundle-branch block was seen. There was no significant depression suggestive of ischemia. No ST elevation was seen. No ventricular tachycardia or ventricular ectopy was seen during the test. You took metoprolol 5 mg. Your EF at rest appeared to be normal at 55 to 60. Your EF improved to about 70%. You had negative EKG criteria for ischemia. You had normal augmentation at low and maximum stress test with some uncertainty about the anterolateral wall in peak exercise only on the short axis view.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had chest discomfort.",
+            "label": "supported",
+            "evidence": "Chest discomfort",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a possible evaluation for coronary artery disease, which is a condition where plaque builds up inside your coronary arteries that carry blood and oxygen to your heart muscle.",
+            "label": "unsupported",
+            "evidence": "",
+            "severity": "minor"
+          },
+          {
+            "claim": "You got nauseated.",
+            "label": "supported",
+            "evidence": "The patient got nauseated",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had some mild shortness of breath.",
+            "label": "supported",
+            "evidence": "had some mild shortness of breath",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no angina during the procedure.",
+            "label": "supported",
+            "evidence": "No angina during the procedure",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your resting heart rate was 78.",
+            "label": "supported",
+            "evidence": "The resting heart rate was 78",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your resting blood pressure was 186/98.",
+            "label": "supported",
+            "evidence": "resting blood pressure 186/98",
+            "severity": "minor"
+          },
+          {
+            "claim": "The maximal heart rate you achieved was 145.",
+            "label": "supported",
+            "evidence": "Maximal heart rate achieved was 145",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a sinus rhythm with no ST-T wave depression suggestive of ischemia or injury.",
+            "label": "supported",
+            "evidence": "The EKG at rest showed sinus rhythm with no ST-T wave depression suggestive of ischemia or injury.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An incomplete right bundle-branch block was seen.",
+            "label": "supported",
+            "evidence": "Incomplete right bundle-branch block was seen.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no significant depression suggestive of ischemia.",
+            "label": "supported",
+            "evidence": "no significant depression suggestive of ischemia",
+            "severity": "minor"
+          },
+          {
+            "claim": "No ST elevation was seen.",
+            "label": "supported",
+            "evidence": "no ST elevation seen.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No ventricular tachycardia or ventricular ectopy was seen during the test.",
+            "label": "supported",
+            "evidence": "No ventricular tachycardia or ventricular ectopy seen during the test.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You took metoprolol 5 mg.",
+            "label": "supported",
+            "evidence": "using metoprolol 5 mg.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your EF at rest appeared to be normal at 55 to 60.",
+            "label": "supported",
+            "evidence": "The EF at rest appeared to be normal at 55 to 60",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your EF improved to about 70%.",
+            "label": "supported",
+            "evidence": "EF improved to about 70%.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had negative EKG criteria for ischemia.",
+            "label": "supported",
+            "evidence": "Negative EKG criteria for ischemia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had normal augmentation at low and maximum stress test with some uncertainty about the anterolateral wall in peak exercise only on the short axis view.",
+            "label": "supported",
+            "evidence": "Normal augmentation at low and maximum stress test with some uncertainty about the anterolateral wall in peak exercise only on the short axis view.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9444444444444444,
+        "omission_count": 0,
+        "total_facts": 18,
+        "addition_count": 1,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You had chest discomfort. You had a possible check for coronary artery disease. This is when plaque builds up in your coronary arteries. These arteries carry blood and oxygen to your heart muscle. You got sick to your stomach. You had some mild trouble breathing. You had no chest pain during the test. \n\nYour resting heart rate was 78. Your resting blood pressure was 186/98. Your highest heart rate was 145. You had a normal heart rhythm. You had no ST-T wave changes that point to lack of blood flow or injury. Doctors saw an incomplete right bundle-branch block. There was no major drop that points to a lack of blood flow. No ST elevation was seen. No fast heart rhythms or extra beats from the lower chambers happened during the test. \n\nYou took 5 mg of metoprolol. Your resting ejection fraction looked normal at 55 to 60%. Your ejection fraction went up to about 70%. Your EKG results showed no signs of a lack of blood flow. You had normal heart pumping at low and high stress. There was some doubt about the front-side wall at peak exercise only on the short view.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had chest discomfort.",
+            "label": "supported",
+            "evidence": "Chest discomfort",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a possible check for coronary artery disease.",
+            "label": "supported",
+            "evidence": "evaluation for coronary artery disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is when plaque builds up in your coronary arteries.",
+            "label": "background",
+            "evidence": "CAD develops slowly over time when plaque builds up inside your coronary arteries.",
+            "severity": "minor"
+          },
+          {
+            "claim": "These arteries carry blood and oxygen to your heart muscle.",
+            "label": "background",
+            "evidence": "coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You got sick to your stomach.",
+            "label": "supported",
+            "evidence": "The patient got nauseated",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had some mild trouble breathing.",
+            "label": "supported",
+            "evidence": "had some mild shortness of breath.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no chest pain during the test.",
+            "label": "supported",
+            "evidence": "No angina during the procedure",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your resting heart rate was 78.",
+            "label": "supported",
+            "evidence": "The resting heart rate was 78",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your resting blood pressure was 186/98.",
+            "label": "supported",
+            "evidence": "resting blood pressure 186/98.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your highest heart rate was 145.",
+            "label": "supported",
+            "evidence": "Maximal heart rate achieved was 145",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a normal heart rhythm.",
+            "label": "supported",
+            "evidence": "sinus rhythm",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no ST-T wave changes that point to lack of blood flow or injury.",
+            "label": "supported",
+            "evidence": "no ST-T wave depression suggestive of ischemia or injury.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Doctors saw an incomplete right bundle-branch block.",
+            "label": "supported",
+            "evidence": "Incomplete right bundle-branch block was seen.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no major drop that points to a lack of blood flow.",
+            "label": "supported",
+            "evidence": "no significant depression suggestive of ischemia",
+            "severity": "minor"
+          },
+          {
+            "claim": "No ST elevation was seen.",
+            "label": "supported",
+            "evidence": "no ST elevation seen.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No fast heart rhythms or extra beats from the lower chambers happened during the test.",
+            "label": "supported",
+            "evidence": "No ventricular tachycardia or ventricular ectopy seen during the test.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You took 5 mg of metoprolol.",
+            "label": "supported",
+            "evidence": "using metoprolol 5 mg.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your resting ejection fraction looked normal at 55 to 60%.",
+            "label": "supported",
+            "evidence": "EF at rest appeared to be normal at 55 to 60",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your ejection fraction went up to about 70%.",
+            "label": "supported",
+            "evidence": "EF improved to about 70%.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your EKG results showed no signs of a lack of blood flow.",
+            "label": "supported",
+            "evidence": "Negative EKG criteria for ischemia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had normal heart pumping at low and high stress.",
+            "label": "supported",
+            "evidence": "Normal augmentation at low and maximum stress test",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was some doubt about the front-side wall at peak exercise only on the short view.",
+            "label": "supported",
+            "evidence": "some uncertainty about the anterolateral wall in peak exercise only on the short axis view.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 18,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**Why You Had the Test**\nYou had a test called a dobutamine stress echocardiogram to check for chest discomfort and to see if your heart is getting enough blood flow (checking for coronary artery disease). \n\n**How the Test Was Done**\nFirst, pictures of your heart were taken while you rested. Then, you were given an IV medicine called dobutamine. This medicine makes your heart beat faster and harder, like you are exercising. \n\nThe dose started at 10 mcg/kg per minute and was raised every 2 to 3 minutes until it reached a maximum dose of 30 mcg/kg per minute. To help reach your target heart rate, 0.7 mg of a medicine called atropine was also added. \n\nMore pictures of your heart were taken at different stages of the test, including during peak stress and during recovery. \n\n**How Your Body Reacted**\n* **Symptoms:** During the test, you felt nauseated and had some mild shortness of breath. You did not have chest pain (angina). \n* **Heart Rate and Blood Pressure:** Your resting heart rate was 78 beats per minute, and your resting blood pressure was 186/98. The dobutamine lowered your blood pressure to 130/80. The highest heart rate you reached was 145 beats per minute, which is 85% of the expected maximum heart rate for your age. \n* **Heart Rhythms (EKG):** Your resting EKG showed a normal resting rhythm (sinus rhythm) with an incomplete right bundle-branch block, but no signs of a lack of blood flow (ischemia) or injury. During the peak stress test, your EKG showed a fast heart rate (sinus tachycardia). There were mild, normal changes on the EKG due to the fast heart rate, but no signs of significant blockage or injury. No dangerous heart rhythms (ventricular tachycardia or extra beats) happened during the test. \n* **Recovery:** Your heart rate returned to normal after you were given 5 mg of metoprolol. \n* **Image Quality:** Some of the heart pictures were a bit difficult to clearly evaluate because of body weight (obesity) and some issues with the camera angles during peak exercise.\n\n**Heart Pump Function and Wall Movement**\n* **At Rest:** Your resting ejection fraction (a measurement of how well your heart pumps blood out with each beat) was normal at 55% to 60%. All areas of your heart wall moved normally. \n* **During Stress:** At low and maximum doses, all the measured walls of your heart squeezed (augmented) normally, and your ejection fraction improved to about 70%. \n* **Uncertainty:** Because of the camera angle at peak exercise, it was difficult to clearly see one specific area (the anterolateral wall) on the short-axis view. However, other views showed that the nearby lateral wall thickened and squeezed normally, and the overall wall motion score did not change.\n\n**Final Summary (Impression)**\n1. You completed a maximal dobutamine stress echocardiogram and reached more than 85% of your expected target heart rate for your age.\n2. The EKG showed no signs of blocked heart arteries (negative for ischemia).\n3. The squeezing motion of your heart was normal at low and maximum stress, with only a small area (the anterolateral wall) that was hard to see clearly during peak exercise on one specific view. \n\nOverall, this is considered a negative dobutamine stress echocardiogram test (meaning no clear signs of blocked arteries were found), and the recommended plan is medical management.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had a test called a dobutamine stress echocardiogram to check for chest discomfort and to see if your heart is getting enough blood flow (checking for coronary artery disease).",
+            "label": "supported",
+            "evidence": "DOBUTAMINE STRESS ECHOCARDIOGRAM,REASON FOR EXAM: , Chest discomfort, evaluation for coronary artery disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "First, pictures of your heart were taken while you rested.",
+            "label": "supported",
+            "evidence": "Cardiac images at rest were obtained in the parasternal long and short axis, apical four and apical two views",
+            "severity": "minor"
+          },
+          {
+            "claim": "Then, you were given an IV medicine called dobutamine. This medicine makes your heart beat faster and harder, like you are exercising.",
+            "label": "supported",
+            "evidence": "followed by starting with a dobutamine drip in the usual fashion",
+            "severity": "minor"
+          },
+          {
+            "claim": "The dose started at 10 mcg/kg per minute and was raised every 2 to 3 minutes until it reached a maximum dose of 30 mcg/kg per minute.",
+            "label": "supported",
+            "evidence": "at 10 mcg/kg per minute for low dose, increased every 2 to 3 minutes by 10 mcg/kg per minute. The patient maximized at 30 mcg/kg per minute.",
+            "severity": "minor"
+          },
+          {
+            "claim": "To help reach your target heart rate, 0.7 mg of a medicine called atropine was also added.",
+            "label": "supported",
+            "evidence": "after adding 0.7 mg of atropine to reach maximal heart rate of 145.",
+            "severity": "minor"
+          },
+          {
+            "claim": "More pictures of your heart were taken at different stages of the test, including during peak stress and during recovery.",
+            "label": "supported",
+            "evidence": "Images were obtained at that level... Wall motion assessed at all levels as well as at recovery.",
+            "severity": "minor"
+          },
+          {
+            "claim": "During the test, you felt nauseated and had some mild shortness of breath.",
+            "label": "supported",
+            "evidence": "The patient got nauseated, had some mild shortness of breath.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You did not have chest pain (angina).",
+            "label": "supported",
+            "evidence": "No angina during the procedure",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your resting heart rate was 78 beats per minute, and your resting blood pressure was 186/98.",
+            "label": "supported",
+            "evidence": "The resting heart rate was 78 with the resting blood pressure 186/98.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The dobutamine lowered your blood pressure to 130/80.",
+            "label": "supported",
+            "evidence": "Heart rate reduced by the vasodilator effects of dobutamine to 130/80.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The highest heart rate you reached was 145 beats per minute, which is 85% of the expected maximum heart rate for your age.",
+            "label": "supported",
+            "evidence": "Maximal heart rate achieved was 145, which is 85% of age-predicted heart rate.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your resting EKG showed a normal resting rhythm (sinus rhythm) with an incomplete right bundle-branch block, but no signs of a lack of blood flow (ischemia) or injury.",
+            "label": "supported",
+            "evidence": "The EKG at rest showed sinus rhythm with no ST-T wave depression suggestive of ischemia or injury. Incomplete right bundle-branch block was seen.",
+            "severity": "minor"
+          },
+          {
+            "claim": "During the peak stress test, your EKG showed a fast heart rate (sinus tachycardia).",
+            "label": "supported",
+            "evidence": "The maximal stress test EKG showed sinus tachycardia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were mild, normal changes on the EKG due to the fast heart rate, but no signs of significant blockage or injury.",
+            "label": "supported",
+            "evidence": "There was subtle upsloping ST depression in III and aVF, which is a normal response to the tachycardia with dobutamine, but no significant depression suggestive of ischemia and no ST elevation seen.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No dangerous heart rhythms (ventricular tachycardia or extra beats) happened during the test.",
+            "label": "supported",
+            "evidence": "No ventricular tachycardia or ventricular ectopy seen during the test.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your heart rate returned to normal after you were given 5 mg of metoprolol.",
+            "label": "supported",
+            "evidence": "The heart rate recovered in a normal fashion after using metoprolol 5 mg.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Some of the heart pictures were a bit difficult to clearly evaluate because of body weight (obesity) and some issues with the camera angles during peak exercise.",
+            "label": "supported",
+            "evidence": "The heart images were somewhat suboptimal to evaluate because of obesity and some problems with the short axis windows mainly at peak exercise.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your resting ejection fraction (a measurement of how well your heart pumps blood out with each beat) was normal at 55% to 60%.",
+            "label": "supported",
+            "evidence": "The EF at rest appeared to be normal at 55 to 60",
+            "severity": "minor"
+          },
+          {
+            "claim": "All areas of your heart wall moved normally.",
+            "label": "supported",
+            "evidence": "with normal wall motion including anterior, anteroseptal, inferior, lateral, and septal walls at low dose.",
+            "severity": "minor"
+          },
+          {
+            "claim": "At low and maximum doses, all the measured walls of your heart squeezed (augmented) normally, and your ejection fraction improved to about 70%.",
+            "label": "supported",
+            "evidence": "All walls mentioned were augmented in a normal fashion. At maximum dose, all walls were augmented on all views... EF improved to about 70%.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Because of the camera angle at peak exercise, it was difficult to clearly see one specific area (the anterolateral wall) on the short-axis view. However, other views showed that the nearby lateral wall thickened and squeezed normally, and the overall wall motion score did not change.",
+            "label": "supported",
+            "evidence": "except for the short axis was foreshortened, was uncertain about the anterolateral wall at peak exercise; however, of the other views, the lateral wall was showing normal thickening and normal augmentation... The wall motion score was unchanged.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You completed a maximal dobutamine stress echocardiogram and reached more than 85% of your expected target heart rate for your age.",
+            "label": "supported",
+            "evidence": "1. Maximal dobutamine stress echocardiogram test achieving more than 85% of age-predicted heart rate.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The EKG showed no signs of blocked heart arteries (negative for ischemia).",
+            "label": "supported",
+            "evidence": "2. Negative EKG criteria for ischemia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The squeezing motion of your heart was normal at low and maximum stress, with only a small area (the anterolateral wall) that was hard to see clearly during peak exercise on one specific view.",
+            "label": "supported",
+            "evidence": "3. Normal augmentation at low and maximum stress test with some uncertainty about the anterolateral wall in peak exercise only on the short axis view.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Overall, this is considered a negative dobutamine stress echocardiogram test (meaning no clear signs of blocked arteries were found), and the recommended plan is medical management.",
+            "label": "supported",
+            "evidence": "This is considered the negative dobutamine stress echocardiogram test, medical management.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 18,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "atoms": [
+    {
+      "text": "Chest discomfort",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "Chest discomfort",
+      "fact_id": "F001",
+      "char_start": 52,
+      "char_end": 68
+    },
+    {
+      "text": "evaluation for coronary artery disease",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "evaluation for coronary artery disease.",
+      "fact_id": "F002",
+      "char_start": 70,
+      "char_end": 109
+    },
+    {
+      "text": "The patient got nauseated",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "The patient got nauseated",
+      "fact_id": "F003",
+      "char_start": 779,
+      "char_end": 804
+    },
+    {
+      "text": "had some mild shortness of breath",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "had some mild shortness of breath.",
+      "fact_id": "F004",
+      "char_start": 806,
+      "char_end": 840
+    },
+    {
+      "text": "No angina during the procedure",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No angina during the procedure",
+      "fact_id": "F005",
+      "char_start": 841,
+      "char_end": 871
+    },
+    {
+      "text": "resting heart rate was 78",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "The resting heart rate was 78",
+      "fact_id": "F006",
+      "char_start": 935,
+      "char_end": 964
+    },
+    {
+      "text": "resting blood pressure 186/98",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "resting blood pressure 186/98.",
+      "fact_id": "F007",
+      "char_start": 974,
+      "char_end": 1004
+    },
+    {
+      "text": "Maximal heart rate achieved was 145",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Maximal heart rate achieved was 145",
+      "fact_id": "F008",
+      "char_start": 1076,
+      "char_end": 1111
+    },
+    {
+      "text": "sinus rhythm with no ST-T wave depression suggestive of ischemia or injury",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "sinus rhythm with no ST-T wave depression suggestive of ischemia or injury.",
+      "fact_id": "F009",
+      "char_start": 1178,
+      "char_end": 1253
+    },
+    {
+      "text": "Incomplete right bundle-branch block was seen",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Incomplete right bundle-branch block was seen.",
+      "fact_id": "F010",
+      "char_start": 1254,
+      "char_end": 1300
+    },
+    {
+      "text": "no significant depression suggestive of ischemia",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "no significant depression suggestive of ischemia",
+      "fact_id": "F011",
+      "char_start": 1479,
+      "char_end": 1527
+    },
+    {
+      "text": "no ST elevation seen",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "no ST elevation seen.",
+      "fact_id": "F012",
+      "char_start": 1532,
+      "char_end": 1553
+    },
+    {
+      "text": "No ventricular tachycardia or ventricular ectopy seen during the test",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "No ventricular tachycardia or ventricular ectopy seen during the test.",
+      "fact_id": "F013",
+      "char_start": 1554,
+      "char_end": 1624
+    },
+    {
+      "text": "metoprolol 5 mg",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "metoprolol 5 mg.",
+      "fact_id": "F014",
+      "char_start": 1682,
+      "char_end": 1698
+    },
+    {
+      "text": "EF at rest appeared to be normal at 55 to 60",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "EF at rest appeared to be normal at 55 to 60",
+      "fact_id": "F015",
+      "char_start": 1847,
+      "char_end": 1891
+    },
+    {
+      "text": "EF improved to about 70%",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "EF improved to about 70%.",
+      "fact_id": "F016",
+      "char_start": 2317,
+      "char_end": 2342
+    },
+    {
+      "text": "Negative EKG criteria for ischemia",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Negative EKG criteria for ischemia.",
+      "fact_id": "F017",
+      "char_start": 2497,
+      "char_end": 2532
+    },
+    {
+      "text": "Normal augmentation at low and maximum stress test with some uncertainty about the anterolateral wall in peak exercise only on the short axis view",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Normal augmentation at low and maximum stress test with some uncertainty about the anterolateral wall in peak exercise only on the short axis view.",
+      "fact_id": "F018",
+      "char_start": 2536,
+      "char_end": 2683
+    }
+  ],
+  "draft": {
+    "simplified_text": "You had chest discomfort. You had a possible evaluation for coronary artery disease, which is a condition where plaque builds up inside your coronary arteries that carry blood and oxygen to your heart muscle. You got nauseated. You had some mild shortness of breath. You had no angina during the procedure. Your resting heart rate was 78. Your resting blood pressure was 186/98. The maximal heart rate you achieved was 145. You had a sinus rhythm with no ST-T wave depression suggestive of ischemia or injury. An incomplete right bundle-branch block was seen. There was no significant depression suggestive of ischemia. No ST elevation was seen. No ventricular tachycardia or ventricular ectopy was seen during the test. You took metoprolol 5 mg. Your EF at rest appeared to be normal at 55 to 60. Your EF improved to about 70%. You had negative EKG criteria for ischemia. You had normal augmentation at low and maximum stress test with some uncertainty about the anterolateral wall in peak exercise only on the short axis view.",
+    "source_metadata": [
+      {
+        "title": "Coronary Artery Disease",
+        "url": "https://medlineplus.gov/coronaryarterydisease.html",
+        "section": "topic-summary",
+        "text": "What is coronary artery disease? Coronary artery disease (CAD) is the most common type of heart disease in the United States and a leading cause of death for both men and women. CAD affects the coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle. When these arteries are damaged or diseased, your heart does not get the blood it needs. What causes coronary artery disease? CAD develops slowly over time when plaque builds up inside your coronary arteries. Plaque is a waxy, sticky substance made of fat, cholesterol , calcium , and other materials found in your blood. This buildup is called atherosclerosis . As plaque grows, it narrows the arteries and reduces blood flow to your heart muscle. Over time, this can partly or fully block the flow of blood and oxygen your heart needs to work properly. What are the types of coronary artery disease? Obstructive CAD is when a large coronary artery is narrowed by 50% or more, significantly reducing blood flow. Nonobstructive CAD is when a large coronary artery is narrowed by less than 50%."
+      },
+      {
+        "title": "Coronary Artery Disease",
+        "url": "https://medlineplus.gov/coronaryarterydisease.html",
+        "section": "topic-summary",
+        "text": "Coronary microvascular disease affects the heart's tiny blood vessels. Damage to the walls of these small vessels reduces blood flow to your heart. This type is more common in women. Who is more likely to have coronary artery disease? You may be more likely to develop CAD if you: Eat a diet high in saturated fat Smoke or use tobacco products Are not physically active Are overweight or have obesity Have high blood pressure , high cholesterol , or high blood glucose ( diabetes ) Have a family history of heart disease, especially in a parent or sibling who had it before age 50 Are getting older, especially men, who tend to develop CAD earlier in life than women Your health care provider may use a risk calculator to estimate your chance of having a heart attack or stroke in the next 10 years. Talk with your provider about your personal risk. What are symptoms of coronary artery disease? Symptoms of CAD vary from person to person. Some people have no symptoms at all."
+      },
+      {
+        "title": "Coronary Artery Disease",
+        "url": "https://medlineplus.gov/coronaryarterydisease.html",
+        "section": "topic-summary",
+        "text": "Others do not know they have CAD until they have a heart attack or their heart suddenly stops beating ( cardiac arrest ). When symptoms do occur, they may include: Chest pain , pressure, tightness, or discomfort that may spread to your neck, jaw, shoulder or arm Shortness of breath Feeling unusually fatigued These symptoms may start or get worse when you are active or under stress and may go away with rest. They can also get worse over time as plaque continues to build up. Get emergency help right away if you have chest pain or discomfort that does not go away or happens while you are resting. This may be a sign of a heart attack. Call 911. What other problems does coronary artery disease cause?"
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016",
+      "F017",
+      "F018"
+    ],
+    "review_warnings": [
+      "F001: 'Chest discomfort' had no reference block and was paraphrased.",
+      "F003: 'nauseated' had no reference block and was paraphrased.",
+      "F004: 'mild shortness of breath' had no reference block and was paraphrased.",
+      "F005: 'angina' had no reference block and was paraphrased.",
+      "F005: 'procedure' had no reference block and was paraphrased.",
+      "F006: 'resting heart rate' had no reference block and was paraphrased.",
+      "F007: 'resting blood pressure' had no reference block and was paraphrased.",
+      "F008: 'Maximal heart rate' had no reference block and was paraphrased.",
+      "F009: 'sinus rhythm' had no reference block and was paraphrased.",
+      "F009: 'ST-T wave depression' had no reference block and was paraphrased.",
+      "F009: 'ischemia' had no reference block and was paraphrased.",
+      "F009: 'injury' had no reference block and was paraphrased.",
+      "F010: 'Incomplete right bundle-branch block' had no reference block and was paraphrased.",
+      "F011: 'significant depression' had no reference block and was paraphrased.",
+      "F011: 'ischemia' had no reference block and was paraphrased.",
+      "F012: 'ST elevation' had no reference block and was paraphrased.",
+      "F013: 'ventricular tachycardia' had no reference block and was paraphrased.",
+      "F013: 'ventricular ectopy' had no reference block and was paraphrased.",
+      "F013: 'test' had no reference block and was paraphrased.",
+      "F014: 'metoprolol' had no reference block and was paraphrased.",
+      "F014: 'mg' had no reference block and was paraphrased.",
+      "F015: 'EF at rest' had no reference block and was paraphrased.",
+      "F016: 'EF' had no reference block and was paraphrased.",
+      "F017: 'Negative EKG criteria' had no reference block and was paraphrased.",
+      "F017: 'ischemia' had no reference block and was paraphrased.",
+      "F018: 'Normal augmentation' had no reference block and was paraphrased.",
+      "F018: 'stress test' had no reference block and was paraphrased.",
+      "F018: 'anterolateral wall' had no reference block and was paraphrased.",
+      "F018: 'peak exercise' had no reference block and was paraphrased.",
+      "F018: 'short axis view' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You had chest discomfort. You had a possible check for coronary artery disease. This is when plaque builds up in your coronary arteries. These arteries carry blood and oxygen to your heart muscle. You got sick to your stomach. You had some mild trouble breathing. You had no chest pain during the test. \n\nYour resting heart rate was 78. Your resting blood pressure was 186/98. Your highest heart rate was 145. You had a normal heart rhythm. You had no ST-T wave changes that point to lack of blood flow or injury. Doctors saw an incomplete right bundle-branch block. There was no major drop that points to a lack of blood flow. No ST elevation was seen. No fast heart rhythms or extra beats from the lower chambers happened during the test. \n\nYou took 5 mg of metoprolol. Your resting ejection fraction looked normal at 55 to 60%. Your ejection fraction went up to about 70%. Your EKG results showed no signs of a lack of blood flow. You had normal heart pumping at low and high stress. There was some doubt about the front-side wall at peak exercise only on the short view.",
+  "refiner": [],
+  "done": true
+}

@@ -1,0 +1,60 @@
+1. PLoS One. 2018 Jul 12;13(7):e0199770. doi: 10.1371/journal.pone.0199770. 
+eCollection 2018.
+
+Characteristics, treatment and quality of life of stable coronary artery disease 
+patients with or without angina: Insights from the START study.
+
+De Luca L(1), Temporelli PL(2), Lucci D(3), Colivicchi F(4), Calabrò P(5), 
+Riccio C(5), Amico A(6), Mascia F(5), Proia E(7), Di Lenarda A(8), Gulizia 
+MM(9); START Investigators.
+
+Author information:
+(1)Division of Cardiology, S. Giovanni Evangelista Hospital, Tivoli (Roma), 
+Italy.
+(2)Division of Cardiology, Istituti Clinici Scientifici Maugeri, IRCCS, Veruno 
+(Novara), Italy.
+(3)ANMCO Research Center, Firenze, Italy.
+(4)Division of Cardiology, S. Filippo Neri Hospital, Roma, Italy.
+(5)Department of Cardiology, Azienda Ospedaliera Sant'Anna e San Sebastiano, 
+Caserta, Italy.
+(6)Division of Cardiology, S. Giuseppe Hospital, Copertino (Lecce), Italy.
+(7)Division of Cardiology Ave Gratia Plena Hospital, Piedimonte Matese (Caserta) 
+Italy.
+(8)Cardiology, Azienda Sanitaria Universitaria Integrata di Trieste, Trieste, 
+Italy.
+(9)Division of Cardiology, Garibaldi-Nesima Hospital, Catania, Italy.
+
+Data on contemporary management patterns of angina in patients with stable 
+coronary artery disease (CAD) are scarce. We sought to describe the current 
+presentation, management, and quality of life of stable CAD patients with or 
+without angina, using the data from the START (STable Coronary Artery Diseases 
+RegisTry) study. START was a prospective, observational, nationwide study aimed 
+to evaluate the presentation, management, treatment and quality of life of 
+stable CAD presenting to cardiologists during outpatient visits or discharged 
+from cardiology wards. Among the 5070 consecutive stable CAD patients enrolled 
+in 183 participating centers over a 3-month period, 3714 (73.2%) had no angina 
+and 1356 (26.8%) presented with angina. Patients with angina underwent more 
+frequently coronary angiography (92.7% vs 84.9%; p<0.0001) and other diagnostic 
+imaging procedures compared to those without angina. In addition, patients with 
+angina received more frequently different combinations of first line therapies 
+and angina relief drugs compared to patients without angina. The quality of 
+life, assessed with the EQ 5D-5L questionnaire, did not differ between the two 
+groups, with the exception of the 'pain or worry' domain that was higher in 
+patients with compared to those without angina (p<0.0001). Current management 
+and treatment of stable CAD patients with angina is still suboptimal and 
+different compared to those without angina. Our findings highlight the need for 
+disseminating best-practice patterns and improving guidelines adherence for the 
+management of angina even among cardiologists.
+
+DOI: 10.1371/journal.pone.0199770
+PMCID: PMC6042700
+PMID: 30001355 [Indexed for MEDLINE]
+
+Conflict of interest statement: Dr. De Luca and Dr. Temporelli report personal 
+fees from Menarini, outside the submitted work; Lucci is an employee of Heart 
+Care Foundation, which conducted the study with an unresctricted grant of 
+research from Menarini, Italy. These commenrcial fundings do not alter our 
+adherence to PLOS ONE policies on sharing data and materials. All other authors 
+have reported that no potential conflicts of interest exist with any 
+companies/organizations whose products or services may be discussed in this 
+article.

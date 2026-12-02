@@ -1,0 +1,40 @@
+1. Cureus. 2023 Oct 4;15(10):e46482. doi: 10.7759/cureus.46482. eCollection 2023 
+Oct.
+
+Cerebral Autosomal Dominant Arteriopathy With Subcortical Infarcts and 
+Leukoencephalopathy (CADASIL): A Diagnosis to Consider in Atypical Stroke 
+Presentations.
+
+Goh JW(1), Kundu S(1), Durairajan R(2).
+
+Author information:
+(1)Acute Medicine, Russells Hall Hospital, Dudley, GBR.
+(2)Internal Medicine, Russells Hall Hospital, Dudley, GBR.
+
+CADASIL (cerebral autosomal dominant arteriopathy with subcortical infarcts and 
+leukoencephalopathy) is a hereditary cerebral arteriopathy caused by a 
+neurogenic locus notch homolog protein 3 (NOTCH3) gene mutation. This article 
+describes the case of a man in his early 40s who experienced sudden onset 
+temporary left-sided weakness and facial numbness that resolved in two hours, 
+along with residual weakness in the upper and lower limbs. There was a family 
+history of CADASIL with both his mother and brother having experienced strokes. 
+Clinical investigations on admission were unremarkable including a young stroke 
+screen and computed tomography (CT) of the brain. On CT angiography, there was 
+no evidence of significant carotid artery stenosis. Subsequent cerebral magnetic 
+resonance imaging (MRI) revealed an acute infarction in the right corona radiata 
+extending into the right basal ganglia, with the fluid-attenuated inversion 
+recovery (FLAIR) images revealing considerable bilateral symmetrical white 
+matter hyperintensity in the frontal, parietal, and anterior temporal lobes. 
+Based on his clinical presentation, strong family history, and brain MRI 
+findings, a diagnosis of CADASIL was suspected. He received antiplatelet 
+medication for an acute stroke and later underwent genetic testing, which 
+revealed the presence of a NOTCH3 gene mutation.
+
+Copyright © 2023, Goh et al.
+
+DOI: 10.7759/cureus.46482
+PMCID: PMC10624329
+PMID: 37927774
+
+Conflict of interest statement: The authors have declared that no competing 
+interests exist.

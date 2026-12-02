@@ -1,0 +1,176 @@
+{
+  "id": "121",
+  "note": "REASON FOR VISIT: , Follow up consultation, second opinion, foreskin.,HISTORY OF PRESENT ILLNESS: , A 2-week-old who at this point has otherwise been doing well. He has a relatively unremarkable foreskin. At this point in time, he otherwise seems to be doing reasonably well. The question is about the foreskin. He otherwise has no other significant issues. Severity low, ongoing since birth two weeks. Thank you for allowing me to see this patient in consultation.,PHYSICAL EXAMINATION:, Male exam. Normal and under the penis, report normal uncircumcised 2-week-old. He has a slightly insertion on the penile shaft from the median raphe of the scrotum.,IMPRESSION: , Slightly high insertion of the median raphe. I see no reason he cannot be circumcised as long as they are careful and do a very complete Gomco circumcision. This kid should otherwise do reasonably well.,PLAN: ,Follow up as needed. But my other recommendation is that this kid as I went over with the mother may actually do somewhat better if he simply has a formal circumcision at one year of age, but may do well with a person who is very accomplished doing a Gomco circumcision.",
+  "checks": {
+    "simplifier": {
+      "text": "He otherwise has no other significant issues. You have a slightly high insertion of the median raphe, which is where tissues meet.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "He otherwise has no other significant issues.",
+            "label": "supported",
+            "evidence": "He otherwise has no other significant issues.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a slightly high insertion of the median raphe",
+            "label": "supported",
+            "evidence": "Slightly high insertion of the median raphe.",
+            "severity": "minor"
+          },
+          {
+            "claim": "which is where tissues meet.",
+            "label": "unsupported",
+            "evidence": "",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.6666666666666666,
+        "omission_count": 0,
+        "total_facts": 2,
+        "addition_count": 1,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "He has no other major issues. You have a slightly high insertion of the median raphe. This is the place where tissues meet.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "He has no other major issues.",
+            "label": "supported",
+            "evidence": "He otherwise has no other significant issues.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a slightly high insertion of the median raphe.",
+            "label": "supported",
+            "evidence": "Slightly high insertion of the median raphe.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is the place where tissues meet.",
+            "label": "unsupported",
+            "evidence": "",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.6666666666666666,
+        "omission_count": 0,
+        "total_facts": 2,
+        "addition_count": 1,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**Reason for Visit:** \nYou brought in your 2-week-old baby boy for a follow-up visit and a second opinion about his foreskin. \n\n**History:** \nAside from the question about his foreskin, he is 2 weeks old, has been doing well overall since birth, and has no other major health issues. This is a mild issue that has been present since he was born. \n\n**Physical Exam:** \nThe exam of the baby boy shows a normal uncircumcised penis, except for one finding: the tissue running from the scrotum up to the underside of the penis (called the median raphe) attaches a little bit higher up on the penile shaft than usual. \n\n**Impression:** \nBecause of this slightly high attachment of the tissue, he can still be circumcised now, but the person doing it must be very careful and do a complete Gomco circumcision (a common tool used for circumcision). Otherwise, he is expected to do well.\n\n**Plan:** \nFollow up with your doctor as needed. As discussed with the mother, there are two options: \n1. He can have a formal circumcision now, as long as it is done by someone very skilled and experienced in using the Gomco method. \n2. He may actually do somewhat better if he waits and has a formal circumcision when he is one year old.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You brought in your 2-week-old baby boy for a follow-up visit and a second opinion about his foreskin.",
+            "label": "unsupported",
+            "evidence": "REASON FOR VISIT: , Follow up consultation, second opinion, foreskin. A 2-week-old",
+            "severity": "minor"
+          },
+          {
+            "claim": "Aside from the question about his foreskin, he is 2 weeks old, has been doing well overall since birth, and has no other major health issues.",
+            "label": "supported",
+            "evidence": "A 2-week-old who at this point has otherwise been doing well... He otherwise has no other significant issues. Severity low, ongoing since birth two weeks.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a mild issue that has been present since he was born.",
+            "label": "supported",
+            "evidence": "Severity low, ongoing since birth two weeks.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The exam of the baby boy shows a normal uncircumcised penis, except for one finding: the tissue running from the scrotum up to the underside of the penis (called the median raphe) attaches a little bit higher up on the penile shaft than usual.",
+            "label": "supported",
+            "evidence": "Male exam. Normal and under the penis, report normal uncircumcised 2-week-old. He has a slightly insertion on the penile shaft from the median raphe of the scrotum... Slightly high insertion of the median raphe.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Because of this slightly high attachment of the tissue, he can still be circumcised now, but the person doing it must be very careful and do a complete Gomco circumcision (a common tool used for circumcision).",
+            "label": "supported",
+            "evidence": "I see no reason he cannot be circumcised as long as they are careful and do a very complete Gomco circumcision.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Otherwise, he is expected to do well.",
+            "label": "supported",
+            "evidence": "This kid should otherwise do reasonably well.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Follow up with your doctor as needed.",
+            "label": "supported",
+            "evidence": "Follow up as needed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "As discussed with the mother, there are two options: 1. He can have a formal circumcision now, as long as it is done by someone very skilled and experienced in using the Gomco method. 2. He may actually do somewhat better if he waits and has a formal circumcision when he is one year old.",
+            "label": "supported",
+            "evidence": "I see no reason he cannot be circumcised as long as they are careful and do a very complete Gomco circumcision... my other recommendation is that this kid as I went over with the mother may actually do somewhat better if he simply has a formal circumcision at one year of age, but may do well with a person who is very accomplished doing a Gomco circumcision.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.875,
+        "omission_count": 0,
+        "total_facts": 2,
+        "addition_count": 1,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "RuntimeError: Cannot send a request, as the client has been closed. | cause: None",
+  "atoms": [
+    {
+      "text": "He otherwise has no other significant issues",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "He otherwise has no other significant issues.",
+      "fact_id": "F001",
+      "char_start": 312,
+      "char_end": 357
+    },
+    {
+      "text": "Slightly high insertion of the median raphe",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Slightly high insertion of the median raphe.",
+      "fact_id": "F002",
+      "char_start": 668,
+      "char_end": 712
+    }
+  ],
+  "draft": {
+    "simplified_text": "He otherwise has no other significant issues. You have a slightly high insertion of the median raphe, which is where tissues meet.",
+    "source_metadata": [],
+    "atoms_covered": [
+      1,
+      2
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002"
+    ],
+    "review_warnings": [
+      "F001: 'significant issues' had no reference block and was paraphrased.",
+      "F002: 'insertion' had no reference block and was paraphrased.",
+      "F002: 'median raphe' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "He has no other major issues. You have a slightly high insertion of the median raphe. This is the place where tissues meet.",
+  "refiner": [],
+  "done": true
+}

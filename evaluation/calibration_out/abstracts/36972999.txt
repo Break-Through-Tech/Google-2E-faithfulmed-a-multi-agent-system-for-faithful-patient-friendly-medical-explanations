@@ -1,0 +1,51 @@
+1. Drug Metab Dispos. 2023 Jun;51(6):743-752. doi: 10.1124/dmd.122.001128. Epub 
+2023 Mar 27.
+
+A Physiologically-Based Pharmacokinetic Model for Cannabidiol in Healthy Adults, 
+Hepatically-Impaired Adults, and Children.
+
+Bansal S(1), Ladumor MK(1), Paine MF(1), Unadkat JD(2).
+
+Author information:
+(1)Department of Pharmaceutics, University of Washington, Seattle, Washington 
+(S.B., M.K.L., J.D.U.); Department of Pharmaceutical Sciences, College of 
+Pharmacy and Pharmaceutical Sciences, Washington State University, Spokane, 
+Washington (M.F.P.); and Center of Excellence for Natural Product Drug 
+Interaction Research (M.F.P., J.D.U.).
+(2)Department of Pharmaceutics, University of Washington, Seattle, Washington 
+(S.B., M.K.L., J.D.U.); Department of Pharmaceutical Sciences, College of 
+Pharmacy and Pharmaceutical Sciences, Washington State University, Spokane, 
+Washington (M.F.P.); and Center of Excellence for Natural Product Drug 
+Interaction Research (M.F.P., J.D.U.) jash@uw.edu.
+
+Cannabidiol (CBD) is available as a prescription oral drug that is indicated for 
+the treatment of some types of epilepsy in children and adults. CBD is also 
+available over-the-counter and is used to self-treat a variety of other 
+ailments, including pain, anxiety, and insomnia. Accordingly, CBD may be 
+consumed with other medications, resulting in possible CBD-drug interactions. 
+Such interactions can be predicted in healthy and hepatically-impaired (HI) 
+adults and in children through physiologically based pharmacokinetic (PBPK) 
+modeling and simulation. These PBPK models must be populated with CBD-specific 
+parameters, including the enzymes that metabolize CBD in adults. In vitro 
+reaction phenotyping experiments showed that UDP-glucuronosyltransferases (UGTs, 
+80%), particularly UGT2B7 (64%), were the major contributors to CBD metabolism 
+in adult human liver microsomes. Among the cytochrome P450s (CYPs) tested, 
+CYP2C19 (5.7%) and CYP3A (6.5%) were the major CYPs responsible for CBD 
+metabolism. Using these and other physicochemical parameters, a CBD PBPK model 
+was developed and validated for healthy adults. This model was then extended to 
+predict CBD systemic exposure in HI adults and children. Our PBPK model 
+successfully predicted CBD systemic exposure in both populations within 0.5- to 
+2-fold of the observed values. In conclusion, we developed and validated a PBPK 
+model to predict CBD systemic exposure in healthy and HI adults and children. 
+This model can be used to predict CBD-drug or CBD-drug-disease interactions in 
+these populations. SIGNIFICANCE STATEMENT: Our PBPK model successfully predicted 
+CBD systemic exposure in healthy and hepatically-impaired adults, as well as 
+children with epilepsy. This model could be used in the future to predict 
+CBD-drug or CBD-drug-disease interactions in these special populations.
+
+Copyright © 2023 by The American Society for Pharmacology and Experimental 
+Therapeutics.
+
+DOI: 10.1124/dmd.122.001128
+PMCID: PMC10197200
+PMID: 36972999 [Indexed for MEDLINE]

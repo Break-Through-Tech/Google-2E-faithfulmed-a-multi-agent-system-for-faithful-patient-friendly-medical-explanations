@@ -1,0 +1,38 @@
+1. Int J Mol Sci. 2022 Sep 27;23(19):11384. doi: 10.3390/ijms231911384.
+
+Oxidative Stress as a Contributor to Insulin Resistance in the Skeletal Muscles 
+of Mice with Polycystic Ovary Syndrome.
+
+Yao Q(1), Zou X(1), Liu S(1), Wu H(1), Shen Q(1), Kang J(1).
+
+Author information:
+(1)Department of Physiology and Pathophysiology, School of Basic Medical 
+Sciences, Peking University Health Science Center, No.38 Xueyuan Rd., Haidian 
+District, Beijing 100191, China.
+
+Polycystic ovarian syndrome (PCOS) is a reproductive, endocrine, and metabolic 
+disorder. Circulating markers of oxidative stress are abnormal in women with 
+PCOS. There is a close relationship between oxidative stress and insulin 
+resistance (IR). However, little information is available about oxidative stress 
+in the skeletal muscles of those affected by PCOS. In this study, PCOS was 
+induced in prepubertal C57BL/6J mice by injection with dehydroepiandrosterone. 
+Oxidative stress biomarkers were then measured in both serum and skeletal 
+muscles. The underlying mechanisms were investigated in C2C12 myotubes treated 
+with testosterone (T). We discovered increased oxidative biomarkers, increased 
+ROS production, and damaged insulin sensitivity in the skeletal muscles of mice 
+with PCOS. High levels of T caused mitochondrial dysfunction and increased ROS 
+levels through the androgen receptor (AR)-nicotinamide adenine dinucleotide 
+phosphate oxidase 4 (NOX4) signaling pathway in C2C12 cells. Treatment of C2C12 
+cells with an antioxidant N-acetylcysteine (NAC) decreased T-induced ROS 
+production, improved mitochondrial function, and reversed IR. Administration of 
+NAC to mice with PCOS improved insulin sensitivity in the skeletal muscles of 
+the animals. Hyperandrogenism caused mitochondrial dysfunction and redox 
+imbalance in the skeletal muscles of mice with PCOS. We discovered that 
+oxidative stress contributed to skeletal muscle IR in PCOS. Reducing ROS levels 
+may improve the insulin sensitivity of skeletal muscles in patients with PCOS.
+
+DOI: 10.3390/ijms231911384
+PMCID: PMC9569700
+PMID: 36232686 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare no conflict of interest.

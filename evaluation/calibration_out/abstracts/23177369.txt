@@ -1,0 +1,43 @@
+1. J Am Coll Surg. 2013 Jan;216(1):65-73. doi: 10.1016/j.jamcollsurg.2012.09.011.
+ Epub 2012 Nov 21.
+
+Admission hematocrit and transfusion requirements after trauma.
+
+Thorson CM(1), Van Haren RM, Ryan ML, Pereira R, Olloqui J, Guarch GA, Barrera 
+JM, Busko AM, Livingstone AS, Proctor KG.
+
+Author information:
+(1)Division of Trauma and Surgical Critical Care, Dewitt-Daughtry Family 
+Department of Surgery, University of Miami Miller School of Medicine and Ryder 
+Trauma Center, Miami, FL 33136, USA.
+
+BACKGROUND: The decision to transfuse packed RBCs (PRBC) during initial 
+resuscitation of trauma patients is based on physiologic state, evidence for 
+blood loss, and potential for ongoing hemorrhage. Initial hematocrit (Hct) is 
+not considered an accurate marker of blood loss. This study tests the hypothesis 
+that admission Hct is associated with transfusion requirements after trauma.
+METHODS: From June to December 2008, data from 1,492 consecutive admissions at a 
+Level I trauma center were retrospectively reviewed to determine whether initial 
+Hct was associated with PRBC transfusions. From October 2009 through October 
+2011, data from 463 consecutive transfused patients were retrospectively 
+reviewed to determine whether Hct correlated with number of PRBC units received.
+RESULTS: Packed RBC transfusion was not correlated with heart rate and was more 
+highly correlated with Hct (r = -0.45) than with systolic blood pressure or base 
+deficit (r = -0.32 or r = -0.26). Hematocrit was a better overall predictor than 
+systolic blood pressure (sensitivity 45% vs 29%, specificity 94% vs 98%, area 
+under receiver operator characteristic curve 0.71 vs 0.64). Lower Hct was 
+associated with hypotension, more advanced shock, higher blood loss, and 
+increased transfusion of PRBC, plasma, platelets, or cryoprecipitate (all, p < 
+0.01).
+CONCLUSION: Admission Hct is more strongly associated with the PRBC transfusion 
+than either tachycardia, hypotension, or acidosis. Admission Hct is also 
+correlated with 24-hour blood product requirements in those receiving early 
+transfusions. These findings challenge current thinking and suggest that fluid 
+shifts are rapid after trauma and that Hct can be important in initial trauma 
+assessment.
+
+Copyright © 2013 American College of Surgeons. Published by Elsevier Inc. All 
+rights reserved.
+
+DOI: 10.1016/j.jamcollsurg.2012.09.011
+PMID: 23177369 [Indexed for MEDLINE]

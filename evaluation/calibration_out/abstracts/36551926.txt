@@ -1,0 +1,79 @@
+1. Biomedicines. 2022 Dec 7;10(12):3168. doi: 10.3390/biomedicines10123168.
+
+Safety and Tolerability of Oral Cannabinoids in People Living with HIV on 
+Long-Term ART: A Randomized, Open-Label, Interventional Pilot Clinical Trial 
+(CTNPT 028).
+
+Mboumba Bouassa RS(1)(2), Needham J(3)(4), Nohynek D(3)(4), Singer J(3)(4)(5), 
+Lee T(3)(4), Bobeuf F(6), Samarani S(2)(6), Del Balso L(6), Paisible N(6), 
+Vertzagias C(6), Sebastiani G(2)(6)(7), Margolese S(3), Mandarino E(3), Klein 
+M(2)(6), Lebouché B(2)(6)(8)(9), Cox J(2)(6), Brouillette MJ(2)(6)(10), Routy 
+JP(2)(6)(11), Szabo J(6)(8)(12), Thomas R(12), Huchet E(13), Vigano A(14)(15), 
+Jenabian MA(1)(16), Costiniuk CT(2)(6)(15)(17).
+
+Author information:
+(1)Department of Biological Sciences and CERMO-FC Research Centre, Université du 
+Québec à Montréal, Montreal, QC H2X 3Y7, Canada.
+(2)Infectious Diseases and Immunity in Global Health Program, Research Institute 
+of McGill University Health Centre, Montreal, QC H4A 3J1, Canada.
+(3)CIHR Canadian HIV Trials Network, Vancouver, BC V6Z 1Y6, Canada.
+(4)Centre for Health Evaluation and Outcome Sciences, St. Paul's Hospital, 
+Vancouver, BC V6Z 1Y6, Canada.
+(5)School of Population and Public Health, University of British Columbia, 
+Vancouver, BC V6T 1Z4, Canada.
+(6)Department of Medicine, Division of Infectious Diseases and Chronic Viral 
+Illnesses Service, McGill University Health Centre, Montreal, QC H4A 3J1, 
+Canada.
+(7)Department of Medicine, Division of Gastroenterology and Hepatology, McGill 
+University Health Centre, Montreal, QC H4A 3J1, Canada.
+(8)Department of Family Medicine, McGill University Health Centre, Montreal, QC 
+H4A 3J1, Canada.
+(9)Canadian Institutes of Health Research Strategy for Patient-Oriented Research 
+Mentorship Chair in Innovative Clinical Trials, Montreal, QC H4A 3J1, Canada.
+(10)Department of Psychiatry, McGill University Health Centre, Montreal, QC H4A 
+3J1, Canada.
+(11)Department of Medicine, Division of Hematology, McGill University Health 
+Centre, Montreal, QC H4A 3J1, Canada.
+(12)Clinique Médical L'Actuel, Montreal, QC H2L 4P9, Canada.
+(13)Clinique Médical L'Agora, Montreal, QC H2L 4E9, Canada.
+(14)Medical Cannabis Program in Oncology, Cedars Cancer Center, McGill 
+University Health Centre, 1001 Boulevard Decarie, Montreal, QC H4A 3J1, Canada.
+(15)Centre for Cannabis Research, McGill University, Montreal, QC H3A 0G4, 
+Canada.
+(16)Department of Microbiology, Infectiology and Immunology, Université de 
+Montréal, Montreal, QC H3T 1J4, Canada.
+(17)Department of Microbiology and Immunology, McGill University, Montreal, QC 
+H3A 0G4, Canada.
+
+BACKGROUND: With anti-inflammatory properties, cannabinoids may be a potential 
+strategy to reduce immune activation in people living with HIV (PLWH) but more 
+information on their safety and tolerability is needed.
+METHODS: We conducted an open-label interventional pilot study at the McGill 
+University Health Centre in Montreal, Canada. PLWH were randomized to oral 
+Δ9-tetrahydrocannabinol (THC): cannabidiol (CBD) combination (THC 2.5 mg/CBD 2.5 
+mg) or CBD-only capsules (CBD 200 mg). Individuals titrated doses as tolerated 
+to a maximum daily dose THC 15 mg/CBD 15 mg or 800 mg CBD, respectively, for 12 
+weeks. The primary outcome was the percentage of participants without any 
+significant toxicity based on the WHO toxicity scale (Grades 0-2 scores).
+RESULTS: Out of ten individuals, eight completed the study. Two from the 
+CBD-only arm were withdrawn for safety concerns: phlebotomy aggravating 
+pre-existing anemia and severe hepatitis on 800 mg CBD with newly discovered 
+pancreatic adenocarcinoma, respectively. Seven did not have any significant 
+toxicity. Cannabinoids did not alter hematology/biochemistry profiles. CD4 
+count, CD4/CD8 ratio, and HIV suppression remained stable. Most adverse effects 
+were mild-moderate.
+CONCLUSIONS: In PLWH, cannabinoids seem generally safe and well-tolerated, 
+though larger studies are needed. Screening for occult liver pathology should be 
+performed and hepatic enzymes monitored, especially with high CBD doses.
+
+DOI: 10.3390/biomedicines10123168
+PMCID: PMC9775551
+PMID: 36551926
+
+Conflict of interest statement: G.S. has acted as speaker for Merck, Gilead, 
+Abbvie, Pfizer, Novonordisk, served as an advisory board member for Merck, 
+Novartis, Pfizer, Gilead and Intercept and has received unrestricted research 
+funding from Theratecnologies. C.T.C. has served on advisory boards for Viiv 
+Healthcare and Gilead, and received grant support from Merck, Gilead, Viiv and 
+Tilray Inc. She has also received travel support to attend conferences from 
+Gilead and Viiv Healthcare.

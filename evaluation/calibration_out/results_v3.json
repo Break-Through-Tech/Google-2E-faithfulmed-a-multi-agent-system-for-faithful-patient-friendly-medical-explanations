@@ -1,0 +1,2699 @@
+{
+  "145|M24|2|27085692": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "These include immune-related adverse events such as myasthenia gravis, hepatitis, pneumonitis, and acute renal failure.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "141|M1|1|15487593": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Possible complications for a person with yellow fever include severe liver dysfunction",
+        "label": "supported",
+        "evidence": "In severe cases, jaundice, bleeding diathesis, with hepatorenal involvement are common.",
+        "severity": "minor"
+      },
+      {
+        "claim": "coagulopathy",
+        "label": "supported",
+        "evidence": "bleeding diathesis",
+        "severity": "minor"
+      },
+      {
+        "claim": "jaundice",
+        "label": "supported",
+        "evidence": "In severe cases, jaundice, bleeding diathesis, with hepatorenal involvement are common.",
+        "severity": "minor"
+      },
+      {
+        "claim": "bleeding diathesis",
+        "label": "supported",
+        "evidence": "In severe cases, jaundice, bleeding diathesis, with hepatorenal involvement are common.",
+        "severity": "minor"
+      },
+      {
+        "claim": "renal impairment",
+        "label": "supported",
+        "evidence": "with hepatorenal involvement",
+        "severity": "minor"
+      },
+      {
+        "claim": "neurological impairment",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "multiorgan failure",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "134|M6|5|26491416": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Pharmacologic options include loperamide and rifaximin for IBS-D",
+        "label": "supported",
+        "evidence": "For patients with diarrhea-predominant IBS, treatment options include the synthetic peripheral \u03bc-opioid receptor agonist loperamide, antispasmodic agents, antidepressants, serotonin 5-HT3 antagonists, and the gut-specific antibiotic rifaximin.",
+        "severity": "minor"
+      },
+      {
+        "claim": "Pharmacologic options include lubiprostone and linaclotide for IBS-C.",
+        "label": "supported",
+        "evidence": "For patients with constipation-predominant IBS, therapeutic strategies may include dietary fiber, laxatives, and the prosecretory agents lubiprostone and linaclotide.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "145|M9|1|28738054": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Opdivo (nivolumab) is an immunotherapy drug used to treat melanoma",
+        "label": "supported",
+        "evidence": "ipilimumab alone or combined with nivolumab (Opdivo\u00ae) does so in those with unresectable or metastatic melanoma. These immunotherapies",
+        "severity": "minor"
+      },
+      {
+        "claim": "it is known to cause immune-related adverse events (irAEs)",
+        "label": "supported",
+        "evidence": "These immunotherapies are associated with immune-related adverse events (irAEs).",
+        "severity": "minor"
+      }
+    ]
+  },
+  "151|M18|1|20523842": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The skin changes could be due to various conditions, including ashy dermatosis",
+        "label": "supported",
+        "evidence": "Ashy dermatosis, also known as erythema dyschromicum perstans, is a peculiar, slowly progressive, idiopathic dermal melanosis.",
+        "severity": "minor"
+      },
+      {
+        "claim": "The skin changes could be due to argyria",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "major"
+      },
+      {
+        "claim": "The skin changes could be due to hypothyroidism",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "major"
+      },
+      {
+        "claim": "The skin changes could be due to exogenous causes such as contact with certain plants, occupational agents, trauma, or infection",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "major"
+      }
+    ]
+  },
+  "125|M8|3|22690465": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Tamsulosin is also used off-label to aid in passing ureteral stones.",
+        "label": "supported",
+        "evidence": "Urologists are using tamsulosin (Flomax) off-label as an aid for passing ureteral stones.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "133|M4|3|24858999": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Long-term effects can include a higher risk of infertility",
+        "label": "supported",
+        "evidence": "It is particularly important to monitor ovarian reserve long-term for patients who wish to conceive in the future and to suggest a variety of infertility treatments appropriate for their ovarian reserve.",
+        "severity": "minor"
+      },
+      {
+        "claim": "as well as a lower success rate for in vitro fertilization (IVF) and intracytoplasmic sperm injection (ICSI) treatments.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "125|M9|1|19051800": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Tamsulosin is primarily used to treat lower urinary tract symptoms (LUTS) caused by benign prostatic hyperplasia (BPH).",
+        "label": "supported",
+        "evidence": "Selective postsynaptic alpha1-adrenergic blocking agents such as tamsulosin are mainly used for treating micturition symptoms due to prostatic hyperplasia.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M24|6|30764034": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Critical illness-related corticosteroid insufficiency involves insufficient circulating cortisol and impaired cellular utilization of cortisol",
+        "label": "supported",
+        "evidence": "Patients with critical illness-related corticosteroid insufficiency not only have insufficient circulating cortisol but also have impaired cellular utilization of cortisol.",
+        "severity": "minor"
+      },
+      {
+        "claim": "highlighting the need for careful monitoring in critically ill patients",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "154|M26|3|23149383": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "This method has been shown to enhance exercise capacity in patients with chronic obstructive pulmonary disease (COPD)",
+        "label": "supported",
+        "evidence": "Volitional pursed lips breathing in patients with stable chronic obstructive pulmonary disease improves exercise capacity.",
+        "severity": "minor"
+      },
+      {
+        "claim": "This method provides subjective relief from breathlessness in patients with chronic obstructive pulmonary disease (COPD)",
+        "label": "distorted",
+        "evidence": "There was no difference in VAS scores.",
+        "severity": "major"
+      }
+    ]
+  },
+  "131|M24|1|16226024": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Formoterol can cause side effects including tremor, headache, and palpitations.",
+        "label": "supported",
+        "evidence": "The occurrence of adverse events was dose-related, the most common events being tremor, hypokalaemia, headache and palpitation.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "125|M21|1|19051800": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Tamsulosin is used to treat lower urinary tract symptoms (LUTS) in men with benign prostatic hyperplasia (BPH), a condition where the prostate gland is enlarged, causing urinary problems.",
+        "label": "supported",
+        "evidence": "Selective postsynaptic alpha1-adrenergic blocking agents such as tamsulosin are mainly used for treating micturition symptoms due to prostatic hyperplasia.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "134|M14|3|28617710": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Treatment options for IBS typically start with lifestyle and dietary changes, particularly the low-FODMAP diet",
+        "label": "supported",
+        "evidence": "The low FODMAP diet is now recognized as first-line therapy for treatment of irritable bowel syndrome",
+        "severity": "minor"
+      },
+      {
+        "claim": "the low-FODMAP diet has been shown to alleviate symptoms.",
+        "label": "unsupported",
+        "evidence": "alleviating or minimize symptoms",
+        "severity": "minor"
+      }
+    ]
+  },
+  "122|M6|1|26391699": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "T-wave abnormalities on an electrocardiogram (ECG) signify disruptions in ventricular repolarization",
+        "label": "supported",
+        "evidence": "several ventricular depolarization and repolarization abnormalities in the standard 12-lead electrocardiogram (ECG) have been associated with increased vulnerability to lethal ventricular arrhythmias. Several benign and pathological conditions can induce changes in repolarization detected as alteration of the ST segment or T wave.",
+        "severity": "minor"
+      },
+      {
+        "claim": "and can indicate various cardiac pathologies",
+        "label": "supported",
+        "evidence": "Changes in the ST segment and T waves can be early markers of an underlying cardiovascular disease",
+        "severity": "minor"
+      },
+      {
+        "claim": "including myocardial edema in non-ST-segment elevation acute coronary syndromes (NSTE-ACS)",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "increased cardiovascular mortality risk",
+        "label": "supported",
+        "evidence": "minor ST-T abnormalities have predicted reduced survival",
+        "severity": "minor"
+      },
+      {
+        "claim": "and potential for sudden cardiac death (SCD).",
+        "label": "supported",
+        "evidence": "increased risk of SCD in the adult population.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "145|M1|4|37700996": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Immune-related adverse events (irAEs) can also occur, affecting various organs, including the skin, gastrointestinal tract, liver, endocrine system, and other organ systems.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "122|M11|2|37449521": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The T wave represents the repolarization of the ventricles",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      },
+      {
+        "claim": "abnormalities in this wave can indicate various heart conditions, such as myocardial infarction, coronary artery disease, or other cardiac problems",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "134|M20|6|21616041": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "A stepwise management approach is often advocated, starting with general management principles and progressing to pharmacotherapy and combination therapies as needed.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "154|M13|3|37653574": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Diaphragmatic breathing and pursed-lip breathing are commonly used techniques.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "149|M21|3|34127567": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "It is widely employed in the diagnosis of lumbar spine disorders, such as lumbar spinal stenosis or lumbar disc herniation.",
+        "label": "supported",
+        "evidence": "Magnetic resonance imaging (MRI) is widely employed in the diagnosis of lumbar spine disorders, such as lumbar spinal stenosis or lumbar disc herniation.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "145|M9|5|28872489": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "In rare cases, anemia may occur.",
+        "label": "supported",
+        "evidence": "in rare cases, anemia may be present.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "119|M14|3|23767419": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Triple therapy, which includes a LABA, LAMA, and ICS, is also used, although its superiority over dual therapy remains uncertain.",
+        "label": "supported",
+        "evidence": "Triple therapy (ie, a long-acting anticholinergic, a LABA, and an ICS) also is used, but it is unclear if triple therapy is superior to dual therapy.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "149|M12|1|20166095": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The best test to rule out a lumbar disc herniation is the Straight Leg Raise (SLR) test",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "which has a high sensitivity of 0.92",
+        "label": "supported",
+        "evidence": "In surgical populations, characterized by a high prevalence of disc herniation (58% to 98%), the SLR showed high sensitivity (pooled estimate 0.92, 95% CI: 0.87 to 0.95)",
+        "severity": "minor"
+      },
+      {
+        "claim": "and specificity of 0.28",
+        "label": "supported",
+        "evidence": "with widely varying specificity (0.10 to 1.00, pooled estimate 0.28, 95% CI: 0.18 to 0.40)",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M20|2|37879237": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Studies have shown that regular contemplative mental training, mindfulness meditation, and cognitive-behavioral stress management can reduce cortisol levels.",
+        "label": "supported",
+        "evidence": "Mindfulness and meditation (g = 0. 345) and relaxation (g = 0. 347) interventions were most effective at changing cortisol levels... Overall, the current findings confirm that stress management interventions can positively influence cortisol levels.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "140|M14|4|37227976": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Conditions like chronic kidney disease can significantly elevate the risk of fragility fractures.",
+        "label": "supported",
+        "evidence": "The risk of bone fracture is high in patients with chronic kidney disease (CKD)",
+        "severity": "minor"
+      }
+    ]
+  },
+  "154|M16|1|22319896": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "When experiencing shortness of breath, individuals can try slow, deep breathing techniques to alleviate symptoms.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "131|M10|3|18363201": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Other drug-related adverse effects occurring in more than 1% of patients include dry mouth, nausea, and insomnia.",
+        "label": "supported",
+        "evidence": "Drug related AEs in the FFIS arm with a frequency > or = 1% and exceeding placebo were dry mouth, nausea, and insomnia.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "119|M16|1|20496301": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "For stage 4 COPD, a combination of inhaled corticosteroids (ICS) and long-acting bronchodilators, such as long-acting beta-2-adrenoceptor agonists (LABA) and long-acting muscarinic antagonists (LAMA), is commonly used.",
+        "label": "supported",
+        "evidence": "Current guidelines highlight that for COPD patients uncontrolled by bronchodilator monotherapy, combination therapy is recommended. These include LABA/ICS and LAMA/LABA combinations. Bronchodilators and their combination with ICS are central to the management of COPD.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "125|M16|1|21888698": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Tamsulosin is primarily used to treat lower urinary tract symptoms (LUTS) secondary to benign prostatic hyperplasia (BPH).",
+        "label": "supported",
+        "evidence": "Tamsulosin, a superselective subtype alpha 1a and 1d blocker, is used for the treatment of male lower urinary tract symptoms (LUTS) commonly caused by benign prostatic hyperplasia (BPH).",
+        "severity": "minor"
+      }
+    ]
+  },
+  "148|M24|3|22460356": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Connective tissue disorders, including Ehlers-Danlos Syndrome and benign hypermobility syndromes, are known causes.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M17|2|37879237": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "These interventions have been shown to reduce cortisol levels in various studies",
+        "label": "supported",
+        "evidence": "Overall, the current findings confirm that stress management interventions can positively influence cortisol levels.",
+        "severity": "minor"
+      },
+      {
+        "claim": "mindfulness and meditation being the most effective",
+        "label": "supported",
+        "evidence": "Mindfulness and meditation (g = 0. 345) and relaxation (g = 0. 347) interventions were most effective at changing cortisol levels",
+        "severity": "minor"
+      }
+    ]
+  },
+  "134|M24|6|16836950": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Antispasmodics and peppermint oil can relieve general IBS pain.",
+        "label": "distorted",
+        "evidence": "Dicyclomine and hyoscyamine, the two myorelaxants available in the United States, have not been proven effective in reducing abdominal pain in patients with IBS. The efficacy of peppermint oil is debated, but methodological problems with existing studies preclude definitive judgment.",
+        "severity": "major"
+      }
+    ]
+  },
+  "122|M24|6|26523363": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "They predict future cardiovascular events and cardiovascular mortality",
+        "label": "supported",
+        "evidence": "Isolated negative T waves in the general population is a powerful predicting factor of cardiac mortality and coronary heart disease.",
+        "severity": "minor"
+      },
+      {
+        "claim": "NSSTTAs being independent risk markers for cardiovascular disease, increased cardiovascular mortality, all-cause mortality, and stroke risk",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "134|M4|4|33651094": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Treatment options are varied and often focused on symptom relief, including lifestyle modifications, dietary changes, fiber supplements, antispasmodics, antidiarrheals, laxatives, and probiotics.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "149|M18|2|18391677": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The Slump test is more sensitive (0.84) than the SLR (0.52) in patients with lumbar disc herniations.",
+        "label": "supported",
+        "evidence": "The Slump test was found to be more sensitive (0.84) than the SLR (0.52) in the patients with lumbar disc herniations.",
+        "severity": "minor"
+      },
+      {
+        "claim": "The SLR is a slightly more specific test (0.89) than the Slump test (0.83).",
+        "label": "supported",
+        "evidence": "However, the SLR was found to be a slightly more specific test (0.89) than the Slump test (0.83).",
+        "severity": "minor"
+      }
+    ]
+  },
+  "133|M19|7|34693862": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "It is essential to consider these factors when counseling patients and individualizing their management plan.",
+        "label": "supported",
+        "evidence": "Patients should be counselled about the risks of surgery and the management plan should be individualised to patient's symptoms and reproductive goals.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "123|M20|4|31163209": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The mutation can be inherited in an autosomal dominant pattern, meaning a single copy of the mutated gene is enough to cause the condition.",
+        "label": "supported",
+        "evidence": "Marfan syndrome (MFS) is an autosomal dominant connective tissue disorder",
+        "severity": "minor"
+      }
+    ]
+  },
+  "149|M6|3|28120083": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Magnetic Resonance Imaging (MRI) remains the gold standard for confirming lumbar disc herniation due to its high sensitivity and specificity, providing detailed anatomical information that physical tests alone cannot offer.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "148|M17|4|24426369": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Other conditions that can cause easy bruising include acquired factor VIII inhibitor",
+        "label": "supported",
+        "evidence": "Acquired factor VIII inhibitor is a very rare cause of easy bruisability",
+        "severity": "minor"
+      },
+      {
+        "claim": "acquired factor VIII inhibitor is a rare condition that can cause bleeding and bruising due to a deficiency of factor VIII",
+        "label": "distorted",
+        "evidence": "Acquired factor VIII inhibitor is a very rare cause of easy bruisability, muscular hematomas, and subsequent anemia in the elderly patient population.",
+        "severity": "major"
+      }
+    ]
+  },
+  "149|M6|1|23220802": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The Straight Leg Raise (SLR) test is widely recognized for its high sensitivity in diagnosing lumbar disc herniation",
+        "label": "supported",
+        "evidence": "4 suggesting that a pain response SLR is sensitive whereas 3 suggested it is a specific measure.",
+        "severity": "minor"
+      },
+      {
+        "claim": "particularly when radiculopathy is present",
+        "label": "supported",
+        "evidence": "The pain provocation-based straight leg raise test for diagnosis of lumbar disc herniation, lumbar radiculopathy, and/or sciatica",
+        "severity": "minor"
+      },
+      {
+        "claim": "it is limited by its low specificity",
+        "label": "unsupported",
+        "evidence": "Sensitivities and specificity varied among the 7 studies with 4 suggesting that a pain response SLR is sensitive whereas 3 suggested it is a specific measure.",
+        "severity": "minor"
+      },
+      {
+        "claim": "leading to potential false positives",
+        "label": "supported",
+        "evidence": "may also lead to false positives for the SLR",
+        "severity": "minor"
+      }
+    ]
+  },
+  "151|M21|5|21276385": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Other possible causes include nutritional deficiencies, such as pellagra",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "or paraneoplastic syndromes",
+        "label": "supported",
+        "evidence": "Acquired ichthyosis starts later in life and can also be a paraneoplastic presentation.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "133|M13|6|16491337": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "the recurrence rate after cystectomy is higher compared to other surgical options",
+        "label": "supported",
+        "evidence": "These results suggest that cystectomy for BOT is associated with a high risk of intraoperative cyst rupture and of recurrence compared with USO or BSO.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M17|5|32204833": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Exercise, particularly physical activity, has also been shown to reduce cortisol levels",
+        "label": "supported",
+        "evidence": "Activities such as focusing on positive characteristics, art/music therapies, mindfulness, yoga and engaging with nature and/or physical activity have been shown to reduce stress and enhance well-being. It is thought that patterns of cortisol secretion, which are regulated by the brain, are a key mediator of stress-disease",
+        "severity": "minor"
+      },
+      {
+        "claim": "with a study finding that 12 weeks of exercise reduced salivary morning cortisol levels in patients with depression.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "152|M24|5|35140441": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "In some cases, amlodipine was replaced with cilnidipine to resolve pedal edema.",
+        "label": "supported",
+        "evidence": "We aimed to study anti-hypertensive effect and to assess resolution of amlodipine induced Pedal edema with clinidipine.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "134|M21|3|20074154": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The goals of treatment are symptom relief and improved quality of life.",
+        "label": "supported",
+        "evidence": "treatment approaches are mainly focused on symptom management to maintain everyday functioning and improve quality of life for persons with IBS.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "151|M1|3|32482552": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Hypothyroidism can also cause changes in skin, including dry, scaly, and rough skin",
+        "label": "supported",
+        "evidence": "Patients with hypothyroidism have changes such as dry, scaly and rough skin.",
+        "severity": "minor"
+      },
+      {
+        "claim": "Hypothyroidism can cause a yellowish tone due to increased carotene in the dermis",
+        "label": "supported",
+        "evidence": "Increase carotene in the dermis becomes a yellowish tone to the skin of the patient with hypothyroidism.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "131|M6|5|22489078": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "There have been isolated reports of psychiatric symptoms, including insomnia, agitation, and suicidal ideation, particularly in pediatric patients.",
+        "label": "supported",
+        "evidence": "Herein is reported a case of a 9-year-old boy who developed insomnia, pressured speech, agitation, and suicidal ideation within the 1st month after initiating formoterol + budesonide.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "133|M19|3|27436368": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The extent of the damage depends on the surgical technique, with bipolar electrocoagulation being the most damaging.",
+        "label": "supported",
+        "evidence": "Bipolar electrocoagulation is more destructive compared with hemostatic suture.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "127|M21|5|18535928": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "gene therapy is still a relatively new and developing field",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      },
+      {
+        "claim": "there are many challenges and risks associated with it, including the potential for adverse reactions, unintended consequences, and the need for careful regulation and oversight",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "127|M26|3|15827576": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "However, gene therapy can also pose risks, including immune reactions, insertional mutagenesis, and oncogenicity, as seen in some SCID patients who developed leukemia.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "154|M17|1|17667021": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "To manage shortness of breath, try breathing techniques such as pursed-lips breathing",
+        "label": "supported",
+        "evidence": "Pursed-lips breathing provided sustained improvement in exertional dyspnea and physical function.",
+        "severity": "minor"
+      },
+      {
+        "claim": "diaphragmatic breathing",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "box breathing",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "145|M8|5|25993145": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "These side effects can be severe and may require treatment with corticosteroids or other immunomodulatory agents.",
+        "label": "supported",
+        "evidence": "Temporary immunosuppression with corticosteroids, tumor necrosis factor-alpha antagonists, mycophenolate mofetil, or other agents can be effective treatment.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "119|M24|5|32777289": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "This therapy is beneficial for patients uncontrolled by dual bronchodilator combinations",
+        "label": "supported",
+        "evidence": "The use of triple therapy with inhaled corticosteroids, long-acting beta-agonist and long-acting antimuscarinics has been shown to be beneficial in COPD patients who continue to have symptoms and exacerbations, despite receiving dual bronchodilator combinations.",
+        "severity": "minor"
+      },
+      {
+        "claim": "reducing exacerbations",
+        "label": "supported",
+        "evidence": "The use of triple therapy with inhaled corticosteroids, long-acting beta-agonist and long-acting antimuscarinics has been shown to be beneficial in COPD patients who continue to have symptoms and exacerbations, despite receiving dual bronchodilator combinations.",
+        "severity": "minor"
+      },
+      {
+        "claim": "improving lung function",
+        "label": "supported",
+        "evidence": "TFC significantly improved lung function, symptoms and quality of life among all patients with COPD",
+        "severity": "minor"
+      },
+      {
+        "claim": "enhancing quality of life",
+        "label": "supported",
+        "evidence": "TFC significantly improved lung function, symptoms and quality of life among all patients with COPD",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M13|6|32635830": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "These interventions can provide individuals with strategies for stress management, contributing to overall well-being.",
+        "label": "supported",
+        "evidence": "These interventions might provide people with strategies of stress management that can contribute to well-being.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "125|M24|7|28721281": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Tamsulosin plays a significant role in BPH management.",
+        "label": "supported",
+        "evidence": "Currently alpha1-adrenoceptor blockers (AB) are widely used as first-line therapy to improve lower urinary tract symptoms (LUTS) associated with benign prostatic hyperplasia (BPH). We compared the efficacy and safety profile of tamsulosin, alfuzosin and silodosin in LUTS due to BPH.",
+        "severity": "minor"
+      },
+      {
+        "claim": "Tamsulosin plays a significant role in the treatment of distal ureteral stones.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "148|M19|1|16634245": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Easy bruising can be a symptom of an underlying disorder",
+        "label": "supported",
+        "evidence": "identify those patients likely to have a potentially serious underlying disorder from those who do not.",
+        "severity": "minor"
+      },
+      {
+        "claim": "a detailed history and physical examination are essential to identify the cause",
+        "label": "supported",
+        "evidence": "A detailed history often provides sufficient information. A comprehensive physical examination and possibly some baseline laboratory studies can add more data.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "151|M29|2|23439983": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Ashy dermatosis is a rare condition",
+        "label": "supported",
+        "evidence": "This case has been reported to highlight the rarity of ashy dermatosis in Indian children.",
+        "severity": "minor"
+      },
+      {
+        "claim": "characterized by asymptomatic, symmetrically-distributed, gray-colored macules",
+        "label": "supported",
+        "evidence": "characterized by asymptomatic symmetric ashy gray-colored macules",
+        "severity": "minor"
+      },
+      {
+        "claim": "located on the trunk, neck, face, and upper extremities",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "151|M10|4|26838584": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "The specific gray-sallow tone you mentioned has been observed in cases where individuals exhibit symptoms like bloating, although no thyroid issues were present.",
+        "label": "distorted",
+        "evidence": "She had dry, gray-sallow skin and bloated abdomen... Antibodies to thyroglobulin and thyroid peroxidase were positive, suggesting Hashimoto's thyroiditis.",
+        "severity": "major"
+      }
+    ]
+  },
+  "123|M7|2|15598221": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "The R2726W mutation is one specific example that has been linked to isolated skeletal features and high stature in individuals with Marfan syndrome.",
+        "label": "distorted",
+        "evidence": "The R2726W mutation in the fibrillin 1 (FBN1, Marfan syndrome) gene segregates with isolated skeletal features of Marfan syndrome and/or high stature. Here we report a family in which two out of four individuals, an 18-year-old son and his mother, a 41-year-old woman, had the R2726W mutation of FBN1. Both family members carrying the mutation were of average height.",
+        "severity": "major"
+      }
+    ]
+  },
+  "145|M24|3|26874776": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Endocrine disorders, including hypophysitis and adrenal insufficiency, are also possible.",
+        "label": "supported",
+        "evidence": "The main irAEs include diarrhea, colitis, hepatitis, skin toxicities and endocrinopathies such as hypophysitis and thyroid dysfunction.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "151|M21|2|31220891": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Ashy dermatosis is characterized by gray-colored macules on the trunk, neck, face, and upper extremities",
+        "label": "supported",
+        "evidence": "Ashy dermatosis is characterized by asymptomatic, symmetrically-distributed, gray-colored macules located on the trunk, neck, face, and upper extremities.",
+        "severity": "minor"
+      },
+      {
+        "claim": "argyria is a blue-gray pigmentation caused by prolonged silver exposure",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "131|M8|3|22779932": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Less frequent side effects include cough, polyuria",
+        "label": "supported",
+        "evidence": "Poliuri and cough were less frequently reported reactions.",
+        "severity": "minor"
+      },
+      {
+        "claim": "peripheral edema",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "tachycardia",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "dyspepsia",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "123|M10|3|21858451": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "FBN1 mutations can lead to related connective tissue disorders",
+        "label": "supported",
+        "evidence": "FBN1 mutations typically cause the Marfan syndrome... Infrequently, FBN1 mutations cause dominantly inherited Weill-Marchesani syndrome (WMS), isolated ectopia lentis (IEL), or the fibrotic condition, geleophysic dysplasia (GD).",
+        "severity": "minor"
+      },
+      {
+        "claim": "such as isolated ectopia lentis",
+        "label": "supported",
+        "evidence": "isolated ectopia lentis (IEL)",
+        "severity": "minor"
+      },
+      {
+        "claim": "and stiff skin syndrome",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "which exhibit overlapping phenotypes.",
+        "label": "supported",
+        "evidence": "The overlapping disease spectra resulting from fibrillin-1 and ADAMTS mutations",
+        "severity": "minor"
+      }
+    ]
+  },
+  "127|M4|5|20027718": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Gene therapy can be delivered directly into the target organ or the general circulation, or alternatively into cells that are first isolated from the patient and then reinjected.",
+        "label": "supported",
+        "evidence": "The therapeutic gene can be delivered directly into the target organ or the general circulation, or alternatively into cells that are first isolated from the patient and then reinjected",
+        "severity": "minor"
+      }
+    ]
+  },
+  "119|M14|2|30521694": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Specifically, the combination of a long-acting beta2-agonist (LABA) and a long-acting muscarinic antagonist (LAMA) is highly recommended to reduce exacerbations.",
+        "label": "supported",
+        "evidence": "The NMAs suggested that the LABA/LAMA combination was the highest ranked treatment group to reduce COPD exacerbations followed by LAMA in the both populations.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "125|M20|1|21901681": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Tamsulosin is used to treat lower urinary tract symptoms (LUTS) associated with benign prostatic hyperplasia (BPH), a nonmalignant enlargement of the prostate.",
+        "label": "supported",
+        "evidence": "Benign prostatic hyperplasia (BPH) is a nonmalignant enlargement of the prostate which can result in bothersome lower urinary tract symptoms. The treatment goal for men with BPH is to relieve these bothersome symptoms. OBJECTIVES: This systematic review assessed the effects of tamsulosin in the treatment of lower urinary tract symptoms (LUTS) compatible with BPH.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "148|M3|2|16634245": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "In some cases, easy bruising may be a sign of an underlying condition that requires medical attention.",
+        "label": "supported",
+        "evidence": "The skill of the clinician is to identify those patients likely to have a potentially serious underlying disorder from those who do not.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "123|M20|2|23121584": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "This mutation can lead to Marfan syndrome, a genetic disorder that affects the body's connective tissue, and other related disorders.",
+        "label": "supported",
+        "evidence": "Marfan syndrome is a multisystem disorder of connective tissue that is inherited in an autosomal dominant fashion, and results from mutation of the FBN1 gene on human chromosome 15. There are a number of conditions of the connective tissue with a similar phenotype that can be confused with Marfan syndrome.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "127|M29|4|21751556": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "It has been used to treat various diseases, including infectious diseases such as Kawasaki disease, toxic epidermolysis, Stevens-Johnson syndrome, and infections caused by certain bacteria and viruses.",
+        "label": "distorted",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "154|M4|4|30245619": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "This can help slow down your breathing and make it more relaxed.",
+        "label": "supported",
+        "evidence": "Slow breathing techniques promote autonomic changes... Psychological/behavioral outputs related to the abovementioned changes are increased comfort, relaxation...",
+        "severity": "minor"
+      }
+    ]
+  },
+  "151|M2|4|21320417": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "ichthyosis vulgaris is a genetic disorder that can cause dry, rough, and scaly skin",
+        "label": "supported",
+        "evidence": "Ichthyosis vulgaris is a common genetic skin disorder... clinically characterized by dry, scaly skin",
+        "severity": "minor"
+      }
+    ]
+  },
+  "123|M13|4|25337071": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The disorder primarily affects the cardiovascular, skeletal, and ocular systems.",
+        "label": "supported",
+        "evidence": "Marfan syndrome is an autosomal dominant disorder of the connective tissue, characterized by early development of thoracic aortic aneurysms and/or dissections, accompanied by ocular and/or skeletal involvement",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M17|5|30815455": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Exercise, particularly physical activity, has also been shown to reduce cortisol levels",
+        "label": "supported",
+        "evidence": "Exercise Reduces Salivary Morning Cortisol Levels in Patients with Depression.",
+        "severity": "minor"
+      },
+      {
+        "claim": "a study finding that 12 weeks of exercise reduced salivary morning cortisol levels in patients with depression",
+        "label": "supported",
+        "evidence": "We found a marked flattening of the diurnal cortisol slope (p = 0.004) and a reduced cortisol level at awakening (p = 0.017) after 12 weeks of PE treatment.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "123|M8|4|31163209": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "FBN1 mutations can also cause other connective tissue disorders, collectively known as fibrillinopathies.",
+        "label": "supported",
+        "evidence": "FBN1 gene mutations lead to MFS and related connective tissue disorders.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "154|M3|4|25411607": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "You can also try diaphragmatic breathing, which involves breathing deeply into your diaphragm, rather than shallowly into your chest.",
+        "label": "supported",
+        "evidence": "Diaphragmatic breathing is known to have a beneficial effect on the cardiopulmonary system",
+        "severity": "minor"
+      }
+    ]
+  },
+  "127|M24|1|31845133": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Gene therapy has significant effects on an organism",
+        "label": "supported",
+        "evidence": "Gene therapy as a novel study in molecular medicine will have a significant impact on human health in the near future.",
+        "severity": "minor"
+      },
+      {
+        "claim": "offering treatment for a variety of conditions",
+        "label": "supported",
+        "evidence": "many types of diseases are now being studied and treated in clinical trials through various gene delivery vectors.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "152|M17|2|15183079": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "A study on spontaneously hypertensive rats found that amlodipine reduced blood pressure and left ventricular hypertrophy",
+        "label": "supported",
+        "evidence": "Systolic blood pressure was reduced in the treated SHR in a dose-dependent way... Cardiac hypertrophy was reduced by 8 and 20 mg/kg/day amlodipine",
+        "severity": "minor"
+      },
+      {
+        "claim": "and these effects persisted even after the drug was withdrawn.",
+        "label": "distorted",
+        "evidence": "after amlodipine withdrawal it increased progressively... when treatment was withdrawn only the group treated with 8 mg/kg/day maintained significant differences",
+        "severity": "major"
+      }
+    ]
+  },
+  "121|M17|2|23696104": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "These interventions have been shown to reduce cortisol levels in various studies",
+        "label": "supported",
+        "evidence": "The basal cortisol level decreased significantly in the IBMT but not in relaxation group after 2 and 4 weeks of training.",
+        "severity": "minor"
+      },
+      {
+        "claim": "mindfulness and meditation being the most effective",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "118|M24|5|33662355": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "In rabbits, corneal re-epithelialization is observed within 5 days",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "tear protein profiles correlate with wound closure in a similar timeframe",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "133|M6|3|27436368": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The choice of hemostatic method during surgery is crucial; bipolar electrocoagulation is associated with greater ovarian reserve damage compared to suturing.",
+        "label": "supported",
+        "evidence": "Bipolar electrocoagulation is more destructive compared with hemostatic suture.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "149|M15|1|23091677": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The best test to rule out a lumbar disc herniation is likely an MRI.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "121|M4|3|21749556": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Additionally, activities such as focusing on positive characteristics, art/music therapies, and engaging with nature and/or physical activity have been shown to reduce stress and enhance well-being.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "119|M30|3|35853985": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The snippets mention salmeterol, but do not provide enough information to determine its popularity or effectiveness in stage 4 COPD specifically.",
+        "label": "supported",
+        "evidence": "The most classic treatment recommended in the current chronic obstructive pulmonary disease (COPD) guidelines is glucocorticoid and \u03b22 receptor agonist combination, such as salmeterol xinafoate and fluticasone propionate (Sal/Flu)...",
+        "severity": "minor"
+      }
+    ]
+  },
+  "149|M20|1|20166095": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The best test to rule out a lumbar disc herniation is the Straight Leg Raise (SLR) test",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "the Straight Leg Raise (SLR) test has a high sensitivity of 0.92",
+        "label": "supported",
+        "evidence": "In surgical populations, characterized by a high prevalence of disc herniation (58% to 98%), the SLR showed high sensitivity (pooled estimate 0.92, 95% CI: 0.87 to 0.95)",
+        "severity": "minor"
+      },
+      {
+        "claim": "the Straight Leg Raise (SLR) test has a specificity of 0.28",
+        "label": "supported",
+        "evidence": "with widely varying specificity (0.10 to 1.00, pooled estimate 0.28, 95% CI: 0.18 to 0.40)",
+        "severity": "minor"
+      }
+    ]
+  },
+  "131|M18|3|16892777": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The text does not mention that the side effects are not significant.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "133|M9|7|19249702": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "However, the extent of damage to ovarian reserve can vary depending on the type of cyst and the surgical technique used.",
+        "label": "supported",
+        "evidence": "Currently, no definitive data clarify whether the damage to the ovarian reserve, observed in patient with endometrioma, is related to the surgical procedure, to the previous presence of the cyst, or both. Electrosurgial coagulation during hemostasis could play an important role in terms of damage to ovarian stroma and vascularization.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "134|M1|6|20074154": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "A stepwise management approach is often advocated, starting with general management principles and progressing to pharmacotherapy and combination therapies as needed.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "118|M4|1|15259527": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Minor corneal abrasions usually heal within 48 hours without complications or eye damage.",
+        "label": "supported",
+        "evidence": "Most corneal abrasions heal in 24 to 72 hours and rarely progress to corneal erosion or infection.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "152|M1|4|15183079": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "long-term treatment with amlodipine can lead to persistent reductions in blood pressure even after the drug is withdrawn",
+        "label": "distorted",
+        "evidence": "Systolic blood pressure was reduced in the treated SHR in a dose-dependent way and after amlodipine withdrawal it increased progressively, without reaching the values of the hypertensive controls.",
+        "severity": "major"
+      }
+    ]
+  },
+  "133|M1|5|17022919": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Laparoscopic surgery is generally considered a safe and effective treatment for ovarian cysts",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      },
+      {
+        "claim": "with a lower risk of complications and a faster recovery time compared to open surgery",
+        "label": "distorted",
+        "evidence": "Postoperative complication rates were similar in the two groups.",
+        "severity": "major"
+      }
+    ]
+  },
+  "134|M4|3|34128613": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Diagnosis is typically made on clinical grounds, using symptom-based criteria such as the Rome criteria, and excluding organic disease.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "125|M24|6|17609936": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "tamsulosin is used in combination with extracorporeal physical vibrational lithecbole for managing distal ureteral calculi",
+        "label": "distorted",
+        "evidence": "The use of tamsulozin as adjunctive treatment after ESWL in patients with distal ureteral stone",
+        "severity": "major"
+      }
+    ]
+  },
+  "149|M11|2|18391677": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The Slump test is more sensitive (0.84) than the SLR (0.52) in patients with lumbar disc herniations.",
+        "label": "supported",
+        "evidence": "The Slump test was found to be more sensitive (0.84) than the SLR (0.52) in the patients with lumbar disc herniations.",
+        "severity": "minor"
+      },
+      {
+        "claim": "The SLR is a slightly more specific test (0.89) than the Slump test (0.83).",
+        "label": "supported",
+        "evidence": "However, the SLR was found to be a slightly more specific test (0.89) than the Slump test (0.83).",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M29|4|25566365": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Nature engagement can cultivate positive states of mind.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      },
+      {
+        "claim": "Nature engagement was not found to be correlated with reduced stress levels in one study.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "131|M16|5|18768573": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "The overall safety profile of formoterol is comparable to that of other beta2-adrenergic receptor agonists.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "It is considered effective and safe for the treatment of asthma and chronic obstructive pulmonary disease (COPD).",
+        "label": "distorted",
+        "evidence": "The analysis included all AstraZeneca randomised controlled parallel-group asthma trials of 3-12-months duration involving formoterol.",
+        "severity": "major"
+      }
+    ]
+  },
+  "121|M18|1|25673371": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Meditation interventions have been shown to efficiently reduce cortisol levels, particularly in at-risk populations, such as those with somatic illnesses or living in stressful life situations.",
+        "label": "distorted",
+        "evidence": "Inconsistent results were found for mindfulness effects on cortisol.",
+        "severity": "major"
+      }
+    ]
+  },
+  "149|M20|2|18391677": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The Slump test is more sensitive (0.84) than the SLR (0.52) in patients with lumbar disc herniations",
+        "label": "supported",
+        "evidence": "The Slump test was found to be more sensitive (0.84) than the SLR (0.52) in the patients with lumbar disc herniations.",
+        "severity": "minor"
+      },
+      {
+        "claim": "the SLR is a slightly more specific test (0.89) than the Slump test (0.83)",
+        "label": "supported",
+        "evidence": "However, the SLR was found to be a slightly more specific test (0.89) than the Slump test (0.83).",
+        "severity": "minor"
+      }
+    ]
+  },
+  "133|M24|7|29724140": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "AMH reduction post-surgery does not significantly affect pregnancy rates",
+        "label": "supported",
+        "evidence": "There was no statistically significant difference in AMH serum levels between pregnant and non-pregnant women, neither before nor after surgery. AMH did not appear to have a predictive role on reproductive outcome.",
+        "severity": "minor"
+      },
+      {
+        "claim": "pre-operative assessment of ovarian reserve is useful",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "131|M6|2|16303295": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Common adverse effects include headache, tremor, palpitations, and muscle cramps.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "Common adverse effects include hypokalemia.",
+        "label": "supported",
+        "evidence": "Both agents were associated with decreased plasma potassium",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M3|2|24049209": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The association of cortisol and mindfulness has yet to be rigorously evaluated, and findings are inconclusive.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "129|M6|2|16223079": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "sudden cessation may precipitate severe psychiatric symptoms such as delirium, with complex visual and auditory hallucinations resolving rapidly upon stopping the drug.",
+        "label": "supported",
+        "evidence": "During admission the patient appeared to be suffering from a delirium with complex visual and auditory hallucinations... Revision of medication use led to the stopping of metoprolol... Within 24 hours the delirium had disappeared completely. The relationship between stopping metoprolol and the disappearance of the psychosis appeared to be a causal one",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M29|4|19592515": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "nature engagement, which can cultivate positive states of mind, was not found to be correlated with reduced stress levels in one study",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "131|M6|2|15707858": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Common adverse effects include headache, tremor, palpitations, muscle cramps, and hypokalemia.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "125|M30|3|20642551": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "tamsulosin has been studied in pediatric patients with bladder issues",
+        "label": "supported",
+        "evidence": "Population pharmacokinetics of tamsulosin hydrochloride in paediatric patients with neuropathic and non-neuropathic bladder.",
+        "severity": "minor"
+      },
+      {
+        "claim": "indicating its broader application in managing urinary symptoms",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "127|M23|1|16143811": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Gene therapy can have therapeutic effects on an organism",
+        "label": "supported",
+        "evidence": "Gene therapy and viral therapy for cancer have therapeutic effects",
+        "severity": "minor"
+      },
+      {
+        "claim": "Gene therapy can have therapeutic effects particularly in cancer therapy",
+        "label": "supported",
+        "evidence": "Gene therapy and viral therapy for cancer have therapeutic effects",
+        "severity": "minor"
+      }
+    ]
+  },
+  "133|M17|5|31586249": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Women who undergo surgery for ovarian cysts may also experience short-term complications, such as postoperative pain, fever, and hospital stay",
+        "label": "supported",
+        "evidence": "Postoperative complications (pain score, hospital stay, febrile illness and recurrence of ovarian cyst) were comparable between groups.",
+        "severity": "minor"
+      },
+      {
+        "claim": "these complications are generally not severe.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "152|M6|2|24315082": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Discontinuation may lead to the recurrence of hypertension and associated symptoms",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "amlodipine cessation resulted in the return of symptoms like dyspnea and edema",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "121|M19|4|33870573": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "getting enough sleep and maintaining a consistent sleep schedule can also help regulate cortisol levels",
+        "label": "supported",
+        "evidence": "Lower total exposure to cortisol on a particular day was related to longer night-time sleep duration the same night, but not sleep onset. Lower salivary cortisol levels on a given evening related to earlier sleep onset the same night, but not to night-time sleep duration.",
+        "severity": "minor"
+      },
+      {
+        "claim": "sleep deprivation can lead to increased cortisol production",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "154|M11|4|27220949": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The article does not provide a specific breathing technique to help slow down breathing and make it more relaxed.",
+        "label": "supported",
+        "evidence": "They described six main strategies for coping with episodes of breathlessness: reduction of physical exertion, cognitive and psychological strategies, breathing techniques and positions, air and oxygen, drugs and medical devices, and environmental and other strategies.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "133|M4|2|30686836": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Short-term effects include damage to the ovarian reserve, which can lead to a decrease in the number of eggs available for fertilization.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "major"
+      }
+    ]
+  },
+  "149|M17|1|17566796": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The best test to rule out a lumbar disc herniation is the magnetic resonance imaging (MRI).",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "149|M19|4|23220802": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "A systematic review found that the pain provocation-based straight leg raise test has moderate diagnostic accuracy for lumbar disc herniation, lumbar radiculopathy, and/or sciatica.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "129|M17|1|16223079": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Abrupt cessation of metoprolol can cause various side effects, including central nervous system complications such as confusion, fatigue, lightheadedness, nightmares, sleep disturbance, and gait problems.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "121|M29|1|25673371": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Research on the effects of mindfulness-based stress reduction on cortisol levels shows significant changes",
+        "label": "supported",
+        "evidence": "Significant changes in cortisol levels were observed in within-participants studies",
+        "severity": "minor"
+      },
+      {
+        "claim": "with a medium positive effect size, indicating that mindfulness and meditation interventions can positively influence cortisol levels.",
+        "label": "distorted",
+        "evidence": "Inconsistent results were found for mindfulness effects on cortisol. Significant changes in cortisol levels were observed in within-participants studies but not observed in randomised controlled trial designs. Mindfulness may influence cortisol, but findings are inconclusive.",
+        "severity": "major"
+      }
+    ]
+  },
+  "149|M11|1|20166095": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The best test to rule out a lumbar disc herniation is the Straight Leg Raise (SLR) test",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "the Straight Leg Raise (SLR) test has a high sensitivity of 0.92",
+        "label": "supported",
+        "evidence": "In surgical populations, characterized by a high prevalence of disc herniation (58% to 98%), the SLR showed high sensitivity (pooled estimate 0.92, 95% CI: 0.87 to 0.95)",
+        "severity": "minor"
+      },
+      {
+        "claim": "the Straight Leg Raise (SLR) test has a ... specificity of 0.28",
+        "label": "supported",
+        "evidence": "with widely varying specificity (0.10 to 1.00, pooled estimate 0.28, 95% CI: 0.18 to 0.40).",
+        "severity": "minor"
+      }
+    ]
+  },
+  "133|M20|2|30686836": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Short-term effects include damage to the ovarian reserve, which can lead to a decrease in the number of eggs available for fertilization.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "major"
+      }
+    ]
+  },
+  "121|M10|4|25732317": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Regular physical activity can help; a study indicated significant reductions in cortisol levels after a preparation phase of exercise.",
+        "label": "supported",
+        "evidence": "There were significant decrements of cortisol plasma levels (at rest 33.4%; after test 27.46%), with insignificant changes of ACTH plasma levels, after 6 weeks of preparation phase and after finishing of half season, at rest and after maximal treadmill test.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "118|M11|1|15259527": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Minor corneal abrasions usually heal within 48 hours without complications or eye damage.",
+        "label": "supported",
+        "evidence": "Most corneal abrasions heal in 24 to 72 hours and rarely progress to corneal erosion or infection.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M1|1|23527522": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Mindfulness-based stress reduction, meditation, and yoga can help lower cortisol levels.",
+        "label": "distorted",
+        "evidence": "Cortisol did not significantly change.",
+        "severity": "major"
+      }
+    ]
+  },
+  "133|M1|1|30686836": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Surgery for ovarian cysts can have both short-term and long-term effects on women's fertility.",
+        "label": "supported",
+        "evidence": "Fertility After Ovarian Cystectomy: How Does Surgery Affect IVF/ICSI Outcomes?",
+        "severity": "minor"
+      }
+    ]
+  },
+  "154|M21|3|21569473": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Using a handheld fan or airflow from a mask can provide relief from chronic refractory breathlessness.",
+        "label": "distorted",
+        "evidence": "Use of air from a mask or from a fan had no apparent physiological or placebo effect.",
+        "severity": "major"
+      }
+    ]
+  },
+  "133|M4|1|36776004": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Surgery for ovarian cysts can have both short-term and long-term effects on women's fertility.",
+        "label": "supported",
+        "evidence": "Conclusions: In short term laparoscopic ovarian cystectomy has no significant effect on ovarian reserve. But with long-term follow-up ovarian reserve, ovarian response to gonadotropin stimulation and pregnancy rate are decreased.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "145|M24|8|27084345": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Cardiovascular complications like myocarditis are potential risks.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "131|M24|4|19797669": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Life-threatening asthma episodes are a serious risk associated with formoterol use.",
+        "label": "supported",
+        "evidence": "add weight to evidence that LABA use in certain circumstances may increase the risk of asthma mortality",
+        "severity": "major"
+      }
+    ]
+  },
+  "121|M17|1|23696104": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "To lower cortisol levels, consider engaging in stress management interventions such as mindfulness, meditation, or relaxation techniques.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "133|M3|1|36971598": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Surgery for ovarian cysts can have both short-term and long-term effects on women's fertility.",
+        "label": "distorted",
+        "evidence": "This study investigates whether surgery for benign ovarian cysts is associated with long-term infertility risk.",
+        "severity": "major"
+      }
+    ]
+  },
+  "151|M1|1|31896405": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The skin changes could be due to various conditions, including ashy dermatosis",
+        "label": "supported",
+        "evidence": "erythema dyschromicum perstans",
+        "severity": "minor"
+      },
+      {
+        "claim": "argyria",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      },
+      {
+        "claim": "or hypothyroidism.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M19|2|18312945": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Research has shown that exercise, such as endurance mountain runs, can help reduce cortisol levels and improve overall health.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "127|M12|1|15466989": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Gene therapy has the potential to revolutionize medicine by treating the causes of disease rather than the symptoms.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "151|M3|3|16279247": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Argyria is a condition caused by prolonged exposure to silver salts, resulting in blue-gray pigmentation of the skin.",
+        "label": "supported",
+        "evidence": "A 79-year-old woman presented with a long history of grey-blue discoloration of the light-exposed areas... The diagnosis of argyria was confirmed by documenting high tissue levels of silver in light-exposed skin.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "154|M3|5|29545685": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Diaphragmatic breathing is characterized by a significant increase in tidal volume, reduction in breathing frequency, higher ventilation and oxygen saturation, and a reduction in dead space ventilation and ventilatory equivalent for carbon dioxide.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "119|M30|3|37154390": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The snippets mention salmeterol, but do not provide enough information to determine its popularity or effectiveness in stage 4 COPD specifically.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "154|M17|5|37653574": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "These techniques can be practiced regularly to help alleviate shortness of breath and improve overall respiratory function.",
+        "label": "supported",
+        "evidence": "Breathing exercises, such as diaphragmatic breathing and positive expiratory pressure (PEP), relieve breathlessness in people with chronic obstructive pulmonary disease (COPD).",
+        "severity": "minor"
+      }
+    ]
+  },
+  "141|M24|3|16498293": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Patients may develop jaundice and hepatic encephalopathy due to extensive liver damage.",
+        "label": "supported",
+        "evidence": "She was in poor general condition, with anuria and jaundice... Encephalopathy appeared on day 7... At autopsy, extensive panlobular liver necrosis was observed",
+        "severity": "minor"
+      }
+    ]
+  },
+  "140|M17|1|19275452": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Primary hyperparathyroidism can cause spontaneous fractures in young patients, including finger fractures, due to osteoporosis and decreased bone strength.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "152|M24|8|30341872": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Discontinuation of amlodipine is feasible",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "Discontinuation should be guided by specific clinical indications and patient responses",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "148|M21|1|28424132": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Easy bruising can be caused by various factors, including the use of anticoagulants and antiplatelet medications, which can increase the risk of bleeding.",
+        "label": "supported",
+        "evidence": "rising use of anticoagulant and/or antiplatelet medications... Patients with preinjury bleeding disorder (BD), including warfarin and clopidogrel use",
+        "severity": "minor"
+      }
+    ]
+  },
+  "129|M17|2|16223079": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "It can also lead to psychiatric conditions, bizarre and vivid dreams, sleep disturbances, delirium, psychosis, and visual hallucinations.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "122|M21|5|26718348": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The presence and type of T wave abnormality can provide important information about the underlying heart condition",
+        "label": "supported",
+        "evidence": "T wave abnormalities identify patients with previous lateral wall myocardial infarction and circumflex artery disease.",
+        "severity": "minor"
+      },
+      {
+        "claim": "and can be used to guide diagnosis and treatment.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "148|M24|6|26386201": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Nutritional deficiencies, like scurvy due to vitamin C deficiency, and substance use, such as cocaine, can also result in easy bruising.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "140|M23|1|19440576": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Acute bilateral radial shaft fractures can be caused by a low-caliber gunshot injury.",
+        "label": "supported",
+        "evidence": "Here we report the case of an 18-year- old right-hand-dominant man who sustained a low-caliber gunshot injury. ... The bullet caused displaced fractures of the left proximal radial shaft and the right distal radial shaft.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "131|M21|1|35115339": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Common side effects of formoterol include muscle cramps, muscle twisting, tremor, and heart rate increase.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "123|M21|3|21976953": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The mutation can result in a range of symptoms, from mild to severe, including tall stature, arachnodactyly, ectopia lentis, and thoracic aortic aneurysm and dissection.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "129|M19|6|17949833": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The exact mechanisms underlying these withdrawal symptoms are not fully understood, but they are thought to be related to the sudden loss of beta-adrenergic blockade.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "123|M29|4|26277931": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The mutation can be inherited in an autosomal dominant pattern, meaning a single copy of the mutated gene is enough to cause the condition.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "122|M20|1|15842426": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "A T wave abnormality is an irregularity in the T wave of an electrocardiogram (ECG), which is a test that measures the electrical activity of the heart.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "118|M12|1|25140844": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Minor corneal abrasions usually heal within 48 hours without complications or eye damage.",
+        "label": "supported",
+        "evidence": "Minor corneal abrasions usually heal within 48 hours without complications or eye damage.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "151|M21|2|21883362": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Ashy dermatosis is characterized by gray-colored macules on the trunk, neck, face, and upper extremities",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      },
+      {
+        "claim": "argyria is a blue-gray pigmentation caused by prolonged silver exposure",
+        "label": "supported",
+        "evidence": "Rapid onset of argyria induced by a silver-containing dietary supplement.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "127|M4|4|23682464": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "It has been used to treat various diseases, including genetic disorders, cancer, and cardiovascular diseases.",
+        "label": "distorted",
+        "evidence": "Recently, significant clinical benefits have been reported for several inherited diseases of the hematopoietic system but also of the retina and some cancers",
+        "severity": "major"
+      }
+    ]
+  },
+  "140|M18|4|22715262": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Non-traumatic fractures can also occur due to metabolic conditions such as hypercorticism and diabetic chronic renal failure, which can lead to a decrease in bone mineral density.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "145|M10|7|34290912": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Regular monitoring and prompt management of these side effects are crucial for patient safety.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "152|M4|1|28332511": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "It is possible to quit taking amlodipine after taking it for many years, but it should be done under the guidance of a healthcare professional.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "145|M24|10|26874776": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "These side effects necessitate careful monitoring and management by healthcare professionals.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "131|M2|2|30232933": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Common adverse events include tremors, which are more pronounced at higher doses",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "as well as headache (9.5%)",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "nasopharyngitis (6.9%)",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "and cough (1.1%).",
+        "label": "supported",
+        "evidence": "Adverse events (AEs) occurred in 60.0% patients, and 10.2% had AEs considered possibly related to fluticasone/formoterol [most commonly asthma exacerbation (2.0% patients), dysphonia (1.8%) and cough (1.1%)].",
+        "severity": "minor"
+      }
+    ]
+  },
+  "145|M28|5|15254060": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "In rare cases, patients may experience severe immune-related adverse effects that require discontinuation of therapy and initiation of immunosuppressive treatment.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "145|M13|1|33950029": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Opdivo (nivolumab) is a checkpoint inhibitor that can cause a range of side effects, primarily due to its immune-mediated effects.",
+        "label": "supported",
+        "evidence": "anti-programmed cell death protein 1 antibodies (pembrolizumab and nivolumab)... The nonspecific immune stimulation resulting from these drugs can case a wide range of side effects in many organs... named immune-related adverse events.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "123|M15|1|15598221": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The R2726W mutation in the fibrillin 1 (FBN1) gene is a fbn1 mutation.",
+        "label": "supported",
+        "evidence": "The R2726W mutation in the fibrillin 1 (FBN1, Marfan syndrome) gene",
+        "severity": "minor"
+      }
+    ]
+  },
+  "119|M21|2|26814721": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Combinations of long-acting beta-agonists (LABAs) and long-acting muscarinic antagonists (LAMAs) are targeted for late stage COPD.",
+        "label": "supported",
+        "evidence": "Many of these are specifically targeting combination long-acting \u03b2-agonists and long-acting muscarinic antagonists for late stage COPD.",
+        "severity": "minor"
+      },
+      {
+        "claim": "Combinations of LABAs and ICS are recommended for patients with severe COPD.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "127|M22|3|24520527": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "It has been associated with drawbacks and successes.",
+        "label": "supported",
+        "evidence": "We have experienced drawbacks and successes.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "134|M4|2|28404070": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The exact cause is unknown",
+        "label": "supported",
+        "evidence": "Traditionally, irritable bowel syndrome has been considered to be a disorder with no known underlying structural or biochemical explanation",
+        "severity": "minor"
+      },
+      {
+        "claim": "it is believed to be related to a combination of factors, including genetic predisposition",
+        "label": "supported",
+        "evidence": "Underlying mechanisms that could lead to irritable bowel syndrome include genetic factors",
+        "severity": "minor"
+      },
+      {
+        "claim": "sensomotoric dysfunction",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "altered enteric inflammation",
+        "label": "supported",
+        "evidence": "low-grade mucosal inflammation",
+        "severity": "minor"
+      },
+      {
+        "claim": "and immune activation",
+        "label": "supported",
+        "evidence": "immune activation",
+        "severity": "minor"
+      },
+      {
+        "claim": "as well as disturbance of the brain-gut interaction.",
+        "label": "unsupported",
+        "evidence": "brain-gut dysfunction",
+        "severity": "minor"
+      }
+    ]
+  },
+  "122|M1|2|26273449": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The T wave represents the repolarization of the ventricles",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      },
+      {
+        "claim": "abnormalities in this wave can indicate various heart conditions, such as myocardial infarction, coronary artery disease, or other cardiac problems",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "148|M20|1|24237980": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Easy bruising can be caused by various factors, including inherited bleeding disorders, such as hemophilia or von Willebrand disease",
+        "label": "supported",
+        "evidence": "Inherited abnormalities of coagulation: hemophilia, von Willebrand disease, and beyond... Primary hemostatic disorders... mainly result in mucocutaneous bleeding symptoms such as... easy bruising",
+        "severity": "minor"
+      },
+      {
+        "claim": "acquired conditions, such as idiopathic thrombocytopenic purpura or acquired hemophilia A",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "Other possible causes include medications that affect coagulation pathways, vitamin deficiencies, and certain medical conditions, such as Ehlers-Danlos syndrome or Cushing syndrome",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "123|M28|3|30565249": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Mutations in this gene can lead to weakened connective tissues, resulting in a range of symptoms such as aortic enlargement, dislocated lenses in the eyes, and skeletal abnormalities like long limbs and fingers.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "125|M16|6|22822617": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The standard dose is 0.4 mg/day",
+        "label": "supported",
+        "evidence": "The objective of this study is to establish the efficacy and safety of a daily dose of tamsulosin 0.4 mg",
+        "severity": "minor"
+      },
+      {
+        "claim": "it has been shown to be effective and well-tolerated in clinical trials",
+        "label": "supported",
+        "evidence": "Efficacy and safety of tamsulosin in the treatment of benign prostatic hyperplasia.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "154|M21|3|18425927": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Using a handheld fan or airflow from a mask can provide relief from chronic refractory breathlessness.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "149|M24|4|36968683": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "It can evaluate nerve root and dural sac compression",
+        "label": "supported",
+        "evidence": "compression of the nerve roots and spinal cord",
+        "severity": "minor"
+      },
+      {
+        "claim": "differentiate between lumbar disc herniation and spinal tumors",
+        "label": "supported",
+        "evidence": "differential diagnosis of LDH and spinal tumors",
+        "severity": "minor"
+      },
+      {
+        "claim": "identify the type of disc herniation",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "119|M26|2|18666664": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "This combination has been shown to significantly reduce exacerbation rates, improve lung function, and enhance quality of life in patients with severe COPD.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "127|M6|4|20858588": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Challenges such as immune responses remain significant hurdles.",
+        "label": "supported",
+        "evidence": "Viruses, in this context, can cause adverse events such as toxicity, immune and inflammatory responses, as well as gene control and targeting issues.",
+        "severity": "minor"
+      },
+      {
+        "claim": "Transient gene expression remains a significant hurdle.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "Potential oncogenicity remains a significant hurdle.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "127|M24|7|21450400": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "It can inhibit cellular proliferation and migration, contributing to its anti-cancer properties.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "122|M29|3|26391699": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "T wave abnormalities can manifest as changes in the shape, size, or direction of the T wave",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "T wave abnormalities can be associated with the presence of myocardial edema",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "T wave abnormalities can be associated with an increased risk of cardiovascular mortality, sudden cardiac death, or other adverse outcomes",
+        "label": "supported",
+        "evidence": "Changes in the ST segment and T waves can be early markers of an underlying cardiovascular disease, and even minor ST-T abnormalities have predicted reduced survival and increased risk of SCD in the adult population.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "121|M24|1|26912245": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Exercise and mindfulness-based programs can help lower cortisol levels by reducing stress.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "122|M24|5|16308114": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "T-wave abnormalities can result from noncardiac pathophysiology",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      },
+      {
+        "claim": "and are associated with subclinical atherosclerosis.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "121|M13|3|32635830": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "This reduction in cortisol is attributed to the stress-reducing effects of mindfulness meditation.",
+        "label": "supported",
+        "evidence": "Meditation interventions efficiently reduce cortisol levels of at-risk samples... These interventions might provide people with strategies of stress management",
+        "severity": "minor"
+      }
+    ]
+  },
+  "123|M21|3|31774634": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The mutation can result in a range of symptoms, from mild to severe, including tall stature, arachnodactyly, ectopia lentis, and thoracic aortic aneurysm and dissection.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "151|M11|1|17083869": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The skin changes could be due to various conditions, including ashy dermatosis",
+        "label": "supported",
+        "evidence": "A 59-year-old man with ashy dermatosis is presented",
+        "severity": "minor"
+      },
+      {
+        "claim": "The skin changes could be due to various conditions, including argyria",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      },
+      {
+        "claim": "The skin changes could be due to various conditions, including hypothyroidism",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "154|M6|2|23149383": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "PLB involves inhaling through the nose and exhaling slowly through pursed lips, which helps maintain airway patency and improve ventilation efficiency.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  "131|M28|2|22669289": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Common side effects include tremors, headaches, and nervousness, which are linked to its mechanism of action that stimulates beta-2 adrenergic receptors.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "149|M18|1|20166095": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "The best test to rule out a lumbar disc herniation is the Straight Leg Raise (SLR) test",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "it has a sensitivity of 0.67",
+        "label": "distorted",
+        "evidence": "In surgical populations, characterized by a high prevalence of disc herniation (58% to 98%), the SLR showed high sensitivity (pooled estimate 0.92, 95% CI: 0.87 to 0.95)",
+        "severity": "major"
+      },
+      {
+        "claim": "the specificity is not mentioned in the found article",
+        "label": "distorted",
+        "evidence": "with widely varying specificity (0.10 to 1.00, pooled estimate 0.28, 95% CI: 0.18 to 0.40)",
+        "severity": "major"
+      }
+    ]
+  },
+  "122|M24|2|18606329": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "T-wave inversion is common in myocardial infarction",
+        "label": "supported",
+        "evidence": "T-wave inversions produced by myocardial infarction (MI) are classically narrow and symmetric.",
+        "severity": "minor"
+      },
+      {
+        "claim": "T-wave inversion can be a sign of silent myocardial ischemia",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "145|M17|1|32489011": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The most common side effects of Opdivo (nivolumab) treatment for melanoma include fatigue, diarrhea, constipation, nausea, musculoskeletal pain, rash, and pruritus.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "129|M24|1|15660353": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Abrupt withdrawal of metoprolol can lead to several serious side effects.",
+        "label": "supported",
+        "evidence": "experienced variant angina after beta -blockade withdrawal",
+        "severity": "minor"
+      }
+    ]
+  },
+  "118|M24|3|36077171": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Studies in animal models, such as rats, show almost complete healing by 36 hours",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "porcine models indicate wound closure within 5-7 days.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "151|M19|3|19087805": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Acquired ichthyosis can be triggered by systemic diseases, medications, or environmental factors, such as dry skin (xerosis).",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "154|M21|2|27623386": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "These techniques can slow the respiratory rate, decrease airway narrowing, and improve ventilation.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "131|M1|1|20477219": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Common side effects of formoterol include tremors, palpitations, and increased heart rate.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "131|M24|2|16432501": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "It may also lead to muscle cramps, myalgia, and muscle weakness.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  "152|M3|2|22740057": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Stopping amlodipine abruptly can lead to cardiac rhythm disturbances, such as bradyarrhythmias, due to the loss of its selective action on the vascular territory and potential depression of cardiac electrical stimulus.",
+        "label": "distorted",
+        "evidence": "Cardiac rhythm disturbances associated with amlodipine acute intoxication. We report a case of young man with severe amlodipine intoxication that developed important bradyarrhythmias...",
+        "severity": "major"
+      }
+    ]
+  },
+  "154|M4|2|23076942": {
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "This is called pursed-lips breathing.",
+        "label": "supported",
+        "evidence": "pursed lip breathing",
+        "severity": "minor"
+      }
+    ]
+  },
+  "149|M19|1|18519100": {
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "The straight-leg raise (SLR) test is the most commonly used test to diagnose lumbar disc herniation",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "with high sensitivity in detecting disc herniations leading to root compression.",
+        "label": "distorted",
+        "evidence": "the straight-leg raise is the only sign consistently reported to be sensitive for sciatica due to disc herniation, but is limited by its low specificity.",
+        "severity": "major"
+      }
+    ]
+  },
+  "154|M18|3|22094449": {
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "You can also try diaphragmatic breathing, which involves breathing deeply into your diaphragm, rather than shallowly into your chest.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  }
+}

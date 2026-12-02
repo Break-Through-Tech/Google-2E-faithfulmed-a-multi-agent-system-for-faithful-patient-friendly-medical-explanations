@@ -1,0 +1,34 @@
+1. Ann Noninvasive Electrocardiol. 2015 Nov;20(6):526-33. doi:
+10.1111/anec.12310.  Epub 2015 Sep 22.
+
+Electrocardiographic T Wave Abnormalities and the Risk of Sudden Cardiac Death: 
+The Finnish Perspective.
+
+Tikkanen JT(1)(2), Kenttä T(1), Porthan K(3), Huikuri HV(1), Junttila MJ(1).
+
+Author information:
+(1)Medical Research Center Oulu, Oulu University Hospital and University of 
+Oulu, Oulu, Finland.
+(2)Emergency Unit, Haartman Hospital, Helsinki, Finland.
+(3)Division of Cardiology, Department of Medicine, Helsinki University Central 
+Hospital, Finland.
+
+The identification of patients at risk for sudden cardiac death (SCD) is still a 
+significant challenge to clinicians and scientists. Noninvasive identification 
+of high-risk patients has been of great interest, and several ventricular 
+depolarization and repolarization abnormalities in the standard 12-lead 
+electrocardiogram (ECG) have been associated with increased vulnerability to 
+lethal ventricular arrhythmias. Several benign and pathological conditions can 
+induce changes in repolarization detected as alteration of the ST segment or T 
+wave. Changes in the ST segment and T waves can be early markers of an 
+underlying cardiovascular disease, and even minor ST-T abnormalities have 
+predicted reduced survival and increased risk of SCD in the adult population. In 
+this review, we will discuss the current knowledge of the SCD risk with standard 
+12-lead ECG T wave abnormalities in the general population, and possible T wave 
+changes in various cardiac conditions predisposing to SCD.
+
+© 2015 Wiley Periodicals, Inc.
+
+DOI: 10.1111/anec.12310
+PMCID: PMC6931827
+PMID: 26391699 [Indexed for MEDLINE]

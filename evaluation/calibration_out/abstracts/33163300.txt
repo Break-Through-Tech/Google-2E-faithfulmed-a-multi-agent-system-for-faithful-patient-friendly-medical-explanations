@@ -1,0 +1,42 @@
+1. Cureus. 2020 Oct 5;12(10):e10796. doi: 10.7759/cureus.10796.
+
+Effects of the Ketogenic Diet on Glycemic Control in Diabetic Patients: 
+Meta-Analysis of Clinical Trials.
+
+Alarim RA(1), Alasmre FA(1), Alotaibi HA(2), Alshehri MA(1), Hussain SA(1).
+
+Author information:
+(1)Internal Medicine, King Khalid University, Abha, SAU.
+(2)Research, Prince Sultan Military Medical City, Riyadh, SAU.
+
+Introduction The ketogenic diet is a diet that relies on reducing carbohydrate 
+intake to a minimum while increasing fat intake. This induces a state of ketosis 
+where it is hypothesized to favor fat metabolism for energy instead of 
+carbohydrates. The diet is used to treat pediatric patients with seizures to 
+control their symptoms. Today, it is used by many to help in weight loss. 
+Extensive research is being conducted on the benefits of the diet, as it gains 
+popularity among patients with diabetes and obesity, to evaluate its effects on 
+glycemic control. Methods This review looks at the published literature and 
+summarizes the interventional trials that use the ketogenic diet for glycemic 
+control. Emphasis was on pooling the results of selected variables such as 
+weight, glycemic control, and lipid profile. The meta-analysis was conducted by 
+a trained statistician using the Cochrane software review manager (Revman 
+version 5.4; Cochrane, London, UK). Results were reviewed by an 
+independent reviewer adhering to the Cochrane Collaboration's guidelines. 
+Results The findings of this review show a significant effect of the ketogenic 
+diet as compared to controls in terms of weight reduction, glycemic control, and 
+improved lipid profile. A noticeable improvement was seen in glycated hemoglobin 
+(HbA1c) and in high-density lipoprotein (HDL), favoring the ketogenic diet as 
+compared to control. Conclusion This review concludes that the ketogenic diet is 
+superior to controls in terms of glycemic control and lipid profile 
+improvements, and the results are significant enough to recommend it as an 
+adjunctive treatment for type two diabetes.
+
+Copyright © 2020, Alarim et al.
+
+DOI: 10.7759/cureus.10796
+PMCID: PMC7641470
+PMID: 33163300
+
+Conflict of interest statement: The authors have declared that no competing 
+interests exist.

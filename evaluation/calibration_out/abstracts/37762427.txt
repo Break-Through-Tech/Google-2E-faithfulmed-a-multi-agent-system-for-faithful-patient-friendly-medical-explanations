@@ -1,0 +1,44 @@
+1. Int J Mol Sci. 2023 Sep 15;24(18):14126. doi: 10.3390/ijms241814126.
+
+Polycystic Ovary Syndrome and Oxidative Stress-From Bench to Bedside.
+
+Zeber-Lubecka N(1)(2), Ciebiera M(3)(4), Hennig EE(1)(2).
+
+Author information:
+(1)Department of Gastroenterology, Hepatology and Clinical Oncology, Centre of 
+Postgraduate Medical Education, 01-813 Warsaw, Poland.
+(2)Department of Genetics, Maria Sklodowska-Curie National Research Institute of 
+Oncology, 02-781 Warsaw, Poland.
+(3)Second Department of Obstetrics and Gynecology, Centre of Postgraduate 
+Medical Education, 01-813 Warsaw, Poland.
+(4)Warsaw Institute of Women's Health, 00-189 Warsaw, Poland.
+
+Oxidative stress (OS) is a condition that occurs as a result of an imbalance 
+between the production of reactive oxygen species (ROS) and the body's ability 
+to detoxify and neutralize them. It can play a role in a variety of reproductive 
+system conditions, including polycystic ovary syndrome (PCOS), endometriosis, 
+preeclampsia, and infertility. In this review, we briefly discuss the links 
+between oxidative stress and PCOS. Mitochondrial mutations may lead to impaired 
+oxidative phosphorylation (OXPHOS), decreased adenosine triphosphate (ATP) 
+production, and an increased production of ROS. These functional consequences 
+may contribute to the metabolic and hormonal dysregulation observed in PCOS. 
+Studies have shown that OS negatively affects ovarian follicles and disrupts 
+normal follicular development and maturation. Excessive ROS may damage oocytes 
+and granulosa cells within the follicles, impairing their quality and 
+compromising fertility. Impaired OXPHOS and mitochondrial dysfunction may 
+contribute to insulin resistance (IR) by disrupting insulin signaling pathways 
+and impairing glucose metabolism. Due to dysfunctional OXPHOS, reduced ATP 
+production, may hinder insulin-stimulated glucose uptake, leading to IR. 
+Hyperandrogenism promotes inflammation and IR, both of which can increase the 
+production of ROS and lead to OS. A detrimental feedback loop ensues as IR 
+escalates, causing elevated insulin levels that exacerbate OS. Exploring the 
+relations between OS and PCOS is crucial to fully understand the role of OS in 
+the pathophysiology of PCOS and to develop effective treatment strategies to 
+improve the quality of life of women affected by this condition. The role of 
+antioxidants as potential therapies is also discussed.
+
+DOI: 10.3390/ijms241814126
+PMCID: PMC10531631
+PMID: 37762427 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare no conflict of interest.

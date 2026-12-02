@@ -1,0 +1,28 @@
+1. Annu Rev Med. 2020 Jan 27;71:191-201. doi: 10.1146/annurev-med-042418-011108.
+
+Atherosclerosis: Making a U Turn.
+
+Goldberg IJ(1), Sharma G(2), Fisher EA(2).
+
+Author information:
+(1)Division of Endocrinology, Diabetes, and Metabolism, Department of Medicine, 
+New York University School of Medicine, New York, NY 10016, USA; email: 
+Ira.Goldberg@nyulangone.org.
+(2)Division of Cardiology, Department of Medicine, New York University School of 
+Medicine, New York, NY 10016, USA; email: edward.fisher@nyumc.org.
+
+The development of potent cholesterol-reducing medications in the last decade of 
+the twentieth century has altered the approach to prevention and treatment of 
+cardiovascular disease (CVD). Initial experience with statins, and more recently 
+with the addition of PCSK9 inhibitors, has proven that human CVD, like that in 
+animal models, can be halted and regressed. Available clinical data show that 
+the lower the achieved level of low-density lipoprotein cholesterol, the greater 
+the regression of disease. Investigative studies are now aimed to understand 
+those factors that both accelerate and impede this healing process. Some of 
+these are likely to be modifiable, and the future of atherosclerotic CVD 
+treatment is likely to be early screening, use of measures to repair 
+atherosclerotic arteries, and prevention of most CVD events.
+
+DOI: 10.1146/annurev-med-042418-011108
+PMCID: PMC7112505
+PMID: 31986087 [Indexed for MEDLINE]

@@ -1,0 +1,66 @@
+1. Cochrane Database Syst Rev. 2008 Apr 16;(2):CD005623. doi: 
+10.1002/14651858.CD005623.pub2.
+
+Non-pharmacological interventions for breathlessness in advanced stages of 
+malignant and non-malignant diseases.
+
+Bausewein C(1), Booth S, Gysels M, Higginson I.
+
+Author information:
+(1)King's College London, Department of Palliative Care, Policy & 
+Rehabilitation, Weston Education Centre, Denmark Hill, London, UK, SE5 9RJ. 
+claudia.bausewein@kcl.ac.uk
+
+Update in
+    Cochrane Database Syst Rev. 2013 Nov 22;(11):CD005623. doi: 
+10.1002/14651858.CD005623.pub3.
+
+Comment in
+    Evid Based Nurs. 2008 Oct;11(4):118. doi: 10.1136/ebn.11.4.118.
+
+BACKGROUND: Breathlessness is a common and distressing symptom in the advanced 
+stages of malignant and non-malignant diseases. Appropriate management requires 
+both pharmacological and non-pharmacological interventions.
+OBJECTIVES: The primary objective was to determine the effectiveness of 
+non-pharmacological and non-invasive interventions to relieve breathlessness in 
+participants suffering from the five most common conditions causing 
+breathlessness in advanced disease.
+SEARCH STRATEGY: We searched the following databases: The Cochrane Central 
+Register of Controlled Trials, MEDLINE, EMBASE, CINAHL, British Nursing Index, 
+PsycINFO, Science Citation Index Expanded, AMED, The Cochrane Pain, Palliative 
+and Supportive Care Trials Register, The Cochrane Database of Systematic 
+Reviews, and Database of Abstracts of Reviews of Effectiveness in June 2007. We 
+also searched various websites and reference lists of relevant articles and 
+textbooks.
+SELECTION CRITERIA: We included randomised controlled and controlled clinical 
+trials assessing the effects of non-pharmacological and non-invasive 
+interventions to relieve breathlessness in participants described as suffering 
+from breathlessness due to advanced stages of cancer, chronic obstructive 
+pulmonary disease (COPD), interstitial lung disease, chronic heart failure or 
+motor neurone disease.
+DATA COLLECTION AND ANALYSIS: Two review authors independently assessed relevant 
+studies for inclusion. Data extraction and quality assessment was performed by 
+three review authors and checked by two other review authors. Meta-analysis was 
+not attempted due to heterogeneity of studies.
+MAIN RESULTS: Forty-seven studies were included (2532 participants) and 
+categorised as follows: single component interventions with subcategories of 
+walking aids (n = 7), distractive auditory stimuli (music) (n = 6), chest wall 
+vibration (CWV, n = 5), acupuncture/acupressure (n = 5), relaxation (n = 4), 
+neuro-electrical muscle stimulation (NMES, n = 3) and fan (n = 2). 
+Multi-component interventions were categorised in to counselling and support (n 
+= 5), breathing training (n = 3), counselling and support with 
+breathing-relaxation training (n = 2), case management (n = 2) and psychotherapy 
+(n = 2). There was a high strength of evidence that NMES and CWV could relieve 
+breathlessness and moderate strength for the use of walking aids and breathing 
+training. There is a low strength of evidence that acupuncture/acupressure is 
+helpful. There is not enough data to judge the evidence for distractive auditory 
+stimuli (music), relaxation, fan, counselling and support, counselling and 
+support with breathing-relaxation training, case management and psychotherapy. 
+Most studies have been conducted in COPD patients, only a few studies included 
+participants with other conditions.
+AUTHORS' CONCLUSIONS: Breathing training, walking aids, NMES and CWV appear to 
+be effective non-pharmacological interventions for relieving breathlessness in 
+advanced stages of disease.
+
+DOI: 10.1002/14651858.CD005623.pub2
+PMID: 18425927 [Indexed for MEDLINE]

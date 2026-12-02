@@ -1,0 +1,37 @@
+1. Respirology. 2004 Mar;9(1):102-8. doi: 10.1111/j.1440-1843.2003.00525.x.
+
+The pulmonary and extra-pulmonary effects of high-dose formoterol in COPD: a 
+comparison with salbutamol.
+
+Goldkorn A(1), Diotto P, Burgess C, Weatherall M, Holt S, Beasley R, Siebers R.
+
+Author information:
+(1)Wellington Asthma Research Group, Department of Medicine, Wellington School 
+of Medicine and Health Sciences, Wellington South, New Zealand.
+
+OBJECTIVES: Formoterol, a beta(2) agonist with a rapid onset of effect and long 
+duration of action, can be used as maintenance and reliever medication for 
+asthma and COPD. We compared the pulmonary and extra-pulmonary effects of 
+cumulative doses of formoterol and salbutamol in patients with COPD to assess 
+efficacy and safety.
+METHODOLOGY: In a randomized, double-blind, cross-over study, 12 patients with 
+moderate to severe COPD inhaled, via Turbuhaler, 10 doses of formoterol (total 
+metered dose, 120 microg, equivalent to a 90- microg delivered dose), salbutamol 
+(total metered dose 2000 microg) or placebo at 2-min intervals on separate days. 
+The effects on lung function (FEV(1) and PEF), heart rate, blood pressure, 
+oxygen saturation, corrected QT interval (QTc), T-wave height and plasma 
+potassium were assessed before each dose, 15 min after each dose, and at 
+half-hourly intervals for 3 h following the final dose.
+RESULTS: Inhalation of formoterol or salbutamol resulted in significant 
+improvement in lung function (measured 30 min after the last dose) when compared 
+with placebo. There were no clinically important or statistically significant 
+changes in heart rate, QTc, T-wave height, plasma potassium, oxygen saturation, 
+or systolic and diastolic blood pressures with formoterol or salbutamol. One 
+patient developed ventricular trigeminy after both formoterol and salbutamol. 
+She had had ventricular ectopics on her screening electrocardiogram.
+CONCLUSION: Formoterol and salbutamol both produced significant improvement in 
+lung function and were similarly well tolerated in high doses, as might be taken 
+by a patient for relief of COPD symptoms.
+
+DOI: 10.1111/j.1440-1843.2003.00525.x
+PMID: 14982610 [Indexed for MEDLINE]

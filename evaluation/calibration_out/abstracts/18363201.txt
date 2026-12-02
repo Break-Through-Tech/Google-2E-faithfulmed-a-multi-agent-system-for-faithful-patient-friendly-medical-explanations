@@ -1,0 +1,46 @@
+1. Respir Med. 2008 Feb;102(2):189-97. doi: 10.1016/j.rmed.2007.10.007.
+
+Efficacy and safety of formoterol fumarate delivered by nebulization to COPD 
+patients.
+
+Gross NJ(1), Nelson HS, Lapidus RJ, Dunn L, Lynn L, Rinehart M, Denis-Mize K; 
+Formoterol Study Group.
+
+Collaborators: Andrews C, Auerbach D, Bensch G, Brazinsky S, Busse W, Charous 
+BL, Cordasco E, Dunn L, Fogarty C, Giessel G, Gottschlich G, Gross N, Hines E 
+Jr, Hyers TM, Kaiser H, Kerwin EM, Kim KT, Lapidus R, Lapuz L, Lawless JF, 
+Lawson L, Leech IP, Levine B, Lindley M, Lumry W, Lynn L, Maggiacomo FP, Modiano 
+MR, Nayak A, Nelson H, Noonan M, Parikh P, Popovich K, Razzetti A, Samson M, 
+Scanlon P, Siler TM, Spangenthal S, Sussman R, Villareal MS, Weinstein SF, 
+Westerman JH, Wieskopf BD, Wolfe R, ZuWallack R.
+
+Author information:
+(1)Hines VA Hospital, Stritch Loyola School of Medicine, P.O. Box 1485, Hines, 
+IL 60141, USA. grossnicholas1@gmail.com
+
+Nebulized solutions of long-acting bronchodilators provide an alternative to DPI 
+and MDI delivery, particularly for COPD patients unable to use hand-held devices 
+easily or correctly. The long-acting beta2-agonist, formoterol fumarate, is 
+differentiated by its onset of significant bronchodilation within 5 min of 
+administration. In a randomized, double-blind, double-dummy trial, COPD subjects 
+(n=351, mean forced expiratory volume FEV1=1.3 L, 44% predicted) received 
+nebulized formoterol fumarate (Perforomist inhalation solution; FFIS 20 microg) 
+or DPI (Foradil Aerolizer; FA 12 microg), or placebo twice daily for 12 weeks. 
+Efficacy was assessed with 12-h pulmonary function tests, and quality of life 
+was assessed before and after treatment with the St. George's Respiratory 
+Questionnaire (SGRQ). At the 12-week endpoint, FFIS significantly increased FEV1 
+AUC0-12h relative to placebo (p<0.0001). No evidence of tachyphylaxis was 
+observed as indicated by maintained FEV1 AUC and reduced rescue albuterol use 
+throughout treatment. FFIS also significantly increased peak FEV1, trough FEV1, 
+and standardized FVC AUC0-12h compared with placebo. SGRQ assessment at Week 12 
+demonstrated significant and clinically meaningful improvements in total score 
+(FFIS vs placebo, -4.9, p=0.0067), symptom, and impact scores. No significant 
+differences in efficacy were observed between the two active treatments. Drug 
+related AEs in the FFIS arm with a frequency > or = 1% and exceeding placebo 
+were dry mouth, nausea, and insomnia. Nebulized FFIS provided significant 
+improvement in respiratory status and quality of life in subjects with COPD 
+relative to placebo and was well tolerated. The efficacy and safety profile of 
+FFIS was comparable to FA DPI.
+
+DOI: 10.1016/j.rmed.2007.10.007
+PMID: 18363201 [Indexed for MEDLINE]

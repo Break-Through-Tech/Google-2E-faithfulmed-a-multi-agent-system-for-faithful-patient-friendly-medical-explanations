@@ -1,0 +1,40 @@
+1. J Clin Med. 2020 Apr 17;9(4):1153. doi: 10.3390/jcm9041153.
+
+Successful Treatment with Bedtime Basal Insulin Added to Metformin without 
+Weight Gain or Hypoglycaemia over Three Years.
+
+Mertes B(1), Gödde S(1), Piorkowski M(1), Kramer G(2), Müller UA(3), Kuniss 
+N(2)(4).
+
+Author information:
+(1)Department for Diabetology, Centre for Cardioangiology Bethanien, AGAPLESION 
+Hospital Bethanien, 60322 Frankfurt/Main, Germany.
+(2)Endocrinology and Metabolic Diseases, Department of Internal Medicine III, 
+Jena University Hospital, 07740 Jena, Germany.
+(3)Practice for Endocrinology and Diabetology, Centre for ambulatory medicine, 
+Jena University Hospital, 07743 Jena, Germany.
+(4)Outpatient healthcare centre Dr. med. Kielstein, 99096 Erfurt, Germany.
+
+The aim of this observational study was to follow-up patients with bedtime basal 
+insulin (NPH insulin) added to metformin. In 285 patients with type 2 diabetes, 
+a therapy with bedtime basal insulin added to metformin was started due to 
+failure to achieve a glycaemic goal. Up until July 2019, 272 patients (95.4%) 
+were followed-up (59.5 y, 92.6 kg, diabetes duration 6.6 y, HbA1c 8.4%/68.6 
+mmol/mol). HbA1c decreased by -1.2% and bodyweight by -1.7 kg after a duration 
+of 31.7 ± 29.1 (range 2-133) months. Severe hypoglycaemia did not occur. In 
+144/272 patients (52.9%), the therapeutic goal for HbA1c was achieved over 32.7 
+months. In 69/272 patients (25.4%), the HbA1c target was achieved over 25.0 
+months (afterwards, therapy with basal insulin was discontinued because HbA1c 
+was under target). In 36/272 patients (13.2%), the HbA1c goal was achieved until 
+the submission of this manuscript (mean duration of treatment 57.4 ± 28.2 (range 
+13-121) months). Over 90% of patients with type 2 diabetes and failure of 
+metformin reached their HbA1c goal with additional basal insulin at bedtime over 
+several years in association with a reduction of bodyweight and without any 
+event of severe hypoglycaemia.
+
+DOI: 10.3390/jcm9041153
+PMCID: PMC7230247
+PMID: 32316649
+
+Conflict of interest statement: All authors declare that they have no competing 
+interests.

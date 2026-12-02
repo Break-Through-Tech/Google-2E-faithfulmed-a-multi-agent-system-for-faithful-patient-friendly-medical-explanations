@@ -1,0 +1,42 @@
+1. BMC Neurol. 2019 Nov 29;19(1):303. doi: 10.1186/s12883-019-1525-x.
+
+A case report: Numb Chin Syndrome due to thalamic infarction: a rare case.
+
+Rimmele F(1), Maschke H(2), Großmann A(2), Jürgens TP(3).
+
+Author information:
+(1)Department of Neurology, Headache Center North-East, University Medical 
+Center Rostock, Gehlsheimer Str. 20, 18147, Rostock, Germany. 
+florian.rimmele@med.uni-rostock.de.
+(2)Department of Radiology, University Medical Center Rostock, Schillingallee 
+35, 18057, Rostock, Germany.
+(3)Department of Neurology, Headache Center North-East, University Medical 
+Center Rostock, Gehlsheimer Str. 20, 18147, Rostock, Germany.
+
+BACKGROUND: Numb Chin Syndrome (NCS), which is also characterized as sensory 
+neuropathy of the mental nerve, describes a mostly unilateral numbness of the 
+chin and lower lip. Benign and malignant diseases are known to cause this 
+circumscribed symptom, which can easily be overlooked or misdiagnosed. In this 
+article we present the very rare case of a clinical NCS caused by thalamic 
+lacunar infarction. As a pure sensory stroke it is a rare variant of the 
+Cheiro-Oral Syndrome (COS).
+CASE PRESENTATION: A 63-year-old male patient received an emergency referral to 
+our department after the patient had noticed a feeling of numbness of the left 
+lower lip and chin on the previous day. The neurological examination revealed an 
+approximately 2 × 3 cm area of hypoesthesia in the area of the chin and left 
+lower lip and the cranial MRI an acute ischemia in the right thalamus.
+CONCLUSIONS: In this case report we introduce a patient who clinically shows an 
+NCS. Various diseases may be responsible for NCS, including malignancies or even 
+central neurological disorders such as multiple sclerosis. A lacunar thalamic 
+ischemia as a cause of NCS is very rare and to our knowledge described in the 
+literature only in the contex of a COS in three cases. We wish to remind the 
+reader, through this case, of the purely descriptive and syndromal character of 
+the NCS and the importance for detecting underlying diseases. Furthermore we 
+give a brief overview of the NCS and causative disorders.
+
+DOI: 10.1186/s12883-019-1525-x
+PMCID: PMC6884807
+PMID: 31783736 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare that they have no competing 
+interests.

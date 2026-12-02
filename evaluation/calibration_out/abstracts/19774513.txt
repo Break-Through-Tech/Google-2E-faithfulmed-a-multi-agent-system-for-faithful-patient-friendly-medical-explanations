@@ -1,0 +1,30 @@
+1. Praxis (Bern 1994). 2009 Sep 23;98(19):1059-66. doi: 
+10.1024/1661-8157.98.19.1059.
+
+[Diagnosis of coronary artery disease--part 1: general approach].
+
+[Article in German]
+
+Maeder MT(1), Zellweger MJ.
+
+Author information:
+(1)Baker IDI Heart and Diabetes Institute, Heart Center, Alfred Hospital, 
+Melbourne, Victoria, Australien. micha.maeder@bluewin.ch
+
+Tests for the diagnosis of coronary artery disease (CAD) rely on two main 
+diagnostic principles, that is direct visualisation of coronary anatomy or 
+detection of stress-induced myocardial ischaemia. Whether a given test is useful 
+for the patient's management critically depends on the clinical context, that is 
+pre-test probability for significant CAD. Not every test is suitable for every 
+patient. Non-invasive tests have the highest diagnostic yield in patients with 
+chest pain and intermediate pre-test probability. In these patients, tests 
+typically confirm the presence of CAD or make it highly unlikely. In patients 
+with low or high pre-test probability, non-invasive tests provide hardly any 
+added diagnostic information. However, in patients with high pre-test 
+probability of CAD, non-invasive tests are helpful for risk stratification. In 
+asymptomatic patients, there is no established indication for any tests apart 
+from calculation of a global cardiovascular risk based on traditional risk 
+factors and initiation of primary preventive measures if appropriate.
+
+DOI: 10.1024/1661-8157.98.19.1059
+PMID: 19774513 [Indexed for MEDLINE]

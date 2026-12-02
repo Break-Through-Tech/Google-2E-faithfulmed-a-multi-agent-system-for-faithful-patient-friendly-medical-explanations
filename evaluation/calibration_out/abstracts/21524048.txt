@@ -1,0 +1,31 @@
+1. Am Fam Physician. 2011 Apr 1;83(7):819-26.
+
+Medical management of stable coronary artery disease.
+
+Pflieger M(1), Winslow BT, Mills K, Dauber IM.
+
+Author information:
+(1)Clinica Family Health Services, Denver, CO, USA.
+
+All patients with stable coronary artery disease require medical therapy to 
+prevent disease progression and recurrent cardiovascular events. Three classes 
+of medication are essential to therapy: lipid-lowering, antihypertensive, and 
+antiplatelet agents. Lipid-lowering therapy is necessary to decrease low-density 
+lipoprotein cholesterol to a target level of less than 100 mg per dL, and 
+physicians should consider a goal of less than 70 mg per dL for very high-risk 
+patients. Statins have demonstrated clear benefits in morbidity and mortality in 
+the secondary prevention of coronary artery disease; other medications that can 
+be used in addition to statins to lower cholesterol include ezetimibe, fibrates, 
+and nicotinic acid. Blood pressure therapy for patients with coronary artery 
+disease should start with beta blockers and angiotensin-converting enzyme 
+inhibitors. If these medications are not tolerated, calcium channel blockers or 
+angiotensin receptor blockers are acceptable alternatives. Aspirin is the 
+first-line antiplatelet agent except in patients who have recently had a 
+myocardial infarction or undergone stent placement, in which case clopidogrel is 
+recommended. Anginal symptoms of coronary artery disease can be treated with 
+beta blockers, calcium channel blockers, nitrates, or any combination of these. 
+Familiarity with these medications and with the evidence supporting their use is 
+essential to reducing morbidity and mortality in patients with coronary artery 
+disease.
+
+PMID: 21524048 [Indexed for MEDLINE]

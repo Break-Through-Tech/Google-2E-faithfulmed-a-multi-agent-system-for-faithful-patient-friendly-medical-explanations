@@ -1,0 +1,56 @@
+1. Eur Spine J. 2011 Jan;20(1):19-39. doi: 10.1007/s00586-010-1518-3. Epub 2010
+Jul  18.
+
+A systematic review on the effectiveness of physical and rehabilitation 
+interventions for chronic non-specific low back pain.
+
+van Middelkoop M(1), Rubinstein SM, Kuijpers T, Verhagen AP, Ostelo R, Koes BW, 
+van Tulder MW.
+
+Author information:
+(1)Department of General Practice, Erasmus MC, University Medical Center, 
+Rotterdam, The Netherlands. m.vanmiddelkoop@erasmusmc.nl
+
+Low back pain (LBP) is a common and disabling disorder in western society. The 
+management of LBP comprises a range of different intervention strategies 
+including surgery, drug therapy, and non-medical interventions. The objective of 
+the present study is to determine the effectiveness of physical and 
+rehabilitation interventions (i.e. exercise therapy, back school, transcutaneous 
+electrical nerve stimulation (TENS), low level laser therapy, education, 
+massage, behavioural treatment, traction, multidisciplinary treatment, lumbar 
+supports, and heat/cold therapy) for chronic LBP. The primary search was 
+conducted in MEDLINE, EMBASE, CINAHL, CENTRAL, and PEDro up to 22 December 2008. 
+Existing Cochrane reviews for the individual interventions were screened for 
+studies fulfilling the inclusion criteria. The search strategy outlined by the 
+Cochrane Back Review Groups (CBRG) was followed. The following were included for 
+selection criteria: (1) randomized controlled trials, (2) adult (≥ 18 years) 
+population with chronic (≥ 12 weeks) non-specific LBP, and (3) evaluation of at 
+least one of the main clinically relevant outcome measures (pain, functional 
+status, perceived recovery, or return to work). Two reviewers independently 
+selected studies and extracted data on study characteristics, risk of bias, and 
+outcomes at short, intermediate, and long-term follow-up. The GRADE approach was 
+used to determine the quality of evidence. In total 83 randomized controlled 
+trials met the inclusion criteria: exercise therapy (n = 37), back school (n = 
+5), TENS (n = 6), low level laser therapy (n = 3), behavioural treatment (n = 
+21), patient education (n = 1), traction (n = 1), and multidisciplinary 
+treatment (n = 6). Compared to usual care, exercise therapy improved 
+post-treatment pain intensity and disability, and long-term function. 
+Behavioural treatment was found to be effective in reducing pain intensity at 
+short-term follow-up compared to no treatment/waiting list controls. Finally, 
+multidisciplinary treatment was found to reduce pain intensity and disability at 
+short-term follow-up compared to no treatment/waiting list controls. Overall, 
+the level of evidence was low. Evidence from randomized controlled trials 
+demonstrates that there is low quality evidence for the effectiveness of 
+exercise therapy compared to usual care, there is low evidence for the 
+effectiveness of behavioural therapy compared to no treatment and there is 
+moderate evidence for the effectiveness of a multidisciplinary treatment 
+compared to no treatment and other active treatments at reducing pain at 
+short-term in the treatment of chronic low back pain. Based on the heterogeneity 
+of the populations, interventions, and comparison groups, we conclude that there 
+are insufficient data to draw firm conclusion on the clinical effect of back 
+schools, low-level laser therapy, patient education, massage, traction, 
+superficial heat/cold, and lumbar supports for chronic LBP.
+
+DOI: 10.1007/s00586-010-1518-3
+PMCID: PMC3036018
+PMID: 20640863 [Indexed for MEDLINE]

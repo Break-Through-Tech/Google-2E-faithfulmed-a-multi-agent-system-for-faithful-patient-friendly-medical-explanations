@@ -1,0 +1,43 @@
+1. Ann Med Surg (Lond). 2023 Aug 14;85(10):4903-4908. doi: 
+10.1097/MS9.0000000000001145. eCollection 2023 Oct.
+
+Intracranial atherosclerotic disease: current management strategies.
+
+Ahmed R(1), Maqsood H(1), Bains RS(2), Gulraiz A(3), Kamal M(4).
+
+Author information:
+(1)University of Missouri, Columbia, MO.
+(2)Gian Sagar Medical College and Hospital, Rajpura, Punjab, India.
+(3)Merit Health Wesley, Hattiesburg, MS.
+(4)BP Koirala Institute of Health Sciences, Dharan-18, Nepal.
+
+A stroke due to underlying intracranial large artery occlusion, which is 
+atherosclerotic in nature, is known as intracranial atherosclerotic disease 
+(ICAD). It is important to recognize that ischaemic stroke due to ICAD differs 
+from extracranial disease and other stroke aetiologies and requires a nuanced 
+approach. It is a significant cause of stroke worldwide, and severe symptomatic 
+ICAD can present challenges from a therapeutic standpoint, including recurrent 
+ischaemic stroke despite optimal management. Furthermore, exploring the 
+underlying pathophysiological mechanisms responsible for the disease may be 
+necessary while considering treatment options. This narrative review aims to 
+provide an all-encompassing overview of this disease. Epidemiology and clinical 
+pathophysiology will be explored in detail. The findings of large clinical 
+trials will serve as a guide to finding the most optimized management 
+strategies. Another critical question that arises is the treatment of acute 
+ischaemic stroke due to large vessel occlusion with underlying intracranial 
+atherosclerosis, is the treatment and clinical diagnosis the same as for other 
+aetiologies of stroke (i.e. extracranial disease and nonvalvular atrial 
+fibrillation)? Consequently, secondary prevention of patients with ischaemic 
+stroke or transient ischaemic attack will be divided into medical therapy, risk 
+factor control, and endovascular and surgical treatment options.
+
+Copyright © 2023 The Author(s). Published by Wolters Kluwer Health, Inc.
+
+DOI: 10.1097/MS9.0000000000001145
+PMCID: PMC10552953
+PMID: 37811034
+
+Conflict of interest statement: The authors declare that there is no conflict of 
+interest regarding the publication of this narrative review.Sponsorships or 
+competing interests that may be relevant to content are disclosed at the end of 
+this article

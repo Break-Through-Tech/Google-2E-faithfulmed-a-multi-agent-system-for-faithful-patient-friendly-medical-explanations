@@ -1,0 +1,42 @@
+1. Eur J Intern Med. 2023 Dec;118:6-13. doi: 10.1016/j.ejim.2023.07.029. Epub
+2023  Aug 3.
+
+Cannabidiol's impact on drug-metabolization.
+
+Stöllberger C(1), Finsterer J(2).
+
+Author information:
+(1)Office Wehlistraße, Anton Sattlergasse 4/22, Vienna A-1220, Austria. 
+Electronic address: claudia.stoellberger@chello.at.
+(2)Neurology and Neurophysiology Center, Vienna, Austria.
+
+IMPORTANCE: Products containing cannabidiol(CBD) are easily accessible. CBD is 
+reported to inhibit the drug-metabolizing proteins(DMP) Cytochrome 
+P450(CYP)3A4/5, CYP2C9, CYP2B6, CYP2D6, CYP2E1, CYP1A2, CYP2C19, 
+carboxylesterase 1(CES1), uridine 5'diphospho-glucoronosyltransferase(UGT)1A9, 
+UGT2B7, P-glycoprotein(P-gp) and Breast Cancer Resistance Protein(BCRP). The 
+relevance of CBD-drug interactions is largely unknown. Aim of the study was to 
+identify drugs, potentially interacting with orally ingested CBD, to assess 
+whether CBD-drug interactions have been reported, and if substrates of DMP are 
+frequently prescribed drugs.
+OBSERVATIONS: Identified were 403 drugs as substrates of DMP. CBD-drug 
+interactions were reported for 53/403 substrates in humans (n = 25), in vivo 
+(n = 13) or in vitro (n = 15). In 31/53 substrates, CBD induced an increase, in 
+1/53 a decrease, in 4/53 no change in the substrate level. For 5/53 substrates, 
+the results were controversial, and in 12/53 no substrate levels were reported. 
+Among the 30 most frequently prescribed drugs in Germany were 67% substrates of 
+DMP and among the 50 most frequently prescribed drugs in the USA 68%.
+RELEVANCE AND CONCLUSIONS: There is an urgent need for pharmacologic studies on 
+CBD-drug interactions. Patients should be educated on the potential risk and 
+awareness should be increased among physicians. Regulatory authorities should 
+become aware of the problem and start an initiative on an international level to 
+increase the safety of CBD.
+
+Copyright © 2023 European Federation of Internal Medicine. Published by Elsevier 
+B.V. All rights reserved.
+
+DOI: 10.1016/j.ejim.2023.07.029
+PMID: 37541924 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of Competing Interest No conflicts 
+of interest, no disclosures for both authors

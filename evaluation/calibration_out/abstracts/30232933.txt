@@ -1,0 +1,67 @@
+1. Ther Adv Respir Dis. 2018 Jan-Dec;12:1753466618796987. doi: 
+10.1177/1753466618796987.
+
+Non-interventional study of the safety and effectiveness of fluticasone 
+propionate/formoterol fumarate in real-world asthma management.
+
+Backer V(1), Ellery A(2), Borzova S(3), Lane S(4), Kleiberova M(5), Bengtsson 
+P(6), Tomala T(7), Basset-Stheme D(8), Bennett C(9), Lindner D(10), Meiners 
+A(10), Overend T(11).
+
+Author information:
+(1)Department of Respiratory Medicine, Bispebjerg University Hospital, 
+Copenhagen, Denmark.
+(2)Cape Cornwall Surgery, Penzance, Cornwall, UK St. Just.
+(3)FELICEM, s.r.o., Michalovce, Slovakia.
+(4)Professorial Respiratory Centre, Tallaght Hospital, Dublin, Ireland.
+(5)ALERGO Kleiberova, s.r.o., Rychnov nad Kneznou, Czech Republic.
+(6)Kvartersakuten Morby Centrum, Danderyd, Sweden.
+(7)Svelvik legesenter, Svelvik, Norway.
+(8)Allergology Practice, Valence, France.
+(9)Mundipharma Research Limited, Cambridge Science Park, Milton Rd, Cambridge, 
+CB4 0GW UK.
+(10)Mundipharma Research GmbH and Co. KG, Limburg, Germany.
+(11)Mundipharma Research Limited, Cambridge, UK.
+
+INTRODUCTION: In recognition of the value of long-term real-world data, a 
+postauthorization safety study of the inhaled corticosteroid (ICS) fluticasone 
+propionate and long-acting β2-agonist (LABA) formoterol fumarate 
+(fluticasone/formoterol; Flutiform®) was conducted.
+METHODS: This was a 12-month observational study of outpatients with asthma aged 
+⩾ 12 years in eight European countries. Patients were prescribed 
+fluticasone/formoterol according to the licensed indication, and independently 
+of their subsequent enrolment in the study. They were then treated according to 
+local standard practice. The study objectives were to evaluate the safety and 
+effectiveness of fluticasone/formoterol under real-world conditions.
+RESULTS: The safety population for this study comprised 2539 patients (mean age 
+47.7 years; 94.3% aged ⩾ 18 years; 63.4% female). Most patients (1538/2539, 
+60.6%) had switched to fluticasone/formoterol from another ICS/LABA, primarily 
+due to lack of efficacy (1150/2539, 45.3%). Three quarters (77.4%) of patients 
+were treated for 12 months, and 80.6% continued fluticasone/formoterol treatment 
+after the study. Adverse events (AEs) occurred in 60.0% patients, and 10.2% had 
+AEs considered possibly related to fluticasone/formoterol [most commonly asthma 
+exacerbation (2.0% patients), dysphonia (1.8%) and cough (1.1%)]. Thirty-six 
+severe AEs, but no serious AEs, were considered possibly related to 
+fluticasone/formoterol. The proportion of patients with controlled asthma (based 
+on Asthma Control Test score ⩾ 20) increased from 29.4% at baseline to 67.4% at 
+study end (last observation carried forward). The proportion of patients 
+experiencing at least one severe exacerbation decreased from 35.8% in the year 
+prior to enrolment to 9.8% during the study. Improvements from baseline to study 
+end were also observed in Asthma Quality of Life scores and physician/patient 
+reports of satisfaction with treatment.
+CONCLUSION: In this real-world postauthorization safety study, 
+fluticasone/formoterol demonstrated a safety profile consistent with that seen 
+in controlled clinical trials, with effectiveness in improving asthma control.
+
+DOI: 10.1177/1753466618796987
+PMCID: PMC6149027
+PMID: 30232933 [Indexed for MEDLINE]
+
+Conflict of interest statement: Conflict of interest statement: CB is an 
+employee of Mundipharma Research Limited. TO was an employee of Mundipharma 
+Research Limited at the time this study was conducted. DL was a contractor of 
+Mundipharma Research GmbH & Co. KG at the time this study was conducted. AM is 
+currently a consultant for Mundipharma Research GmbH & Co. KG. VB has received a 
+patient fee corresponding to the number of patients included by the study 
+sponsor. PB received grants from Mundipharma during the conduct of the study. 
+AE, SB, SL, MK, TT, and DBS report that they have nothing to disclose.

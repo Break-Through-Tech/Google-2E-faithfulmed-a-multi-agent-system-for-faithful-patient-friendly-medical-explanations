@@ -1,0 +1,850 @@
+{
+  "id": "742",
+  "note": "PREOPERATIVE DIAGNOSES,1. Dyspnea on exertion with abnormal stress echocardiography.,2. Frequent PVCs.,3. Metabolic syndrome.,POSTOPERATIVE DIAGNOSES,1. A 50% distal left main and two-vessel coronary artery disease with normal left ventricular systolic function.,2. Frequent PVCs.,3. Metabolic syndrome.,PROCEDURES,1. Left heart catheterization with left ventriculography.,2. Selective coronary angiography.,COMPLICATIONS: , None.,DESCRIPTION OF PROCEDURE: , After informed consent was obtained, the patient was brought to the Cardiac Catheterization Laboratory in fasting state. Both groins were prepped and draped in the usual sterile fashion. Xylocaine 1% was used as local anesthetic. Versed and fentanyl were used for conscious sedation. Next, a #6-French sheath was placed in the right femoral artery using modified Seldinger technique. Next, selective angiography of the left coronary artery was performed in multiple views using #6-French JL4 catheter. Next, selective angiography of the right coronary artery was performed in multiple views using #6-French 3DRC catheter. Next, a #6-French angle pigtail catheter was advanced into the left ventricle. The left ventricular pressure was then recorded. Left ventriculography was the performed using 36 mL of contrast injected over 3 seconds. The left heart pull back was then performed. The catheter was then removed.,Angiography of the right femoral artery was performed. Hemostasis was obtained by Angio-Seal closure device. The patient left the Cardiac Catheterization Laboratory in stable condition.,HEMODYNAMICS,1. LV pressure was 163/0 with end-diastolic pressure of 17. There was no significant gradient across the aortic valve.,2. Left ventriculography showed old inferior wall hypokinesis. Global left ventricular systolic function is normal. Estimated ejection fraction was 58%. There is no significant mitral regurgitation.,3. Significant coronary artery disease.,4. The left main is approximately 7 or 8 mm proximally. It trifurcates into left anterior descending artery, ramus intermedius artery, and left circumflex artery. The distal portion of the left main has an ulcerated excentric plaque, up to about 50% in severity.,5. The left anterior descending artery is around 4 mm proximally. It extends slightly beyond the apex into the inferior wall. It gives rises to several medium size diagonal branches as well as small to medium size multiple septal perforators. At the ostium of the left anterior descending artery, there was an eccentric plaque up to 70% to 80%, best seen in the shallow LAO with caudal angulation.,There was no other flow-limiting disease noted in the rest of the left anterior descending artery or its major branches.,The ramus intermedius artery is around 3 mm proximally, but shortly after its origin, it bifurcates into two medium size branches. There was no significant disease noted in the ramus intermedius artery however.,The left circumflex artery is around 2.5 mm proximally. It gave off a recurrent atrial branch and a small AV groove branch prior to terminating into a bifurcating medium size obtuse marginal branch. The mid to distal circumflex has a moderate disease, which is relatively diffuse up to about 40% to 50%.,The right coronary artery is around 4 mm in diameter. It gives off conus branch, two medium size acute marginal branches, relatively large posterior descending artery and a posterior lateral branch. In the mid portion of the right coronary artery at the origin of the first acute marginal branch, there is a relatively discrete stenosis of about 80% to 90%. Proximally, there is an area of eccentric plaque, but seem to be non-flow limiting, at best around 20% to 30%. Additionally, there is what appears to be like a shell-like lesion in the proximal segment of the right coronary artery as well. The posterior descending artery has an eccentric plaque of about 40% to 50% in its mid segment.,PLAN: ,Plan to consult cardiovascular surgery for consideration of coronary artery bypass surgery. Continue risk factor modification, aspirin, and beta blocker.",
+  "checks": {
+    "simplifier": {
+      "text": "You have dyspnea on exertion with abnormal stress echocardiography. You have frequent PVCs. You have metabolic syndrome, which is the name for a group of risk factors for heart disease, diabetes, and other health problems. You have a 50% distal left main and two-vessel coronary artery disease, which is a heart disease affecting the coronary arteries, the blood vessels that carry blood and oxygen to your heart muscle, with normal left ventricular systolic function. You have frequent PVCs. You have metabolic syndrome, which is the name for a group of risk factors for heart disease, diabetes, and other health problems. You had a left heart catheterization with left ventriculography. You had selective coronary angiography. None. Xylocaine 1% was used as local anesthetic. Versed and fentanyl were used for conscious sedation. Your LV pressure was 163/0 with end-diastolic pressure of 17. There was no significant gradient across the aortic valve. You had past old inferior wall hypokinesis. Your global left ventricular systolic function is normal. Your estimated ejection fraction was 58%. There is no significant mitral regurgitation, which happens when blood leaks backwards through the mitral valve to the chamber it came from. You have significant coronary artery disease, which affects the coronary arteries that carry blood and oxygen to your heart muscle. There was no other flow-limiting disease noted in the rest of the left anterior descending artery or its major branches. There was no significant disease noted in the ramus intermedius artery however. You have a plan to consult cardiovascular surgery for consideration of coronary artery bypass surgery, which creates a new path for blood to flow to your heart. You should continue risk factor modification, aspirin, and beta blocker.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have dyspnea on exertion with abnormal stress echocardiography.",
+            "label": "supported",
+            "evidence": "1. Dyspnea on exertion with abnormal stress echocardiography.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have frequent PVCs.",
+            "label": "supported",
+            "evidence": "2. Frequent PVCs.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have metabolic syndrome, which is the name for a group of risk factors for heart disease, diabetes, and other health problems.",
+            "label": "background",
+            "evidence": "Metabolic syndrome is the name for a group of risk factors for heart disease , diabetes , and other health problems.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a 50% distal left main and two-vessel coronary artery disease, which is a heart disease affecting the coronary arteries, the blood vessels that carry blood and oxygen to your heart muscle, with normal left ventricular systolic function.",
+            "label": "supported",
+            "evidence": "1. A 50% distal left main and two-vessel coronary artery disease with normal left ventricular systolic function.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have frequent PVCs.",
+            "label": "supported",
+            "evidence": "2. Frequent PVCs.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have metabolic syndrome, which is the name for a group of risk factors for heart disease, diabetes, and other health problems.",
+            "label": "background",
+            "evidence": "Metabolic syndrome is the name for a group of risk factors for heart disease , diabetes , and other health problems.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a left heart catheterization with left ventriculography.",
+            "label": "supported",
+            "evidence": "1. Left heart catheterization with left ventriculography.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had selective coronary angiography.",
+            "label": "supported",
+            "evidence": "2. Selective coronary angiography.",
+            "severity": "minor"
+          },
+          {
+            "claim": "None.",
+            "label": "supported",
+            "evidence": "COMPLICATIONS: , None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Xylocaine 1% was used as local anesthetic.",
+            "label": "supported",
+            "evidence": "Xylocaine 1% was used as local anesthetic.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Versed and fentanyl were used for conscious sedation.",
+            "label": "supported",
+            "evidence": "Versed and fentanyl were used for conscious sedation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your LV pressure was 163/0 with end-diastolic pressure of 17.",
+            "label": "supported",
+            "evidence": "1. LV pressure was 163/0 with end-diastolic pressure of 17.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no significant gradient across the aortic valve.",
+            "label": "supported",
+            "evidence": "There was no significant gradient across the aortic valve.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had past old inferior wall hypokinesis.",
+            "label": "supported",
+            "evidence": "Left ventriculography showed old inferior wall hypokinesis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your global left ventricular systolic function is normal.",
+            "label": "supported",
+            "evidence": "Global left ventricular systolic function is normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your estimated ejection fraction was 58%.",
+            "label": "supported",
+            "evidence": "Estimated ejection fraction was 58%.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no significant mitral regurgitation, which happens when blood leaks backwards through the mitral valve to the chamber it came from.",
+            "label": "background",
+            "evidence": "In some cases, blood may leak backwards through the valve to the chamber it came from. This is called backflow, or regurgitation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have significant coronary artery disease, which affects the coronary arteries that carry blood and oxygen to your heart muscle.",
+            "label": "background",
+            "evidence": "CAD affects the coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no other flow-limiting disease noted in the rest of the left anterior descending artery or its major branches.",
+            "label": "supported",
+            "evidence": "There was no other flow-limiting disease noted in the rest of the left anterior descending artery or its major branches.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no significant disease noted in the ramus intermedius artery however.",
+            "label": "supported",
+            "evidence": "There was no significant disease noted in the ramus intermedius artery however.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a plan to consult cardiovascular surgery for consideration of coronary artery bypass surgery, which creates a new path for blood to flow to your heart.",
+            "label": "background",
+            "evidence": "Coronary artery bypass surgery creates a new path for blood to flow to your heart.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You should continue risk factor modification, aspirin, and beta blocker.",
+            "label": "supported",
+            "evidence": "Continue risk factor modification, aspirin, and beta blocker.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 22,
+        "addition_count": 5,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You get short of breath when you move. Your stress echocardiography test is not normal. You have frequent PVCs. You have metabolic syndrome. This is the name for a group of risk factors for heart disease, diabetes, and other health problems. You have a 50% distal left main and two-vessel coronary artery disease. This is a heart disease that affects the coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle. Your left ventricular systolic function is normal. You have frequent PVCs. You have metabolic syndrome. This is the name for a group of risk factors for heart disease, diabetes, and other health problems. You had a left heart catheterization with left ventriculography. You had selective coronary angiography. None. Doctors used 1% Xylocaine as a local anesthetic. They used Versed and fentanyl for conscious sedation. Your LV pressure was 163/0. Your end-diastolic pressure was 17. There was no significant gradient across the aortic valve. You had past old inferior wall hypokinesis. Your global left ventricular systolic function is normal. Your estimated ejection fraction was 58%. There is no significant mitral regurgitation. This happens when blood leaks backwards through the mitral valve to the chamber it came from. You have significant coronary artery disease. This affects the coronary arteries that carry blood and oxygen to your heart muscle. There was no other flow-limiting disease noted in the rest of the left anterior descending artery or its major branches. There was no significant disease noted in the ramus intermedius artery however. You have a plan to consult cardiovascular surgery for consideration of coronary artery bypass surgery. This creates a new path for blood to flow to your heart. You should continue risk factor modification, aspirin, and beta blocker.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You get short of breath when you move.",
+            "label": "supported",
+            "evidence": "Dyspnea on exertion with abnormal stress echocardiography.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your stress echocardiography test is not normal.",
+            "label": "supported",
+            "evidence": "Dyspnea on exertion with abnormal stress echocardiography.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have frequent PVCs.",
+            "label": "supported",
+            "evidence": "Frequent PVCs.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have metabolic syndrome.",
+            "label": "supported",
+            "evidence": "Metabolic syndrome.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is the name for a group of risk factors for heart disease, diabetes, and other health problems.",
+            "label": "background",
+            "evidence": "Metabolic syndrome is the name for a group of risk factors for heart disease , diabetes , and other health problems.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a 50% distal left main and two-vessel coronary artery disease.",
+            "label": "supported",
+            "evidence": "A 50% distal left main and two-vessel coronary artery disease with normal left ventricular systolic function.",
+            "severity": "major"
+          },
+          {
+            "claim": "This is a heart disease that affects the coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle.",
+            "label": "background",
+            "evidence": "CAD affects the coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your left ventricular systolic function is normal.",
+            "label": "supported",
+            "evidence": "normal left ventricular systolic function.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have frequent PVCs.",
+            "label": "supported",
+            "evidence": "Frequent PVCs.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have metabolic syndrome.",
+            "label": "supported",
+            "evidence": "Metabolic syndrome.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is the name for a group of risk factors for heart disease, diabetes, and other health problems.",
+            "label": "background",
+            "evidence": "Metabolic syndrome is the name for a group of risk factors for heart disease , diabetes , and other health problems.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a left heart catheterization with left ventriculography.",
+            "label": "supported",
+            "evidence": "Left heart catheterization with left ventriculography.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had selective coronary angiography.",
+            "label": "supported",
+            "evidence": "Selective coronary angiography.",
+            "severity": "minor"
+          },
+          {
+            "claim": "None.",
+            "label": "supported",
+            "evidence": "COMPLICATIONS: , None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Doctors used 1% Xylocaine as a local anesthetic.",
+            "label": "supported",
+            "evidence": "Xylocaine 1% was used as local anesthetic.",
+            "severity": "minor"
+          },
+          {
+            "claim": "They used Versed and fentanyl for conscious sedation.",
+            "label": "supported",
+            "evidence": "Versed and fentanyl were used for conscious sedation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your LV pressure was 163/0.",
+            "label": "supported",
+            "evidence": "LV pressure was 163/0",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your end-diastolic pressure was 17.",
+            "label": "supported",
+            "evidence": "end-diastolic pressure of 17.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no significant gradient across the aortic valve.",
+            "label": "supported",
+            "evidence": "There was no significant gradient across the aortic valve.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had past old inferior wall hypokinesis.",
+            "label": "supported",
+            "evidence": "old inferior wall hypokinesis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your global left ventricular systolic function is normal.",
+            "label": "supported",
+            "evidence": "Global left ventricular systolic function is normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your estimated ejection fraction was 58%.",
+            "label": "supported",
+            "evidence": "Estimated ejection fraction was 58%.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no significant mitral regurgitation.",
+            "label": "supported",
+            "evidence": "There is no significant mitral regurgitation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This happens when blood leaks backwards through the mitral valve to the chamber it came from.",
+            "label": "background",
+            "evidence": "blood may leak backwards through the valve to the chamber it came from.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have significant coronary artery disease.",
+            "label": "supported",
+            "evidence": "Significant coronary artery disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This affects the coronary arteries that carry blood and oxygen to your heart muscle.",
+            "label": "background",
+            "evidence": "CAD affects the coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no other flow-limiting disease noted in the rest of the left anterior descending artery or its major branches.",
+            "label": "supported",
+            "evidence": "There was no other flow-limiting disease noted in the rest of the left anterior descending artery or its major branches.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no significant disease noted in the ramus intermedius artery however.",
+            "label": "supported",
+            "evidence": "There was no significant disease noted in the ramus intermedius artery however.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a plan to consult cardiovascular surgery for consideration of coronary artery bypass surgery.",
+            "label": "supported",
+            "evidence": "Plan to consult cardiovascular surgery for consideration of coronary artery bypass surgery.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This creates a new path for blood to flow to your heart.",
+            "label": "background",
+            "evidence": "Coronary artery bypass surgery creates a new path for blood to flow to your heart.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You should continue risk factor modification, aspirin, and beta blocker.",
+            "label": "supported",
+            "evidence": "Continue risk factor modification, aspirin, and beta blocker.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 22,
+        "addition_count": 6,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "Before the procedure, the patient had shortness of breath with activity and abnormal heart stress test results, frequent early heartbeats (called PVCs), and metabolic syndrome (a group of health conditions that raise the risk of heart disease). \n\nAfter the procedure, the final findings were:\n1. Blockages in the heart arteries, specifically a 50% narrowing in the lower part of the main left heart artery and disease in two other heart vessels. The heart was still pumping normally overall.\n2. Frequent early heartbeats (PVCs).\n3. Metabolic syndrome.\n\n**What was done:**\nThe patient had a left heart catheterization (a procedure to check the inside of the heart and its blood vessels). After numbing the groin area and giving medicine to help the patient relax, a small tube was placed in the right groin artery. Special tubes (catheters) were guided to the heart to take X-ray pictures of the heart's main pumping chamber and the blood vessels (coronary arteries) using contrast dye. Pressures inside the heart were also measured. \n\nThe procedure had no complications. Afterward, the tube in the artery was closed with a special device (Angio-Seal), and the patient left the lab in stable condition.\n\n**Detailed measurements and findings from the procedure:**\n* **Heart pressures:** The main heart pumping chamber pressure was 163/0, with an end-diastolic pressure of 17. There was no major pressure difference across the aortic valve.\n* **Pumping function:** Pictures of the main heart chamber showed an older area of weak movement in the bottom wall, but overall squeezing function is normal with an estimated ejection fraction (pumping efficiency) of 58%. There was no significant leaking of the mitral valve.\n* **Left main artery:** Has a 50% narrowing (plaque with an ulcer) in the lower part.\n* **Left front heart artery (LAD):** Has a 70% to 80% narrowing at the beginning part, but no other major blockages in the rest of this artery or its branches.\n* **Middle branch artery (ramus intermedius):** No significant disease.\n* **Left side heart artery (circumflex):** Has moderate, widespread disease of about 40% to 50% in the middle to lower parts.\n* **Right heart artery (RCA):** Has an 80% to 90% strict narrowing in the middle part, a mild 20% to 30% plaque near the beginning, a shell-like lesion near the beginning, and a 40% to 50% plaque in the middle of its branch (posterior descending artery).\n\n**Plan:**\n* Consult a heart surgeon (cardiovascular surgery) to see if coronary artery bypass surgery is needed.\n* Continue working on heart risk factors.\n* Continue taking aspirin and beta-blocker medications.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Before the procedure, the patient had shortness of breath with activity and abnormal heart stress test results, frequent early heartbeats (called PVCs), and metabolic syndrome (a group of health conditions that raise the risk of heart disease).",
+            "label": "supported",
+            "evidence": "Dyspnea on exertion with abnormal stress echocardiography.,2. Frequent PVCs.,3. Metabolic syndrome.",
+            "severity": "minor"
+          },
+          {
+            "claim": "After the procedure, the final findings were: 1. Blockages in the heart arteries, specifically a 50% narrowing in the lower part of the main left heart artery and disease in two other heart vessels. The heart was still pumping normally overall.",
+            "label": "supported",
+            "evidence": "A 50% distal left main and two-vessel coronary artery disease with normal left ventricular systolic function.",
+            "severity": "minor"
+          },
+          {
+            "claim": "2. Frequent early heartbeats (PVCs).",
+            "label": "supported",
+            "evidence": "Frequent PVCs.",
+            "severity": "minor"
+          },
+          {
+            "claim": "3. Metabolic syndrome.",
+            "label": "supported",
+            "evidence": "Metabolic syndrome.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient had a left heart catheterization (a procedure to check the inside of the heart and its blood vessels).",
+            "label": "supported",
+            "evidence": "Left heart catheterization with left ventriculography.",
+            "severity": "minor"
+          },
+          {
+            "claim": "After numbing the groin area and giving medicine to help the patient relax, a small tube was placed in the right groin artery.",
+            "label": "supported",
+            "evidence": "Xylocaine 1% was used as local anesthetic. Versed and fentanyl were used for conscious sedation. Next, a #6-French sheath was placed in the right femoral artery",
+            "severity": "minor"
+          },
+          {
+            "claim": "Special tubes (catheters) were guided to the heart to take X-ray pictures of the heart's main pumping chamber and the blood vessels (coronary arteries) using contrast dye.",
+            "label": "supported",
+            "evidence": "selective angiography of the left coronary artery was performed... selective angiography of the right coronary artery was performed... Left ventriculography was the performed using 36 mL of contrast injected over 3 seconds.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Pressures inside the heart were also measured.",
+            "label": "supported",
+            "evidence": "The left ventricular pressure was then recorded.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The procedure had no complications.",
+            "label": "unsupported",
+            "evidence": "COMPLICATIONS: None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Afterward, the tube in the artery was closed with a special device (Angio-Seal), and the patient left the lab in stable condition.",
+            "label": "supported",
+            "evidence": "Hemostasis was obtained by Angio-Seal closure device. The patient left the Cardiac Catheterization Laboratory in stable condition.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The main heart pumping chamber pressure was 163/0, with an end-diastolic pressure of 17.",
+            "label": "supported",
+            "evidence": "LV pressure was 163/0 with end-diastolic pressure of 17.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no major pressure difference across the aortic valve.",
+            "label": "supported",
+            "evidence": "There was no significant gradient across the aortic valve.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Pictures of the main heart chamber showed an older area of weak movement in the bottom wall, but overall squeezing function is normal with an estimated ejection fraction (pumping efficiency) of 58%.",
+            "label": "supported",
+            "evidence": "Left ventriculography showed old inferior wall hypokinesis. Global left ventricular systolic function is normal. Estimated ejection fraction was 58%.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no significant leaking of the mitral valve.",
+            "label": "supported",
+            "evidence": "There is no significant mitral regurgitation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Has a 50% narrowing (plaque with an ulcer) in the lower part.",
+            "label": "supported",
+            "evidence": "The distal portion of the left main has an ulcerated excentric plaque, up to about 50% in severity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Has a 70% to 80% narrowing at the beginning part, but no other major blockages in the rest of this artery or its branches.",
+            "label": "supported",
+            "evidence": "At the ostium of the left anterior descending artery, there was an eccentric plaque up to 70% to 80%... There was no other flow-limiting disease noted in the rest of the left anterior descending artery or its major branches.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No significant disease.",
+            "label": "supported",
+            "evidence": "There was no significant disease noted in the ramus intermedius artery however.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Has moderate, widespread disease of about 40% to 50% in the middle to lower parts.",
+            "label": "supported",
+            "evidence": "The mid to distal circumflex has a moderate disease, which is relatively diffuse up to about 40% to 50%.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Has an 80% to 90% strict narrowing in the middle part, a mild 20% to 30% plaque near the beginning, a shell-like lesion near the beginning, and a 40% to 50% plaque in the middle of its branch (posterior descending artery).",
+            "label": "supported",
+            "evidence": "In the mid portion of the right coronary artery at the origin of the first acute marginal branch, there is a relatively discrete stenosis of about 80% to 90%. Proximally, there is an area of eccentric plaque... around 20% to 30%. Additionally, there is what appears to be like a shell-like lesion... The posterior descending artery has an eccentric plaque of about 40% to 50% in its mid segment.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Consult a heart surgeon (cardiovascular surgery) to see if coronary artery bypass surgery is needed.",
+            "label": "supported",
+            "evidence": "Plan to consult cardiovascular surgery for consideration of coronary artery bypass surgery.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Continue working on heart risk factors.",
+            "label": "supported",
+            "evidence": "Continue risk factor modification",
+            "severity": "minor"
+          },
+          {
+            "claim": "Continue taking aspirin and beta-blocker medications.",
+            "label": "supported",
+            "evidence": "aspirin, and beta blocker.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9545454545454546,
+        "omission_count": 0,
+        "total_facts": 22,
+        "addition_count": 1,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "ConnectError: [Errno 8] nodename nor servname provided, or not known | cause: ConnectError(gaierror(8, 'nodename nor servname provided, or not known'))",
+  "atoms": [
+    {
+      "text": "Dyspnea on exertion with abnormal stress echocardiography",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Dyspnea on exertion with abnormal stress echocardiography",
+      "fact_id": "F001",
+      "char_start": 26,
+      "char_end": 83
+    },
+    {
+      "text": "Frequent PVCs",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Frequent PVCs",
+      "fact_id": "F002",
+      "char_start": 88,
+      "char_end": 101
+    },
+    {
+      "text": "Metabolic syndrome",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Metabolic syndrome",
+      "fact_id": "F003",
+      "char_start": 106,
+      "char_end": 124
+    },
+    {
+      "text": "A 50% distal left main and two-vessel coronary artery disease with normal left ventricular systolic function",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "A 50% distal left main and two-vessel coronary artery disease with normal left ventricular systolic function",
+      "fact_id": "F004",
+      "char_start": 153,
+      "char_end": 261
+    },
+    {
+      "text": "Frequent PVCs",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Frequent PVCs",
+      "fact_id": "F005",
+      "char_start": 266,
+      "char_end": 279
+    },
+    {
+      "text": "Metabolic syndrome",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Metabolic syndrome",
+      "fact_id": "F006",
+      "char_start": 284,
+      "char_end": 302
+    },
+    {
+      "text": "Left heart catheterization with left ventriculography",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Left heart catheterization with left ventriculography",
+      "fact_id": "F007",
+      "char_start": 318,
+      "char_end": 371
+    },
+    {
+      "text": "Selective coronary angiography",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Selective coronary angiography",
+      "fact_id": "F008",
+      "char_start": 376,
+      "char_end": 406
+    },
+    {
+      "text": "None",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "None",
+      "fact_id": "F009",
+      "char_start": 425,
+      "char_end": 429
+    },
+    {
+      "text": "Xylocaine 1% was used as local anesthetic",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Xylocaine 1% was used as local anesthetic",
+      "fact_id": "F010",
+      "char_start": 646,
+      "char_end": 687
+    },
+    {
+      "text": "Versed and fentanyl were used for conscious sedation",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Versed and fentanyl were used for conscious sedation",
+      "fact_id": "F011",
+      "char_start": 689,
+      "char_end": 741
+    },
+    {
+      "text": "LV pressure was 163/0 with end-diastolic pressure of 17",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "LV pressure was 163/0 with end-diastolic pressure of 17",
+      "fact_id": "F012",
+      "char_start": 1576,
+      "char_end": 1631
+    },
+    {
+      "text": "There was no significant gradient across the aortic valve",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "There was no significant gradient across the aortic valve",
+      "fact_id": "F013",
+      "char_start": 1633,
+      "char_end": 1690
+    },
+    {
+      "text": "old inferior wall hypokinesis",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "old inferior wall hypokinesis",
+      "fact_id": "F014",
+      "char_start": 1724,
+      "char_end": 1753
+    },
+    {
+      "text": "Global left ventricular systolic function is normal",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Global left ventricular systolic function is normal",
+      "fact_id": "F015",
+      "char_start": 1755,
+      "char_end": 1806
+    },
+    {
+      "text": "Estimated ejection fraction was 58%",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Estimated ejection fraction was 58%",
+      "fact_id": "F016",
+      "char_start": 1808,
+      "char_end": 1843
+    },
+    {
+      "text": "There is no significant mitral regurgitation",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "There is no significant mitral regurgitation",
+      "fact_id": "F017",
+      "char_start": 1845,
+      "char_end": 1889
+    },
+    {
+      "text": "Significant coronary artery disease",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Significant coronary artery disease",
+      "fact_id": "F018",
+      "char_start": 1894,
+      "char_end": 1929
+    },
+    {
+      "text": "There was no other flow-limiting disease noted in the rest of the left anterior descending artery or its major branches",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "There was no other flow-limiting disease noted in the rest of the left anterior descending artery or its major branches",
+      "fact_id": "F019",
+      "char_start": 2592,
+      "char_end": 2711
+    },
+    {
+      "text": "There was no significant disease noted in the ramus intermedius artery however",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "There was no significant disease noted in the ramus intermedius artery however",
+      "fact_id": "F020",
+      "char_start": 2844,
+      "char_end": 2922
+    },
+    {
+      "text": "Plan to consult cardiovascular surgery for consideration of coronary artery bypass surgery",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "Plan to consult cardiovascular surgery for consideration of coronary artery bypass surgery",
+      "fact_id": "F021",
+      "char_start": 3929,
+      "char_end": 4019
+    },
+    {
+      "text": "Continue risk factor modification, aspirin, and beta blocker",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "Continue risk factor modification, aspirin, and beta blocker",
+      "fact_id": "F022",
+      "char_start": 4021,
+      "char_end": 4081
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have dyspnea on exertion with abnormal stress echocardiography. You have frequent PVCs. You have metabolic syndrome, which is the name for a group of risk factors for heart disease, diabetes, and other health problems. You have a 50% distal left main and two-vessel coronary artery disease, which is a heart disease affecting the coronary arteries, the blood vessels that carry blood and oxygen to your heart muscle, with normal left ventricular systolic function. You have frequent PVCs. You have metabolic syndrome, which is the name for a group of risk factors for heart disease, diabetes, and other health problems. You had a left heart catheterization with left ventriculography. You had selective coronary angiography. None. Xylocaine 1% was used as local anesthetic. Versed and fentanyl were used for conscious sedation. Your LV pressure was 163/0 with end-diastolic pressure of 17. There was no significant gradient across the aortic valve. You had past old inferior wall hypokinesis. Your global left ventricular systolic function is normal. Your estimated ejection fraction was 58%. There is no significant mitral regurgitation, which happens when blood leaks backwards through the mitral valve to the chamber it came from. You have significant coronary artery disease, which affects the coronary arteries that carry blood and oxygen to your heart muscle. There was no other flow-limiting disease noted in the rest of the left anterior descending artery or its major branches. There was no significant disease noted in the ramus intermedius artery however. You have a plan to consult cardiovascular surgery for consideration of coronary artery bypass surgery, which creates a new path for blood to flow to your heart. You should continue risk factor modification, aspirin, and beta blocker.",
+    "source_metadata": [
+      {
+        "title": "Metabolic Syndrome",
+        "url": "https://medlineplus.gov/metabolicsyndrome.html",
+        "section": "topic-summary",
+        "text": "What is metabolic syndrome? Metabolic syndrome is the name for a group of risk factors for heart disease , diabetes , and other health problems. You can have just one risk factor, but people often have several of them together. When you have at least three of them, it is called metabolic syndrome. These risk factors include: A large waistline, also called abdominal obesity or \"having an apple shape.\" Too much fat around the stomach is a greater risk factor for heart disease than too much fat in other parts of the body. Having a high triglyceride level. Triglycerides are a type of fat found in the blood. Having a low HDL cholesterol level . HDL is sometimes called the \"good\" cholesterol because it helps remove cholesterol from your arteries. Having high blood pressure . If your blood pressure stays high over time, it can damage your heart and lead to other health problems. Having a high fasting blood sugar . Mildly high blood sugar may be an early sign of diabetes. The more factors you have, the higher your risk for heart disease, diabetes, and stroke is. What causes metabolic syndrome?"
+      },
+      {
+        "title": "Metabolic Syndrome",
+        "url": "https://medlineplus.gov/metabolicsyndrome.html",
+        "section": "topic-summary",
+        "text": "Metabolic syndrome has several causes that act together: Overweight and obesity An inactive lifestyle Insulin resistance, a condition in which the body can't use insulin properly. Insulin is a hormone that helps move blood sugar into your cells to give them energy. Insulin resistance can lead to high blood sugar levels. Age - your risk goes up as get older Genetics - ethnicity and family history People who have metabolic syndrome often also have excessive blood clotting and inflammation throughout the body. Researchers don't know whether these conditions cause metabolic syndrome or worsen it. Who is at risk for metabolic syndrome? The most important risk factors for metabolic syndrome are: Abdominal obesity (a large waistline) An inactive lifestyle Insulin resistance There are certain groups of people who have an increased risk of metabolic syndrome: Some racial and ethnic groups. Mexican Americans have the highest rate of metabolic syndrome, followed by White and Black people."
+      },
+      {
+        "title": "Metabolic Syndrome",
+        "url": "https://medlineplus.gov/metabolicsyndrome.html",
+        "section": "topic-summary",
+        "text": "People who have diabetes People who have a sibling or parent who has diabetes Women with polycystic ovary syndrome (PCOS) People who take medicines that cause weight gain or changes in blood pressure, blood cholesterol, and blood sugar levels What are the symptoms of metabolic syndrome? Most of the metabolic risk factors have no obvious signs or symptoms, except for a large waistline. How is metabolic syndrome diagnosed? Your health care provider will diagnose metabolic syndrome based on the results of a physical exam and blood tests. You must have at least three of the risk factors to be diagnosed with metabolic syndrome: A large waistline , which means a waist measurement of 35 inches or more for women 40 inches or more for men A high triglyceride level , which is 150 mg/dL or higher A low HDL cholesterol level , which is Less than 50 mg/dL for women Less than 40 mg/dL for men High blood pressure , which is a reading of 130/85 mmHg or higher. A high fasting blood sugar , which is 100 mg/dL or higher What are the treatments for metabolic syndrome?"
+      },
+      {
+        "title": "Coronary Artery Disease",
+        "url": "https://medlineplus.gov/coronaryarterydisease.html",
+        "section": "topic-summary",
+        "text": "What is coronary artery disease? Coronary artery disease (CAD) is the most common type of heart disease in the United States and a leading cause of death for both men and women. CAD affects the coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle. When these arteries are damaged or diseased, your heart does not get the blood it needs. What causes coronary artery disease? CAD develops slowly over time when plaque builds up inside your coronary arteries. Plaque is a waxy, sticky substance made of fat, cholesterol , calcium , and other materials found in your blood. This buildup is called atherosclerosis . As plaque grows, it narrows the arteries and reduces blood flow to your heart muscle. Over time, this can partly or fully block the flow of blood and oxygen your heart needs to work properly. What are the types of coronary artery disease? Obstructive CAD is when a large coronary artery is narrowed by 50% or more, significantly reducing blood flow. Nonobstructive CAD is when a large coronary artery is narrowed by less than 50%."
+      },
+      {
+        "title": "Coronary Artery Disease",
+        "url": "https://medlineplus.gov/coronaryarterydisease.html",
+        "section": "topic-summary",
+        "text": "Coronary microvascular disease affects the heart's tiny blood vessels. Damage to the walls of these small vessels reduces blood flow to your heart. This type is more common in women. Who is more likely to have coronary artery disease? You may be more likely to develop CAD if you: Eat a diet high in saturated fat Smoke or use tobacco products Are not physically active Are overweight or have obesity Have high blood pressure , high cholesterol , or high blood glucose ( diabetes ) Have a family history of heart disease, especially in a parent or sibling who had it before age 50 Are getting older, especially men, who tend to develop CAD earlier in life than women Your health care provider may use a risk calculator to estimate your chance of having a heart attack or stroke in the next 10 years. Talk with your provider about your personal risk. What are symptoms of coronary artery disease? Symptoms of CAD vary from person to person. Some people have no symptoms at all."
+      },
+      {
+        "title": "Coronary Artery Disease",
+        "url": "https://medlineplus.gov/coronaryarterydisease.html",
+        "section": "topic-summary",
+        "text": "Others do not know they have CAD until they have a heart attack or their heart suddenly stops beating ( cardiac arrest ). When symptoms do occur, they may include: Chest pain , pressure, tightness, or discomfort that may spread to your neck, jaw, shoulder or arm Shortness of breath Feeling unusually fatigued These symptoms may start or get worse when you are active or under stress and may go away with rest. They can also get worse over time as plaque continues to build up. Get emergency help right away if you have chest pain or discomfort that does not go away or happens while you are resting. This may be a sign of a heart attack. Call 911. What other problems does coronary artery disease cause?"
+      },
+      {
+        "title": "Mitral Valve Prolapse",
+        "url": "https://medlineplus.gov/mitralvalveprolapse.html",
+        "section": "topic-summary",
+        "text": "What is the mitral valve? The mitral valve is one of the four valves in your heart. Heart valves have flaps that open and close. The flaps make sure that blood flows in the right direction through your heart and to the rest of your body. When your heart beats, the flaps open to let blood through. Between heartbeats, they close to stop the blood from flowing backwards. The mitral valve opens to let blood flow from your heart's upper left chamber to the lower left chamber. When the lower left chamber contracts (squeezes) to pump blood to your body, the mitral valve closes tightly to keep any blood from flowing backwards. What is mitral valve prolapse (MVP)? Mitral valve prolapse (MVP) happens when the flaps of the mitral valve become floppy and don't close tightly. In some cases, blood may leak backwards through the valve to the chamber it came from. This is called backflow, or regurgitation. When there is a lot of mitral valve backflow, the heart can't push enough blood out to the body. But most people who have MVP don't have any backflow."
+      },
+      {
+        "title": "Coronary Artery Bypass Surgery",
+        "url": "https://medlineplus.gov/coronaryarterybypasssurgery.html",
+        "section": "topic-summary",
+        "text": "What is coronary artery bypass surgery? Coronary artery bypass surgery creates a new path for blood to flow to your heart. This surgery is sometimes called a coronary artery bypass graft (CABG) or heart bypass. It's the most common heart surgery in adults. You may need this surgery if you have a blocked or partially blocked artery in your heart. This surgery is often used to treat coronary artery disease (CAD). Your coronary arteries supply blood to your heart. If you have coronary artery disease, a sticky material called plaque builds up in your coronary arteries. This can cause them to harden and narrow. When this happens, some parts of your heart don't get enough blood. Before recommending surgery, your health care provider may try other treatments. These could include lifestyle changes , medicines, or angioplasty , a procedure to open your arteries. If these treatments don't help, you may need coronary artery bypass surgery. Who might benefit from coronary artery bypass surgery? Your provider may recommend surgery if you have obstructive coronary artery disease to help lower your risk of a heart attack ."
+      },
+      {
+        "title": "Coronary Artery Bypass Surgery",
+        "url": "https://medlineplus.gov/coronaryarterybypasssurgery.html",
+        "section": "topic-summary",
+        "text": "They will consider your overall health before deciding if surgery is your best option. You may benefit from surgery if you have: Coronary heart disease with angina (chest pain) Diabetes Multiple blocked coronary arteries Serious heart failure You might need emergency coronary artery bypass surgery to treat a severe heart attack. What happens during coronary artery bypass surgery? During surgery, the surgeon takes healthy blood vessels from another part of your body. These blood vessels are attached to blood vessels above and below the blocked artery to let blood bypass (get around) the blockage. You might need more than one bypass if you have a few blocked arteries. Methods to perform coronary artery bypass surgery include: Traditional CABG. The chest is cut open to reach the heart. A machine pumps blood through your body during the surgery. This is the most common type of CABG surgery. Off-pump CABG. The chest is cut open to reach the heart. A machine for pumping blood is not used. Minimally invasive CABG methods. Small cuts are made in the chest. A machine for pumping blood is not used. Robotic-assisted surgery."
+      },
+      {
+        "title": "Coronary Artery Bypass Surgery",
+        "url": "https://medlineplus.gov/coronaryarterybypasssurgery.html",
+        "section": "topic-summary",
+        "text": "This is a type of minimally invasive surgery. The surgeon uses a computer to control tools on the arms of a robot. A machine for pumping blood may be used. Are there any risks from coronary artery bypass surgery? Like all surgery, CABG has risks even though the results are often excellent. The risks can include: Arrhythmia Bleeding Heart attack Infection Kidney failure Stroke After coronary artery bypass surgery, many people remain symptom-free for years. You may need surgery again if blockages form in the grafted arteries or veins. Or if blockages happen in arteries that weren't blocked before. Lifestyle changes and medicines may help stop your arteries from becoming clogged again. NIH: National Heart, Lung, and Blood Institute"
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016",
+      "F017",
+      "F018",
+      "F019",
+      "F020",
+      "F021",
+      "F022"
+    ],
+    "review_warnings": [
+      "F001: 'dyspnea on exertion' had no reference block and was paraphrased.",
+      "F001: 'stress echocardiography' had no reference block and was paraphrased.",
+      "F002: 'PVCs' had no reference block and was paraphrased.",
+      "F004: 'distal left main' had no reference block and was paraphrased.",
+      "F004: 'two-vessel' had no reference block and was paraphrased.",
+      "F004: 'left ventricular systolic function' had no reference block and was paraphrased.",
+      "F005: 'PVCs' had no reference block and was paraphrased.",
+      "F007: 'left heart catheterization' had no reference block and was paraphrased.",
+      "F007: 'left ventriculography' had no reference block and was paraphrased.",
+      "F008: 'selective coronary angiography' had no reference block and was paraphrased.",
+      "F010: 'Xylocaine 1%' had no reference block and was paraphrased.",
+      "F010: 'local anesthetic' had no reference block and was paraphrased.",
+      "F011: 'Versed' had no reference block and was paraphrased.",
+      "F011: 'fentanyl' had no reference block and was paraphrased.",
+      "F011: 'conscious sedation' had no reference block and was paraphrased.",
+      "F012: 'LV pressure' had no reference block and was paraphrased.",
+      "F012: 'end-diastolic pressure' had no reference block and was paraphrased.",
+      "F013: 'gradient' had no reference block and was paraphrased.",
+      "F013: 'aortic valve' had no reference block and was paraphrased.",
+      "F014: 'old inferior wall hypokinesis' had no reference block and was paraphrased.",
+      "F015: 'global left ventricular systolic function' had no reference block and was paraphrased.",
+      "F016: 'estimated ejection fraction' had no reference block and was paraphrased.",
+      "F017: 'mitral regurgitation' had no reference block and was paraphrased.",
+      "F019: 'flow-limiting disease' had no reference block and was paraphrased.",
+      "F019: 'left anterior descending artery' had no reference block and was paraphrased.",
+      "F020: 'ramus intermedius artery' had no reference block and was paraphrased.",
+      "F021: 'cardiovascular surgery' had no reference block and was paraphrased.",
+      "F022: 'risk factor modification' had no reference block and was paraphrased.",
+      "F022: 'aspirin' had no reference block and was paraphrased.",
+      "F022: 'beta blocker' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You get short of breath when you move. Your stress echocardiography test is not normal. You have frequent PVCs. You have metabolic syndrome. This is the name for a group of risk factors for heart disease, diabetes, and other health problems. You have a 50% distal left main and two-vessel coronary artery disease. This is a heart disease that affects the coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle. Your left ventricular systolic function is normal. You have frequent PVCs. You have metabolic syndrome. This is the name for a group of risk factors for heart disease, diabetes, and other health problems. You had a left heart catheterization with left ventriculography. You had selective coronary angiography. None. Doctors used 1% Xylocaine as a local anesthetic. They used Versed and fentanyl for conscious sedation. Your LV pressure was 163/0. Your end-diastolic pressure was 17. There was no significant gradient across the aortic valve. You had past old inferior wall hypokinesis. Your global left ventricular systolic function is normal. Your estimated ejection fraction was 58%. There is no significant mitral regurgitation. This happens when blood leaks backwards through the mitral valve to the chamber it came from. You have significant coronary artery disease. This affects the coronary arteries that carry blood and oxygen to your heart muscle. There was no other flow-limiting disease noted in the rest of the left anterior descending artery or its major branches. There was no significant disease noted in the ramus intermedius artery however. You have a plan to consult cardiovascular surgery for consideration of coronary artery bypass surgery. This creates a new path for blood to flow to your heart. You should continue risk factor modification, aspirin, and beta blocker.",
+  "refiner": [],
+  "done": true
+}

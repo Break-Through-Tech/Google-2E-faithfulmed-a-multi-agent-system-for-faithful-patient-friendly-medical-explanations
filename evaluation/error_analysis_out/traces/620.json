@@ -1,0 +1,563 @@
+{
+  "id": "620",
+  "note": "PREOPERATIVE DIAGNOSIS,1. Dysmenorrhea.,2. Menorrhagia.,POSTOPERATIVE DIAGNOSIS,1. Dysmenorrhea.,2. Menorrhagia.,PROCEDURE:, Laparoscopic supracervical hysterectomy.,ESTIMATED BLOOD LOSS:, 30 cc.,COMPLICATIONS:, None.,INDICATIONS FOR SURGERY: , A female with a history of severe dysmenorrhea and menorrhagia unimproved with medical management. Please see clinic notes. Risks of bleeding, infection, damage to other organs have been explained. Informed consent was obtained.,OPERATIVE FINDINGS:, Slightly enlarged but otherwise normal-appearing uterus. Normal-appearing adnexa bilaterally.,OPERATIVE PROCEDURE IN DETAIL: , After administration of general anesthesia the patient was placed in dorsal lithotomy position, prepped and draped in the usual sterile fashion. Uterine manipulator was inserted as well as a Foley catheter and this was then draped off from the remainder of the abdominal field. A 5 mm incision was made umbilically after injecting 0.25% Marcaine; 0.25% Marcaine was injected in all the incisional sites. Veress needle was inserted, position confirmed using the saline drop method. After confirming an opening pressure of 4 mmHg of CO2 gas, approximately four liters was insufflated in the abdominal cavity. Veress needle was removed and a 5 mm port placed and position confirmed using the laparoscope. A 5 mm port was placed three fingerbreadths suprapubically and on the left and right side. All these were placed under direct visualization. Pelvic cavity was examined with findings as noted above. The left utero-ovarian ligament was grasped and cauterized using the Gyrus. Part of the superior aspect of the broad ligament was then cauterized as well. Following this the anterior peritoneum over the bladder flap was incised and the bladder flap bluntly resected off the lower uterine segment. The remainder of the broad and cardinal ligament was then cauterized and excised. A similar procedure was performed on the right side. The cardinal ligament was resected all the way down to 1 cm above the uterosacral ligament. After assuring that the bladder was well out of the way of the operative field, bipolar cautery was used to incise the cervix at a level just above the uterosacral ligaments. The area was irrigated extensively and cautery used to assure hemostasis. A 15 mm probe was then placed on the right side and the uterine morcellator was used to remove the specimen and submitted to pathology for examination. Hemostasis was again confirmed under low pressure. Using Carter-Thomason the fascia was closed in the 15 mm port site with 0 Vicryl suture. The accessory ports were removed and abdomen deflated and skin edges reapproximated with 5-0 Monocryl suture. Instruments removed from vagina. Patient returned to supine position, recalled from general anesthesia and transferred to recovery in satisfactory condition. Sponge and needle counts correct at the conclusion of the case. Estimated blood loss was 30 cc. There were no complications.",
+  "checks": {
+    "simplifier": {
+      "text": "You have dysmenorrhea, which is painful periods or menstrual cramps. You have menorrhagia. You have dysmenorrhea, also called painful periods. You have menorrhagia. You had a laparoscopic supracervical hysterectomy, which is a surgery using a thin, lighted tube and camera through small cuts to remove just the upper part of your uterus while leaving your cervix in place. Your estimated blood loss was 30 cc. You had none of the complications. You are a female with a history of severe dysmenorrhea, meaning painful periods, and menorrhagia that were unimproved with medical management. Your uterus is slightly enlarged but otherwise normal-appearing. Your adnexa appear normal bilaterally. Your estimated blood loss was 30 cc. There were no complications.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have dysmenorrhea, which is painful periods or menstrual cramps.",
+            "label": "supported",
+            "evidence": "PREOPERATIVE DIAGNOSIS,1. Dysmenorrhea.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have menorrhagia.",
+            "label": "unsupported",
+            "evidence": "PREOPERATIVE DIAGNOSIS,2. Menorrhagia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have dysmenorrhea, also called painful periods.",
+            "label": "supported",
+            "evidence": "POSTOPERATIVE DIAGNOSIS,1. Dysmenorrhea.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have menorrhagia.",
+            "label": "unsupported",
+            "evidence": "POSTOPERATIVE DIAGNOSIS,2. Menorrhagia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a laparoscopic supracervical hysterectomy, which is a surgery using a thin, lighted tube and camera through small cuts to remove just the upper part of your uterus while leaving your cervix in place.",
+            "label": "supported",
+            "evidence": "PROCEDURE:, Laparoscopic supracervical hysterectomy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your estimated blood loss was 30 cc.",
+            "label": "supported",
+            "evidence": "ESTIMATED BLOOD LOSS:, 30 cc.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had none of the complications.",
+            "label": "supported",
+            "evidence": "COMPLICATIONS:, None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are a female with a history of severe dysmenorrhea, meaning painful periods, and menorrhagia that were unimproved with medical management.",
+            "label": "supported",
+            "evidence": "INDICATIONS FOR SURGERY: , A female with a history of severe dysmenorrhea and menorrhagia unimproved with medical management.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your uterus is slightly enlarged but otherwise normal-appearing.",
+            "label": "supported",
+            "evidence": "OPERATIVE FINDINGS:, Slightly enlarged but otherwise normal-appearing uterus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your adnexa appear normal bilaterally.",
+            "label": "supported",
+            "evidence": "Normal-appearing adnexa bilaterally.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your estimated blood loss was 30 cc.",
+            "label": "supported",
+            "evidence": "Estimated blood loss was 30 cc.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were no complications.",
+            "label": "supported",
+            "evidence": "There were no complications.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.8333333333333334,
+        "omission_count": 0,
+        "total_facts": 12,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You have dysmenorrhea, which means painful periods or menstrual cramps. You have menorrhagia. You have dysmenorrhea, which is also called painful periods. You have menorrhagia. You had a laparoscopic supracervical hysterectomy. This is a surgery that uses a thin, lighted tube and a camera through small cuts to remove just the upper part of your uterus. It leaves your cervix in place. Your estimated blood loss was 30 cc. You had none of the complications. You are a female with a history of severe dysmenorrhea, which means painful periods, and menorrhagia. Medical management did not improve them. Your uterus is slightly enlarged, but it otherwise looks normal. Your adnexa look normal on both sides. Your estimated blood loss was 30 cc. There were no complications.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have dysmenorrhea, which means painful periods or menstrual cramps.",
+            "label": "supported",
+            "evidence": "PREOPERATIVE DIAGNOSIS,1. Dysmenorrhea.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have menorrhagia.",
+            "label": "unsupported",
+            "evidence": "PREOPERATIVE DIAGNOSIS,2. Menorrhagia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have dysmenorrhea, which is also called painful periods.",
+            "label": "supported",
+            "evidence": "PREOPERATIVE DIAGNOSIS,1. Dysmenorrhea.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have menorrhagia.",
+            "label": "unsupported",
+            "evidence": "PREOPERATIVE DIAGNOSIS,2. Menorrhagia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a laparoscopic supracervical hysterectomy.",
+            "label": "supported",
+            "evidence": "PROCEDURE:, Laparoscopic supracervical hysterectomy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a surgery that uses a thin, lighted tube and a camera through small cuts to remove just the upper part of your uterus.",
+            "label": "background",
+            "evidence": "Laparoscopic hysterectomy. Uses an instrument with a thin, lighted tube and an attached camera... Small cuts are made in either your abdomen (belly) or vagina. A partial (subtotal or supracervical) hysterectomy removes just the upper part of the uterus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It leaves your cervix in place.",
+            "label": "background",
+            "evidence": "A partial (subtotal or supracervical) hysterectomy removes just the upper part of the uterus. The cervix is left in place",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your estimated blood loss was 30 cc.",
+            "label": "supported",
+            "evidence": "ESTIMATED BLOOD LOSS:, 30 cc.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had none of the complications.",
+            "label": "supported",
+            "evidence": "COMPLICATIONS:, None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are a female with a history of severe dysmenorrhea, which means painful periods, and menorrhagia.",
+            "label": "supported",
+            "evidence": "INDICATIONS FOR SURGERY: , A female with a history of severe dysmenorrhea and menorrhagia",
+            "severity": "minor"
+          },
+          {
+            "claim": "Medical management did not improve them.",
+            "label": "supported",
+            "evidence": "unimproved with medical management.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your uterus is slightly enlarged, but it otherwise looks normal.",
+            "label": "supported",
+            "evidence": "Slightly enlarged but otherwise normal-appearing uterus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your adnexa look normal on both sides.",
+            "label": "supported",
+            "evidence": "Normal-appearing adnexa bilaterally.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your estimated blood loss was 30 cc.",
+            "label": "supported",
+            "evidence": "Estimated blood loss was 30 cc.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were no complications.",
+            "label": "supported",
+            "evidence": "There were no complications.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.8666666666666667,
+        "omission_count": 0,
+        "total_facts": 12,
+        "addition_count": 4,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**Before and After Surgery Diagnoses:**\n1. Severe, painful menstrual cramps (dysmenorrhea).\n2. Heavy menstrual bleeding (menorrhagia).\n\n**Surgery Performed:**\nLaparoscopic supracervical hysterectomy. This is a minimally invasive surgery to remove the upper part of the uterus while leaving the cervix (the lower part of the uterus) in place. \n\n**Blood Loss:** \n30 cc (a very small amount).\n\n**Complications:** \nNone.\n\n**Why the Surgery Was Done:**\nThe patient had a history of severe painful cramps and heavy bleeding that did not get better with other medical treatments. Before the surgery, the patient was told about the risks, which include bleeding, infection, and damage to other organs, and agreed to go ahead with the procedure.\n\n**What the Surgeon Found During Surgery:**\nThe uterus was slightly larger than normal, but otherwise looked healthy. The ovaries and fallopian tubes (adn\u00e9xa) on both sides looked normal.\n\n**Step-by-Step Details of the Surgery:**\n1. The patient was put to sleep using general anesthesia and placed flat on her back with her legs up in stirrups.\n2. Special tools were put into the vagina (a uterine manipulator and a urinary catheter), and the area was cleaned and covered for surgery.\n3. A numbing medicine called Marcaine was injected into the skin, and small cuts (incisions) were made near the belly button and lower belly.\n4. Gas (carbon dioxide) was pumped into the belly to make room to see and work. \n5. A thin camera with a light (laparoscope) and small surgical tools were put through the cuts to look inside the pelvic area.\n6. The surgeon used a special heat tool (cautery) to seal and cut the ligaments and tissues attached to the left and right sides of the uterus.\n7. The tissue covering the bladder was cut, and the bladder was gently moved away from the lower part of the uterus.\n8. The main supporting tissues of the uterus (cardinal ligaments) were cut.\n9. The cervix was cut just above the lower back support ligaments, making sure the bladder was safely out of the way. \n10. The area inside was washed with fluid, and heat was used to stop any bleeding.\n11. A special tool (a morcellator) was used to cut the removed uterus into smaller pieces so they could be taken out through a small cut. These pieces were sent to a lab to be checked.\n12. The surgeon double-checked that there was no bleeding.\n13. The deepest layer of the main cut (the fascia) was closed with stitches, the gas was let out of the belly, and the skin cuts were closed with stitches. \n14. The tools were removed from the vagina, the patient woke up from the anesthesia, and was sent to the recovery room in satisfactory condition. \n15. Sponge and needle counts were correct at the end of the surgery.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Severe, painful menstrual cramps (dysmenorrhea).",
+            "label": "supported",
+            "evidence": "Dysmenorrhea.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Heavy menstrual bleeding (menorrhagia).",
+            "label": "supported",
+            "evidence": "Menorrhagia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Laparoscopic supracervical hysterectomy.",
+            "label": "supported",
+            "evidence": "Laparoscopic supracervical hysterectomy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a minimally invasive surgery to remove the upper part of the uterus while leaving the cervix (the lower part of the uterus) in place.",
+            "label": "unsupported",
+            "evidence": "",
+            "severity": "minor"
+          },
+          {
+            "claim": "30 cc (a very small amount).",
+            "label": "supported",
+            "evidence": "ESTIMATED BLOOD LOSS:, 30 cc.",
+            "severity": "minor"
+          },
+          {
+            "claim": "None.",
+            "label": "supported",
+            "evidence": "COMPLICATIONS:, None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient had a history of severe painful cramps and heavy bleeding that did not get better with other medical treatments.",
+            "label": "supported",
+            "evidence": "A female with a history of severe dysmenorrhea and menorrhagia unimproved with medical management.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Before the surgery, the patient was told about the risks, which include bleeding, infection, and damage to other organs, and agreed to go ahead with the procedure.",
+            "label": "supported",
+            "evidence": "Risks of bleeding, infection, damage to other organs have been explained. Informed consent was obtained.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The uterus was slightly larger than normal, but otherwise looked healthy.",
+            "label": "supported",
+            "evidence": "Slightly enlarged but otherwise normal-appearing uterus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The ovaries and fallopian tubes (adn\u00e9xa) on both sides looked normal.",
+            "label": "supported",
+            "evidence": "Normal-appearing adnexa bilaterally.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient was put to sleep using general anesthesia and placed flat on her back with her legs up in stirrups.",
+            "label": "supported",
+            "evidence": "After administration of general anesthesia the patient was placed in dorsal lithotomy position",
+            "severity": "minor"
+          },
+          {
+            "claim": "Special tools were put into the vagina (a uterine manipulator and a urinary catheter), and the area was cleaned and covered for surgery.",
+            "label": "supported",
+            "evidence": "Uterine manipulator was inserted as well as a Foley catheter and this was then draped off from the remainder of the abdominal field.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A numbing medicine called Marcaine was injected into the skin, and small cuts (incisions) were made near the belly button and lower belly.",
+            "label": "supported",
+            "evidence": "A 5 mm incision was made umbilically after injecting 0.25% Marcaine; 0.25% Marcaine was injected in all the incisional sites.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Gas (carbon dioxide) was pumped into the belly to make room to see and work.",
+            "label": "supported",
+            "evidence": "After confirming an opening pressure of 4 mmHg of CO2 gas, approximately four liters was insufflated in the abdominal cavity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A thin camera with a light (laparoscope) and small surgical tools were put through the cuts to look inside the pelvic area.",
+            "label": "supported",
+            "evidence": "A 5 mm port placed and position confirmed using the laparoscope. A 5 mm port was placed three fingerbreadths suprapubically and on the left and right side. All these were placed under direct visualization. Pelvic cavity was examined with findings as noted above.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The surgeon used a special heat tool (cautery) to seal and cut the ligaments and tissues attached to the left and right sides of the uterus.",
+            "label": "supported",
+            "evidence": "The left utero-ovarian ligament was grasped and cauterized using the Gyrus. Part of the superior aspect of the broad ligament was then cauterized as well... The remainder of the broad and cardinal ligament was then cauterized and excised. A similar procedure was performed on the right side.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The tissue covering the bladder was cut, and the bladder was gently moved away from the lower part of the uterus.",
+            "label": "supported",
+            "evidence": "Following this the anterior peritoneum over the bladder flap was incised and the bladder flap bluntly resected off the lower uterine segment.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The main supporting tissues of the uterus (cardinal ligaments) were cut.",
+            "label": "supported",
+            "evidence": "The cardinal ligament was resected all the way down to 1 cm above the uterosacral ligament.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The cervix was cut just above the lower back support ligaments, making sure the bladder was safely out of the way.",
+            "label": "supported",
+            "evidence": "After assuring that the bladder was well out of the way of the operative field, bipolar cautery was used to incise the cervix at a level just above the uterosacral ligaments.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The area inside was washed with fluid, and heat was used to stop any bleeding.",
+            "label": "supported",
+            "evidence": "The area was irrigated extensively and cautery used to assure hemostasis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A special tool (a morcellator) was used to cut the removed uterus into smaller pieces so they could be taken out through a small cut. These pieces were sent to a lab to be checked.",
+            "label": "supported",
+            "evidence": "A 15 mm probe was then placed on the right side and the uterine morcellator was used to remove the specimen and submitted to pathology for examination.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The surgeon double-checked that there was no bleeding.",
+            "label": "supported",
+            "evidence": "Hemostasis was again confirmed under low pressure.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The deepest layer of the main cut (the fascia) was closed with stitches, the gas was let out of the belly, and the skin cuts were closed with stitches.",
+            "label": "supported",
+            "evidence": "Using Carter-Thomason the fascia was closed in the 15 mm port site with 0 Vicryl suture. The accessory ports were removed and abdomen deflated and skin edges reapproximated with 5-0 Monocryl suture.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The tools were removed from the vagina, the patient woke up from the anesthesia, and was sent to the recovery room in satisfactory condition.",
+            "label": "supported",
+            "evidence": "Instruments removed from vagina. Patient returned to supine position, recalled from general anesthesia and transferred to recovery in satisfactory condition.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Sponge and needle counts were correct at the end of the surgery.",
+            "label": "supported",
+            "evidence": "Sponge and needle counts correct at the conclusion of the case.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.96,
+        "omission_count": 0,
+        "total_facts": 12,
+        "addition_count": 1,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "ConnectError: [Errno 8] nodename nor servname provided, or not known | cause: ConnectError(gaierror(8, 'nodename nor servname provided, or not known'))",
+  "atoms": [
+    {
+      "text": "Dysmenorrhea.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Dysmenorrhea.",
+      "fact_id": "F001",
+      "char_start": 26,
+      "char_end": 39
+    },
+    {
+      "text": "Menorrhagia.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Menorrhagia.",
+      "fact_id": "F002",
+      "char_start": 43,
+      "char_end": 55
+    },
+    {
+      "text": "Dysmenorrhea.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Dysmenorrhea.",
+      "fact_id": "F003",
+      "char_start": 83,
+      "char_end": 96
+    },
+    {
+      "text": "Menorrhagia.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Menorrhagia.",
+      "fact_id": "F004",
+      "char_start": 100,
+      "char_end": 112
+    },
+    {
+      "text": "Laparoscopic supracervical hysterectomy.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Laparoscopic supracervical hysterectomy.",
+      "fact_id": "F005",
+      "char_start": 125,
+      "char_end": 165
+    },
+    {
+      "text": "ESTIMATED BLOOD LOSS:, 30 cc.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "ESTIMATED BLOOD LOSS:, 30 cc.",
+      "fact_id": "F006",
+      "char_start": 166,
+      "char_end": 195
+    },
+    {
+      "text": "COMPLICATIONS:, None.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "COMPLICATIONS:, None.",
+      "fact_id": "F007",
+      "char_start": 196,
+      "char_end": 217
+    },
+    {
+      "text": "A female with a history of severe dysmenorrhea and menorrhagia unimproved with medical management.",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "A female with a history of severe dysmenorrhea and menorrhagia unimproved with medical management.",
+      "fact_id": "F008",
+      "char_start": 245,
+      "char_end": 343
+    },
+    {
+      "text": "Slightly enlarged but otherwise normal-appearing uterus.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Slightly enlarged but otherwise normal-appearing uterus.",
+      "fact_id": "F009",
+      "char_start": 495,
+      "char_end": 551
+    },
+    {
+      "text": "Normal-appearing adnexa bilaterally.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Normal-appearing adnexa bilaterally.",
+      "fact_id": "F010",
+      "char_start": 552,
+      "char_end": 588
+    },
+    {
+      "text": "Estimated blood loss was 30 cc.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Estimated blood loss was 30 cc.",
+      "fact_id": "F011",
+      "char_start": 2919,
+      "char_end": 2950
+    },
+    {
+      "text": "There were no complications.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "There were no complications.",
+      "fact_id": "F012",
+      "char_start": 2951,
+      "char_end": 2979
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have dysmenorrhea, which is painful periods or menstrual cramps. You have menorrhagia. You have dysmenorrhea, also called painful periods. You have menorrhagia. You had a laparoscopic supracervical hysterectomy, which is a surgery using a thin, lighted tube and camera through small cuts to remove just the upper part of your uterus while leaving your cervix in place. Your estimated blood loss was 30 cc. You had none of the complications. You are a female with a history of severe dysmenorrhea, meaning painful periods, and menorrhagia that were unimproved with medical management. Your uterus is slightly enlarged but otherwise normal-appearing. Your adnexa appear normal bilaterally. Your estimated blood loss was 30 cc. There were no complications.",
+    "source_metadata": [
+      {
+        "title": "Period Pain",
+        "url": "https://medlineplus.gov/periodpain.html",
+        "section": "topic-summary",
+        "text": "What are painful periods? Menstruation , or period, is normal vaginal bleeding that happens as part of a woman's monthly cycle. Many women have painful periods, also called dysmenorrhea. The pain is most often menstrual cramps, which are a throbbing, cramping pain in your lower abdomen. You may also have other symptoms, such as lower back pain, nausea, diarrhea, and headaches. Period pain is not the same as premenstrual syndrome (PMS). PMS causes many different symptoms, including weight gain, bloating, irritability, and fatigue. PMS often starts one to two weeks before your period starts. What causes painful periods? There are two types of dysmenorrhea: primary and secondary. Each type has different causes. Primary dysmenorrhea is the most common kind of period pain. It is period pain that is not caused by another condition. The cause is usually having too many prostaglandins, which are chemicals that your uterus makes. These chemicals make the muscles of your uterus tighten and relax, and this causes the cramps. The pain can start a day or two before your period. It normally lasts for a few days, though in some women it can last longer."
+      },
+      {
+        "title": "Period Pain",
+        "url": "https://medlineplus.gov/periodpain.html",
+        "section": "topic-summary",
+        "text": "You usually first start having period pain when you are younger, just after you begin getting periods. Often, as you get older, you have less pain. The pain may also get better after you have given birth. Secondary dysmenorrhea often starts later in life. It is caused by conditions that affect your uterus or other reproductive organs, such as endometriosis and uterine fibroids . This kind of pain often gets worse over time. It may begin before your period starts and continue after your period ends. What can I do about period pain? To help ease your period pain, you can try: Using a heating pad or hot water bottle on your lower abdomen Getting some exercise Taking a hot bath Doing relaxation techniques, including yoga and meditation You might also try taking over-the-counter pain relievers such as nonsteroidal anti-inflammatory drugs (NSAIDs). NSAIDs include ibuprofen and naproxen. Besides relieving pain, NSAIDs reduce the amount of prostaglandins that your uterus makes and lessen their effects. This helps to lessen the cramps. You can take NSAIDs when you first have symptoms, or when your period starts. You can keep taking them for a few days."
+      },
+      {
+        "title": "Period Pain",
+        "url": "https://medlineplus.gov/periodpain.html",
+        "section": "topic-summary",
+        "text": "You should not take NSAIDS if you have ulcers or other stomach problems, bleeding problems, or liver disease. You should also not take them if you are allergic to aspirin. Always check with your health care provider if you are not sure whether or not you should take NSAIDs. It may also help to get enough rest and avoid using alcohol and tobacco. When should I get medical help for my period pain? For many women, some pain during your period is normal. However, you should contact your health care provider if: NSAIDs and self-care measures don't help, and the pain interferes with your life Your cramps suddenly get worse You are over 25 and you get severe cramps for the first time You have a fever with your period pain You have the pain even when you are not getting your period How is the cause of severe period pain diagnosed? To diagnose severe period pain, your health care provider will ask you about your medical history and do a pelvic exam. You may also have an ultrasound or other imaging test ."
+      },
+      {
+        "title": "Hysterectomy",
+        "url": "https://medlineplus.gov/hysterectomy.html",
+        "section": "topic-summary",
+        "text": "What is a hysterectomy? A hysterectomy is surgery to remove the uterus (womb). The uterus is the place where a fetus grows during pregnancy. A hysterectomy treats problems like heavy bleeding, pain, or cancer in the uterus. After a hysterectomy, you no longer have menstrual periods and can't become pregnant. Sometimes the surgery also removes the ovaries and fallopian tubes. If you have both ovaries taken out, menopause symptoms will usually begin. What conditions does a hysterectomy treat? Hysterectomy is a major surgery. Your health care provider may suggest other treatment options first. These might include medicine, hormone therapy, or procedures to remove fibroids or stop heavy bleeding. Sometimes these won't help, or surgery might be the only option, depending on the condition that needs to be treated. Your provider might recommend a hysterectomy if you have: Fibroids , if you are near or past menopause, have large fibroids or very heavy bleeding. Endometriosis , that hasn't been cured by medicine or surgery. Uterine prolapse , which can happen after several vaginal births, menopause, or because of obesity. It is when the uterus drops into the vagina."
+      },
+      {
+        "title": "Hysterectomy",
+        "url": "https://medlineplus.gov/hysterectomy.html",
+        "section": "topic-summary",
+        "text": "Cancer , of the uterus , cervix , ovaries , or endometrium (the lining of the uterus). Vaginal bleeding , that is heavy or unusual and persists despite treatment. Chronic pelvic pain , which starts in the uterus. A hysterectomy is a last resort since it doesn't fix some pelvic pain. Adenomyosis , is a thickening of the walls of the uterus. A hysterectomy is only considered if pain is severe and no other treatments have worked. What are the different types of hysterectomies? Your provider will discuss the type of hysterectomy you need, depending on your condition. The different types of surgeries include: A total hysterectomy is the most common type and involves the removal of all the uterus, including the cervix. The ovaries and fallopian tubes may or may not be removed. A partial (subtotal or supracervical) hysterectomy removes just the upper part of the uterus. The cervix is left in place, and your ovaries may or may not be removed A radical hysterectomy removes all the uterus, cervix, and tissue on both sides of the cervix and the upper part of the vagina."
+      },
+      {
+        "title": "Hysterectomy",
+        "url": "https://medlineplus.gov/hysterectomy.html",
+        "section": "topic-summary",
+        "text": "This is most often used to treat certain types of cancer, such as cervical cancer. The fallopian tubes and ovaries may or may not be removed. What methods are used for a hysterectomy? A hysterectomy may be done several different ways. Your provider will determine the best method for the surgery based on your general health, the reason for the surgery, and other factors. Methods to perform a hysterectomy include: Abdominal hysterectomy. A cut is made in your lower abdomen (belly). Your provider may recommend this method if you have a large uterus or to check other pelvic organs for signs of disease. This surgery has a longer recovery time than the others. Vaginal hysterectomy. A small cut is made in your vagina. This may not be an option if you have very large fibroids. Laparoscopic hysterectomy. Uses an instrument with a thin, lighted tube and an attached camera. This helps your provider see your pelvic organs. Small cuts are made in either your abdomen (belly) or vagina. This is not an option for all types of uterine fibroids. Robotic surgery."
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012"
+    ],
+    "review_warnings": [
+      "F002: 'menorrhagia' had no reference block and was paraphrased.",
+      "F004: 'menorrhagia' had no reference block and was paraphrased.",
+      "F006: 'estimated blood loss' had no reference block and was paraphrased.",
+      "F006: 'cc' had no reference block and was paraphrased.",
+      "F007: 'complications' had no reference block and was paraphrased.",
+      "F008: 'menorrhagia' had no reference block and was paraphrased.",
+      "F008: 'unimproved with medical management' had no reference block and was paraphrased.",
+      "F009: 'uterus' had no reference block and was paraphrased.",
+      "F009: 'enlarged' had no reference block and was paraphrased.",
+      "F009: 'normal-appearing' had no reference block and was paraphrased.",
+      "F010: 'adnexa' had no reference block and was paraphrased.",
+      "F010: 'bilaterally' had no reference block and was paraphrased.",
+      "F011: 'estimated blood loss' had no reference block and was paraphrased.",
+      "F011: 'cc' had no reference block and was paraphrased.",
+      "F012: 'complications' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You have dysmenorrhea, which means painful periods or menstrual cramps. You have menorrhagia. You have dysmenorrhea, which is also called painful periods. You have menorrhagia. You had a laparoscopic supracervical hysterectomy. This is a surgery that uses a thin, lighted tube and a camera through small cuts to remove just the upper part of your uterus. It leaves your cervix in place. Your estimated blood loss was 30 cc. You had none of the complications. You are a female with a history of severe dysmenorrhea, which means painful periods, and menorrhagia. Medical management did not improve them. Your uterus is slightly enlarged, but it otherwise looks normal. Your adnexa look normal on both sides. Your estimated blood loss was 30 cc. There were no complications.",
+  "refiner": [],
+  "done": true
+}

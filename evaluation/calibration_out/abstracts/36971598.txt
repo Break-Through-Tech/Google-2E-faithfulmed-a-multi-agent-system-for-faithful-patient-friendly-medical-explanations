@@ -1,0 +1,50 @@
+1. J Womens Health (Larchmt). 2023 May;32(5):574-582. doi: 10.1089/jwh.2022.0385.
+ Epub 2023 Mar 27.
+
+The Risk of Infertility After Surgery for Benign Ovarian Cysts.
+
+Shandley LM(1), Spencer JB(1), Kipling LM(2), Hussain B(2), Mertens AC(3), 
+Howards PP(2).
+
+Author information:
+(1)Division of Reproductive Endocrinology and Infertility, Department of 
+Gynecology and Obstetrics, Emory University School of Medicine, Atlanta, 
+Georgia, USA.
+(2)Department of Epidemiology, Rollins School of Public Health, Emory 
+University, Atlanta, Georgia, USA.
+(3)Department of Pediatrics, Aflac Cancer Center, Emory University School of 
+Medicine, Atlanta, Georgia, USA.
+
+Background: There is a growing body of evidence that ovarian cystectomy may 
+negatively impact ovarian reserve. However, it is unclear whether ovarian cyst 
+surgery puts women at risk of future infertility. This study investigates 
+whether surgery for benign ovarian cysts is associated with long-term 
+infertility risk. Methods: Women aged 22-45 years (n = 1,537) were invited to 
+participate in an interview about their reproductive histories, including 
+whether they ever had infertility or ovarian cyst surgery. Each woman reporting 
+cyst surgery was randomly matched to a comparison woman, who was assigned an 
+artificial surgery age equal to that of her match. Matching was repeated 1,000 
+times. Adjusted Cox models were fit to examine time to infertility after surgery 
+for each match. A subset of women was invited to participate in a clinic visit 
+to assess markers of ovarian reserve (anti-Müllerian hormone [AMH], antral 
+follicle count). Results: Approximately 6.1% of women reported cyst surgery. 
+Infertility after surgery was more common for women reporting cyst surgery than 
+those without surgery after adjusting for age, race, body mass index, cancer 
+history, parity before assigned surgery age, history of infertility before 
+surgery age, and endometriosis (median-adjusted hazard ratio 2.41, 95% 
+simulation interval 1.03-6.78). The estimated geometric mean (95% confidence 
+interval [CI]) AMH levels of those who reported a history of ovarian cyst 
+surgery were 1.08 (95% CI: 0.57-2.05) times those of women who reported no 
+history of surgery. Conclusions: Those with a history of ovarian cyst surgery 
+were more likely to report having a history of infertility compared with 
+age-matched women who reported no history of cyst surgery. It is possible that 
+both ovarian surgery to remove cysts and the conditions that lead women to 
+develop cysts requiring surgery may affect subsequent successful conception.
+
+DOI: 10.1089/jwh.2022.0385
+PMCID: PMC10171942
+PMID: 36971598 [Indexed for MEDLINE]
+
+Conflict of interest statement: Conflicts of Interest: L.M.S., J.B.S., L.M.K., 
+B.H., and A.C.M. have nothing to disclose. P.P.H. reports a grant from NICHD 
+1R01HD066059 during the conduct of the study.

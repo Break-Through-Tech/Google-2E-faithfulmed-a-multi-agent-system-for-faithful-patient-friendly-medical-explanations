@@ -1,0 +1,37 @@
+1. J Cardiovasc Dev Dis. 2023 May 11;10(5):209. doi: 10.3390/jcdd10050209.
+
+The Role of Vitamin D in Reducing the Risk of Metabolic Disturbances That Cause 
+Cardiovascular Diseases.
+
+Al-Oanzi ZH(1), Alenazy FO(1), Alhassan HH(1), Alruwaili Y(1), Alessa AI(2), 
+Alfarm NB(2), Alanazi MO(2), Alghofaili SI(2).
+
+Author information:
+(1)Department of Clinical Laboratories Sciences, College of Applied Medical 
+Sciences, Jouf University, Sakaka 72388, Saudi Arabia.
+(2)Department of Pharmacy, Prince Sultan Cardiac Center, Riyadh 11159, Saudi 
+Arabia.
+
+Among the most common problems facing public health today is a lack of vitamin 
+D, which plays a role in the physiological processes of chronic illness 
+conditions. Vitamin D deficiency in metabolic disorders has primary effects on 
+osteoporosis, obesity, hypertension, diabetes, and cardiovascular disease (CVD). 
+Vitamin D acts as a "co-hormone" in the various tissues of the body, and it has 
+been found that vitamin D receptors (VDR) are present on all cell types, 
+suggesting that vitamin D has a wide range of effects on most cells. Recently, 
+there has been a surge in interest in assessing its roles. Vitamin D 
+insufficiency increases the risk of diabetes because it lowers insulin 
+sensitivity, and also raises the risk of obesity and CVD because of its effect 
+on the body's lipid profile, particularly in terms of the prevalence of 
+dangerously high levels of low-density lipoproteins (LDL). Furthermore, vitamin 
+D insufficiency is often related to CVD and connected risk factors, highlighting 
+the need to know vitamin D's functions in relation to metabolic syndrome and 
+related processes. Through looking at previous studies, this paper explains why 
+vitamin D is important, how deficiency is related to risk factors for metabolic 
+syndrome through different mechanisms, and how deficiency affects CVD.
+
+DOI: 10.3390/jcdd10050209
+PMCID: PMC10219128
+PMID: 37233176
+
+Conflict of interest statement: The authors declare no conflict of interest.

@@ -1,0 +1,56 @@
+1. Eur Respir J. 2022 Sep 7;60(3):2102309. doi: 10.1183/13993003.02309-2021.
+Print  2022 Sep.
+
+Repeated dose budesonide/formoterol compared to salbutamol in adult asthma: a 
+randomised crossover trial.
+
+Kearns N(1), Bruce P(2), Williams M(2), Doppen M(2), Black M(2), Weatherall 
+M(2)(3), Beasley R(2)(4)(5).
+
+Author information:
+(1)Medical Research Institute of New Zealand, Wellington, New Zealand 
+nethmi.kearns@mrinz.ac.nz.
+(2)Medical Research Institute of New Zealand, Wellington, New Zealand.
+(3)Dept of Medicine, University of Otago, Wellington, New Zealand.
+(4)School of Biological Sciences, Victoria University of Wellington, Wellington, 
+New Zealand.
+(5)Dept of Respiratory Medicine, Capital and Coast District Health Board, 
+Wellington, New Zealand.
+
+BACKGROUND: Our objective was to determine the comparative bronchodilator, 
+systemic β2-agonist, cardiovascular and adverse effects of salbutamol 200 µg and 
+budesonide/formoterol 200/6 µg when taken repeatedly in stable asthma.
+METHODS: This open-label, crossover, single-centre, controlled trial randomised 
+adults with asthma to different orders of two treatment regimens: salbutamol 
+200 µg via metered-dose inhaler at 0, 30, 60 and 90 min, then salbutamol 2.5 mg 
+via nebuliser at 120, 140, 160 and 420 min; or budesonide/formoterol 200/6 µg 
+one actuation via Turbuhaler at 0, 30, 60 and 90 min, then two actuations at 
+120, 140, 160 and 420 min. The primary outcome measure was forced expiratory 
+volume in 1 s (FEV1) after 180 min. Secondary outcomes included repeat measures 
+of FEV1, serum potassium, heart rate and adverse events RESULTS: Of 39 patients 
+randomised, two withdrew due to adverse events (QTCF prolongation and T-wave 
+abnormalities) after the first intervention with salbutamol. The mean±sd change 
+from baseline FEV1 180 min after randomisation for salbutamol and 
+budesonide/formoterol regimens was 0.71±0.46 L (n=38) and 0.58±0.45 L (n=37), 
+respectively, with a mean±sd paired difference of -0.10±0.40 L (n=37) and a 
+model-based estimated difference of -0.12 (95% CI -0.25-0.02) L (p=0.088). In 
+the main secondary analysis, salbutamol resulted in significantly greater FEV1 
+from 30 to 240 min, but lesser FEV1 at 360 and 420 min. Salbutamol resulted in a 
+significantly lower serum potassium, and a higher heart rate and number of 
+adverse events.
+CONCLUSIONS: The comparative bronchodilator responses of repeated administration 
+of salbutamol 200 µg and budesonide/formoterol 200/6 µg differed depending on 
+the time of measurement. Salbutamol caused greater systemic β2-agonist and 
+cardiovascular effects and more adverse events.
+
+Copyright ©The authors 2022. For reproduction rights and permissions contact 
+permissions@ersnet.org.
+
+DOI: 10.1183/13993003.02309-2021
+PMID: 35115339
+
+Conflict of interest statement: Conflict of Interest: R. Beasley has received 
+research funding from Genentech, AstraZeneca and the Health Research Council New 
+Zealand, and personal fees from AstraZeneca, Cipla, Avillion and Theravance, all 
+outside the submitted work. All other authors have nothing to disclose outside 
+of the funding for this study.

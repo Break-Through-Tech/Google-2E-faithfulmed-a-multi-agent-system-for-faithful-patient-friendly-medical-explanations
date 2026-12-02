@@ -1,0 +1,701 @@
+{
+  "id": "1285",
+  "note": "DIAGNOSIS: , Status post brain tumor with removal.,SUBJECTIVE: ,The patient is a 64-year-old female with previous medical history of breast cancer that has metastasized to her lung, liver, spleen, and brain, status post radiation therapy. The patient stated that on 10/24/08 she had a brain tumor removed with subsequent left-sided weakness. The patient was readmitted to ABC Hospital on 12/05/08 and was found to have massive swelling in the brain and a second surgery was performed to reduce the swelling. The patient remained at the acute rehab at ABC until she was discharged home on 01/05/09. The patient did receive skilled speech therapy while in the acute rehab, which focused on higher level cognitive and linguistic skills such as attention, memory, mental flexibility, and improvement of her executive function. The patient also complains of difficulty with word retrieval and slurring of speech. The patient denies any difficulty with swallowing at this time.,OBJECTIVE: ,Portions of the cognitive linguistic quick test was administered. An oral mechanism exam was performed. A motor speech protocol was completed.,The cognitive linguistic subtests of recalling personal facts, symbol cancellation, confrontational naming, clock drawing, story retelling, generative naming, design and memory, and completion of mazes was administered.,The patient was 100% accurate with recalling personal facts, completion of the symbol cancellation tasks, and with confrontational naming. She had no difficulty with the clock drawing task; however, she has considerable hand tremors, which makes writing difficult. In the storytelling task, she scored within normal limits. She was also within normal limits for generative naming. She did have difficulty with the design, memory, and mazes subtests. She was unable to complete the second maze during the allotted time. The design generation subtest was also completed. She was able to draw four unique designs, and toward the end of the tasks was no longer able to recall the stated direction.,ORAL MECHANISM EXAMINATION:, The patient has mild left facial droop with decreased nasolabial fold. Tongue is at midline, and lingual range of motion and strength are within functional limit. The patient does complain of biting her tongue on occasion, but denied biting the inside of her cheeks. Her AMRs are judged to be within functional limit. Her rate of speech is decreased with a monotonous vocal quality. The decreased rate may be a compensation for decreased word retrieval ability. The patient's speech is judged to be 100% intelligible without background noise.,DIAGNOSTIC IMPRESSION: ,The patient has mild cognitive linguistic deficits in the areas of higher level cognitive function seen in mental flexibility, memory, and executive function.,PLAN OF CARE:, Outpatient skilled speech therapy two times a week for four weeks to include cognitive linguistic treatment.,SHORT-TERM GOALS (THREE WEEKS):,1. The patient will complete deductive reasoning and mental flexibility tasks with greater than 90% accuracy, independently.,2. The patient will complete perspective memory test with 100% accuracy using compensatory strategy.,3. The patient will complete visual perceptual activities, which focus on scanning, flexibility, and problem solving with greater than 90% accuracy with minimal cueing.,4. The patient will listen to and/or read a lengthy narrative and be able to recall at least 6 details after a 15-minute delay, independently.,PATIENT'S GOAL: ,To improve functional independence and cognitive abilities.,LONG-TERM GOAL (FOUR WEEKS): ,Functional cognitive linguistic abilities to improve safety and independence at home and to decrease burden of care on caregiver.,",
+  "checks": {
+    "simplifier": {
+      "text": "You had a brain tumor, which is an abnormal growth inside the skull, and it was removed. She had a previous medical history of breast cancer that has spread to her lung, liver, spleen, and brain, and she had radiation therapy, which is a cancer treatment that uses high doses of radiation to kill cancer cells and stop them from spreading. She had a brain tumor removed. You had subsequent left-sided weakness. You had massive swelling in the brain. A second surgery was performed to reduce the swelling. You had skilled speech therapy while in the acute rehab. You have difficulty with word retrieval. You have slurring of speech. You deny any difficulty with swallowing at this time. You have considerable hand tremors. You have a mild left facial droop with decreased nasolabial fold. You bite your tongue on occasion. You denied biting the inside of your cheeks. You have mild cognitive linguistic deficits in the areas of higher level cognitive function seen in mental flexibility, memory, and executive function. You have an instruction for outpatient skilled speech therapy two times a week for four weeks to include cognitive linguistic treatment.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had a brain tumor, which is an abnormal growth inside the skull, and it was removed.",
+            "label": "background",
+            "evidence": "Brain tumors are abnormal growths inside the skull.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She had a previous medical history of breast cancer that has spread to her lung, liver, spleen, and brain, and she had radiation therapy, which is a cancer treatment that uses high doses of radiation to kill cancer cells and stop them from spreading.",
+            "label": "background",
+            "evidence": "Radiation therapy is a cancer treatment. It uses high doses of radiation to kill cancer cells and stop them from spreading.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She had a brain tumor removed.",
+            "label": "supported",
+            "evidence": "The patient stated that on 10/24/08 she had a brain tumor removed",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had subsequent left-sided weakness.",
+            "label": "supported",
+            "evidence": "with subsequent left-sided weakness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had massive swelling in the brain.",
+            "label": "supported",
+            "evidence": "found to have massive swelling in the brain",
+            "severity": "minor"
+          },
+          {
+            "claim": "A second surgery was performed to reduce the swelling.",
+            "label": "supported",
+            "evidence": "and a second surgery was performed to reduce the swelling.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had skilled speech therapy while in the acute rehab.",
+            "label": "supported",
+            "evidence": "The patient did receive skilled speech therapy while in the acute rehab",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have difficulty with word retrieval.",
+            "label": "supported",
+            "evidence": "The patient also complains of difficulty with word retrieval",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have slurring of speech.",
+            "label": "supported",
+            "evidence": "and slurring of speech.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny any difficulty with swallowing at this time.",
+            "label": "supported",
+            "evidence": "The patient denies any difficulty with swallowing at this time.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have considerable hand tremors.",
+            "label": "supported",
+            "evidence": "however, she has considerable hand tremors,",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a mild left facial droop with decreased nasolabial fold.",
+            "label": "supported",
+            "evidence": "The patient has mild left facial droop with decreased nasolabial fold.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You bite your tongue on occasion.",
+            "label": "supported",
+            "evidence": "The patient does complain of biting her tongue on occasion,",
+            "severity": "minor"
+          },
+          {
+            "claim": "You denied biting the inside of your cheeks.",
+            "label": "supported",
+            "evidence": "but denied biting the inside of her cheeks.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have mild cognitive linguistic deficits in the areas of higher level cognitive function seen in mental flexibility, memory, and executive function.",
+            "label": "supported",
+            "evidence": "The patient has mild cognitive linguistic deficits in the areas of higher level cognitive function seen in mental flexibility, memory, and executive function.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have an instruction for outpatient skilled speech therapy two times a week for four weeks to include cognitive linguistic treatment.",
+            "label": "supported",
+            "evidence": "Outpatient skilled speech therapy two times a week for four weeks to include cognitive linguistic treatment.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 16,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You had a brain tumor. This is an abnormal growth inside the skull, and doctors removed it. She had a past medical history of breast cancer. This cancer spread to her lung, liver, spleen, and brain. She also had radiation therapy. This is a cancer treatment that uses high doses of radiation to kill cancer cells and stop them from spreading. She had a brain tumor removed. You had weakness on your left side after this. You had massive swelling in the brain. A second surgery took place to lower the swelling. You had skilled speech therapy while you stayed in acute rehab. You have trouble finding words. Your speech is slurred. You deny any trouble with swallowing right now. You have heavy hand tremors. You have a mild left facial droop with a smaller nasolabial fold. You bite your tongue sometimes. You denied biting the inside of your cheeks. You have mild cognitive linguistic deficits in higher level cognitive function. We see this in mental flexibility, memory, and executive function. You have an instruction for outpatient skilled speech therapy two times a week for four weeks. This will include cognitive linguistic treatment.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had a brain tumor.",
+            "label": "supported",
+            "evidence": "DIAGNOSIS: , Status post brain tumor with removal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is an abnormal growth inside the skull, and doctors removed it.",
+            "label": "background",
+            "evidence": "Brain tumors are abnormal growths inside the skull.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She had a past medical history of breast cancer.",
+            "label": "supported",
+            "evidence": "The patient is a 64-year-old female with previous medical history of breast cancer",
+            "severity": "minor"
+          },
+          {
+            "claim": "This cancer spread to her lung, liver, spleen, and brain.",
+            "label": "supported",
+            "evidence": "that has metastasized to her lung, liver, spleen, and brain",
+            "severity": "minor"
+          },
+          {
+            "claim": "She also had radiation therapy.",
+            "label": "supported",
+            "evidence": "status post radiation therapy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a cancer treatment that uses high doses of radiation to kill cancer cells and stop them from spreading.",
+            "label": "background",
+            "evidence": "Radiation therapy is a cancer treatment. It uses high doses of radiation to kill cancer cells and stop them from spreading.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She had a brain tumor removed.",
+            "label": "supported",
+            "evidence": "The patient stated that on 10/24/08 she had a brain tumor removed",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had weakness on your left side after this.",
+            "label": "supported",
+            "evidence": "with subsequent left-sided weakness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had massive swelling in the brain.",
+            "label": "supported",
+            "evidence": "found to have massive swelling in the brain",
+            "severity": "minor"
+          },
+          {
+            "claim": "A second surgery took place to lower the swelling.",
+            "label": "supported",
+            "evidence": "and a second surgery was performed to reduce the swelling.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had skilled speech therapy while you stayed in acute rehab.",
+            "label": "supported",
+            "evidence": "The patient did receive skilled speech therapy while in the acute rehab",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have trouble finding words.",
+            "label": "supported",
+            "evidence": "The patient also complains of difficulty with word retrieval",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your speech is slurred.",
+            "label": "supported",
+            "evidence": "and slurring of speech.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny any trouble with swallowing right now.",
+            "label": "supported",
+            "evidence": "The patient denies any difficulty with swallowing at this time.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have heavy hand tremors.",
+            "label": "supported",
+            "evidence": "considerable hand tremors",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a mild left facial droop with a smaller nasolabial fold.",
+            "label": "supported",
+            "evidence": "The patient has mild left facial droop with decreased nasolabial fold.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You bite your tongue sometimes.",
+            "label": "supported",
+            "evidence": "The patient does complain of biting her tongue on occasion",
+            "severity": "minor"
+          },
+          {
+            "claim": "You denied biting the inside of her cheeks.",
+            "label": "supported",
+            "evidence": "but denied biting the inside of her cheeks.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have mild cognitive linguistic deficits in higher level cognitive function.",
+            "label": "supported",
+            "evidence": "The patient has mild cognitive linguistic deficits in the areas of higher level cognitive function",
+            "severity": "minor"
+          },
+          {
+            "claim": "We see this in mental flexibility, memory, and executive function.",
+            "label": "supported",
+            "evidence": "seen in mental flexibility, memory, and executive function.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have an instruction for outpatient skilled speech therapy two times a week for four weeks.",
+            "label": "supported",
+            "evidence": "Outpatient skilled speech therapy two times a week for four weeks",
+            "severity": "minor"
+          },
+          {
+            "claim": "This will include cognitive linguistic treatment.",
+            "label": "supported",
+            "evidence": "to include cognitive linguistic treatment.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 16,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**Main Diagnosis and Background**\nThe patient is a 64-year-old woman with a history of breast cancer that has spread to her lung, liver, spleen, and brain. She previously received radiation therapy. On October 24, 2008, she had a brain tumor removed, which led to weakness on the left side of her body. On December 5, 2008, she went back to ABC Hospital because of severe swelling in the brain. She had a second surgery to reduce this swelling. \n\nAfter that, she stayed at an acute rehabilitation (rehab) center at ABC until she went home on January 5, 2009. While at the rehab center, she received skilled speech therapy. This therapy focused on higher-level thinking and language skills, such as paying attention, memory, mental flexibility, and executive function (higher-level brain skills used for planning and problem-solving). \n\nCurrently, the patient reports having trouble finding the right words and slurring her speech. She says she does not have any trouble swallowing right now.\n\n**Testing and Evaluation Results**\nThe patient was given several tests to check her thinking, language, and the physical muscles she uses to speak:\n* **Thinking and Language Tests:** She got 100% correct when asked to remember personal facts, cross out specific symbols, and name items she was shown. She had no trouble drawing a clock, though she has noticeable hand tremors that make writing hard. Her storytelling and her ability to list words in categories (generative naming) were both within normal limits. \n* **Areas of Difficulty:** She had trouble with tests involving designs, memory, and mazes. She could not finish the second maze in the allowed time. When asked to draw unique designs, she drew four of them, but by the end of the task, she could no longer remember the instructions she was given.\n* **Mouth and Speech Exam:** The patient has a mild drooping on the left side of her face and a less noticeable fold near her nose. Her tongue stays in the middle, and her tongue movement and strength are working well enough for everyday tasks. She sometimes accidentally bites her tongue, but not the insides of her cheeks. Her mouth muscle coordination speed is at a normal, working level. She speaks more slowly and in a flat tone of voice. Speaking slowly may be her way of dealing with her trouble finding the right words. Without background noise, people can understand 100% of what she says.\n\n**Diagnosis**\nThe patient has mild issues with higher-level thinking and language, specifically in mental flexibility, memory, and executive function.\n\n**Plan of Care**\n* **Treatment:** Outpatient skilled speech therapy two times a week for four weeks, focusing on thinking and language treatment.\n* **Short-Term Goals (3 Weeks):**\n  1. Complete logic and mental flexibility tasks on her own with over 90% accuracy.\n  2. Complete a prospective memory test (remembering to do things in the future) with 100% accuracy by using memory tricks or strategies.\n  3. Complete visual-perceptual activities (tasks involving looking at visual details, flexibility, and problem-solving) with over 90% accuracy, needing only minimal reminders.\n  4. Listen to or read a long story and be able to remember at least 6 details on her own after waiting 15 minutes.\n* **Patient\u2019s Goal:** To become more independent in daily life and improve her thinking abilities.\n* **Long-Term Goal (4 Weeks):** To improve her thinking and language skills so she can be safer and more independent at home, and to make it easier for her caregiver.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "The patient is a 64-year-old woman with a history of breast cancer that has spread to her lung, liver, spleen, and brain.",
+            "label": "supported",
+            "evidence": "The patient is a 64-year-old female with previous medical history of breast cancer that has metastasized to her lung, liver, spleen, and brain",
+            "severity": "minor"
+          },
+          {
+            "claim": "She previously received radiation therapy.",
+            "label": "supported",
+            "evidence": "status post radiation therapy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "On October 24, 2008, she had a brain tumor removed, which led to weakness on the left side of her body.",
+            "label": "supported",
+            "evidence": "The patient stated that on 10/24/08 she had a brain tumor removed with subsequent left-sided weakness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "On December 5, 2008, she went back to ABC Hospital because of severe swelling in the brain.",
+            "label": "supported",
+            "evidence": "The patient was readmitted to ABC Hospital on 12/05/08 and was found to have massive swelling in the brain",
+            "severity": "minor"
+          },
+          {
+            "claim": "She had a second surgery to reduce this swelling.",
+            "label": "supported",
+            "evidence": "and a second surgery was performed to reduce the swelling.",
+            "severity": "minor"
+          },
+          {
+            "claim": "After that, she stayed at an acute rehabilitation (rehab) center at ABC until she went home on January 5, 2009.",
+            "label": "supported",
+            "evidence": "The patient remained at the acute rehab at ABC until she was discharged home on 01/05/09.",
+            "severity": "minor"
+          },
+          {
+            "claim": "While at the rehab center, she received skilled speech therapy.",
+            "label": "supported",
+            "evidence": "The patient did receive skilled speech therapy while in the acute rehab",
+            "severity": "minor"
+          },
+          {
+            "claim": "This therapy focused on higher-level thinking and language skills, such as paying attention, memory, mental flexibility, and executive function (higher-level brain skills used for planning and problem-solving).",
+            "label": "supported",
+            "evidence": "which focused on higher level cognitive and linguistic skills such as attention, memory, mental flexibility, and improvement of her executive function.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Currently, the patient reports having trouble finding the right words and slurring her speech.",
+            "label": "supported",
+            "evidence": "The patient also complains of difficulty with word retrieval and slurring of speech.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She says she does not have any trouble swallowing right now.",
+            "label": "supported",
+            "evidence": "The patient denies any difficulty with swallowing at this time.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient was given several tests to check her thinking, language, and the physical muscles she uses to speak",
+            "label": "supported",
+            "evidence": "Portions of the cognitive linguistic quick test was administered. An oral mechanism exam was performed. A motor speech protocol was completed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She got 100% correct when asked to remember personal facts, cross out specific symbols, and name items she was shown.",
+            "label": "supported",
+            "evidence": "The patient was 100% accurate with recalling personal facts, completion of the symbol cancellation tasks, and with confrontational naming.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She had no trouble drawing a clock, though she has noticeable hand tremors that make writing hard.",
+            "label": "supported",
+            "evidence": "She had no difficulty with the clock drawing task; however, she has considerable hand tremors, which makes writing difficult.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her storytelling and her ability to list words in categories (generative naming) were both within normal limits.",
+            "label": "supported",
+            "evidence": "In the storytelling task, she scored within normal limits. She was also within normal limits for generative naming.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She had trouble with tests involving designs, memory, and mazes.",
+            "label": "supported",
+            "evidence": "She did have difficulty with the design, memory, and mazes subtests.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She could not finish the second maze in the allowed time.",
+            "label": "supported",
+            "evidence": "She was unable to complete the second maze during the allotted time.",
+            "severity": "minor"
+          },
+          {
+            "claim": "When asked to draw unique designs, she drew four of them, but by the end of the task, she could no longer remember the instructions she was given.",
+            "label": "supported",
+            "evidence": "She was able to draw four unique designs, and toward the end of the tasks was no longer able to recall the stated direction.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient has a mild drooping on the left side of her face and a less noticeable fold near her nose.",
+            "label": "supported",
+            "evidence": "The patient has mild left facial droop with decreased nasolabial fold.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her tongue stays in the middle, and her tongue movement and strength are working well enough for everyday tasks.",
+            "label": "supported",
+            "evidence": "Tongue is at midline, and lingual range of motion and strength are within functional limit.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She sometimes accidentally bites her tongue, but not the insides of her cheeks.",
+            "label": "supported",
+            "evidence": "The patient does complain of biting her tongue on occasion, but denied biting the inside of her cheeks.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her mouth muscle coordination speed is at a normal, working level.",
+            "label": "supported",
+            "evidence": "Her AMRs are judged to be within functional limit.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She speaks more slowly and in a flat tone of voice.",
+            "label": "supported",
+            "evidence": "Her rate of speech is decreased with a monotonous vocal quality.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Speaking slowly may be her way of dealing with her trouble finding the right words.",
+            "label": "supported",
+            "evidence": "The decreased rate may be a compensation for decreased word retrieval ability.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Without background noise, people can understand 100% of what she says.",
+            "label": "supported",
+            "evidence": "The patient's speech is judged to be 100% intelligible without background noise.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient has mild issues with higher-level thinking and language, specifically in mental flexibility, memory, and executive function.",
+            "label": "supported",
+            "evidence": "The patient has mild cognitive linguistic deficits in the areas of higher level cognitive function seen in mental flexibility, memory, and executive function.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Outpatient skilled speech therapy two times a week for four weeks, focusing on thinking and language treatment.",
+            "label": "supported",
+            "evidence": "Outpatient skilled speech therapy two times a week for four weeks to include cognitive linguistic treatment.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Complete logic and mental flexibility tasks on her own with over 90% accuracy.",
+            "label": "supported",
+            "evidence": "1. The patient will complete deductive reasoning and mental flexibility tasks with greater than 90% accuracy, independently.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Complete a prospective memory test (remembering to do things in the future) with 100% accuracy by using memory tricks or strategies.",
+            "label": "supported",
+            "evidence": "2. The patient will complete perspective memory test with 100% accuracy using compensatory strategy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Complete visual-perceptual activities (tasks involving looking at visual details, flexibility, and problem-solving) with over 90% accuracy, needing only minimal reminders.",
+            "label": "supported",
+            "evidence": "3. The patient will complete visual perceptual activities, which focus on scanning, flexibility, and problem solving with greater than 90% accuracy with minimal cueing.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Listen to or read a long story and be able to remember at least 6 details on her own after waiting 15 minutes.",
+            "label": "supported",
+            "evidence": "4. The patient will listen to and/or read a lengthy narrative and be able to recall at least 6 details after a 15-minute delay, independently.",
+            "severity": "minor"
+          },
+          {
+            "claim": "To become more independent in daily life and improve her thinking abilities.",
+            "label": "supported",
+            "evidence": "To improve functional independence and cognitive abilities.",
+            "severity": "minor"
+          },
+          {
+            "claim": "To improve her thinking and language skills so she can be safer and more independent at home, and to make it easier for her caregiver.",
+            "label": "supported",
+            "evidence": "Functional cognitive linguistic abilities to improve safety and independence at home and to decrease burden of care on caregiver.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 16,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "RuntimeError: Cannot send a request, as the client has been closed. | cause: None",
+  "atoms": [
+    {
+      "text": "Status post brain tumor with removal.",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "Status post brain tumor with removal.",
+      "fact_id": "F001",
+      "char_start": 13,
+      "char_end": 50
+    },
+    {
+      "text": "previous medical history of breast cancer that has metastasized to her lung, liver, spleen, and brain, status post radiation therapy.",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "previous medical history of breast cancer that has metastasized to her lung, liver, spleen, and brain, status post radiation therapy.",
+      "fact_id": "F002",
+      "char_start": 105,
+      "char_end": 238
+    },
+    {
+      "text": "she had a brain tumor removed",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "she had a brain tumor removed",
+      "fact_id": "F003",
+      "char_start": 275,
+      "char_end": 304
+    },
+    {
+      "text": "subsequent left-sided weakness.",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "subsequent left-sided weakness.",
+      "fact_id": "F004",
+      "char_start": 310,
+      "char_end": 341
+    },
+    {
+      "text": "massive swelling in the brain",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "found to have massive swelling in the brain",
+      "fact_id": "F005",
+      "char_start": 405,
+      "char_end": 448
+    },
+    {
+      "text": "a second surgery was performed to reduce the swelling.",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "a second surgery was performed to reduce the swelling.",
+      "fact_id": "F006",
+      "char_start": 453,
+      "char_end": 507
+    },
+    {
+      "text": "skilled speech therapy while in the acute rehab",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "did receive skilled speech therapy while in the acute rehab",
+      "fact_id": "F007",
+      "char_start": 610,
+      "char_end": 669
+    },
+    {
+      "text": "difficulty with word retrieval",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "complains of difficulty with word retrieval",
+      "fact_id": "F008",
+      "char_start": 840,
+      "char_end": 883
+    },
+    {
+      "text": "slurring of speech.",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "slurring of speech.",
+      "fact_id": "F009",
+      "char_start": 888,
+      "char_end": 907
+    },
+    {
+      "text": "denies any difficulty with swallowing at this time.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "denies any difficulty with swallowing at this time.",
+      "fact_id": "F010",
+      "char_start": 920,
+      "char_end": 971
+    },
+    {
+      "text": "considerable hand tremors",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "she has considerable hand tremors",
+      "fact_id": "F011",
+      "char_start": 1546,
+      "char_end": 1579
+    },
+    {
+      "text": "mild left facial droop with decreased nasolabial fold.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "The patient has mild left facial droop with decreased nasolabial fold.",
+      "fact_id": "F012",
+      "char_start": 2070,
+      "char_end": 2140
+    },
+    {
+      "text": "biting her tongue on occasion",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "The patient does complain of biting her tongue on occasion",
+      "fact_id": "F013",
+      "char_start": 2233,
+      "char_end": 2291
+    },
+    {
+      "text": "denied biting the inside of her cheeks.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "denied biting the inside of her cheeks.",
+      "fact_id": "F014",
+      "char_start": 2297,
+      "char_end": 2336
+    },
+    {
+      "text": "mild cognitive linguistic deficits in the areas of higher level cognitive function seen in mental flexibility, memory, and executive function.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "The patient has mild cognitive linguistic deficits in the areas of higher level cognitive function seen in mental flexibility, memory, and executive function.",
+      "fact_id": "F015",
+      "char_start": 2637,
+      "char_end": 2795
+    },
+    {
+      "text": "Outpatient skilled speech therapy two times a week for four weeks to include cognitive linguistic treatment.",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "Outpatient skilled speech therapy two times a week for four weeks to include cognitive linguistic treatment.",
+      "fact_id": "F016",
+      "char_start": 2811,
+      "char_end": 2919
+    }
+  ],
+  "draft": {
+    "simplified_text": "You had a brain tumor, which is an abnormal growth inside the skull, and it was removed. She had a previous medical history of breast cancer that has spread to her lung, liver, spleen, and brain, and she had radiation therapy, which is a cancer treatment that uses high doses of radiation to kill cancer cells and stop them from spreading. She had a brain tumor removed. You had subsequent left-sided weakness. You had massive swelling in the brain. A second surgery was performed to reduce the swelling. You had skilled speech therapy while in the acute rehab. You have difficulty with word retrieval. You have slurring of speech. You deny any difficulty with swallowing at this time. You have considerable hand tremors. You have a mild left facial droop with decreased nasolabial fold. You bite your tongue on occasion. You denied biting the inside of your cheeks. You have mild cognitive linguistic deficits in the areas of higher level cognitive function seen in mental flexibility, memory, and executive function. You have an instruction for outpatient skilled speech therapy two times a week for four weeks to include cognitive linguistic treatment.",
+    "source_metadata": [
+      {
+        "title": "Childhood Brain Tumors",
+        "url": "https://medlineplus.gov/childhoodbraintumors.html",
+        "section": "topic-summary",
+        "text": "Brain tumors are abnormal growths inside the skull. They are among the most common types of childhood cancers . Some are benign tumors, which aren't cancer. They can still be serious. Malignant tumors are cancerous. Childhood brain and spinal cord tumors can cause headaches and other symptoms. However, other conditions can also cause the same symptoms. Check with a doctor if your child has any of the following problems: Morning headache or headache that goes away after vomiting Frequent nausea and vomiting Vision, hearing, and speech problems Loss of balance or trouble walking Unusual sleepiness Personality changes Seizures Increased head size in infants The symptoms are not the same in every child. Doctors use physical and neurological exams, lab tests, and imaging to diagnose brain tumors. Most childhood brain tumors are diagnosed and removed in surgery. Treatment for children is sometimes different than for an adult. Long-term side effects are an important issue. The options also depend on the type of tumor and where it is. Removal of the tumor is often possible. If not, radiation, chemotherapy, or both may be used. NIH: National Cancer Institute"
+      },
+      {
+        "title": "Radiation Therapy",
+        "url": "https://medlineplus.gov/radiationtherapy.html",
+        "section": "topic-summary",
+        "text": "What is radiation therapy? Radiation therapy is a cancer treatment. It uses high doses of radiation to kill cancer cells and stop them from spreading. It may also be used for easing cancer symptoms. Radiation therapy may damage healthy cells. They can usually repair themselves more easily than cancer cells. You may need days or weeks of treatment before the radiation starts killing cancer cells. But cancer cells should keep dying for weeks or months after your treatment ends. When is radiation therapy used for cancer treatment? Radiation therapy treats many types of cancer. It may be used at different times or for different reasons during your treatment. Sometimes radiation is used with other treatments, like surgery, chemotherapy , or immunotherapy . How is radiation therapy given? You may get radiation therapy once a day or in smaller doses twice a day for a few weeks. The radiation may be external, from special machines, or internal from radioactive substances placed inside your body."
+      },
+      {
+        "title": "Radiation Therapy",
+        "url": "https://medlineplus.gov/radiationtherapy.html",
+        "section": "topic-summary",
+        "text": "The type of radiation therapy you get depends on many factors, including: The type of cancer The size of the cancer Where the cancer is in your body How close the cancer is to normal tissues that are sensitive to radiation How far the radiation needs to travel into your body Your general health and medical history Whether you will have other types of cancer treatment Other factors, such as your age and other medical conditions What are the side effects of radiation therapy? Your treatment must be carefully planned to reduce side effects. Radiation therapy can damage normal cells as well as cancer cells. Healthy cells usually repair themselves but damaging them can cause side effects. Side effects can vary from person to person. Common side effects include skin changes and fatigue . Other side effects depend on the part of your body being treated. Most side effects go away a few months after you are done with treatment. NIH: National Cancer Institute"
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016"
+    ],
+    "review_warnings": [
+      "F004: 'subsequent left-sided weakness' had no reference block and was paraphrased.",
+      "F005: 'massive swelling in the brain' had no reference block and was paraphrased.",
+      "F006: 'second surgery was performed to reduce the swelling' had no reference block and was paraphrased.",
+      "F007: 'skilled speech therapy' had no reference block and was paraphrased.",
+      "F007: 'acute rehab' had no reference block and was paraphrased.",
+      "F008: 'difficulty with word retrieval' had no reference block and was paraphrased.",
+      "F009: 'slurring of speech' had no reference block and was paraphrased.",
+      "F010: 'difficulty with swallowing' had no reference block and was paraphrased.",
+      "F011: 'considerable hand tremors' had no reference block and was paraphrased.",
+      "F012: 'mild left facial droop with decreased nasolabial fold' had no reference block and was paraphrased.",
+      "F013: 'biting your tongue on occasion' had no reference block and was paraphrased.",
+      "F014: 'biting the inside of your cheeks' had no reference block and was paraphrased.",
+      "F015: 'mild cognitive linguistic deficits' had no reference block and was paraphrased.",
+      "F015: 'higher level cognitive function' had no reference block and was paraphrased.",
+      "F015: 'mental flexibility' had no reference block and was paraphrased.",
+      "F015: 'memory' had no reference block and was paraphrased.",
+      "F015: 'executive function' had no reference block and was paraphrased.",
+      "F016: 'Outpatient skilled speech therapy' had no reference block and was paraphrased.",
+      "F016: 'cognitive linguistic treatment' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You had a brain tumor. This is an abnormal growth inside the skull, and doctors removed it. She had a past medical history of breast cancer. This cancer spread to her lung, liver, spleen, and brain. She also had radiation therapy. This is a cancer treatment that uses high doses of radiation to kill cancer cells and stop them from spreading. She had a brain tumor removed. You had weakness on your left side after this. You had massive swelling in the brain. A second surgery took place to lower the swelling. You had skilled speech therapy while you stayed in acute rehab. You have trouble finding words. Your speech is slurred. You deny any trouble with swallowing right now. You have heavy hand tremors. You have a mild left facial droop with a smaller nasolabial fold. You bite your tongue sometimes. You denied biting the inside of your cheeks. You have mild cognitive linguistic deficits in higher level cognitive function. We see this in mental flexibility, memory, and executive function. You have an instruction for outpatient skilled speech therapy two times a week for four weeks. This will include cognitive linguistic treatment.",
+  "refiner": [],
+  "done": true
+}

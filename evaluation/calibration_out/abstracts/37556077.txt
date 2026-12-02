@@ -1,0 +1,52 @@
+1. Endocrine. 2024 May;84(2):301-308. doi: 10.1007/s12020-023-03460-1. Epub 2023 
+Aug 9.
+
+Consequences of undertreatment of hypothyroidism.
+
+Feldt-Rasmussen U(1)(2), Effraimidis G(3)(4), Bliddal S(3), Klose M(3).
+
+Author information:
+(1)Department of Medical Endocrinology and Metabolism, Rigshospitalet, 
+Copenhagen University Hospital, Copenhagen, Denmark. ufeldt@rh.dk.
+(2)Institute of Clinical Medicine, Faculty of Health and Clinical Sciences, 
+Copenhagen University, Copenhagen, Denmark. ufeldt@rh.dk.
+(3)Department of Medical Endocrinology and Metabolism, Rigshospitalet, 
+Copenhagen University Hospital, Copenhagen, Denmark.
+(4)Department of Endocrinology and Metabolic Diseases, Larissa University 
+Hospital, Faculty of Medicine, School of Health Sciences, University of 
+Thessaly, Larissa, Greece.
+
+PURPOSE: To provide an overview of consequences of undertreatment with 
+levothyroxine (LT4) in the common non-communicable disease, hypothyroidism.
+METHODS: Narrative review of the literature.
+RESULTS: Hypothyroidism is globally very prevalent at all age groups and 
+represents a non-communicable disease in which the risks and consequences are 
+preventable. In children and adolescents, the most devastating consequences of 
+undertreatment are poor growth and development. Lack of early treatment in 
+congenital hypothyroidism can lead to permanent damage of brain function. In 
+young to middle-aged adults, consequences are often overlooked, and treatment 
+delayed by many years. The resulting consequences are also at this age group 
+compromised brain and physical functioning but less severe and partly reversible 
+with treatment. The undertreated condition often results in a higher risk of 
+several secondary devastating diseases such as increased cardiovascular disease 
+burden, obesity, hypertension, poor physical capacity, poor quality of life. In 
+young women of fertile age the consequences of undertreatment with LT4 are 
+subnormal fertility, recurrent pregnancy loss, preeclampsia, compromised fetal 
+growth and neurocognitive development. There is a further risk of 30-50% of 
+developing postpartum thyroiditis. In the elderly population care must be given 
+to avoid confusing a slightly high serum TSH as result of physiological age 
+adaptation with a requirement for LT4 treatment in a truly hypothyroid patient.
+CONCLUSION: Undertreatment of the preventable non-communicable disease 
+hypothyroidism requires more focus both from caretakers in the healthcare 
+system, but also from the global political systems in order to prevent the 
+personally devastating and socioeconomically challenging consequences.
+
+© 2023. The Author(s).
+
+DOI: 10.1007/s12020-023-03460-1
+PMCID: PMC11076368
+PMID: 37556077 [Indexed for MEDLINE]
+
+Conflict of interest statement: U.F.R. has received speaker honoraria and travel 
+grants from Merck, Darmstadt, Germany and Horizon, Maryland, USA. S.B. has 
+received a speaker honorary from Merck, Darmstadt, Germany.

@@ -1,0 +1,66 @@
+1. Front Cardiovasc Med. 2021 Aug 3;8:704281. doi: 10.3389/fcvm.2021.704281. 
+eCollection 2021.
+
+Antidepressant Drugs Effects on Blood Pressure.
+
+Calvi A(1), Fischetti I(1), Verzicco I(1), Belvederi Murri M(2), Zanetidou S(3), 
+Volpi R(1), Coghi P(1), Tedeschi S(1), Amore M(4), Cabassi A(1).
+
+Author information:
+(1)Cardiorenal and Hypertension Research Unit, Physiopathology Unit, Clinica 
+Medica Generale e Terapia Medica, Department of Medicine and Surgery (DIMEC), 
+University of Parma, Parma, Italy.
+(2)Department of Neuroscience and Rehabilitation, Institute of Psychiatry, 
+University of Ferrara, Ferrara, Italy.
+(3)Research Group on Mental and Physical Health of the Elderly (ARISMA), 
+Bologna, Italy.
+(4)Section of Psychiatry, Department of Neuroscience, Ophthalmology, Genetics, 
+and Infant-Maternal Science, Istituti di Ricovero e Cura a Carattere Scientifico 
+(IRCCS) Ospedale Policlinico San Martino, University of Genoa, Genoa, Italy.
+
+Individuals suffering from depressive disorders display a greater incidence of 
+hypertension compared with the general population, despite reports of the 
+association between depression and hypotension. This phenomenon may depend, at 
+least in part, on the use of antidepressant drugs, which may influence blood 
+pressure through different effects on adrenergic and serotoninergic pathways, as 
+well as on histaminergic, dopaminergic, and cholinergic systems. This review 
+summarizes extant literature on the effect of antidepressant drugs on blood 
+pressure. Selective serotonin reuptake inhibitors are characterized by limited 
+effects on autonomic system activity and a lower impact on blood pressure. Thus, 
+they represent the safest class-particularly among elderly and cardiovascular 
+patients. Serotonin-norepinephrine reuptake inhibitors, particularly 
+venlafaxine, carry a greater risk of hypertension, possibly related to greater 
+effects on the sympathetic nervous system. The norepinephrine reuptake inhibitor 
+reboxetine is considered a safe option because of its neutral effects on blood 
+pressure in long-term studies, even if both hypotensive and hypertensive effects 
+are reported. The dopamine-norepinephrine reuptake inhibitor bupropion can lead 
+to blood pressure increases, usually at high doses, but may also cause 
+orthostatic hypotension, especially in patients with cardiovascular diseases. 
+The norepinephrine-serotonin modulators, mirtazapine and mianserin, have minimal 
+effects on blood pressure but may rarely lead to orthostatic hypotension and 
+falls. These adverse effects are also observed with the serotonin-reuptake 
+modulators, nefazodone and trazodone, but seldomly with vortioxetine and 
+vilazodone. Agomelatine, the only melatonergic antidepressant drug, may also 
+have limited effects on blood pressure. Tricyclic antidepressants have been 
+associated with increases in blood pressure, as well as orthostatic hypotension, 
+particularly imipramine. Oral monoamine-oxidase inhibitors, less frequently skin 
+patch formulations, have been associated with orthostatic hypotension or, 
+conversely, with hypertensive crisis due to ingestion of tyramine-containing 
+food (i.e., cheese reaction). Lastly, a hypertensive crisis may complicate 
+antidepressant treatment as a part of the serotonin syndrome, also including 
+neuromuscular, cognitive, and autonomic dysfunctions. Clinicians treating 
+depressive patients should carefully consider their blood pressure status and 
+cardiovascular comorbidities because of the effects of antidepressant drugs on 
+blood pressure profiles and potential interactions with antihypertensive 
+treatments.
+
+Copyright © 2021 Calvi, Fischetti, Verzicco, Belvederi Murri, Zanetidou, Volpi, 
+Coghi, Tedeschi, Amore and Cabassi.
+
+DOI: 10.3389/fcvm.2021.704281
+PMCID: PMC8370473
+PMID: 34414219
+
+Conflict of interest statement: The authors declare that the research was 
+conducted in the absence of any commercial or financial relationships that could 
+be construed as a potential conflict of interest.

@@ -1,0 +1,1493 @@
+{
+  "id": "2602",
+  "note": "CHIEF COMPLAINT: , Vaginal discharge with a foul odor.,HISTORY OF PRESENT ILLNESS: , This is a 25-year-old African-American female who states that for the past week she has been having thin vaginal discharge which she states is gray in coloration. The patient states that she has also had frequency of urination. The patient denies any burning with urination. She states that she is sexually active and does not use condoms. She does have three sexual partners. The patient states that she has had multiple yeast infections in the past and is concerned that she may have one again. The patient also states that she has had sexually transmitted diseases in her teens, but has not had one in many years. The patient does state that she has never had HIV testing. The patient states that she has not had any vaginal bleeding and does not have any abdominal pain. The patient denies fevers or chills, nausea or vomiting, headaches or head trauma. The patient also denies skin rashes or lesions. She does state, however, there is one area of roughened skin on her right forearm that she is concerned it may be an infection of the skin. The patient is G2 P2. She has had some irregular Pap smears in the past. Her last Pap smear was approximately 6 to 12 months ago. The patient has had frequent urinary tract infections in the past.,PAST MEDICAL HISTORY:,1. Bronchitis.,2. Urinary tract infections.,3. Vaginal candidiasis.,PAST SURGICAL HISTORY: , Cyst removal of the right breast.,SOCIAL HISTORY: , The patient does smoke approximately half a pack of cigarettes per day. She denies alcohol or illicit drug use.,MEDICATIONS: , None.,ALLERGIES:, No known medical allergies.,PHYSICAL EXAMINATION:,GENERAL: This is an African-American female who appears her stated age of 25 years. She is well nourished, well developed, and in no acute distress. The patient is pleasant.,VITAL SIGNS: Afebrile. Blood pressure is mildly over 96/68, pulse is 68, respiratory rate 12, and pulse oximetry of 98% on room air.,HEART: Regular rate and rhythm. Clear S1 and S2. No murmur, rub or gallop is appreciated.,LUNGS: Clear to auscultation bilaterally. No wheezes, rales or rhonchi.,ABDOMEN: Soft, nontender, nondistended. Positive bowel sounds throughout.,SKIN: Warm, dry and intact. No rash or lesion.,PSYCH: Alert and oriented to person, place, and time.,NEUROLOGIC: Cranial nerves II through XII are intact bilaterally. No focal deficits are appreciated.,GENITOURINARY: The pelvic exam done shows external genitalia without abnormalities or lesions. There is a white-to-yellow discharge. Transformation zone is identified. The cervix is mildly friable. Vaginal vault is without lesions. There is no adnexal tenderness. No adnexal masses. No cervical motion tenderness. Cervical swabs and vaginal cultures are obtained.,DIAGNOSTIC STUDIES: , Urinalysis shows 3+ bacteria, however, there are no wbc's. No squamous epithelial cells and no other signs of infection. There is no glucose. The patient's cervical swabs and cultures are obtained and there are positive clue cells. Negative Trichomonas. Negative fungal elements and Chlamydia and gonorrhea are pending at this time. Urinalysis is sent for culture and sensitivity.,ASSESSMENT:,: Gardnerella bacterial vaginosis.,PLAN: , The patient will be treated with metronidazole 500 mg p.o. twice a day x7 days. The patient will follow up with her primary care provider.,",
+  "checks": {
+    "simplifier": {
+      "text": "You have a thin vaginal discharge which you state is gray in coloration. You have a frequency of urination. You do not have burning with urination, which is the release of liquid waste from the body. You are sexually active. You do not use condoms. You have had multiple yeast infections in the past. You may have one again. You have had sexually transmitted diseases in your teens. You have not had one in many years. You have never had HIV testing. You have not had any vaginal bleeding. You do not have any abdominal pain. You deny fevers or chills, nausea or vomiting, headaches or head trauma. You deny skin rashes or lesions. There is one area of roughened skin on your right forearm. It may be an infection of the skin. You had irregular Pap smears in the past. You had frequent urinary tract infections in the past. You had Bronchitis. You had Urinary tract infections. You had Vaginal candidiasis. You had Cyst removal of the right breast. You smoke approximately half a pack of cigarettes per day. You deny alcohol or illicit drug use. You have none. You have no known medical allergies. Your blood pressure is mildly over 96/68. Your pulse is 68. Your respiratory rate, which is your rate of breathing within a certain time, is 12. Your pulse oximetry is 98% on room air. No murmur, rub or gallop is appreciated. No wheezes, rales or rhonchi. No rash or lesion. No focal deficits are appreciated. Your external genitalia are without abnormalities or lesions. You have a white-to-yellow discharge. Your vaginal vault is without lesions. You have no adnexal tenderness. You have no adnexal masses. You have no cervical motion tenderness. Cervical swabs and vaginal cultures are obtained. Your urinalysis shows 3+ bacteria. There are no wbc's. There are no squamous epithelial cells and no other signs of infection. There is no glucose. You have positive clue cells. Trichomonas is negative. Fungal elements are negative. Chlamydia and gonorrhea test results may be pending at this time. Urinalysis is sent for culture and sensitivity. You have Gardnerella bacterial vaginosis. You are prescribed metronidazole 500 mg p.o. twice a day x7 days.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have a thin vaginal discharge which you state is gray in coloration.",
+            "label": "supported",
+            "evidence": "thin vaginal discharge which she states is gray in coloration.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a frequency of urination.",
+            "label": "supported",
+            "evidence": "frequency of urination.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have burning with urination, which is the release of liquid waste from the body.",
+            "label": "background",
+            "evidence": "Your kidneys make urine by filtering wastes and extra water from your blood.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are sexually active.",
+            "label": "supported",
+            "evidence": "she is sexually active",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not use condoms.",
+            "label": "supported",
+            "evidence": "does not use condoms.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have had multiple yeast infections in the past.",
+            "label": "supported",
+            "evidence": "she has had multiple yeast infections in the past",
+            "severity": "minor"
+          },
+          {
+            "claim": "You may have one again.",
+            "label": "supported",
+            "evidence": "is concerned that she may have one again.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have had sexually transmitted diseases in your teens.",
+            "label": "supported",
+            "evidence": "she has had sexually transmitted diseases in her teens",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have not had one in many years.",
+            "label": "supported",
+            "evidence": "has not had one in many years.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have never had HIV testing.",
+            "label": "supported",
+            "evidence": "she has never had HIV testing.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have not had any vaginal bleeding.",
+            "label": "supported",
+            "evidence": "she has not had any vaginal bleeding",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have any abdominal pain.",
+            "label": "supported",
+            "evidence": "does not have any abdominal pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny fevers or chills, nausea or vomiting, headaches or head trauma.",
+            "label": "supported",
+            "evidence": "denies fevers or chills, nausea or vomiting, headaches or head trauma.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny skin rashes or lesions.",
+            "label": "supported",
+            "evidence": "The patient also denies skin rashes or lesions.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is one area of roughened skin on your right forearm.",
+            "label": "supported",
+            "evidence": "there is one area of roughened skin on her right forearm",
+            "severity": "minor"
+          },
+          {
+            "claim": "It may be an infection of the skin.",
+            "label": "supported",
+            "evidence": "she is concerned it may be an infection of the skin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had irregular Pap smears in the past.",
+            "label": "supported",
+            "evidence": "She has had some irregular Pap smears in the past.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had frequent urinary tract infections in the past.",
+            "label": "supported",
+            "evidence": "The patient has had frequent urinary tract infections in the past.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had Bronchitis.",
+            "label": "supported",
+            "evidence": "1. Bronchitis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had Urinary tract infections.",
+            "label": "supported",
+            "evidence": "2. Urinary tract infections.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had Vaginal candidiasis.",
+            "label": "supported",
+            "evidence": "3. Vaginal candidiasis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had Cyst removal of the right breast.",
+            "label": "supported",
+            "evidence": "Cyst removal of the right breast.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You smoke approximately half a pack of cigarettes per day.",
+            "label": "supported",
+            "evidence": "The patient does smoke approximately half a pack of cigarettes per day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny alcohol or illicit drug use.",
+            "label": "supported",
+            "evidence": "She denies alcohol or illicit drug use.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have none.",
+            "label": "supported",
+            "evidence": "MEDICATIONS: , None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no known medical allergies.",
+            "label": "supported",
+            "evidence": "No known medical allergies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood pressure is mildly over 96/68.",
+            "label": "supported",
+            "evidence": "Blood pressure is mildly over 96/68",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pulse is 68.",
+            "label": "supported",
+            "evidence": "pulse is 68",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your respiratory rate, which is your rate of breathing within a certain time, is 12.",
+            "label": "supported",
+            "evidence": "respiratory rate 12",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pulse oximetry is 98% on room air.",
+            "label": "supported",
+            "evidence": "pulse oximetry of 98% on room air.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No murmur, rub or gallop is appreciated.",
+            "label": "supported",
+            "evidence": "No murmur, rub or gallop is appreciated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No wheezes, rales or rhonchi.",
+            "label": "supported",
+            "evidence": "No wheezes, rales or rhonchi.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No rash or lesion.",
+            "label": "supported",
+            "evidence": "No rash or lesion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No focal deficits are appreciated.",
+            "label": "supported",
+            "evidence": "No focal deficits are appreciated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your external genitalia are without abnormalities or lesions.",
+            "label": "supported",
+            "evidence": "external genitalia without abnormalities or lesions.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a white-to-yellow discharge.",
+            "label": "supported",
+            "evidence": "There is a white-to-yellow discharge.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your vaginal vault is without lesions.",
+            "label": "supported",
+            "evidence": "Vaginal vault is without lesions.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no adnexal tenderness.",
+            "label": "supported",
+            "evidence": "There is no adnexal tenderness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no adnexal masses.",
+            "label": "supported",
+            "evidence": "No adnexal masses.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no cervical motion tenderness.",
+            "label": "supported",
+            "evidence": "No cervical motion tenderness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Cervical swabs and vaginal cultures are obtained.",
+            "label": "supported",
+            "evidence": "Cervical swabs and vaginal cultures are obtained.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your urinalysis shows 3+ bacteria.",
+            "label": "supported",
+            "evidence": "Urinalysis shows 3+ bacteria",
+            "severity": "minor"
+          },
+          {
+            "claim": "There are no wbc's.",
+            "label": "supported",
+            "evidence": "however, there are no wbc's.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There are no squamous epithelial cells and no other signs of infection.",
+            "label": "supported",
+            "evidence": "No squamous epithelial cells and no other signs of infection.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no glucose.",
+            "label": "supported",
+            "evidence": "There is no glucose.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have positive clue cells.",
+            "label": "supported",
+            "evidence": "positive clue cells.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Trichomonas is negative.",
+            "label": "supported",
+            "evidence": "Negative Trichomonas.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Fungal elements are negative.",
+            "label": "supported",
+            "evidence": "Negative fungal elements",
+            "severity": "minor"
+          },
+          {
+            "claim": "Chlamydia and gonorrhea test results may be pending at this time.",
+            "label": "supported",
+            "evidence": "Chlamydia and gonorrhea are pending at this time.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Urinalysis is sent for culture and sensitivity.",
+            "label": "supported",
+            "evidence": "Urinalysis is sent for culture and sensitivity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have Gardnerella bacterial vaginosis.",
+            "label": "supported",
+            "evidence": "Gardnerella bacterial vaginosis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are prescribed metronidazole 500 mg p.o. twice a day x7 days.",
+            "label": "supported",
+            "evidence": "treated with metronidazole 500 mg p.o. twice a day x7 days.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 3,
+            "fact": "burning with urination",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 35,
+            "fact": "Transformation zone is identified.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 36,
+            "fact": "The cervix is mildly friable.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 51,
+            "fact": "The patient will follow up with her primary care provider.",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 4,
+        "total_facts": 52,
+        "addition_count": 1,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          3,
+          35,
+          36,
+          51
+        ]
+      }
+    },
+    "readability": {
+      "text": "You have a thin gray vaginal discharge. You need to urinate often. You do not have burning when you urinate. Urination is the release of liquid waste from the body. You are sexually active. You do not use condoms. You have had many yeast infections in the past. You may have one again. You had sexually transmitted diseases in your teens. You have not had one in many years. You have never had an HIV test. You have no vaginal bleeding. You have no pain in your belly. You do not have fevers, chills, nausea, vomiting, headaches, or head injury. You do not have skin rashes or sores. \n\nYou have one patch of rough skin on your right forearm. It may be a skin infection. You had abnormal Pap tests in the past. You had frequent urinary tract infections in the past. You had bronchitis. You had urinary tract infections. You had vaginal candidiasis. You had a cyst removed from your right breast. You smoke about half a pack of cigarettes each day. You do not drink alcohol or use illegal drugs. You have none. You have no known drug allergies. \n\nYour blood pressure is slightly higher than 96/68. Your pulse is 68. Your breathing rate is 12. Breathing rate is your rate of breathing within a certain time. Your oxygen level is 98% in room air. Your heart has no abnormal sounds. Your lungs are clear. You have no rash or sore. You have no focal deficits. \n\nYour outer genitals have no problems or sores. You have a white-to-yellow discharge. Your vaginal vault has no sores. You have no pain near your uterus and ovaries. You have no masses near your uterus and ovaries. You have no pain when your cervix is moved. Cervical swabs and vaginal tests are taken. Your urine test shows 3+ bacteria. There are no white blood cells. There are no squamous skin cells and no other signs of infection. There is no sugar. You have positive clue cells. Trichomonas is negative. Fungus is negative. Chlamydia and gonorrhea test results may be pending at this time. Your urine test is sent for culture and sensitivity. \n\nYou have Gardnerella bacterial vaginosis. You are given a prescription for metronidazole 500 mg by mouth, two times a day, for 7 days.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have a thin gray vaginal discharge.",
+            "label": "supported",
+            "evidence": "thin vaginal discharge which she states is gray in coloration",
+            "severity": "minor"
+          },
+          {
+            "claim": "You need to urinate often.",
+            "label": "supported",
+            "evidence": "frequency of urination",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have burning when you urinate.",
+            "label": "supported",
+            "evidence": "denies any burning with urination",
+            "severity": "minor"
+          },
+          {
+            "claim": "Urination is the release of liquid waste from the body.",
+            "label": "background",
+            "evidence": "Your kidneys make urine by filtering wastes and extra water from your blood.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are sexually active.",
+            "label": "supported",
+            "evidence": "she is sexually active",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not use condoms.",
+            "label": "supported",
+            "evidence": "does not use condoms",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have had many yeast infections in the past.",
+            "label": "supported",
+            "evidence": "she has had multiple yeast infections in the past",
+            "severity": "minor"
+          },
+          {
+            "claim": "You may have one again.",
+            "label": "supported",
+            "evidence": "is concerned that she may have one again",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had sexually transmitted diseases in your teens.",
+            "label": "supported",
+            "evidence": "she has had sexually transmitted diseases in her teens",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have not had one in many years.",
+            "label": "supported",
+            "evidence": "has not had one in many years",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have never had an HIV test.",
+            "label": "supported",
+            "evidence": "never had HIV testing",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no vaginal bleeding.",
+            "label": "supported",
+            "evidence": "not had any vaginal bleeding",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no pain in your belly.",
+            "label": "supported",
+            "evidence": "does not have any abdominal pain",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have fevers, chills, nausea, vomiting, headaches, or head injury.",
+            "label": "supported",
+            "evidence": "denies fevers or chills, nausea or vomiting, headaches or head trauma",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have skin rashes or sores.",
+            "label": "supported",
+            "evidence": "denies skin rashes or lesions",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have one patch of rough skin on your right forearm.",
+            "label": "supported",
+            "evidence": "one area of roughened skin on her right forearm",
+            "severity": "minor"
+          },
+          {
+            "claim": "It may be a skin infection.",
+            "label": "supported",
+            "evidence": "she is concerned it may be an infection of the skin",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had abnormal Pap tests in the past.",
+            "label": "supported",
+            "evidence": "irregular Pap smears in the past",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had frequent urinary tract infections in the past.",
+            "label": "supported",
+            "evidence": "frequent urinary tract infections in the past",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had bronchitis.",
+            "label": "supported",
+            "evidence": "Bronchitis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had urinary tract infections.",
+            "label": "supported",
+            "evidence": "Urinary tract infections.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had vaginal candidiasis.",
+            "label": "supported",
+            "evidence": "Vaginal candidiasis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a cyst removed from your right breast.",
+            "label": "supported",
+            "evidence": "Cyst removal of the right breast.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You smoke about half a pack of cigarettes each day.",
+            "label": "supported",
+            "evidence": "smoke approximately half a pack of cigarettes per day",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not drink alcohol or use illegal drugs.",
+            "label": "supported",
+            "evidence": "denies alcohol or illicit drug use",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have none.",
+            "label": "supported",
+            "evidence": "MEDICATIONS: , None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no known drug allergies.",
+            "label": "supported",
+            "evidence": "No known medical allergies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood pressure is slightly higher than 96/68.",
+            "label": "supported",
+            "evidence": "Blood pressure is mildly over 96/68",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pulse is 68.",
+            "label": "supported",
+            "evidence": "pulse is 68",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your breathing rate is 12.",
+            "label": "supported",
+            "evidence": "respiratory rate 12",
+            "severity": "minor"
+          },
+          {
+            "claim": "Breathing rate is your rate of breathing within a certain time.",
+            "label": "background",
+            "evidence": "Respiratory rate is your rate of breathing (inhalation and exhalation) within a certain time.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your oxygen level is 98% in room air.",
+            "label": "supported",
+            "evidence": "pulse oximetry of 98% on room air",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your heart has no abnormal sounds.",
+            "label": "supported",
+            "evidence": "No murmur, rub or gallop is appreciated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your lungs are clear.",
+            "label": "supported",
+            "evidence": "Clear to auscultation bilaterally. No wheezes, rales or rhonchi.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no rash or sore.",
+            "label": "supported",
+            "evidence": "No rash or lesion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no focal deficits.",
+            "label": "supported",
+            "evidence": "No focal deficits are appreciated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your outer genitals have no problems or sores.",
+            "label": "supported",
+            "evidence": "external genitalia without abnormalities or lesions",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a white-to-yellow discharge.",
+            "label": "supported",
+            "evidence": "There is a white-to-yellow discharge.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your vaginal vault has no sores.",
+            "label": "supported",
+            "evidence": "Vaginal vault is without lesions.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no pain near your uterus and ovaries.",
+            "label": "supported",
+            "evidence": "There is no adnexal tenderness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no masses near your uterus and ovaries.",
+            "label": "supported",
+            "evidence": "No adnexal masses.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no pain when your cervix is moved.",
+            "label": "supported",
+            "evidence": "No cervical motion tenderness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Cervical swabs and vaginal tests are taken.",
+            "label": "supported",
+            "evidence": "Cervical swabs and vaginal cultures are obtained",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your urine test shows 3+ bacteria.",
+            "label": "supported",
+            "evidence": "Urinalysis shows 3+ bacteria",
+            "severity": "minor"
+          },
+          {
+            "claim": "There are no white blood cells.",
+            "label": "supported",
+            "evidence": "there are no wbc's",
+            "severity": "minor"
+          },
+          {
+            "claim": "There are no squamous skin cells and no other signs of infection.",
+            "label": "supported",
+            "evidence": "No squamous epithelial cells and no other signs of infection.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no sugar.",
+            "label": "supported",
+            "evidence": "There is no glucose.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have positive clue cells.",
+            "label": "supported",
+            "evidence": "positive clue cells",
+            "severity": "minor"
+          },
+          {
+            "claim": "Trichomonas is negative.",
+            "label": "supported",
+            "evidence": "Negative Trichomonas.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Fungus is negative.",
+            "label": "supported",
+            "evidence": "Negative fungal elements",
+            "severity": "minor"
+          },
+          {
+            "claim": "Chlamydia and gonorrhea test results may be pending at this time.",
+            "label": "supported",
+            "evidence": "Chlamydia and gonorrhea are pending at this time.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your urine test is sent for culture and sensitivity.",
+            "label": "supported",
+            "evidence": "Urinalysis is sent for culture and sensitivity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have Gardnerella bacterial vaginosis.",
+            "label": "supported",
+            "evidence": "Gardnerella bacterial vaginosis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are given a prescription for metronidazole 500 mg by mouth, two times a day, for 7 days.",
+            "label": "supported",
+            "evidence": "treated with metronidazole 500 mg p.o. twice a day x7 days.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 50,
+            "fact": "Chlamydia and gonorrhea are pending at this time.",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 1,
+        "total_facts": 52,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          50
+        ]
+      }
+    },
+    "baseline": {
+      "text": "**Visit Summary for a 25-Year-Old Female**\n\n**Main Reason for Visit:**\n* Vaginal discharge that is thin, gray, and has a bad odor for the past week.\n* Urinating more often than usual, but without any burning pain.\n* Concern that she might have a yeast infection.\n* A rough patch of skin on her right forearm that she is worried might be an infection.\n\n**Health History:**\n* **Past medical history:** Bronchitis, frequent urinary tract infections (UTIs), and past yeast infections (vaginal candidiasis). \n* **Past surgical history:** Removal of a cyst from the right breast.\n* **Sexual history:** Sexually active with three partners, does not use condoms, has had sexually transmitted diseases (STDs) in her teens (none in recent years), has never been tested for HIV, and has had some irregular Pap smears in the past (her last one was 6 to 12 months ago). She has had two pregnancies and two deliveries.\n* **Social history:** Smokes about half a pack of cigarettes a day. Does not drink alcohol or use illegal drugs.\n* **Medications:** None.\n* **Allergies:** No known drug allergies.\n\n**Physical Exam and Vital Signs:**\n* **Vitals:** Her temperature is normal (she has no fever), blood pressure is 96/68, pulse is 68, breathing rate is 12, and oxygen levels are normal.\n* **General, heart, lungs, abdomen, skin, mental state, and nerves:** She looks well and is in no distress. Her heart, lungs, and belly exam are normal. Her skin is warm, dry, and intact, and the doctor did not see any rashes or sores (including the right forearm area she was concerned about). She is alert, and her nervous system exam is normal.\n* **Pelvic exam:** The outer genital area looks normal. There is a white-to-yellow discharge. The cervix (the lower part of the womb) is mildly fragile and was swabbed for testing. There are no masses or tenderness in the pelvic area.\n\n**Test Results:**\n* **Urine test (Urinalysis):** Showed bacteria, but no white blood cells (which usually fight infection) and no other signs of a UTI. A urine culture was sent out to check further.\n* **Vaginal swabs:** \n  * Positive for \"clue cells,\" which point to a common bacterial imbalance.\n  * Negative for Trichomonas (a type of parasite).\n  * Negative for fungus (yeast).\n  * Results for Chlamydia and gonorrhea are still pending (waiting).\n\n**Diagnosis:**\n* **Gardnerella bacterial vaginosis:** A common type of vaginal inflammation caused by an overgrowth of bacteria.\n\n**Treatment Plan:**\n* Take **metronidazole 500 mg** by mouth, **twice a day for 7 days**.\n* Follow up with your primary care provider.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Vaginal discharge that is thin, gray, and has a bad odor for the past week.",
+            "label": "unsupported",
+            "evidence": "CHIEF COMPLAINT: , Vaginal discharge with a foul odor.,HISTORY OF PRESENT_ILLNESS: , This is a 25-year-old African-American female who states that for the past week she has been having thin vaginal discharge which she states is gray in coloration.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Urinating more often than usual, but without any burning pain.",
+            "label": "supported",
+            "evidence": "The patient states that she has also had frequency of urination. The patient denies any burning with urination.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Concern that she might have a yeast infection.",
+            "label": "supported",
+            "evidence": "The patient states that she has had multiple yeast infections in the past and is concerned that she may have one again.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A rough patch of skin on her right forearm that she is worried might be an infection.",
+            "label": "supported",
+            "evidence": "She does state, however, there is one area of roughened skin on her right forearm that she is concerned it may be an infection of the skin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Past medical history: Bronchitis, frequent urinary tract infections (UTIs), and past yeast infections (vaginal candidiasis).",
+            "label": "supported",
+            "evidence": "PAST MEDICAL HISTORY:,1. Bronchitis.,2. Urinary tract infections.,3. Vaginal candidiasis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Past surgical history: Removal of a cyst from the right breast.",
+            "label": "supported",
+            "evidence": "PAST SURGICAL HISTORY: , Cyst removal of the right breast.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Sexually active with three partners, does not use condoms, has had sexually transmitted diseases (STDs) in her teens (none in recent years), has never been tested for HIV, and has had some irregular Pap smears in the past (her last one was 6 to 12 months ago).",
+            "label": "supported",
+            "evidence": "She states that she is sexually active and does not use condoms. She does have three sexual partners... The patient states that she has had sexually transmitted diseases in her teens, but has not had one in many years. The patient does state that she has never had HIV testing... She has had some irregular Pap smears in the past. Her last Pap smear was approximately 6 to 12 months ago.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She has had two pregnancies and two deliveries.",
+            "label": "supported",
+            "evidence": "The patient is G2 P2.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Smokes about half a pack of cigarettes a day.",
+            "label": "supported",
+            "evidence": "The patient does smoke approximately half a pack of cigarettes per day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Does not drink alcohol or use illegal drugs.",
+            "label": "supported",
+            "evidence": "She denies alcohol or illicit drug use.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Medications: None.",
+            "label": "supported",
+            "evidence": "MEDICATIONS: , None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Allergies: No known drug allergies.",
+            "label": "supported",
+            "evidence": "ALLERGIES:, No known medical allergies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her temperature is normal (she has no fever), blood pressure is 96/68, pulse is 68, breathing rate is 12, and oxygen levels are normal.",
+            "label": "supported",
+            "evidence": "VITAL SIGNS: Afebrile. Blood pressure is mildly over 96/68, pulse is 68, respiratory rate 12, and pulse oximetry of 98% on room air.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She looks well and is in no distress. Her heart, lungs, and belly exam are normal.",
+            "label": "supported",
+            "evidence": "She is well nourished, well developed, and in no acute distress... HEART: Regular rate and rhythm... LUNGS: Clear to auscultation bilaterally... ABDOMEN: Soft, nontender, nondistended. Positive bowel sounds throughout.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her skin is warm, dry, and intact, and the doctor did not see any rashes or sores (including the right forearm area she was concerned about).",
+            "label": "supported",
+            "evidence": "SKIN: Warm, dry and intact. No rash or lesion.",
+            "severity": "major"
+          },
+          {
+            "claim": "She is alert, and her nervous system exam is normal.",
+            "label": "supported",
+            "evidence": "PSYCH: Alert and oriented to person, place, and time.,NEUROLOGIC: Cranial nerves II through XII are intact bilaterally. No focal deficits are appreciated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The outer genital area looks normal. There is a white-to-yellow discharge. The cervix (the lower part of the womb) is mildly fragile and was swabbed for testing. There are no masses or tenderness in the pelvic area.",
+            "label": "supported",
+            "evidence": "GENITOURINARY: The pelvic exam done shows external genitalia without abnormalities or lesions. There is a white-to-yellow discharge. Transformation zone is identified. The cervix is mildly friable. Vaginal vault is without lesions. There is no adnexal tenderness. No adnexal masses. No cervical motion tenderness. Cervical swabs and vaginal cultures are obtained.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Showed bacteria, but no white blood cells (which usually fight infection) and no other signs of a UTI.",
+            "label": "supported",
+            "evidence": "DIAGNOSTIC STUDIES: , Urinalysis shows 3+ bacteria, however, there are no wbc's. No squamous epithelial cells and no other signs of infection.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A urine culture was sent out to check further.",
+            "label": "supported",
+            "evidence": "Urinalysis is sent for culture and sensitivity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Positive for \"clue cells,\" which point to a common bacterial imbalance.",
+            "label": "supported",
+            "evidence": "The patient's cervical swabs and cultures are obtained and there are positive clue cells.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Negative for Trichomonas (a type of parasite).",
+            "label": "supported",
+            "evidence": "Negative Trichomonas.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Negative for fungus (yeast).",
+            "label": "supported",
+            "evidence": "Negative fungal elements",
+            "severity": "minor"
+          },
+          {
+            "claim": "Results for Chlamydia and gonorrhea are still pending (waiting).",
+            "label": "supported",
+            "evidence": "Chlamydia and gonorrhea are pending at this time.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Gardnerella bacterial vaginosis: A common type of vaginal inflammation caused by an overgrowth of bacteria.",
+            "label": "supported",
+            "evidence": "ASSESSMENT:,: Gardnerella bacterial vaginosis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Take metronidazole 500 mg by mouth, twice a day for 7 days.",
+            "label": "supported",
+            "evidence": "PLAN: , The patient will be treated with metronidazole 500 mg p.o. twice a day x7 days.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Follow up with your primary care provider.",
+            "label": "supported",
+            "evidence": "The patient will follow up with her primary care provider.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 45,
+            "fact": "No squamous epithelial cells",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 46,
+            "fact": "no glucose",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 0.9615384615384616,
+        "omission_count": 2,
+        "total_facts": 52,
+        "addition_count": 1,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          45,
+          46
+        ]
+      }
+    }
+  },
+  "atoms": [
+    {
+      "text": "thin vaginal discharge which she states is gray in coloration",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "she has been having thin vaginal discharge which she states is gray in coloration",
+      "fact_id": "F001",
+      "char_start": 165,
+      "char_end": 246
+    },
+    {
+      "text": "frequency of urination",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "she has also had frequency of urination",
+      "fact_id": "F002",
+      "char_start": 272,
+      "char_end": 311
+    },
+    {
+      "text": "burning with urination",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "The patient denies any burning with urination",
+      "fact_id": "F003",
+      "char_start": 313,
+      "char_end": 358
+    },
+    {
+      "text": "she is sexually active",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "She states that she is sexually active",
+      "fact_id": "F004",
+      "char_start": 360,
+      "char_end": 398
+    },
+    {
+      "text": "does not use condoms",
+      "type": "instruction",
+      "assertion": "absent",
+      "source_quote": "and does not use condoms",
+      "fact_id": "F005",
+      "char_start": 399,
+      "char_end": 423
+    },
+    {
+      "text": "she has had multiple yeast infections in the past",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "The patient states that she has had multiple yeast infections in the past",
+      "fact_id": "F006",
+      "char_start": 462,
+      "char_end": 535
+    },
+    {
+      "text": "she may have one again",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "and is concerned that she may have one again",
+      "fact_id": "F007",
+      "char_start": 536,
+      "char_end": 580
+    },
+    {
+      "text": "she has had sexually transmitted diseases in her teens",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "The patient also states that she has had sexually transmitted diseases in her teens",
+      "fact_id": "F008",
+      "char_start": 582,
+      "char_end": 665
+    },
+    {
+      "text": "has not had one in many years",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "but has not had one in many years",
+      "fact_id": "F009",
+      "char_start": 667,
+      "char_end": 700
+    },
+    {
+      "text": "she has never had HIV testing",
+      "type": "procedure",
+      "assertion": "absent",
+      "source_quote": "The patient does state that she has never had HIV testing",
+      "fact_id": "F010",
+      "char_start": 702,
+      "char_end": 759
+    },
+    {
+      "text": "she has not had any vaginal bleeding",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "The patient states that she has not had any vaginal bleeding",
+      "fact_id": "F011",
+      "char_start": 761,
+      "char_end": 821
+    },
+    {
+      "text": "does not have any abdominal pain",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "and does not have any abdominal pain",
+      "fact_id": "F012",
+      "char_start": 822,
+      "char_end": 858
+    },
+    {
+      "text": "denies fevers or chills, nausea or vomiting, headaches or head trauma",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "The patient denies fevers or chills, nausea or vomiting, headaches or head trauma",
+      "fact_id": "F013",
+      "char_start": 860,
+      "char_end": 941
+    },
+    {
+      "text": "denies skin rashes or lesions",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "The patient also denies skin rashes or lesions",
+      "fact_id": "F014",
+      "char_start": 943,
+      "char_end": 989
+    },
+    {
+      "text": "there is one area of roughened skin on her right forearm",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "She does state, however, there is one area of roughened skin on her right forearm",
+      "fact_id": "F015",
+      "char_start": 991,
+      "char_end": 1072
+    },
+    {
+      "text": "it may be an infection of the skin",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "that she is concerned it may be an infection of the skin",
+      "fact_id": "F016",
+      "char_start": 1073,
+      "char_end": 1129
+    },
+    {
+      "text": "irregular Pap smears in the past",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "She has had some irregular Pap smears in the past",
+      "fact_id": "F017",
+      "char_start": 1153,
+      "char_end": 1202
+    },
+    {
+      "text": "frequent urinary tract infections in the past",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "The patient has had frequent urinary tract infections in the past",
+      "fact_id": "F018",
+      "char_start": 1261,
+      "char_end": 1326
+    },
+    {
+      "text": "Bronchitis",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "Bronchitis.",
+      "fact_id": "F019",
+      "char_start": 1353,
+      "char_end": 1364
+    },
+    {
+      "text": "Urinary tract infections",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "Urinary tract infections.",
+      "fact_id": "F020",
+      "char_start": 1368,
+      "char_end": 1393
+    },
+    {
+      "text": "Vaginal candidiasis",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "Vaginal candidiasis.",
+      "fact_id": "F021",
+      "char_start": 1397,
+      "char_end": 1417
+    },
+    {
+      "text": "Cyst removal of the right breast",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "Cyst removal of the right breast.",
+      "fact_id": "F022",
+      "char_start": 1443,
+      "char_end": 1476
+    },
+    {
+      "text": "smoke approximately half a pack of cigarettes per day",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "The patient does smoke approximately half a pack of cigarettes per day.",
+      "fact_id": "F023",
+      "char_start": 1495,
+      "char_end": 1566
+    },
+    {
+      "text": "denies alcohol or illicit drug use",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "She denies alcohol or illicit drug use.",
+      "fact_id": "F024",
+      "char_start": 1567,
+      "char_end": 1606
+    },
+    {
+      "text": "None",
+      "type": "medication",
+      "assertion": "absent",
+      "source_quote": "None.",
+      "fact_id": "F025",
+      "char_start": 1622,
+      "char_end": 1627
+    },
+    {
+      "text": "No known medical allergies",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "No known medical allergies.",
+      "fact_id": "F026",
+      "char_start": 1640,
+      "char_end": 1667
+    },
+    {
+      "text": "Blood pressure is mildly over 96/68",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Blood pressure is mildly over 96/68",
+      "fact_id": "F028",
+      "char_start": 1887,
+      "char_end": 1922
+    },
+    {
+      "text": "pulse is 68",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "pulse is 68",
+      "fact_id": "F029",
+      "char_start": 1924,
+      "char_end": 1935
+    },
+    {
+      "text": "respiratory rate 12",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "respiratory rate 12",
+      "fact_id": "F030",
+      "char_start": 1937,
+      "char_end": 1956
+    },
+    {
+      "text": "pulse oximetry of 98% on room air",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "pulse oximetry of 98% on room air",
+      "fact_id": "F031",
+      "char_start": 1962,
+      "char_end": 1995
+    },
+    {
+      "text": "No murmur, rub or gallop is appreciated",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "No murmur, rub or gallop is appreciated",
+      "fact_id": "F032",
+      "char_start": 2046,
+      "char_end": 2085
+    },
+    {
+      "text": "No wheezes, rales or rhonchi",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No wheezes, rales or rhonchi",
+      "fact_id": "F033",
+      "char_start": 2129,
+      "char_end": 2157
+    },
+    {
+      "text": "No rash or lesion",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No rash or lesion",
+      "fact_id": "F034",
+      "char_start": 2261,
+      "char_end": 2278
+    },
+    {
+      "text": "No focal deficits are appreciated",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "No focal deficits are appreciated",
+      "fact_id": "F035",
+      "char_start": 2400,
+      "char_end": 2433
+    },
+    {
+      "text": "external genitalia without abnormalities or lesions",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "The pelvic exam done shows external genitalia without abnormalities or lesions",
+      "fact_id": "F036",
+      "char_start": 2450,
+      "char_end": 2528
+    },
+    {
+      "text": "white-to-yellow discharge",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "There is a white-to-yellow discharge.",
+      "fact_id": "F037",
+      "char_start": 2530,
+      "char_end": 2567
+    },
+    {
+      "text": "Vaginal vault is without lesions",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Vaginal vault is without lesions",
+      "fact_id": "F038",
+      "char_start": 2633,
+      "char_end": 2665
+    },
+    {
+      "text": "no adnexal tenderness",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "There is no adnexal tenderness",
+      "fact_id": "F039",
+      "char_start": 2667,
+      "char_end": 2697
+    },
+    {
+      "text": "No adnexal masses",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "No adnexal masses",
+      "fact_id": "F040",
+      "char_start": 2699,
+      "char_end": 2716
+    },
+    {
+      "text": "No cervical motion tenderness",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No cervical motion tenderness",
+      "fact_id": "F041",
+      "char_start": 2718,
+      "char_end": 2747
+    },
+    {
+      "text": "Cervical swabs and vaginal cultures are obtained",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Cervical swabs and vaginal cultures are obtained",
+      "fact_id": "F042",
+      "char_start": 2749,
+      "char_end": 2797
+    },
+    {
+      "text": "Urinalysis shows 3+ bacteria",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Urinalysis shows 3+ bacteria",
+      "fact_id": "F043",
+      "char_start": 2821,
+      "char_end": 2849
+    },
+    {
+      "text": "no wbc's",
+      "type": "lab_value",
+      "assertion": "absent",
+      "source_quote": "there are no wbc's",
+      "fact_id": "F044",
+      "char_start": 2860,
+      "char_end": 2878
+    },
+    {
+      "text": "No squamous epithelial cells and no other signs of infection",
+      "type": "lab_value",
+      "assertion": "absent",
+      "source_quote": "No squamous epithelial cells and no other signs of infection",
+      "fact_id": "F045",
+      "char_start": 2880,
+      "char_end": 2940
+    },
+    {
+      "text": "no glucose",
+      "type": "lab_value",
+      "assertion": "absent",
+      "source_quote": "There is no glucose",
+      "fact_id": "F046",
+      "char_start": 2942,
+      "char_end": 2961
+    },
+    {
+      "text": "positive clue cells",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "there are positive clue cells",
+      "fact_id": "F047",
+      "char_start": 3022,
+      "char_end": 3051
+    },
+    {
+      "text": "Negative Trichomonas",
+      "type": "lab_value",
+      "assertion": "absent",
+      "source_quote": "Negative Trichomonas",
+      "fact_id": "F048",
+      "char_start": 3053,
+      "char_end": 3073
+    },
+    {
+      "text": "Negative fungal elements",
+      "type": "lab_value",
+      "assertion": "absent",
+      "source_quote": "Negative fungal elements",
+      "fact_id": "F049",
+      "char_start": 3075,
+      "char_end": 3099
+    },
+    {
+      "text": "Chlamydia and gonorrhea are pending at this time",
+      "type": "lab_value",
+      "assertion": "possible",
+      "source_quote": "Chlamydia and gonorrhea are pending at this time",
+      "fact_id": "F050",
+      "char_start": 3104,
+      "char_end": 3152
+    },
+    {
+      "text": "Urinalysis is sent for culture and sensitivity",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Urinalysis is sent for culture and sensitivity",
+      "fact_id": "F051",
+      "char_start": 3154,
+      "char_end": 3200
+    },
+    {
+      "text": "Gardnerella bacterial vaginosis",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Gardnerella bacterial vaginosis",
+      "fact_id": "F052",
+      "char_start": 3216,
+      "char_end": 3247
+    },
+    {
+      "text": "metronidazole 500 mg p.o. twice a day x7 days",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "The patient will be treated with metronidazole 500 mg p.o. twice a day x7 days.",
+      "fact_id": "F053",
+      "char_start": 3257,
+      "char_end": 3336
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have a thin vaginal discharge which you state is gray in coloration. You have a frequency of urination. You do not have burning with urination, which is the release of liquid waste from the body. You are sexually active. You do not use condoms. You have had multiple yeast infections in the past. You may have one again. You have had sexually transmitted diseases in your teens. You have not had one in many years. You have never had HIV testing. You have not had any vaginal bleeding. You do not have any abdominal pain. You deny fevers or chills, nausea or vomiting, headaches or head trauma. You deny skin rashes or lesions. There is one area of roughened skin on your right forearm. It may be an infection of the skin. You had irregular Pap smears in the past. You had frequent urinary tract infections in the past. You had Bronchitis. You had Urinary tract infections. You had Vaginal candidiasis. You had Cyst removal of the right breast. You smoke approximately half a pack of cigarettes per day. You deny alcohol or illicit drug use. You have none. You have no known medical allergies. Your blood pressure is mildly over 96/68. Your pulse is 68. Your respiratory rate, which is your rate of breathing within a certain time, is 12. Your pulse oximetry is 98% on room air. No murmur, rub or gallop is appreciated. No wheezes, rales or rhonchi. No rash or lesion. No focal deficits are appreciated. Your external genitalia are without abnormalities or lesions. You have a white-to-yellow discharge. Your vaginal vault is without lesions. You have no adnexal tenderness. You have no adnexal masses. You have no cervical motion tenderness. Cervical swabs and vaginal cultures are obtained. Your urinalysis shows 3+ bacteria. There are no wbc's. There are no squamous epithelial cells and no other signs of infection. There is no glucose. You have positive clue cells. Trichomonas is negative. Fungal elements are negative. Chlamydia and gonorrhea test results may be pending at this time. Urinalysis is sent for culture and sensitivity. You have Gardnerella bacterial vaginosis. You are prescribed metronidazole 500 mg p.o. twice a day x7 days.",
+    "source_metadata": [
+      {
+        "title": "Urine and Urination",
+        "url": "https://medlineplus.gov/urineandurination.html",
+        "section": "topic-summary",
+        "text": "Your kidneys make urine by filtering wastes and extra water from your blood. The waste is called urea. Your blood carries it to the kidneys. From the kidneys, urine travels down two thin tubes called ureters to the bladder. The bladder stores urine until you are ready to urinate. It swells into a round shape when it is full and gets smaller when empty. If your urinary system is healthy, your bladder can hold up to 16 ounces (2 cups) of urine comfortably for 2 to 5 hours. You may have problems with urination if you have: Kidney failure Urinary tract infections An enlarged prostate Bladder control problems like incontinence , overactive bladder , or interstitial cystitis A blockage that prevents you from emptying your bladder Some conditions may also cause you to have blood or protein in your urine. If you have a urinary problem, see your health care provider. Urinalysis and other urine tests can help to diagnose the problem. Treatment depends on the cause. NIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+      },
+      {
+        "title": "Respiratory Rate",
+        "url": "https://ncit.nci.nih.gov/ncitbrowser/",
+        "section": "definition",
+        "text": "Respiratory rate is your rate of breathing (inhalation and exhalation) within a certain time. It is usually stated as breaths per minute."
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016",
+      "F017",
+      "F018",
+      "F019",
+      "F020",
+      "F021",
+      "F022",
+      "F023",
+      "F024",
+      "F025",
+      "F026",
+      "F028",
+      "F029",
+      "F030",
+      "F031",
+      "F032",
+      "F033",
+      "F034",
+      "F035",
+      "F036",
+      "F037",
+      "F038",
+      "F039",
+      "F040",
+      "F041",
+      "F042",
+      "F043",
+      "F044",
+      "F045",
+      "F046",
+      "F047",
+      "F048",
+      "F049",
+      "F050",
+      "F051",
+      "F052",
+      "F053"
+    ],
+    "review_warnings": [
+      "F050: 'Chlamydia' had no reference block and was paraphrased.",
+      "F050: 'gonorrhea' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You have a thin gray vaginal discharge. You need to urinate often. You do not have burning when you urinate. Urination is the release of liquid waste from the body. You are sexually active. You do not use condoms. You have had many yeast infections in the past. You may have one again. You had sexually transmitted diseases in your teens. You have not had one in many years. You have never had an HIV test. You have no vaginal bleeding. You have no pain in your belly. You do not have fevers, chills, nausea, vomiting, headaches, or head injury. You do not have skin rashes or sores. \n\nYou have one patch of rough skin on your right forearm. It may be a skin infection. You had abnormal Pap tests in the past. You had frequent urinary tract infections in the past. You had bronchitis. You had urinary tract infections. You had vaginal candidiasis. You had a cyst removed from your right breast. You smoke about half a pack of cigarettes each day. You do not drink alcohol or use illegal drugs. You have none. You have no known drug allergies. \n\nYour blood pressure is slightly higher than 96/68. Your pulse is 68. Your breathing rate is 12. Breathing rate is your rate of breathing within a certain time. Your oxygen level is 98% in room air. Your heart has no abnormal sounds. Your lungs are clear. You have no rash or sore. You have no focal deficits. \n\nYour outer genitals have no problems or sores. You have a white-to-yellow discharge. Your vaginal vault has no sores. You have no pain near your uterus and ovaries. You have no masses near your uterus and ovaries. You have no pain when your cervix is moved. Cervical swabs and vaginal tests are taken. Your urine test shows 3+ bacteria. There are no white blood cells. There are no squamous skin cells and no other signs of infection. There is no sugar. You have positive clue cells. Trichomonas is negative. Fungus is negative. Chlamydia and gonorrhea test results may be pending at this time. Your urine test is sent for culture and sensitivity. \n\nYou have Gardnerella bacterial vaginosis. You are given a prescription for metronidazole 500 mg by mouth, two times a day, for 7 days.",
+  "refiner": [],
+  "done": true
+}

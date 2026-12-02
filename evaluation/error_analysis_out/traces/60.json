@@ -1,0 +1,404 @@
+{
+  "id": "60",
+  "note": "PHYSICAL EXAMINATION: , The patient is a 63-year-old executive who was seen by his physician for a company physical. He stated that he was in excellent health and led an active life. His physical examination was normal for a man of his age. Chest x-ray and chemical screening blood work were within normal limits. His PSA was elevated.,IMAGING:,Chest x-ray: Normal.,CT scan of abdomen and pelvis: No abnormalities.,LABORATORY:, PSA 14.6.,PROCEDURES: , Ultrasound guided sextant biopsy of prostate: Digital rectal exam performed at the time of the biopsy showed a 1+ enlarged prostate with normal seminal vesicles.,PATHOLOGY: ,Prostate biopsy: Left apex: adenocarcinoma, moderately differentiated, Gleason's score 3 + 4 = 7/10. Maximum linear extent in apex of tumor was 6 mm. Left mid region prostate: moderately differentiated adenocarcinoma, Gleason's 3 + 2 = 5/10. Left base, right apex, and right mid-region and right base: negative for carcinoma.,TREATMENT:, The patient opted for low dose rate interstitial prostatic implants of I-125. It was performed as an outpatient on 8/10.",
+  "checks": {
+    "simplifier": {
+      "text": "His prostate-specific antigen, a substance measured in blood tests, was elevated. His chest x-ray, a painless medical imaging test that sends a small amount of radiation through your body to create pictures of bones and organs, was normal. His computed tomography scan of the abdomen and pelvis showed no abnormalities. His prostate-specific antigen level was 14.6. His digital rectal exam performed at the time of the tissue removal procedure showed a 1+ enlarged prostate with normal seminal vesicles. His left apex showed adenocarcinoma, a type of cancer, that was moderately differentiated, with a Gleason score of 3 + 4 = 7/10. His left mid region prostate showed moderately differentiated adenocarcinoma, with a Gleason score of 3 + 2 = 5/10. His left base, right apex, right mid-region, and right base were negative for carcinoma. He received low dose rate interstitial prostatic implants of I-125.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "His prostate-specific antigen, a substance measured in blood tests, was elevated.",
+            "label": "supported",
+            "evidence": "His PSA was elevated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His chest x-ray, a painless medical imaging test that sends a small amount of radiation through your body to create pictures of bones and organs, was normal.",
+            "label": "supported",
+            "evidence": "Chest x-ray: Normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His computed tomography scan of the abdomen and pelvis showed no abnormalities.",
+            "label": "supported",
+            "evidence": "CT scan of abdomen and pelvis: No abnormalities.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His prostate-specific antigen level was 14.6.",
+            "label": "supported",
+            "evidence": "PSA 14.6.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His digital rectal exam performed at the time of the tissue removal procedure showed a 1+ enlarged prostate with normal seminal vesicles.",
+            "label": "supported",
+            "evidence": "Digital rectal exam performed at the time of the biopsy showed a 1+ enlarged prostate with normal seminal vesicles.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His left apex showed adenocarcinoma, a type of cancer, that was moderately differentiated, with a Gleason score of 3 + 4 = 7/10.",
+            "label": "supported",
+            "evidence": "Left apex: adenocarcinoma, moderately differentiated, Gleason's score 3 + 4 = 7/10.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His left mid region prostate showed moderately differentiated adenocarcinoma, with a Gleason score of 3 + 2 = 5/10.",
+            "label": "supported",
+            "evidence": "Left mid region prostate: moderately differentiated adenocarcinoma, Gleason's 3 + 2 = 5/10.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His left base, right apex, right mid-region, and right base were negative for carcinoma.",
+            "label": "supported",
+            "evidence": "Left base, right apex, and right mid-region and right base: negative for carcinoma.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He received low dose rate interstitial prostatic implants of I-125.",
+            "label": "supported",
+            "evidence": "The patient opted for low dose rate interstitial prostatic implants of I-125.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 9,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "His prostate-specific antigen, a substance measured in blood tests, was high. His chest x-ray, a painless medical imaging test that sends a small amount of radiation through your body to create pictures of bones and organs, was normal. His computed tomography scan of the belly and pelvis showed no problems. His prostate-specific antigen level was 14.6. His digital rectal exam done during the tissue removal procedure showed a 1+ enlarged prostate with normal seminal vesicles. His left apex showed adenocarcinoma, a type of cancer, that was moderately graded, with a Gleason score of 3 + 4 = 7/10. His left mid region prostate showed moderately graded adenocarcinoma, with a Gleason score of 3 + 2 = 5/10. His left base, right apex, right mid-region, and right base were clear of cancer. He received low dose rate interstitial prostatic implants of I-125.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "His prostate-specific antigen, a substance measured in blood tests, was high.",
+            "label": "supported",
+            "evidence": "His PSA was elevated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His chest x-ray, a painless medical imaging test that sends a small amount of radiation through your body to create pictures of bones and organs, was normal.",
+            "label": "supported",
+            "evidence": "Chest x-ray: Normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His computed tomography scan of the belly and pelvis showed no problems.",
+            "label": "supported",
+            "evidence": "CT scan of abdomen and pelvis: No abnormalities.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His prostate-specific antigen level was 14.6.",
+            "label": "supported",
+            "evidence": "PSA 14.6.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His digital rectal exam done during the tissue removal procedure showed a 1+ enlarged prostate with normal seminal vesicles.",
+            "label": "supported",
+            "evidence": "Digital rectal exam performed at the time of the biopsy showed a 1+ enlarged prostate with normal seminal vesicles.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His left apex showed adenocarcinoma, a type of cancer, that was moderately graded, with a Gleason score of 3 + 4 = 7/10.",
+            "label": "supported",
+            "evidence": "Left apex: adenocarcinoma, moderately differentiated, Gleason's score 3 + 4 = 7/10.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His left mid region prostate showed moderately graded adenocarcinoma, with a Gleason score of 3 + 2 = 5/10.",
+            "label": "supported",
+            "evidence": "Left mid region prostate: moderately differentiated adenocarcinoma, Gleason's 3 + 2 = 5/10.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His left base, right apex, right mid-region, and right base were clear of cancer.",
+            "label": "supported",
+            "evidence": "Left base, right apex, and right mid-region and right base: negative for carcinoma.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He received low dose rate interstitial prostatic implants of I-125.",
+            "label": "supported",
+            "evidence": "The patient opted for low dose rate interstitial prostatic implants of I-125.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 9,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "A 63-year-old executive went to his doctor for a company health checkup. He said he felt great and lived an active life. His physical exam was normal for his age. A chest X-ray and routine blood tests were also normal, but a blood test called a PSA (prostate-specific antigen) came back high at 14.6. \n\nImaging tests included a normal chest X-ray and a CT scan of the abdomen and pelvis that showed no abnormalities. \n\nTo investigate further, the patient had an ultrasound-guided prostate biopsy (taking small tissue samples). A digital rectal exam done at the same time showed that his prostate was slightly enlarged (1+), but the nearby seminal vesicles were normal. \n\nThe pathology results (how the tissue looks under a microscope) showed cancer (adenocarcinoma) in two areas of the left side of the prostate:\n- Left apex (top/outer part): Moderately differentiated cancer with a Gleason score of 3 + 4 = 7/10, measuring up to 6 millimeters long.\n- Left mid region: Moderately differentiated cancer with a Gleason score of 3 + 2 = 5/10.\n- Left base, right apex, right mid-region, and right base: No cancer found (negative).\n\nFor treatment, the patient chose low dose rate interstitial prostatic implants using I-125 (a type of radiation therapy). This was done as an outpatient procedure on August 10.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "A 63-year-old executive went to his doctor for a company health checkup.",
+            "label": "supported",
+            "evidence": "The patient is a 63-year-old executive who was seen by his physician for a company physical.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He said he felt great and lived an active life.",
+            "label": "supported",
+            "evidence": "He stated that he was in excellent health and led an active life.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His physical exam was normal for his age.",
+            "label": "supported",
+            "evidence": "His physical examination was normal for a man of his age.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A chest X-ray and routine blood tests were also normal",
+            "label": "supported",
+            "evidence": "Chest x-ray and chemical screening blood work were within normal limits.",
+            "severity": "minor"
+          },
+          {
+            "claim": "but a blood test called a PSA (prostate-specific antigen) came back high at 14.6.",
+            "label": "supported",
+            "evidence": "His PSA was elevated. ... PSA 14.6.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Imaging tests included a normal chest X-ray",
+            "label": "supported",
+            "evidence": "Chest x-ray: Normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "and a CT scan of the abdomen and pelvis that showed no abnormalities.",
+            "label": "supported",
+            "evidence": "CT scan of abdomen and pelvis: No abnormalities.",
+            "severity": "minor"
+          },
+          {
+            "claim": "To investigate further, the patient had an ultrasound-guided prostate biopsy (taking small tissue samples).",
+            "label": "supported",
+            "evidence": "Ultrasound guided sextant biopsy of prostate",
+            "severity": "minor"
+          },
+          {
+            "claim": "A digital rectal exam done at the same time showed that his prostate was slightly enlarged (1+), but the nearby seminal vesicles were normal.",
+            "label": "supported",
+            "evidence": "Digital rectal exam performed at the time of the biopsy showed a 1+ enlarged prostate with normal seminal vesicles.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The pathology results showed cancer (adenocarcinoma) in two areas of the left side of the prostate",
+            "label": "supported",
+            "evidence": "Prostate biopsy: Left apex: adenocarcinoma... Left mid region prostate: moderately differentiated adenocarcinoma",
+            "severity": "minor"
+          },
+          {
+            "claim": "Left apex: Moderately differentiated cancer with a Gleason score of 3 + 4 = 7/10, measuring up to 6 millimeters long.",
+            "label": "supported",
+            "evidence": "Left apex: adenocarcinoma, moderately differentiated, Gleason's score 3 + 4 = 7/10. Maximum linear extent in apex of tumor was 6 mm.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Left mid region: Moderately differentiated cancer with a Gleason score of 3 + 2 = 5/10.",
+            "label": "supported",
+            "evidence": "Left mid region prostate: moderately differentiated adenocarcinoma, Gleason's 3 + 2 = 5/10.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Left base, right apex, right mid-region, and right base: No cancer found (negative).",
+            "label": "supported",
+            "evidence": "Left base, right apex, and right mid-region and right base: negative for carcinoma.",
+            "severity": "minor"
+          },
+          {
+            "claim": "For treatment, the patient chose low dose rate interstitial prostatic implants using I-125 (a type of radiation therapy).",
+            "label": "supported",
+            "evidence": "The patient opted for low dose rate interstitial prostatic implants of I-125.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This was done as an outpatient procedure on August 10.",
+            "label": "supported",
+            "evidence": "It was performed as an outpatient on 8/10.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 9,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "ConnectError: [Errno 8] nodename nor servname provided, or not known | cause: ConnectError(gaierror(8, 'nodename nor servname provided, or not known'))",
+  "atoms": [
+    {
+      "text": "His PSA was elevated.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "His PSA was elevated.",
+      "fact_id": "F001",
+      "char_start": 314,
+      "char_end": 335
+    },
+    {
+      "text": "Chest x-ray: Normal.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Chest x-ray: Normal.",
+      "fact_id": "F002",
+      "char_start": 345,
+      "char_end": 365
+    },
+    {
+      "text": "CT scan of abdomen and pelvis: No abnormalities.",
+      "type": "lab_value",
+      "assertion": "absent",
+      "source_quote": "CT scan of abdomen and pelvis: No abnormalities.",
+      "fact_id": "F003",
+      "char_start": 366,
+      "char_end": 414
+    },
+    {
+      "text": "PSA 14.6.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "PSA 14.6.",
+      "fact_id": "F004",
+      "char_start": 428,
+      "char_end": 437
+    },
+    {
+      "text": "Digital rectal exam performed at the time of the biopsy showed a 1+ enlarged prostate with normal seminal vesicles.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Digital rectal exam performed at the time of the biopsy showed a 1+ enlarged prostate with normal seminal vesicles.",
+      "fact_id": "F005",
+      "char_start": 498,
+      "char_end": 613
+    },
+    {
+      "text": "Left apex: adenocarcinoma, moderately differentiated, Gleason's score 3 + 4 = 7/10.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Left apex: adenocarcinoma, moderately differentiated, Gleason's score 3 + 4 = 7/10.",
+      "fact_id": "F006",
+      "char_start": 643,
+      "char_end": 726
+    },
+    {
+      "text": "Left mid region prostate: moderately differentiated adenocarcinoma, Gleason's 3 + 2 = 5/10.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Left mid region prostate: moderately differentiated adenocarcinoma, Gleason's 3 + 2 = 5/10.",
+      "fact_id": "F007",
+      "char_start": 776,
+      "char_end": 867
+    },
+    {
+      "text": "Left base, right apex, and right mid-region and right base: negative for carcinoma.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Left base, right apex, and right mid-region and right base: negative for carcinoma.",
+      "fact_id": "F008",
+      "char_start": 868,
+      "char_end": 951
+    },
+    {
+      "text": "low dose rate interstitial prostatic implants of I-125",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The patient opted for low dose rate interstitial prostatic implants of I-125.",
+      "fact_id": "F009",
+      "char_start": 964,
+      "char_end": 1041
+    }
+  ],
+  "draft": {
+    "simplified_text": "His prostate-specific antigen, a substance measured in blood tests, was elevated. His chest x-ray, a painless medical imaging test that sends a small amount of radiation through your body to create pictures of bones and organs, was normal. His computed tomography scan of the abdomen and pelvis showed no abnormalities. His prostate-specific antigen level was 14.6. His digital rectal exam performed at the time of the tissue removal procedure showed a 1+ enlarged prostate with normal seminal vesicles. His left apex showed adenocarcinoma, a type of cancer, that was moderately differentiated, with a Gleason score of 3 + 4 = 7/10. His left mid region prostate showed moderately differentiated adenocarcinoma, with a Gleason score of 3 + 2 = 5/10. His left base, right apex, right mid-region, and right base were negative for carcinoma. He received low dose rate interstitial prostatic implants of I-125.",
+    "source_metadata": [
+      {
+        "title": "X-Rays",
+        "url": "https://medlineplus.gov/xrays.html",
+        "section": "topic-summary",
+        "text": "What is an x-ray? X-rays are a painless medical imaging test . They send a small amount of radiation through your body to create pictures of bones and organs. X-rays are a type of electromagnetic radiation. They create images in shades of black, white, and gray because different tissues absorb radiation differently. Bones absorb the most radiation and appear white. Fat and other soft tissues absorb less and appear gray. Air absorbs the least radiation, so areas like the lungs appear black. The image is recorded on film or sent to a computer. Health care providers use x-rays to find health problems and to check how well certain treatments are working. Who needs an x-ray? X-rays are commonly used to check for fractures (broken bones). They are also used for other purposes. For example, chest x-rays can detect pneumonia . Mammograms use x-rays to look for breast cancer. X-rays are also used as part of other imaging tests, such as CT scans . How do you prepare for an x-ray? In most cases, little or no preparation is needed."
+      },
+      {
+        "title": "X-Rays",
+        "url": "https://medlineplus.gov/xrays.html",
+        "section": "topic-summary",
+        "text": "You may be asked to wear a lead apron to protect certain parts of your body. You may also be asked to remove jewelry or other items that could affect the image. The amount of radiation from an x-ray is small. For example, the radiation from a chest x-ray is about the same as the natural radiation you are exposed to from the environment over about 10 days. Always tell your provider if you are pregnant or think you may be pregnant. How is an x-ray done? Depending on the part of your body being examined, you may be asked to stand, sit, or lie down. You will need to stay still for a short time while the image is taken. What should you expect after an x-ray? After an x-ray, you can return to normal activities right away. A specialist called a radiologist reviews the images and shares the results with your provider."
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009"
+    ],
+    "review_warnings": [
+      "F001: 'PSA' had no reference block and was paraphrased.",
+      "F001: 'elevated' had no reference block and was paraphrased.",
+      "F002: 'Chest x-ray' had no reference block and was paraphrased.",
+      "F002: 'Normal' had no reference block and was paraphrased.",
+      "F003: 'CT scan' had no reference block and was paraphrased.",
+      "F003: 'abdomen' had no reference block and was paraphrased.",
+      "F003: 'pelvis' had no reference block and was paraphrased.",
+      "F003: 'No abnormalities' had no reference block and was paraphrased.",
+      "F004: 'PSA' had no reference block and was paraphrased.",
+      "F005: 'Digital rectal exam' had no reference block and was paraphrased.",
+      "F005: 'biopsy' had no reference block and was paraphrased.",
+      "F005: 'enlarged prostate' had no reference block and was paraphrased.",
+      "F005: 'seminal vesicles' had no reference block and was paraphrased.",
+      "F006: 'Left apex' had no reference block and was paraphrased.",
+      "F006: 'adenocarcinoma' had no reference block and was paraphrased.",
+      "F006: 'moderately differentiated' had no reference block and was paraphrased.",
+      "F006: 'Gleason's score' had no reference block and was paraphrased.",
+      "F007: 'Left mid region prostate' had no reference block and was paraphrased.",
+      "F007: 'moderately differentiated' had no reference block and was paraphrased.",
+      "F007: 'adenocarcinoma' had no reference block and was paraphrased.",
+      "F007: 'Gleason's' had no reference block and was paraphrased.",
+      "F008: 'Left base' had no reference block and was paraphrased.",
+      "F008: 'right apex' had no reference block and was paraphrased.",
+      "F008: 'right mid-region' had no reference block and was paraphrased.",
+      "F008: 'right base' had no reference block and was paraphrased.",
+      "F008: 'negative for carcinoma' had no reference block and was paraphrased.",
+      "F009: 'low dose rate interstitial prostatic implants of I-125' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "His prostate-specific antigen, a substance measured in blood tests, was high. His chest x-ray, a painless medical imaging test that sends a small amount of radiation through your body to create pictures of bones and organs, was normal. His computed tomography scan of the belly and pelvis showed no problems. His prostate-specific antigen level was 14.6. His digital rectal exam done during the tissue removal procedure showed a 1+ enlarged prostate with normal seminal vesicles. His left apex showed adenocarcinoma, a type of cancer, that was moderately graded, with a Gleason score of 3 + 4 = 7/10. His left mid region prostate showed moderately graded adenocarcinoma, with a Gleason score of 3 + 2 = 5/10. His left base, right apex, right mid-region, and right base were clear of cancer. He received low dose rate interstitial prostatic implants of I-125.",
+  "refiner": [],
+  "done": true
+}

@@ -1,0 +1,49 @@
+1. Nutrients. 2021 Feb 26;13(3):758. doi: 10.3390/nu13030758.
+
+Very-Low-Calorie Ketogenic Diet as a Safe and Valuable Tool for Long-Term 
+Glycemic Management in Patients with Obesity and Type 2 Diabetes.
+
+Moriconi E(1)(2), Camajani E(2)(3), Fabbri A(4), Lenzi A(5), Caprio M(1)(3).
+
+Author information:
+(1)Laboratory of Cardiovascular Endocrinology, IRCCS San Raffaele Pisana, 00166 
+Rome, Italy.
+(2)PhD Programme in Endocrinological Sciences, Sapienza University of Rome, 
+00161 Rome, Italy.
+(3)Department of Human Sciences and Promotion of the Quality of Life, San 
+Raffaele Roma Open University, 00166 Rome, Italy.
+(4)Division of Endocrinology, CTO Andrea Alesini Hospital, ASL Roma 2, 
+Department of Systems Medicine, University of Rome "Tor Vergata", 00133 Rome, 
+Italy.
+(5)Section of Medical Pathophysiology and Endocrinology, Department of 
+Experimental Medicine, Sapienza University of Rome, 00161 Rome, Italy.
+
+Obesity-related type 2 diabetes represents one of the most difficult challenges 
+for the healthcare system. This retrospective study aims to determine the 
+efficacy, safety and durability of a very-low-calorie ketogenic diet (VLCKD), 
+compared to a standard low-calorie diet (LCD) on weight-loss, glycemic 
+management, eating behavior and quality of life in patients with type 2 diabetes 
+(T2DM) and obesity. Thirty patients with obesity and T2DM, aged between 35 and 
+75 years, who met the inclusion criteria and accepted to adhere to a VLCKD or a 
+LCD nutritional program, were consecutively selected from our electronic 
+database. Fifteen patients followed a structured VLCKD protocol, fifteen 
+followed a classical LCD. At the beginning of the nutritional protocol, all 
+patients were asked to stop any antidiabetic medications, with the exception of 
+metformin. Data were collected at baseline and after 3 (T1) and 12 (T2) months. 
+At T1 and T2, BMI was significantly reduced in the VLCKD group (p < 0.001), 
+whereas it remained substantially unchanged in the LCD group. HbA1c was 
+significantly reduced in the VLCKD group (p = 0.002), whereas a slight, although 
+not significant, decrease was observed in the LCD group. Quality of life and 
+eating behavior scores were improved in the VLCKD group, whereas no significant 
+changes were reported in the LCD group, both at T1 and T2. At the end of the 
+study, in the VLCKD group 26.6% of patients had stopped all antidiabetic 
+medications, and 73.3% were taking only metformin, whereas 46.6% of LCD patients 
+had to increase antidiabetic medications. The study confirms a valuable 
+therapeutic effect of VLCKD in the long-term management of obesity and T2DM and 
+its potential contribution to remission of the disease.
+
+DOI: 10.3390/nu13030758
+PMCID: PMC7996853
+PMID: 33652834 [Indexed for MEDLINE]
+
+Conflict of interest statement: All authors declare no conflict of interest.

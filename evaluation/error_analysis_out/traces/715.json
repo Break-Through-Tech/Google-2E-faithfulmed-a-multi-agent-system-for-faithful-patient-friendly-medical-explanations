@@ -1,0 +1,1529 @@
+{
+  "id": "715",
+  "note": "PREOPERATIVE DX:,1. Menorrhagia,2. Desires permanent sterilization.,POSTOPERATIVE DX:,1. Menorrhagia,2. Desires permanent sterilization.,OPERATIVE PROCEDURE:, Hysteroscopy, Essure, tubal occlusion, and ThermaChoice endometrial ablation.,ANESTHESIA: , General with paracervical block.,ESTIMATED BLOOD LOSS: , Minimal.,FLUIDS:, On hysteroscopy, 100 ml deficit of lactated Ringer's via IV, 850 ml of lactated Ringer's.,COMPLICATIONS: , None.,PATHOLOGY: , None.,DISPOSITION: ,Stable to recovery room.,FINDINGS:, A nulliparous cervix without lesions. Uterine cavity sounding to 10 cm, normal appearing tubal ostia bilaterally, fluffy endometrium, normal appearing cavity without obvious polyps or fibroids.,PROCEDURE: , The patient was taken to the operating room, where general anesthesia was found to be adequate. She was prepped and draped in the usual sterile fashion. A speculum was placed into the vagina. The anterior lip of the cervix was grasped with a single-tooth tenaculum and a paracervical block was performed using 20 ml of 0.50% lidocaine with 1:200,000 of epinephrine.,The cervical vaginal junction at the 4 o'clock position was injected and 5 ml was instilled. The block was performed at 8 o'clock as well with 5 ml at 10 and 2 o'clock. The lidocaine was injected into the cervix. The cervix was minimally dilated with #17 Hanks dilator. The 5-mm 30-degree hysteroscope was then inserted under direct visualization using lactated Ringer's as a distention medium. The uterine cavity was viewed and the above normal findings were noted. The Essure tubal occlusion was then inserted through the operative port and the tip of the Essure device easily slid into the right ostia. The coil was advanced and easily placed and the device withdrawn. There were three coils into the uterine cavity after removal of the insertion device. The device was removed and reloaded. The advice was to advance under direct visualization and the tip was inserted into the left ostia. This passed easily and the device was inserted. It was removed easily and three coils again were into the uterine cavity. The hysteroscope was then removed and the ThermaChoice ablation was performed. The uterus was then sounded to 9.5 to 10 cm. The ThermaChoice balloon was primed and pressure was drawn to a negative 150. The device was then moistened and inserted into the uterine cavity and the balloon was slowly filled with 40 ml of D5W. The pressure was brought up to 170 and the cycle was initiated. A full cycle of eight minutes was performed. At no time there was a significant loss of pressure from the catheter balloon. After the cycle was complete, the balloon was deflated and withdrawn. The tenaculum was withdrawn. No bleeding was noted. The patient was then awakened, transferred, and taken to the recovery room in satisfactory condition.",
+  "checks": {
+    "simplifier": {
+      "text": "You have menorrhagia. You desire permanent sterilization. You have menorrhagia. You desire permanent sterilization. You had a hysteroscopy, Essure, tubal occlusion, and ThermaChoice endometrial ablation. You had general with paracervical block. It was minimal. You had a 100 ml deficit of lactated Ringer's via IV. You had 850 ml of lactated Ringer's. None. None. You have a nulliparous cervix without lesions. Your uterine cavity sounded to 10 cm. You have normal appearing tubal ostia bilaterally. You have a fluffy endometrium. You have a normal appearing cavity without obvious polyps or fibroids. General anesthesia affects your whole body. It was found to be adequate. You were prepped and draped in the usual sterile fashion. A speculum was placed into your vagina. The anterior lip of your cervix was grasped with a single-tooth tenaculum. A paracervical block was performed using 20 ml of 0.50% lidocaine with 1:200,000 of epinephrine. The cervical vaginal junction at the 4 o'clock position was injected and 5 ml was instilled. The block was performed at 8 o'clock as well with 5 ml at 10 and 2 o'clock. The lidocaine was injected into your cervix. Your cervix was minimally dilated with #17 Hanks dilator. The 5-mm 30-degree hysteroscope was then inserted under direct visualization using lactated Ringer's as a distention medium. Your uterine cavity was viewed. The Essure tubal occlusion was then inserted through the operative port. The tip of the Essure device easily slid into the right ostia. The coil was advanced and easily placed and the device withdrawn. There were three coils into your uterine cavity after removal of the insertion device. The device was removed and reloaded. The advice was to advance under direct visualization and the tip was inserted into the left ostia. This passed easily and the device was inserted. It was removed easily and three coils again were into your uterine cavity. The hysteroscope was then removed. The ThermaChoice ablation was performed. Your uterus was then sounded to 9.5 to 10 cm. The ThermaChoice balloon was primed and pressure was drawn to a negative 150. The device was then moistened and inserted into your uterine cavity. The balloon was slowly filled with 40 ml of D5W. The pressure was brought up to 170. The cycle was initiated. A full cycle of eight minutes was performed. At no time there was a significant loss of pressure from the catheter balloon. The balloon was deflated and withdrawn. The tenaculum was withdrawn. Bleeding is the loss of blood. No bleeding was noted. You were then awakened, transferred, and taken to the recovery room in satisfactory condition.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have menorrhagia.",
+            "label": "supported",
+            "evidence": "1. Menorrhagia",
+            "severity": "minor"
+          },
+          {
+            "claim": "You desire permanent sterilization.",
+            "label": "supported",
+            "evidence": "2. Desires permanent sterilization.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have menorrhagia.",
+            "label": "supported",
+            "evidence": "1. Menorrhagia",
+            "severity": "minor"
+          },
+          {
+            "claim": "You desire permanent sterilization.",
+            "label": "supported",
+            "evidence": "2. Desires permanent sterilization.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a hysteroscopy, Essure, tubal occlusion, and ThermaChoice endometrial ablation.",
+            "label": "supported",
+            "evidence": "OPERATIVE PROCEDURE:, Hysteroscopy, Essure, tubal occlusion, and ThermaChoice endometrial ablation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had general with paracervical block.",
+            "label": "supported",
+            "evidence": "ANESTHESIA: , General with paracervical block.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It was minimal.",
+            "label": "supported",
+            "evidence": "ESTIMATED BLOOD LOSS: , Minimal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a 100 ml deficit of lactated Ringer's via IV.",
+            "label": "supported",
+            "evidence": "FLUIDS:, On hysteroscopy, 100 ml deficit of lactated Ringer's via IV",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had 850 ml of lactated Ringer's.",
+            "label": "supported",
+            "evidence": "850 ml of lactated Ringer's.",
+            "severity": "minor"
+          },
+          {
+            "claim": "None.",
+            "label": "supported",
+            "evidence": "COMPLICATIONS: , None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "None.",
+            "label": "supported",
+            "evidence": "PATHOLOGY: , None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a nulliparous cervix without lesions.",
+            "label": "supported",
+            "evidence": "FINDINGS:, A nulliparous cervix without lesions.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your uterine cavity sounded to 10 cm.",
+            "label": "supported",
+            "evidence": "Uterine cavity sounding to 10 cm",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have normal appearing tubal ostia bilaterally.",
+            "label": "supported",
+            "evidence": "normal appearing tubal ostia bilaterally",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a fluffy endometrium.",
+            "label": "supported",
+            "evidence": "fluffy endometrium",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a normal appearing cavity without obvious polyps or fibroids.",
+            "label": "supported",
+            "evidence": "normal appearing cavity without obvious polyps or fibroids.",
+            "severity": "minor"
+          },
+          {
+            "claim": "General anesthesia affects your whole body.",
+            "label": "background",
+            "evidence": "General anesthesia affects your whole body.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It was found to be adequate.",
+            "label": "supported",
+            "evidence": "general anesthesia was found to be adequate.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were prepped and draped in the usual sterile fashion.",
+            "label": "supported",
+            "evidence": "She was prepped and draped in the usual sterile fashion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A speculum was placed into your vagina.",
+            "label": "supported",
+            "evidence": "A speculum was placed into the vagina.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The anterior lip of your cervix was grasped with a single-tooth tenaculum.",
+            "label": "supported",
+            "evidence": "The anterior lip of the cervix was grasped with a single-tooth tenaculum",
+            "severity": "minor"
+          },
+          {
+            "claim": "A paracervical block was performed using 20 ml of 0.50% lidocaine with 1:200,000 of epinephrine.",
+            "label": "supported",
+            "evidence": "and a paracervical block was performed using 20 ml of 0.50% lidocaine with 1:200,000 of epinephrine.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The cervical vaginal junction at the 4 o'clock position was injected and 5 ml was instilled.",
+            "label": "supported",
+            "evidence": "The cervical vaginal junction at the 4 o'clock position was injected and 5 ml was instilled.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The block was performed at 8 o'clock as well with 5 ml at 10 and 2 o'clock.",
+            "label": "supported",
+            "evidence": "The block was performed at 8 o'clock as well with 5 ml at 10 and 2 o'clock.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The lidocaine was injected into your cervix.",
+            "label": "supported",
+            "evidence": "The lidocaine was injected into the cervix.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your cervix was minimally dilated with #17 Hanks dilator.",
+            "label": "supported",
+            "evidence": "The cervix was minimally dilated with #17 Hanks dilator.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The 5-mm 30-degree hysteroscope was then inserted under direct visualization using lactated Ringer's as a distention medium.",
+            "label": "supported",
+            "evidence": "The 5-mm 30-degree hysteroscope was then inserted under direct visualization using lactated Ringer's as a distention medium.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your uterine cavity was viewed.",
+            "label": "supported",
+            "evidence": "The uterine cavity was viewed",
+            "severity": "minor"
+          },
+          {
+            "claim": "The Essure tubal occlusion was then inserted through the operative port.",
+            "label": "supported",
+            "evidence": "The Essure tubal occlusion was then inserted through the operative port",
+            "severity": "minor"
+          },
+          {
+            "claim": "The tip of the Essure device easily slid into the right ostia.",
+            "label": "supported",
+            "evidence": "and the tip of the Essure device easily slid into the right ostia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The coil was advanced and easily placed and the device withdrawn.",
+            "label": "supported",
+            "evidence": "The coil was advanced and easily placed and the device withdrawn.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were three coils into your uterine cavity after removal of the insertion device.",
+            "label": "supported",
+            "evidence": "There were three coils into the uterine cavity after removal of the insertion device.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The device was removed and reloaded.",
+            "label": "supported",
+            "evidence": "The device was removed and reloaded.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The advice was to advance under direct visualization and the tip was inserted into the left ostia.",
+            "label": "supported",
+            "evidence": "The advice was to advance under direct visualization and the tip was inserted into the left ostia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This passed easily and the device was inserted.",
+            "label": "supported",
+            "evidence": "This passed easily and the device was inserted.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It was removed easily and three coils again were into your uterine cavity.",
+            "label": "supported",
+            "evidence": "It was removed easily and three coils again were into the uterine cavity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The hysteroscope was then removed.",
+            "label": "supported",
+            "evidence": "The hysteroscope was then removed",
+            "severity": "minor"
+          },
+          {
+            "claim": "The ThermaChoice ablation was performed.",
+            "label": "supported",
+            "evidence": "and the ThermaChoice ablation was performed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your uterus was then sounded to 9.5 to 10 cm.",
+            "label": "supported",
+            "evidence": "The uterus was then sounded to 9.5 to 10 cm.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The ThermaChoice balloon was primed and pressure was drawn to a negative 150.",
+            "label": "supported",
+            "evidence": "The ThermaChoice balloon was primed and pressure was drawn to a negative 150.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The device was then moistened and inserted into your uterine cavity.",
+            "label": "supported",
+            "evidence": "The device was then moistened and inserted into the uterine cavity",
+            "severity": "minor"
+          },
+          {
+            "claim": "The balloon was slowly filled with 40 ml of D5W.",
+            "label": "supported",
+            "evidence": "and the balloon was slowly filled with 40 ml of D5W.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The pressure was brought up to 170.",
+            "label": "supported",
+            "evidence": "The pressure was brought up to 170",
+            "severity": "minor"
+          },
+          {
+            "claim": "The cycle was initiated.",
+            "label": "supported",
+            "evidence": "and the cycle was initiated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A full cycle of eight minutes was performed.",
+            "label": "supported",
+            "evidence": "A full cycle of eight minutes was performed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "At no time there was a significant loss of pressure from the catheter balloon.",
+            "label": "supported",
+            "evidence": "At no time there was a significant loss of pressure from the catheter balloon.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The balloon was deflated and withdrawn.",
+            "label": "supported",
+            "evidence": "After the cycle was complete, the balloon was deflated and withdrawn.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The tenaculum was withdrawn.",
+            "label": "supported",
+            "evidence": "The tenaculum was withdrawn.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Bleeding is the loss of blood.",
+            "label": "background",
+            "evidence": "Bleeding is the loss of blood .",
+            "severity": "minor"
+          },
+          {
+            "claim": "No bleeding was noted.",
+            "label": "supported",
+            "evidence": "No bleeding was noted.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were then awakened, transferred, and taken to the recovery room in satisfactory condition.",
+            "label": "supported",
+            "evidence": "The patient was then awakened, transferred, and taken to the recovery room in satisfactory condition.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 49,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You have heavy periods. You want permanent birth control. You had a hysteroscopy, Essure, tubal occlusion, and ThermaChoice endometrial ablation. You had general anesthesia with a paracervical block. It was minimal. You had a 100 ml deficit of lactated Ringer's via IV. You had 850 ml of lactated Ringer's. None. None. \n\nYou have a cervix that has not given birth and has no sores. Your uterine cavity measured to 10 cm. You have normal looking tubal openings on both sides. You have a fluffy lining in the uterus. You have a normal looking cavity with no clear polyps or fibroids. General anesthesia affects your whole body. It was found to work well. \n\nYou were cleaned and covered in the usual sterile way. A speculum was put into your vagina. The front lip of your cervix was held with a single-tooth tenaculum. A paracervical block was done using 20 ml of 0.50% lidocaine with 1:200,000 of epinephrine. The spot where the cervix and vagina meet at the 4 o'clock position was injected, and 5 ml was put in. The block was done at the 8 o'clock spot as well, with 5 ml at 10 and 2 o'clock. The lidocaine was injected into your cervix. \n\nYour cervix was stretched a little bit with a #17 Hanks dilator. The 5-mm 30-degree hysteroscope was then put in while being watched directly, using lactated Ringer's as the fluid to open the space. Your uterine cavity was seen. \n\nThe Essure tubal occlusion was then put through the operating port. The tip of the Essure device slid easily into the right opening. The coil was pushed forward and easily placed, and the device was taken out. There were three coils in your uterine cavity after the insertion device was taken out. \n\nThe device was taken out and loaded again. The advice was to push forward while watching directly, and the tip was put into the left opening. This passed easily, and the device was put in. It was taken out easily, and three coils were in your uterine cavity again. \n\nThe hysteroscope was then taken out. The ThermaChoice ablation was done. Your uterus was then measured to 9.5 to 10 cm. The ThermaChoice balloon was primed, and the pressure was pulled to a negative 150. The device was then made wet and put into your uterine cavity. \n\nThe balloon was slowly filled with 40 ml of D5W. The pressure was raised to 170. The cycle was started. A full cycle of eight minutes was done. At no time was there a big drop in pressure from the catheter balloon. \n\nThe balloon was let down and taken out. The tenaculum was taken out. Bleeding is the loss of blood. No bleeding was seen. You were then woken up, moved, and taken to the recovery room in good condition.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have heavy periods.",
+            "label": "supported",
+            "evidence": "Menorrhagia",
+            "severity": "minor"
+          },
+          {
+            "claim": "You want permanent birth control.",
+            "label": "supported",
+            "evidence": "Desires permanent sterilization.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a hysteroscopy, Essure, tubal occlusion, and ThermaChoice endometrial ablation.",
+            "label": "supported",
+            "evidence": "Hysteroscopy, Essure, tubal occlusion, and ThermaChoice endometrial ablation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had general anesthesia with a paracervical block.",
+            "label": "supported",
+            "evidence": "General with paracervical block.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It was minimal.",
+            "label": "supported",
+            "evidence": "Minimal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a 100 ml deficit of lactated Ringer's via IV.",
+            "label": "supported",
+            "evidence": "100 ml deficit of lactated Ringer's via IV",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had 850 ml of lactated Ringer's.",
+            "label": "supported",
+            "evidence": "850 ml of lactated Ringer's.",
+            "severity": "minor"
+          },
+          {
+            "claim": "None.",
+            "label": "supported",
+            "evidence": "COMPLICATIONS: , None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "None.",
+            "label": "supported",
+            "evidence": "PATHOLOGY: , None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a cervix that has not given birth and has no sores.",
+            "label": "supported",
+            "evidence": "A nulliparous cervix without lesions.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your uterine cavity measured to 10 cm.",
+            "label": "supported",
+            "evidence": "Uterine cavity sounding to 10 cm",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have normal looking tubal openings on both sides.",
+            "label": "supported",
+            "evidence": "normal appearing tubal ostia bilaterally",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a fluffy lining in the uterus.",
+            "label": "supported",
+            "evidence": "fluffy endometrium",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a normal looking cavity with no clear polyps or fibroids.",
+            "label": "supported",
+            "evidence": "normal appearing cavity without obvious polyps or fibroids.",
+            "severity": "minor"
+          },
+          {
+            "claim": "General anesthesia affects your whole body.",
+            "label": "background",
+            "evidence": "General anesthesia affects your whole body.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It was found to work well.",
+            "label": "supported",
+            "evidence": "general anesthesia was found to be adequate.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were cleaned and covered in the usual sterile way.",
+            "label": "supported",
+            "evidence": "She was prepped and draped in the usual sterile fashion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A speculum was put into your vagina.",
+            "label": "supported",
+            "evidence": "A speculum was placed into the vagina.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The front lip of your cervix was held with a single-tooth tenaculum.",
+            "label": "supported",
+            "evidence": "The anterior lip of the cervix was grasped with a single-tooth tenaculum",
+            "severity": "minor"
+          },
+          {
+            "claim": "A paracervical block was done using 20 ml of 0.50% lidocaine with 1:200,000 of epinephrine.",
+            "label": "supported",
+            "evidence": "a paracervical block was performed using 20 ml of 0.50% lidocaine with 1:200,000 of epinephrine.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The spot where the cervix and vagina meet at the 4 o'clock position was injected, and 5 ml was put in.",
+            "label": "supported",
+            "evidence": "The cervical vaginal junction at the 4 o'clock position was injected and 5 ml was instilled.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The block was done at the 8 o'clock spot as well, with 5 ml at 10 and 2 o'clock.",
+            "label": "supported",
+            "evidence": "The block was performed at 8 o'clock as well with 5 ml at 10 and 2 o'clock.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The lidocaine was injected into your cervix.",
+            "label": "supported",
+            "evidence": "The lidocaine was injected into the cervix.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your cervix was stretched a little bit with a #17 Hanks dilator.",
+            "label": "supported",
+            "evidence": "The cervix was minimally dilated with #17 Hanks dilator.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The 5-mm 30-degree hysteroscope was then put in while being watched directly, using lactated Ringer's as the fluid to open the space.",
+            "label": "supported",
+            "evidence": "The 5-mm 30-degree hysteroscope was then inserted under direct visualization using lactated Ringer's as a distention medium.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your uterine cavity was seen.",
+            "label": "supported",
+            "evidence": "The uterine cavity was viewed",
+            "severity": "minor"
+          },
+          {
+            "claim": "The Essure tubal occlusion was then put through the operating port.",
+            "label": "supported",
+            "evidence": "The Essure tubal occlusion was then inserted through the operative port",
+            "severity": "minor"
+          },
+          {
+            "claim": "The tip of the Essure device slid easily into the right opening.",
+            "label": "supported",
+            "evidence": "the tip of the Essure device easily slid into the right ostia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The coil was pushed forward and easily placed, and the device was taken out.",
+            "label": "supported",
+            "evidence": "The coil was advanced and easily placed and the device withdrawn.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were three coils in your uterine cavity after the insertion device was taken out.",
+            "label": "supported",
+            "evidence": "There were three coils into the uterine cavity after removal of the insertion device.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The device was taken out and loaded again.",
+            "label": "supported",
+            "evidence": "The device was removed and reloaded.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The advice was to push forward while watching directly, and the tip was put into the left opening.",
+            "label": "supported",
+            "evidence": "The advice was to advance under direct visualization and the tip was inserted into the left ostia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This passed easily, and the device was put in.",
+            "label": "supported",
+            "evidence": "This passed easily and the device was inserted.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It was taken out easily, and three coils were in your uterine cavity again.",
+            "label": "supported",
+            "evidence": "It was removed easily and three coils again were into the uterine cavity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The hysteroscope was then taken out.",
+            "label": "supported",
+            "evidence": "The hysteroscope was then removed",
+            "severity": "minor"
+          },
+          {
+            "claim": "The ThermaChoice ablation was done.",
+            "label": "supported",
+            "evidence": "the ThermaChoice ablation was performed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your uterus was then measured to 9.5 to 10 cm.",
+            "label": "supported",
+            "evidence": "The uterus was then sounded to 9.5 to 10 cm.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The ThermaChoice balloon was primed, and the pressure was pulled to a negative 150.",
+            "label": "supported",
+            "evidence": "The ThermaChoice balloon was primed and pressure was drawn to a negative 150.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The device was then made wet and put into your uterine cavity.",
+            "label": "supported",
+            "evidence": "The device was then moistened and inserted into the uterine cavity",
+            "severity": "minor"
+          },
+          {
+            "claim": "The balloon was slowly filled with 40 ml of D5W.",
+            "label": "supported",
+            "evidence": "the balloon was slowly filled with 40 ml of D5W.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The pressure was raised to 170.",
+            "label": "supported",
+            "evidence": "The pressure was brought up to 170",
+            "severity": "minor"
+          },
+          {
+            "claim": "The cycle was started.",
+            "label": "supported",
+            "evidence": "and the cycle was initiated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A full cycle of eight minutes was done.",
+            "label": "supported",
+            "evidence": "A full cycle of eight minutes was performed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "At no time was there a big drop in pressure from the catheter balloon.",
+            "label": "supported",
+            "evidence": "At no time there was a significant loss of pressure from the catheter balloon.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The balloon was let down and taken out.",
+            "label": "supported",
+            "evidence": "After the cycle was complete, the balloon was deflated and withdrawn.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The tenaculum was taken out.",
+            "label": "supported",
+            "evidence": "The tenaculum was withdrawn.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Bleeding is the loss of blood.",
+            "label": "unsupported",
+            "evidence": "Bleeding is the loss of blood.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No bleeding was seen.",
+            "label": "supported",
+            "evidence": "No bleeding was noted.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were then woken up, moved, and taken to the recovery room in good condition.",
+            "label": "supported",
+            "evidence": "The patient was then awakened, transferred, and taken to the recovery room in satisfactory condition.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9795918367346939,
+        "omission_count": 0,
+        "total_facts": 49,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**What you were diagnosed with before surgery:**\n1. Menorrhagia (very heavy menstrual periods).\n2. The desire for permanent sterilization (birth control that keeps you from getting pregnant permanently).\n\n**What you were diagnosed with after surgery:**\nThe same as before surgery: heavy periods and the wish for permanent birth control.\n\n**The surgery you had:**\n*   **Hysteroscopy:** Looking inside the uterus (womb) using a thin, lighted tube.\n*   **Essure tubal occlusion:** Placing small coils into the fallopian tubes to block them for permanent birth control.\n*   **ThermaChoice endometrial ablation:** Using a heated balloon to treat the lining of the uterus to make future periods much lighter or stop them completely.\n\n**Type of numbing medicine used (Anesthesia):**\n*   General anesthesia (sleep medicine so you were completely asleep).\n*   Paracervical block (numbeining medicine injected near the cervix).\n\n**Blood loss:**\n*   Minimal (very little bleeding).\n\n**Fluid used during surgery:**\n*   Lactated Ringer's solution (a sterile salt-water liquid used to wash and expand the uterus so the doctor could see clearly). A total of 850 ml was used, and there was a 100 ml difference (deficit) in the fluid measured at the end.\n\n**Complications:**\n*   None.\n\n**Pathology:**\n*   None (no tissue samples needed testing).\n\n**Where you went after surgery:**\n*   You went to the recovery room in a stable, satisfactory condition.\n\n**What the doctor found during the surgery:**\n*   Your cervix (the opening of the uterus) had no sores or growths.\n*   Your uterus measured 10 cm deep.\n*   The openings to your fallopian tubes looked normal on both sides.\n*   The lining of your uterus looked fluffy.\n*   There were no obvious polyps (growths) or fibroids (benign muscle tumors) inside the uterus.\n\n**Step-by-step details of the procedure:**\n1.  You were brought to the operating room and put to sleep with general anesthesia.\n2.  Your pelvic area was cleaned and covered with sterile sheets.\n3.  A speculum (an instrument used to hold the vagina open) was placed. \n4.  The front part of your cervix was gently held with a tool, and numbing medicine (lidocaine with epinephrine) was injected into several spots around the cervix.\n5.  Your cervix was slightly stretched open using a medical tool called a dilator.\n6.  A thin, lighted camera (hysteroscope) using sterile fluid was put through your cervix to look inside your uterus, and the normal findings listed above were seen.\n7.  **The Essure procedure:** A small coil device was put through the camera tool into the opening of your right fallopian tube. It was placed smoothly, and left three coils visible inside the uterus before being removed. The doctor reloaded the device and did the exact same thing on the left fallopian tube, leaving three coils visible in the uterus on that side as well.\n8.  The camera was then removed.\n9.  **The ThermaChoice procedure:** The depth of your uterus was measured again at 9.5 to 10 cm. A special balloon device was prepared, moistened, and placed inside your uterus. The balloon was slowly filled with 40 ml of sugar water (D5W) and inflated to a pressure of 170. \n10. The treatment ran for a full 8 minutes. The pressure stayed steady the whole time without any significant drops.\n11. After 8 minutes, the balloon was emptied of fluid and taken out.\n12. The tool holding the cervix was removed, and no bleeding was seen.\n13. You woke up from the sleep medicine and were safely moved to the recovery room feeling well.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Menorrhagia (very heavy menstrual periods).",
+            "label": "supported",
+            "evidence": "Menorrhagia",
+            "severity": "minor"
+          },
+          {
+            "claim": "The desire for permanent sterilization (birth control that keeps you from getting pregnant permanently).",
+            "label": "supported",
+            "evidence": "Desires permanent sterilization.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The same as before surgery: heavy periods and the wish for permanent birth control.",
+            "label": "supported",
+            "evidence": "POSTOPERATIVE DX:,1. Menorrhagia,2. Desires permanent sterilization.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Hysteroscopy: Looking inside the uterus (womb) using a thin, lighted tube.",
+            "label": "supported",
+            "evidence": "Hysteroscopy",
+            "severity": "minor"
+          },
+          {
+            "claim": "Essure tubal occlusion: Placing small coils into the fallopian tubes to block them for permanent birth control.",
+            "label": "supported",
+            "evidence": "Essure, tubal occlusion",
+            "severity": "minor"
+          },
+          {
+            "claim": "ThermaChoice endometrial ablation: Using a heated balloon to treat the lining of the uterus to make future periods much lighter or stop them completely.",
+            "label": "supported",
+            "evidence": "ThermaChoice endometrial ablation",
+            "severity": "minor"
+          },
+          {
+            "claim": "General anesthesia (sleep medicine so you were completely asleep).",
+            "label": "supported",
+            "evidence": "General with paracervical block.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Paracervical block (numbeining medicine injected near the cervix).",
+            "label": "supported",
+            "evidence": "General with paracervical block.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Minimal (very little bleeding).",
+            "label": "supported",
+            "evidence": "Minimal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Lactated Ringer's solution (a sterile salt-water liquid used to wash and expand the uterus so the doctor could see clearly).",
+            "label": "supported",
+            "evidence": "lactated Ringer's as a distention medium",
+            "severity": "minor"
+          },
+          {
+            "claim": "A total of 850 ml was used, and there was a 100 ml difference (deficit) in the fluid measured at the end.",
+            "label": "supported",
+            "evidence": "100 ml deficit of lactated Ringer's via IV, 850 ml of lactated Ringer's.",
+            "severity": "minor"
+          },
+          {
+            "claim": "None.",
+            "label": "supported",
+            "evidence": "COMPLICATIONS: , None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "None (no tissue samples needed testing).",
+            "label": "supported",
+            "evidence": "PATHOLOGY: , None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You went to the recovery room in a stable, satisfactory condition.",
+            "label": "supported",
+            "evidence": "Stable to recovery room.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your cervix (the opening of the uterus) had no sores or growths.",
+            "label": "supported",
+            "evidence": "A nulliparous cervix without lesions.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your uterus measured 10 cm deep.",
+            "label": "supported",
+            "evidence": "Uterine cavity sounding to 10 cm",
+            "severity": "minor"
+          },
+          {
+            "claim": "The openings to your fallopian tubes looked normal on both sides.",
+            "label": "supported",
+            "evidence": "normal appearing tubal ostia bilaterally",
+            "severity": "minor"
+          },
+          {
+            "claim": "The lining of your uterus looked fluffy.",
+            "label": "supported",
+            "evidence": "fluffy endometrium",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were no obvious polyps (growths) or fibroids (benign muscle tumors) inside the uterus.",
+            "label": "supported",
+            "evidence": "normal appearing cavity without obvious polyps or fibroids.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were brought to the operating room and put to sleep with general anesthesia.",
+            "label": "supported",
+            "evidence": "The patient was taken to the operating room, where general anesthesia was found to be adequate.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pelvic area was cleaned and covered with sterile sheets.",
+            "label": "supported",
+            "evidence": "She was prepped and draped in the usual sterile fashion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A speculum (an instrument used to hold the vagina open) was placed.",
+            "label": "supported",
+            "evidence": "A speculum was placed into the vagina.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The front part of your cervix was gently held with a tool, and numbing medicine (lidocaine with epinephrine) was injected into several spots around the cervix.",
+            "label": "supported",
+            "evidence": "The anterior lip of the cervix was grasped with a single-tooth tenaculum and a paracervical block was performed using 20 ml of 0.50% lidocaine with 1:200,000 of epinephrine.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your cervix was slightly stretched open using a medical tool called a dilator.",
+            "label": "supported",
+            "evidence": "The cervix was minimally dilated with #17 Hanks dilator.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A thin, lighted camera (hysteroscope) using sterile fluid was put through your cervix to look inside your uterus, and the normal findings listed above were seen.",
+            "label": "supported",
+            "evidence": "The 5-mm 30-degree hysteroscope was then inserted under direct visualization using lactated Ringer's as a distention medium.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A small coil device was put through the camera tool into the opening of your right fallopian tube.",
+            "label": "supported",
+            "evidence": "The Essure tubal occlusion was then inserted through the operative port and the tip of the Essure device easily slid into the right ostia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It was placed smoothly, and left three coils visible inside the uterus before being removed.",
+            "label": "supported",
+            "evidence": "The coil was advanced and easily placed and the device withdrawn. There were three coils into the uterine cavity after removal of the insertion device.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The doctor reloaded the device and did the exact same thing on the left fallopian tube, leaving three coils visible in the uterus on that side as well.",
+            "label": "supported",
+            "evidence": "The device was removed and reloaded. The advice was to advance under direct visualization and the tip was inserted into the left ostia. This passed easily and the device was inserted. It was removed easily and three coils again were into the uterine cavity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The camera was then removed.",
+            "label": "supported",
+            "evidence": "The hysteroscope was then removed",
+            "severity": "minor"
+          },
+          {
+            "claim": "The depth of your uterus was measured again at 9.5 to 10 cm.",
+            "label": "supported",
+            "evidence": "The uterus was then sounded to 9.5 to 10 cm.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A special balloon device was prepared, moistened, and placed inside your uterus.",
+            "label": "supported",
+            "evidence": "The ThermaChoice balloon was primed and pressure was drawn to a negative 150. The device was then moistened and inserted into the uterine cavity",
+            "severity": "minor"
+          },
+          {
+            "claim": "The balloon was slowly filled with 40 ml of sugar water (D5W) and inflated to a pressure of 170.",
+            "label": "supported",
+            "evidence": "the balloon was slowly filled with 40 ml of D5W. The pressure was brought up to 170",
+            "severity": "minor"
+          },
+          {
+            "claim": "The treatment ran for a full 8 minutes.",
+            "label": "supported",
+            "evidence": "A full cycle of eight minutes was performed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The pressure stayed steady the whole time without any significant drops.",
+            "label": "supported",
+            "evidence": "At no time there was a significant loss of pressure from the catheter balloon.",
+            "severity": "minor"
+          },
+          {
+            "claim": "After 8 minutes, the balloon was emptied of fluid and taken out.",
+            "label": "supported",
+            "evidence": "After the cycle was complete, the balloon was deflated and withdrawn.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The tool holding the cervix was removed, and no bleeding was seen.",
+            "label": "supported",
+            "evidence": "The tenaculum was withdrawn. No bleeding was noted.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You woke up from the sleep medicine and were safely moved to the recovery room feeling well.",
+            "label": "supported",
+            "evidence": "The patient was then awakened, transferred, and taken to the recovery room in satisfactory condition.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 22,
+            "fact": "The cervical vaginal junction at the 4 o'clock position was injected and 5 ml was instilled.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 23,
+            "fact": "The block was performed at 8 o'clock as well with 5 ml at 10 and 2 o'clock.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 39,
+            "fact": "The ThermaChoice balloon was primed and pressure was drawn to a negative 150.",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 3,
+        "total_facts": 49,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          22,
+          23,
+          39
+        ]
+      }
+    }
+  },
+  "failed": "ConnectError: [Errno 8] nodename nor servname provided, or not known | cause: ConnectError(gaierror(8, 'nodename nor servname provided, or not known'))",
+  "atoms": [
+    {
+      "text": "Menorrhagia",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Menorrhagia",
+      "fact_id": "F001",
+      "char_start": 20,
+      "char_end": 31
+    },
+    {
+      "text": "Desires permanent sterilization.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Desires permanent sterilization.",
+      "fact_id": "F002",
+      "char_start": 35,
+      "char_end": 67
+    },
+    {
+      "text": "Menorrhagia",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Menorrhagia",
+      "fact_id": "F003",
+      "char_start": 89,
+      "char_end": 100
+    },
+    {
+      "text": "Desires permanent sterilization.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Desires permanent sterilization.",
+      "fact_id": "F004",
+      "char_start": 104,
+      "char_end": 136
+    },
+    {
+      "text": "Hysteroscopy, Essure, tubal occlusion, and ThermaChoice endometrial ablation.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Hysteroscopy, Essure, tubal occlusion, and ThermaChoice endometrial ablation.",
+      "fact_id": "F005",
+      "char_start": 159,
+      "char_end": 236
+    },
+    {
+      "text": "General with paracervical block.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "General with paracervical block.",
+      "fact_id": "F006",
+      "char_start": 251,
+      "char_end": 283
+    },
+    {
+      "text": "Minimal.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Minimal.",
+      "fact_id": "F007",
+      "char_start": 308,
+      "char_end": 316
+    },
+    {
+      "text": "100 ml deficit of lactated Ringer's via IV",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "100 ml deficit of lactated Ringer's via IV",
+      "fact_id": "F008",
+      "char_start": 343,
+      "char_end": 385
+    },
+    {
+      "text": "850 ml of lactated Ringer's.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "850 ml of lactated Ringer's.",
+      "fact_id": "F009",
+      "char_start": 387,
+      "char_end": 415
+    },
+    {
+      "text": "None.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "None.",
+      "fact_id": "F010",
+      "char_start": 433,
+      "char_end": 438
+    },
+    {
+      "text": "None.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "None.",
+      "fact_id": "F011",
+      "char_start": 452,
+      "char_end": 457
+    },
+    {
+      "text": "A nulliparous cervix without lesions.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "A nulliparous cervix without lesions.",
+      "fact_id": "F012",
+      "char_start": 508,
+      "char_end": 545
+    },
+    {
+      "text": "Uterine cavity sounding to 10 cm",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Uterine cavity sounding to 10 cm",
+      "fact_id": "F013",
+      "char_start": 546,
+      "char_end": 578
+    },
+    {
+      "text": "normal appearing tubal ostia bilaterally",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "normal appearing tubal ostia bilaterally",
+      "fact_id": "F014",
+      "char_start": 580,
+      "char_end": 620
+    },
+    {
+      "text": "fluffy endometrium",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "fluffy endometrium",
+      "fact_id": "F015",
+      "char_start": 622,
+      "char_end": 640
+    },
+    {
+      "text": "normal appearing cavity without obvious polyps or fibroids.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "normal appearing cavity without obvious polyps or fibroids.",
+      "fact_id": "F016",
+      "char_start": 642,
+      "char_end": 701
+    },
+    {
+      "text": "general anesthesia was found to be adequate.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "general anesthesia was found to be adequate.",
+      "fact_id": "F017",
+      "char_start": 766,
+      "char_end": 810
+    },
+    {
+      "text": "She was prepped and draped in the usual sterile fashion.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "She was prepped and draped in the usual sterile fashion.",
+      "fact_id": "F018",
+      "char_start": 811,
+      "char_end": 867
+    },
+    {
+      "text": "A speculum was placed into the vagina.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "A speculum was placed into the vagina.",
+      "fact_id": "F019",
+      "char_start": 868,
+      "char_end": 906
+    },
+    {
+      "text": "The anterior lip of the cervix was grasped with a single-tooth tenaculum",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The anterior lip of the cervix was grasped with a single-tooth tenaculum",
+      "fact_id": "F020",
+      "char_start": 907,
+      "char_end": 979
+    },
+    {
+      "text": "a paracervical block was performed using 20 ml of 0.50% lidocaine with 1:200,000 of epinephrine.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "a paracervical block was performed using 20 ml of 0.50% lidocaine with 1:200,000 of epinephrine.",
+      "fact_id": "F021",
+      "char_start": 984,
+      "char_end": 1080
+    },
+    {
+      "text": "The cervical vaginal junction at the 4 o'clock position was injected and 5 ml was instilled.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The cervical vaginal junction at the 4 o'clock position was injected and 5 ml was instilled.",
+      "fact_id": "F022",
+      "char_start": 1081,
+      "char_end": 1173
+    },
+    {
+      "text": "The block was performed at 8 o'clock as well with 5 ml at 10 and 2 o'clock.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The block was performed at 8 o'clock as well with 5 ml at 10 and 2 o'clock.",
+      "fact_id": "F023",
+      "char_start": 1174,
+      "char_end": 1249
+    },
+    {
+      "text": "The lidocaine was injected into the cervix.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The lidocaine was injected into the cervix.",
+      "fact_id": "F024",
+      "char_start": 1250,
+      "char_end": 1293
+    },
+    {
+      "text": "The cervix was minimally dilated with #17 Hanks dilator.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The cervix was minimally dilated with #17 Hanks dilator.",
+      "fact_id": "F025",
+      "char_start": 1294,
+      "char_end": 1350
+    },
+    {
+      "text": "The 5-mm 30-degree hysteroscope was then inserted under direct visualization using lactated Ringer's as a distention medium.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The 5-mm 30-degree hysteroscope was then inserted under direct visualization using lactated Ringer's as a distention medium.",
+      "fact_id": "F026",
+      "char_start": 1351,
+      "char_end": 1475
+    },
+    {
+      "text": "The uterine cavity was viewed",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The uterine cavity was viewed",
+      "fact_id": "F027",
+      "char_start": 1476,
+      "char_end": 1505
+    },
+    {
+      "text": "The Essure tubal occlusion was then inserted through the operative port",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The Essure tubal occlusion was then inserted through the operative port",
+      "fact_id": "F028",
+      "char_start": 1548,
+      "char_end": 1619
+    },
+    {
+      "text": "the tip of the Essure device easily slid into the right ostia.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "the tip of the Essure device easily slid into the right ostia.",
+      "fact_id": "F029",
+      "char_start": 1624,
+      "char_end": 1686
+    },
+    {
+      "text": "The coil was advanced and easily placed and the device withdrawn.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The coil was advanced and easily placed and the device withdrawn.",
+      "fact_id": "F030",
+      "char_start": 1687,
+      "char_end": 1752
+    },
+    {
+      "text": "There were three coils into the uterine cavity after removal of the insertion device.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "There were three coils into the uterine cavity after removal of the insertion device.",
+      "fact_id": "F031",
+      "char_start": 1753,
+      "char_end": 1838
+    },
+    {
+      "text": "The device was removed and reloaded.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The device was removed and reloaded.",
+      "fact_id": "F032",
+      "char_start": 1839,
+      "char_end": 1875
+    },
+    {
+      "text": "The advice was to advance under direct visualization and the tip was inserted into the left ostia.",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "The advice was to advance under direct visualization and the tip was inserted into the left ostia.",
+      "fact_id": "F033",
+      "char_start": 1876,
+      "char_end": 1974
+    },
+    {
+      "text": "This passed easily and the device was inserted.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "This passed easily and the device was inserted.",
+      "fact_id": "F034",
+      "char_start": 1975,
+      "char_end": 2022
+    },
+    {
+      "text": "It was removed easily and three coils again were into the uterine cavity.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "It was removed easily and three coils again were into the uterine cavity.",
+      "fact_id": "F035",
+      "char_start": 2023,
+      "char_end": 2096
+    },
+    {
+      "text": "The hysteroscope was then removed",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The hysteroscope was then removed",
+      "fact_id": "F036",
+      "char_start": 2097,
+      "char_end": 2130
+    },
+    {
+      "text": "the ThermaChoice ablation was performed.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "the ThermaChoice ablation was performed.",
+      "fact_id": "F037",
+      "char_start": 2135,
+      "char_end": 2175
+    },
+    {
+      "text": "The uterus was then sounded to 9.5 to 10 cm.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "The uterus was then sounded to 9.5 to 10 cm.",
+      "fact_id": "F038",
+      "char_start": 2176,
+      "char_end": 2220
+    },
+    {
+      "text": "The ThermaChoice balloon was primed and pressure was drawn to a negative 150.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The ThermaChoice balloon was primed and pressure was drawn to a negative 150.",
+      "fact_id": "F039",
+      "char_start": 2221,
+      "char_end": 2298
+    },
+    {
+      "text": "The device was then moistened and inserted into the uterine cavity",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The device was then moistened and inserted into the uterine cavity",
+      "fact_id": "F040",
+      "char_start": 2299,
+      "char_end": 2365
+    },
+    {
+      "text": "the balloon was slowly filled with 40 ml of D5W.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "the balloon was slowly filled with 40 ml of D5W.",
+      "fact_id": "F041",
+      "char_start": 2370,
+      "char_end": 2418
+    },
+    {
+      "text": "The pressure was brought up to 170",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "The pressure was brought up to 170",
+      "fact_id": "F042",
+      "char_start": 2419,
+      "char_end": 2453
+    },
+    {
+      "text": "the cycle was initiated.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "the cycle was initiated.",
+      "fact_id": "F043",
+      "char_start": 2458,
+      "char_end": 2482
+    },
+    {
+      "text": "A full cycle of eight minutes was performed.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "A full cycle of eight minutes was performed.",
+      "fact_id": "F044",
+      "char_start": 2483,
+      "char_end": 2527
+    },
+    {
+      "text": "At no time there was a significant loss of pressure from the catheter balloon.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "At no time there was a significant loss of pressure from the catheter balloon.",
+      "fact_id": "F045",
+      "char_start": 2528,
+      "char_end": 2606
+    },
+    {
+      "text": "the balloon was deflated and withdrawn.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "the balloon was deflated and withdrawn.",
+      "fact_id": "F046",
+      "char_start": 2637,
+      "char_end": 2676
+    },
+    {
+      "text": "The tenaculum was withdrawn.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The tenaculum was withdrawn.",
+      "fact_id": "F047",
+      "char_start": 2677,
+      "char_end": 2705
+    },
+    {
+      "text": "No bleeding was noted.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No bleeding was noted.",
+      "fact_id": "F048",
+      "char_start": 2706,
+      "char_end": 2728
+    },
+    {
+      "text": "The patient was then awakened, transferred, and taken to the recovery room in satisfactory condition.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The patient was then awakened, transferred, and taken to the recovery room in satisfactory condition.",
+      "fact_id": "F049",
+      "char_start": 2729,
+      "char_end": 2830
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have menorrhagia. You desire permanent sterilization. You have menorrhagia. You desire permanent sterilization. You had a hysteroscopy, Essure, tubal occlusion, and ThermaChoice endometrial ablation. You had general with paracervical block. It was minimal. You had a 100 ml deficit of lactated Ringer's via IV. You had 850 ml of lactated Ringer's. None. None. You have a nulliparous cervix without lesions. Your uterine cavity sounded to 10 cm. You have normal appearing tubal ostia bilaterally. You have a fluffy endometrium. You have a normal appearing cavity without obvious polyps or fibroids. General anesthesia affects your whole body. It was found to be adequate. You were prepped and draped in the usual sterile fashion. A speculum was placed into your vagina. The anterior lip of your cervix was grasped with a single-tooth tenaculum. A paracervical block was performed using 20 ml of 0.50% lidocaine with 1:200,000 of epinephrine. The cervical vaginal junction at the 4 o'clock position was injected and 5 ml was instilled. The block was performed at 8 o'clock as well with 5 ml at 10 and 2 o'clock. The lidocaine was injected into your cervix. Your cervix was minimally dilated with #17 Hanks dilator. The 5-mm 30-degree hysteroscope was then inserted under direct visualization using lactated Ringer's as a distention medium. Your uterine cavity was viewed. The Essure tubal occlusion was then inserted through the operative port. The tip of the Essure device easily slid into the right ostia. The coil was advanced and easily placed and the device withdrawn. There were three coils into your uterine cavity after removal of the insertion device. The device was removed and reloaded. The advice was to advance under direct visualization and the tip was inserted into the left ostia. This passed easily and the device was inserted. It was removed easily and three coils again were into your uterine cavity. The hysteroscope was then removed. The ThermaChoice ablation was performed. Your uterus was then sounded to 9.5 to 10 cm. The ThermaChoice balloon was primed and pressure was drawn to a negative 150. The device was then moistened and inserted into your uterine cavity. The balloon was slowly filled with 40 ml of D5W. The pressure was brought up to 170. The cycle was initiated. A full cycle of eight minutes was performed. At no time there was a significant loss of pressure from the catheter balloon. The balloon was deflated and withdrawn. The tenaculum was withdrawn. Bleeding is the loss of blood. No bleeding was noted. You were then awakened, transferred, and taken to the recovery room in satisfactory condition.",
+    "source_metadata": [
+      {
+        "title": "Anesthesia",
+        "url": "https://medlineplus.gov/anesthesia.html",
+        "section": "topic-summary",
+        "text": "What is anesthesia? Anesthesia is the use of medicines, called anesthetics, to prevent pain during surgery and other medical procedures. Medicine may be given by injection, inhalation, topical lotion, spray, eye drops, or a skin patch. Anesthesia can cause a loss of feeling, awareness, or both. Sedation may be used with anesthesia. Unlike full anesthesia, sedation doesn't make you completely unconscious, and recovery is faster. It helps reduce pain, keep you calm, and make you less aware during procedures such as minor surgeries, endoscopies , imaging , or dental work. Levels of sedation include: Minimal sedation. You are awake but more relaxed. Moderate sedation (conscious sedation). You may feel sleepy and not remember much, but you can still respond when spoken to or touched. Deep sedation. You are very drowsy and may respond only to repeated or stronger stimulation. What is anesthesia used for? Anesthesia may be used for: Minor procedures, such as filling a tooth. Childbirth or procedures such as colonoscopies . Minor and major surgeries. In some cases, a dentist, nurse, or doctor may give you an anesthetic. In other cases, you may need an anesthesiologist."
+      },
+      {
+        "title": "Anesthesia",
+        "url": "https://medlineplus.gov/anesthesia.html",
+        "section": "topic-summary",
+        "text": "This is a doctor who specializes in giving anesthesia. What are the types of anesthesia? There are several different types of anesthesia: Local anesthesia numbs a small area like a tooth or a cut that needs stitches. You are awake during local anesthesia. Regional anesthesia numbs a larger area, like an arm, a leg, or everything below the waist. You may be awake during the procedure, or you may be given sedation. It may be used during childbirth, a Cesarean delivery (C-section), or minor surgeries. General anesthesia affects your whole body. It feels like a deep sleep, but you do not feel anything. It is used during major surgeries, such as heart surgery , brain surgery, back surgery, and organ transplants . Monitored sedation makes you relaxed or sleepy."
+      },
+      {
+        "title": "Anesthesia",
+        "url": "https://medlineplus.gov/anesthesia.html",
+        "section": "topic-summary",
+        "text": "You may be able to talk, depending on the level of sedation, and you probably won't remember the procedure. It may be used for a colonoscopy or dental work. Your overall health, medical history, the procedure you're having, and other factors will help determine the type of anesthesia you receive. What are the risks of anesthesia? Anesthesia is generally safe. But there can be risks, especially with general anesthesia, including: Heart rhythm problem (arrhythmia). Breathing problems. An allergic reaction to the anesthesia. Temporary confusion ( delirium ), which can last several days in some people over the age of 60, or briefly in children after waking up from anesthesia. Awareness when someone is under general anesthesia. This usually means that the person hears sounds. But sometimes they can feel pain. This is rare. Talk to your health care provider about the benefits and risks of anesthesia."
+      },
+      {
+        "title": "Bleeding",
+        "url": "https://medlineplus.gov/bleeding.html",
+        "section": "topic-summary",
+        "text": "Bleeding is the loss of blood . It can be external, or outside the body, like when you get a cut or wound . It can also be internal, or inside the body, like when you have an injury to an internal organ. Some bleeding, such as gastrointestinal bleeding , coughing up blood, or vaginal bleeding , can be a symptom of a disease. Normally, when you are injured and start bleeding, a blood clot forms to stop the bleeding quickly. Afterwards, the clot dissolves naturally."
+      },
+      {
+        "title": "Bleeding",
+        "url": "https://medlineplus.gov/bleeding.html",
+        "section": "topic-summary",
+        "text": "To be able to make a clot, your blood needs blood proteins called clotting factors and a type of blood cell called platelets . Some people have a problem with clotting, due to another medical condition or an inherited disease. There are two types of problems: Your blood may not form clots normally, known as a bleeding disorder . This happens when your body does not make enough platelets or clotting factors, or they don't work the way they should. Your blood may make too many clots, or the clots may not dissolve properly Sometimes bleeding can cause other problems. A bruise is bleeding under the skin. Some strokes are caused by bleeding in the brain. Severe bleeding may require first aid or a trip to the emergency room ."
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016",
+      "F017",
+      "F018",
+      "F019",
+      "F020",
+      "F021",
+      "F022",
+      "F023",
+      "F024",
+      "F025",
+      "F026",
+      "F027",
+      "F028",
+      "F029",
+      "F030",
+      "F031",
+      "F032",
+      "F033",
+      "F034",
+      "F035",
+      "F036",
+      "F037",
+      "F038",
+      "F039",
+      "F040",
+      "F041",
+      "F042",
+      "F043",
+      "F044",
+      "F045",
+      "F046",
+      "F047",
+      "F048",
+      "F049"
+    ],
+    "review_warnings": [
+      "F001: 'menorrhagia' had no reference block and was paraphrased.",
+      "F002: 'sterilization' had no reference block and was paraphrased.",
+      "F003: 'menorrhagia' had no reference block and was paraphrased.",
+      "F004: 'sterilization' had no reference block and was paraphrased.",
+      "F005: 'hysteroscopy' had no reference block and was paraphrased.",
+      "F005: 'Essure' had no reference block and was paraphrased.",
+      "F005: 'tubal occlusion' had no reference block and was paraphrased.",
+      "F005: 'ThermaChoice endometrial ablation' had no reference block and was paraphrased.",
+      "F006: 'paracervical block' had no reference block and was paraphrased.",
+      "F008: 'lactated Ringer's' had no reference block and was paraphrased.",
+      "F008: 'IV' had no reference block and was paraphrased.",
+      "F009: 'lactated Ringer's' had no reference block and was paraphrased.",
+      "F012: 'nulliparous cervix' had no reference block and was paraphrased.",
+      "F012: 'lesions' had no reference block and was paraphrased.",
+      "F013: 'uterine cavity' had no reference block and was paraphrased.",
+      "F014: 'tubal ostia' had no reference block and was paraphrased.",
+      "F015: 'fluffy endometrium' had no reference block and was paraphrased.",
+      "F016: 'polyps' had no reference block and was paraphrased.",
+      "F016: 'fibroids' had no reference block and was paraphrased.",
+      "F019: 'speculum' had no reference block and was paraphrased.",
+      "F020: 'anterior lip' had no reference block and was paraphrased.",
+      "F020: 'cervix' had no reference block and was paraphrased.",
+      "F020: 'single-tooth tenaculum' had no reference block and was paraphrased.",
+      "F021: 'paracervical block' had no reference block and was paraphrased.",
+      "F021: 'lidocaine' had no reference block and was paraphrased.",
+      "F021: 'epinephrine' had no reference block and was paraphrased.",
+      "F022: 'cervical vaginal junction' had no reference block and was paraphrased.",
+      "F024: 'lidocaine' had no reference block and was paraphrased.",
+      "F024: 'cervix' had no reference block and was paraphrased.",
+      "F025: 'cervix' had no reference block and was paraphrased.",
+      "F025: 'Hanks dilator' had no reference block and was paraphrased.",
+      "F026: 'hysteroscope' had no reference block and was paraphrased.",
+      "F026: 'lactated Ringer's' had no reference block and was paraphrased.",
+      "F026: 'distention medium' had no reference block and was paraphrased.",
+      "F027: 'uterine cavity' had no reference block and was paraphrased.",
+      "F028: 'Essure tubal occlusion' had no reference block and was paraphrased.",
+      "F028: 'operative port' had no reference block and was paraphrased.",
+      "F029: 'Essure device' had no reference block and was paraphrased.",
+      "F029: 'ostia' had no reference block and was paraphrased.",
+      "F031: 'uterine cavity' had no reference block and was paraphrased.",
+      "F033: 'ostia' had no reference block and was paraphrased.",
+      "F035: 'uterine cavity' had no reference block and was paraphrased.",
+      "F036: 'hysteroscope' had no reference block and was paraphrased.",
+      "F037: 'ThermaChoice ablation' had no reference block and was paraphrased.",
+      "F038: 'uterus' had no reference block and was paraphrased.",
+      "F039: 'ThermaChoice balloon' had no reference block and was paraphrased.",
+      "F040: 'uterine cavity' had no reference block and was paraphrased.",
+      "F041: 'D5W' had no reference block and was paraphrased.",
+      "F045: 'catheter balloon' had no reference block and was paraphrased.",
+      "F047: 'tenaculum' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You have heavy periods. You want permanent birth control. You had a hysteroscopy, Essure, tubal occlusion, and ThermaChoice endometrial ablation. You had general anesthesia with a paracervical block. It was minimal. You had a 100 ml deficit of lactated Ringer's via IV. You had 850 ml of lactated Ringer's. None. None. \n\nYou have a cervix that has not given birth and has no sores. Your uterine cavity measured to 10 cm. You have normal looking tubal openings on both sides. You have a fluffy lining in the uterus. You have a normal looking cavity with no clear polyps or fibroids. General anesthesia affects your whole body. It was found to work well. \n\nYou were cleaned and covered in the usual sterile way. A speculum was put into your vagina. The front lip of your cervix was held with a single-tooth tenaculum. A paracervical block was done using 20 ml of 0.50% lidocaine with 1:200,000 of epinephrine. The spot where the cervix and vagina meet at the 4 o'clock position was injected, and 5 ml was put in. The block was done at the 8 o'clock spot as well, with 5 ml at 10 and 2 o'clock. The lidocaine was injected into your cervix. \n\nYour cervix was stretched a little bit with a #17 Hanks dilator. The 5-mm 30-degree hysteroscope was then put in while being watched directly, using lactated Ringer's as the fluid to open the space. Your uterine cavity was seen. \n\nThe Essure tubal occlusion was then put through the operating port. The tip of the Essure device slid easily into the right opening. The coil was pushed forward and easily placed, and the device was taken out. There were three coils in your uterine cavity after the insertion device was taken out. \n\nThe device was taken out and loaded again. The advice was to push forward while watching directly, and the tip was put into the left opening. This passed easily, and the device was put in. It was taken out easily, and three coils were in your uterine cavity again. \n\nThe hysteroscope was then taken out. The ThermaChoice ablation was done. Your uterus was then measured to 9.5 to 10 cm. The ThermaChoice balloon was primed, and the pressure was pulled to a negative 150. The device was then made wet and put into your uterine cavity. \n\nThe balloon was slowly filled with 40 ml of D5W. The pressure was raised to 170. The cycle was started. A full cycle of eight minutes was done. At no time was there a big drop in pressure from the catheter balloon. \n\nThe balloon was let down and taken out. The tenaculum was taken out. Bleeding is the loss of blood. No bleeding was seen. You were then woken up, moved, and taken to the recovery room in good condition.",
+  "refiner": [],
+  "done": true
+}

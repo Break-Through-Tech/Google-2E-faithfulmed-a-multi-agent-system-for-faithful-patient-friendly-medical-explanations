@@ -24,7 +24,7 @@ class ClaimCheck(BaseModel):
     claim: str = Field(description="One specific statement from the patient explanation")
     label: Literal["supported", "background", "unsupported", "distorted"] = Field(
         description="supported: the source states it; background: not in the source but backed by the "
-                    "reference material; unsupported: backed by neither; distorted: changes a fact from the source")
+                    "reference material; unsupported: backed by neither; distorted: the source states a different or opposite fact")
     evidence: str = Field(description="Exact quote from the source or reference passage, or '' if none")
     severity: Severity = Field(description="The clinical importance of claim being incorrect.")
 
@@ -77,10 +77,21 @@ Include all claims in your evaluation, even those that
 are correct. Label each claim as supported, background,
 unsupported, or distorted.
 
-A claim that changes a fact from the source (a number,
-unit, timing, or a hedge turned into certainty) is
-distorted. General information not in the source is
-background only if a REFERENCE MATERIAL passage backs it.
+A claim is supported only if the source states the same
+thing, not just the same topic. If the source covers only
+part of a claim (for example some items of a list), the
+covered part is supported and the rest is unsupported.
+
+A claim is distorted only when the source states a
+different or opposite fact: a changed number, unit or
+timing, a hedge turned into certainty, or a finding the
+source contradicts. Saying less than the source is not
+distorted.
+
+Check the SOURCE first. Use background only for a claim
+the SOURCE does not cover and a REFERENCE MATERIAL passage
+backs. If there is no reference material, never use
+background.
 
 Each numbered fact is tagged with its type and assertion
 (for example present, absent, possible, family). Go through
@@ -171,6 +182,7 @@ def verify(
     atoms: List[dict],
     draft: Union[SimplifiedOutput, dict],
     model: str = MODEL,
+    question: str = "",
 ) -> VerifierReport:
     """Check the Simplifier's draft against the source, the numbered facts and its references."""
     if not atoms:
@@ -186,6 +198,8 @@ def verify(
         f"REFERENCE MATERIAL:\n{format_references(draft)}\n\n"
         f"EXPLANATION:\n{draft.simplified_text}"
     )
+    if question:   # optional context, e.g. the patient question the explanation answers
+        prompt = f"QUESTION BEING ANSWERED (context only, not evidence):\n{question}\n\n" + prompt
 
     client = genai.Client()
     response = client.models.generate_content(
@@ -208,15 +222,30 @@ def verify(
     issues = []
     if not judgment.claims:
         issues.append("no claims listed")
-    if check_fact_numbers(judgment, len(atoms)):
-        issues.append("omissions reference unknown fact numbers")
+    bad = check_fact_numbers(judgment, len(atoms))
+    judgment.omissions = [o for o in judgment.omissions if o.fact_number not in bad]
     if issues:
         raise ValueError("Verifier validation failed: " + ", ".join(issues))
+
+    # A claim is only backed if its evidence quote really appears in the text it cites.
+    references = format_references(draft) if draft.source_metadata else ""
+    for c in judgment.claims:
+        if c.label == "supported" and not quote_found(c.evidence, source):
+            c.label = "unsupported"
+        elif c.label == "background" and not quote_found(c.evidence, references):
+            c.label = "unsupported"
 
     return build_report(judgment, len(atoms), draft.atoms_covered)
 
 
 # Is the judgment usable?
+def quote_found(quote: str, text: str) -> bool:
+    """True if the start of the quote (before any '...') appears in the text, ignoring case and spacing."""
+    norm = lambda t: " ".join(t.lower().split())
+    start = norm(quote.replace("[...]", "...").split("...")[0])[:80]
+    return bool(start) and start in norm(text)
+
+
 def check_fact_numbers(judgment: VerifierJudgment, atom_count: int) -> List[int]:
     """Return omission fact numbers that are not in the fact list."""
     return [o.fact_number for o in judgment.omissions if o.fact_number < 1 or o.fact_number > atom_count]

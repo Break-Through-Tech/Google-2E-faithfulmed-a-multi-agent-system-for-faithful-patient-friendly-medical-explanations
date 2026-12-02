@@ -1,0 +1,29 @@
+1. Future Cardiol. 2023 May;19(6):313-322. doi: 10.2217/fca-2022-0136. Epub 2023 
+Jul 14.
+
+Hyperacute synchronous cardiocerebral infarction in a patient with new-onset 
+atrial fibrillation: a case of myocardial infarction with nonobstructive 
+coronary arteries.
+
+Papakonstantinou PE(1), Lentza ME(2), Manousiadis K(1), Bei I(1), Panourgia 
+M(2), Tachmetzidi-Papoutsi D(3), Xydonas S(1), Sideris A(1).
+
+Author information:
+(1)Second Cardiology Department, Evangelismos Hospital, Athens, 10676, Greece.
+(2)Neurology Department, Evangelismos Hospital, Athens, 10676, Greece.
+(3)Radiology Department, Evangelismos Hospital, Athens, 10676, Greece.
+
+Hyperacute synchronous cardiocerebral infarction (CCI) is an extremely rare 
+condition with an incidence of 0.009%. In the acute stage of ischemic stroke, 
+there is a high prevalence of ECG abnormalities. Prolonged QTc, atrial 
+fibrillation (AF) and ECG changes indicative of ischemic heart disease, such as 
+Q waves, ST depression, and T wave inversion, were the most prevalent changes. 
+There are three types of simultaneous CCI: cardiac conditions that cause 
+cerebral infarction, cerebral infarction caused by cardiac conditions, and (c) 
+dysregulation of the brain-heart axis or cerebral infarction causing myocardial 
+infarction. Herein, we present a case of hyperacute synchronous CCI in an 
+elderly patient with new-onset AF and myocardial infarction with nonobstructive 
+coronary arteries (MINOCA).
+
+DOI: 10.2217/fca-2022-0136
+PMID: 37449521 [Indexed for MEDLINE]

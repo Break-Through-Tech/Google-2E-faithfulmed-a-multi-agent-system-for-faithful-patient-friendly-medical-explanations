@@ -1,0 +1,43 @@
+1. Lancet Gastroenterol Hepatol. 2016 Oct;1(2):133-146. doi: 
+10.1016/S2468-1253(16)30023-1. Epub 2016 Sep 8.
+
+Pathophysiology of irritable bowel syndrome.
+
+Holtmann GJ(1), Ford AC(2), Talley NJ(3).
+
+Author information:
+(1)Department of Gastroenterology and Hepatology, Princess Alexandra Hospital 
+Brisbane, and Translational Research Institute, University of Queensland, 
+Brisbane, QLD, Australia.
+(2)Leeds Gastroenterology Institute, St James's University Hospital, Leeds, UK; 
+Leeds Institute of Biomedical and Clinical Sciences, University of Leeds, Leeds, 
+UK.
+(3)Faculty of Health and Medicine, University of Newcastle, NSW, Australia; 
+Division of Gastroenterology and Hepatology, Mayo Clinic, Rochester, MN, USA. 
+Electronic address: nicholas.talley@newcastle.edu.au.
+
+Traditionally, irritable bowel syndrome has been considered to be a disorder 
+with no known underlying structural or biochemical explanation, but this concept 
+is likely to be outdated. In this Review we challenge the widely accepted view 
+that irritable bowel syndrome is an unexplained brain-gut disorder. There is 
+epidemiological evidence that, in a major subset of patients, gastrointestinal 
+symptoms arise first and only later do incident mood disorders occur. 
+Additionally, possible mechanisms for gut-brain dysfunction have been 
+identified, suggesting primary gut disturbances might be the underlying cause in 
+a subgroup. Underlying mechanisms that could lead to irritable bowel syndrome 
+include genetic factors (most notably an identified mutation of SCN5A); 
+post-infectious changes, chronic infections and disturbances in the intestinal 
+microbiota; low-grade mucosal inflammation, immune activation, and altered 
+intestinal permeability; disordered bile salt metabolism (in 10-20% of cases 
+with diarrhoea); abnormalities in serotonin metabolism; and alterations in brain 
+function, which could be primary or secondary factors. Identical irritable bowel 
+syndrome symptoms are probably due to different disease processes; grouping 
+patients with this disorder into either diarrhoea-predominant or 
+constipation-predominant subtypes promotes heterogeneity. An approach based on 
+the underlying pathophysiology could help to develop therapies that target 
+causes and ultimately provide a cure for patients with irritable bowel syndrome.
+
+Copyright © 2016 Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/S2468-1253(16)30023-1
+PMID: 28404070 [Indexed for MEDLINE]

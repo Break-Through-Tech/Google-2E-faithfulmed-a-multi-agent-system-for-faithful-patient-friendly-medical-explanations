@@ -1,0 +1,32 @@
+1. Int J Mol Sci. 2018 Nov 23;19(12):3729. doi: 10.3390/ijms19123729.
+
+Oxidative Stress as Cause, Consequence, or Biomarker of Altered Female 
+Reproduction and Development in the Space Environment.
+
+Steller JG(1), Alberts JR(2), Ronca AE(3)(4).
+
+Author information:
+(1)Division of Maternal Fetal Medicine, Department of Obstetrics & Gynecology, 
+University of Colorado School of Medicine, Aurora, CO 80249, USA. 
+jonathan.steller@ucdenver.edu.
+(2)Department of Psychological & Brain Sciences, Indiana University, 
+Bloomington, IN 47405, USA. alberts@indiana.edu.
+(3)Space BioSciences Division, NASA Ames Research Center, Moffett Field, CA 
+94305, USA. april.e.ronca-1@nasa.gov.
+(4)Department of Obstetrics & Gynecology, Wake Forest School of Medicine, 
+Winston-Salem, NC 27101, USA. april.e.ronca-1@nasa.gov.
+
+Oxidative stress has been implicated in the pathophysiology of numerous 
+terrestrial disease processes and associated with morbidity following 
+spaceflight. Furthermore, oxidative stress has long been considered a causative 
+agent in adverse reproductive outcomes. The purpose of this review is to 
+summarize the pathogenesis of oxidative stress caused by cosmic radiation and 
+microgravity, review the relationship between oxidative stress and reproductive 
+outcomes in females, and explore what role spaceflight-induced oxidative damage 
+may have on female reproductive and developmental outcomes.
+
+DOI: 10.3390/ijms19123729
+PMCID: PMC6320872
+PMID: 30477143 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare no conflict of interest.

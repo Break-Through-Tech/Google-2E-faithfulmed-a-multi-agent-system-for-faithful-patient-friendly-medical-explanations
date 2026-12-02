@@ -1,0 +1,47 @@
+1. Mol Genet Genomics. 2023 Jan;298(1):293-313. doi: 10.1007/s00438-022-01981-4. 
+Epub 2022 Nov 30.
+
+Genetic aetiology of Down syndrome birth: novel variants of maternal DNMT3B and 
+RFC1 genes increase risk of meiosis II nondisjunction in the oocyte.
+
+Halder P(1), Pal U(1), Ganguly A(1), Ghosh P(2), Ray A(3), Sarkar S(4), Ghosh 
+S(5).
+
+Author information:
+(1)Department of Zoology, Cytogenetics and Genomics Research Unit, University of 
+Calcutta, Kolkata, West Bengal, 700019, India.
+(2)Department of Zoology, Bijoy Krishna Girls' College (affiliated to University 
+of Calcutta), Howrah, West Bengal, India.
+(3)Department of Zoology, Bangabasi Morning College (affiliated to University of 
+Calcutta), Kolkata, West Bengal, India.
+(4)Department of Paediatric Medicine, Diamond Harbour Government Medical College 
+and Hospital, Diamond Harbour, West Bengal, India.
+(5)Department of Zoology, Cytogenetics and Genomics Research Unit, University of 
+Calcutta, Kolkata, West Bengal, 700019, India. sgzoo@caluniv.ac.in.
+
+The aim of the present work was to explore the intriguing association of 
+maternal folate regulator gene polymorphisms and mutations with the incidence of 
+chromosome 21 nondisjunction and Down syndrome birth. We tested 
+polymorphisms/mutations of DNMT3B and RFC1 genes for their association with 
+meiotic errors in oocyte among the 1215 Down syndrome child-bearing women and 
+900 controls. We observed that 23 out of 31 variants of DNMT3B and RFC1 
+exhibited an association with meiosis II nondisjunction in maternal 
+age-independent manner. Additionally, we have reported 17 novel mutations and 1 
+novel polymorphic variant that are unique to the Indian Bengali speaking cohort 
+and increased odds in favour of meiosis II nondisjunction. We hypothesize that 
+the risk variants and mutations of DNMT3B and RFC1 genes may cause reduction in 
+two or more recombination events and also cause peri-centromeric single exchange 
+that increases the risk of nondisjunction at any age of women. In silico 
+analyses predicted the probable damages of the transcripts or proteins from the 
+respective genes owing to the said polymorphisms. These findings from the 
+largest population sample tested ever revealed that mutations/polymorphisms of 
+the genes DNMT3B and RFC1 impair recombination that leads to chromosome 21 
+nondisjunction in the oocyte at meiosis II stage and bring us a significant step 
+closer towards understanding the aetiology of chromosome 21 nondisjunction and 
+birth of a child with Down syndrome to women at any age.
+
+© 2022. The Author(s), under exclusive licence to Springer-Verlag GmbH Germany, 
+part of Springer Nature.
+
+DOI: 10.1007/s00438-022-01981-4
+PMID: 36447056 [Indexed for MEDLINE]

@@ -1,0 +1,33 @@
+1. J Immunother. 2021 Jun 1;44(5):204-207. doi: 10.1097/CJI.0000000000000369.
+
+Encephalitis Associated With Immune Checkpoint Inhibitor Treatment in Patients 
+With Melanoma.
+
+Martínez-Vila C(1)(2), Laguna JC(1), Segui E(1), Ruiz G(1), Aya Moreno F(1), 
+Fernandez-Morales LM(3), Giner Joaquim J(3), Padrosa J(1), Fernandez L(1), Gaba 
+L(1), Victoria I(1), Arance Fernandez AM(1).
+
+Author information:
+(1)Medical Oncology Department, Hospital Clinic.
+(2)Medical Oncology Department, Hospital Althaia, Manresa, Spain.
+(3)Medical Oncology Department, Hospital Parc Taulí, Sabadell, Sabadell, 
+Barcelona.
+
+Since the approval of immune checkpoint anti-programmed cell death protein 1 
+antibodies (pembrolizumab and nivolumab) and anti-cytotoxic 
+T-lymphocyte-associated protein 4 (ipilimumab) in combination or monotherapy, 
+significant advances have been made in the treatment of metastatic melanoma. The 
+nonspecific immune stimulation resulting from these drugs can case a wide range 
+of side effects in many organs including the nervous system, named 
+immune-related adverse events. Few immune-related encephalitis associated with 
+these antibodies have been described in the literature. It is a rare 
+complication (<1% of the total of immune-related adverse events) but it can be 
+fatal if not diagnosed and treated on time. We describe 3 cases of patients with 
+melanoma, which were treated with a combination of ipilimumab-nivolumab (case 
+1), ipilimumab monotherapy (case 2), and nivolumab monotherapy (case 3), who 
+developed an encephalitis which was related to immune checkpoint therapy.
+
+Copyright © 2021 Wolters Kluwer Health, Inc. All rights reserved.
+
+DOI: 10.1097/CJI.0000000000000369
+PMID: 33950029 [Indexed for MEDLINE]

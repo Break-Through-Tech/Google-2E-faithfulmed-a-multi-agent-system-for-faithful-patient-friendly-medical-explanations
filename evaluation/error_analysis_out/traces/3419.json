@@ -1,0 +1,1927 @@
+{
+  "id": "3419",
+  "note": "CURRENT HISTORY:, A 94-year-old female from the nursing home with several days of lethargy and anorexia. She was found to have evidence of UTI. She also has renal insufficiency and digitalis toxicity. She is admitted for further treatment.,Past medical history, social history, family history, physical examination can be seen on the admission H&P.,LABORATORIES ON ADMISSION: , White count 11,700, hemoglobin 12.8, hematocrit 37.2, BUN 91, creatinine 2.2, sodium 131, potassium 5.1. Digoxin level of 4.1.,HOSPITAL COURSE: , The patient was admitted and intravenous fluids and antibiotics were administered. Blood cultures were negative. Urine cultures were nondiagnostic. Renal function improved with creatinine down to 1 at the time of discharge. Digoxin was restarted at a lower dose. Her condition improved and she is stabilized and transferred back to assisted living in good condition.,PRIMARY DIAGNOSES:,1. Urinary tract infection.,2. Volume depletion.,3. Renal insufficiency.,4. Digitalis toxicity.,SECONDARY DIAGNOSES:,1. Aortic valve stenosis.,2. Congestive heart failure.,3. Hypertension.,4. Chronic anemia.,5. Degenerative joint disease.,6. Gastroesophageal reflux disease.,PROCEDURES:, None.,COMPLICATIONS: , None.,DISCHARGE CONDITION: , Improved and stable.,DISCHARGE PLAN: ,Physical activity: With assistance. ,Diet: No restriction. ,Medications: Lasix 40 mg daily, lisinopril 5 mg daily, digoxin 0.125 mg daily, Augmentin 875 mg 1 tablet twice a day for 1 week, Nexium 40 mg daily, Elavil 10 mg at bedtime, Detrol 2 mg twice a day, potassium 10 mEq daily and diclofenac 50 mg twice a day. ,Follow up: She will see Dr. X in the office as scheduled.",
+  "checks": {
+    "simplifier": {
+      "text": "You had several days of lethargy and anorexia. You had evidence of a urinary tract infection. You had renal insufficiency. You had digitalis toxicity. Your white blood cell count, which measures the numbers and types of cells in your blood that help your body fight infection, was 11,700. Your hemoglobin level was 12.8. Your hematocrit level was 37.2. Your BUN level was 91. Your creatinine level was 2.2. Your sodium level was 131. Your potassium level, which measures a mineral that your cells, nerves, and muscles need to function properly, was 5.1. You had a Digoxin level of 4.1. Intravenous fluids and antibiotics, which are medicines that fight bacterial infections, were administered. Your blood cultures were negative. Your renal function had improved. Your creatinine level was down to 1 at the time of discharge. Digoxin was restarted at a lower dose. You had a urinary tract infection. You had volume depletion. You had renal insufficiency. You had digitalis toxicity. You had aortic valve stenosis. You had congestive heart failure. You had hypertension. You had chronic anemia. You had degenerative joint disease. You had gastroesophageal reflux disease. Your physical activity instruction is with assistance. Your diet instruction is no restriction. You take Lasix 40 mg daily. You take lisinopril 5 mg daily. You take digoxin 0.125 mg daily. You take Augmentin 875 mg 1 tablet twice a day for 1 week. You take Nexium 40 mg daily. You take Elavil 10 mg at bedtime. You take Detrol 2 mg twice a day. You take potassium 10 mEq daily. You take diclofenac 50 mg twice a day. You will see Dr. X in the office as scheduled.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had several days of lethargy and anorexia.",
+            "label": "supported",
+            "evidence": "A 94-year-old female from the nursing home with several days of lethargy and anorexia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had evidence of a urinary tract infection.",
+            "label": "supported",
+            "evidence": "She was found to have evidence of UTI.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had renal insufficiency.",
+            "label": "supported",
+            "evidence": "She also has renal insufficiency and digitalis toxicity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had digitalis toxicity.",
+            "label": "supported",
+            "evidence": "She also has renal insufficiency and digitalis toxicity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your white blood cell count, which measures the numbers and types of cells in your blood that help your body fight infection, was 11,700.",
+            "label": "supported",
+            "evidence": "White count 11,700",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your hemoglobin level was 12.8.",
+            "label": "supported",
+            "evidence": "hemoglobin 12.8",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your hematocrit level was 37.2.",
+            "label": "supported",
+            "evidence": "hematocrit 37.2",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your BUN level was 91.",
+            "label": "supported",
+            "evidence": "BUN 91",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your creatinine level was 2.2.",
+            "label": "supported",
+            "evidence": "creatinine 2.2",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your sodium level was 131.",
+            "label": "supported",
+            "evidence": "sodium 131",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your potassium level, which measures a mineral that your cells, nerves, and muscles need to function properly, was 5.1.",
+            "label": "supported",
+            "evidence": "potassium 5.1",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a Digoxin level of 4.1.",
+            "label": "supported",
+            "evidence": "Digoxin level of 4.1.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Intravenous fluids and antibiotics, which are medicines that fight bacterial infections, were administered.",
+            "label": "supported",
+            "evidence": "The patient was admitted and intravenous fluids and antibiotics were administered.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood cultures were negative.",
+            "label": "supported",
+            "evidence": "Blood cultures were negative.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your renal function had improved.",
+            "label": "supported",
+            "evidence": "Renal function improved",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your creatinine level was down to 1 at the time of discharge.",
+            "label": "supported",
+            "evidence": "creatinine down to 1 at the time of discharge.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Digoxin was restarted at a lower dose.",
+            "label": "supported",
+            "evidence": "Digoxin was restarted at a lower dose.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a urinary tract infection.",
+            "label": "supported",
+            "evidence": "1. Urinary tract infection.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had volume depletion.",
+            "label": "supported",
+            "evidence": "2. Volume depletion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had renal insufficiency.",
+            "label": "supported",
+            "evidence": "3. Renal insufficiency.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had digitalis toxicity.",
+            "label": "supported",
+            "evidence": "4. Digitalis toxicity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had aortic valve stenosis.",
+            "label": "supported",
+            "evidence": "1. Aortic valve stenosis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had congestive heart failure.",
+            "label": "supported",
+            "evidence": "2. Congestive heart failure.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had hypertension.",
+            "label": "supported",
+            "evidence": "3. Hypertension.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had chronic anemia.",
+            "label": "supported",
+            "evidence": "4. Chronic anemia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had degenerative joint disease.",
+            "label": "supported",
+            "evidence": "5. Degenerative joint disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had gastroesophageal reflux disease.",
+            "label": "supported",
+            "evidence": "6. Gastroesophageal reflux disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your physical activity instruction is with assistance.",
+            "label": "supported",
+            "evidence": "Physical activity: With assistance.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your diet instruction is no restriction.",
+            "label": "supported",
+            "evidence": "Diet: No restriction.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Lasix 40 mg daily.",
+            "label": "supported",
+            "evidence": "Medications: Lasix 40 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take lisinopril 5 mg daily.",
+            "label": "supported",
+            "evidence": "lisinopril 5 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take digoxin 0.125 mg daily.",
+            "label": "supported",
+            "evidence": "digoxin 0.125 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Augmentin 875 mg 1 tablet twice a day for 1 week.",
+            "label": "supported",
+            "evidence": "Augmentin 875 mg 1 tablet twice a day for 1 week",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Nexium 40 mg daily.",
+            "label": "supported",
+            "evidence": "Nexium 40 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Elavil 10 mg at bedtime.",
+            "label": "supported",
+            "evidence": "Elavil 10 mg at bedtime",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Detrol 2 mg twice a day.",
+            "label": "supported",
+            "evidence": "Detrol 2 mg twice a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take potassium 10 mEq daily.",
+            "label": "supported",
+            "evidence": "potassium 10 mEq daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take diclofenac 50 mg twice a day.",
+            "label": "supported",
+            "evidence": "diclofenac 50 mg twice a day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will see Dr. X in the office as scheduled.",
+            "label": "supported",
+            "evidence": "She will see Dr. X in the office as scheduled.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 15,
+            "fact": "Urine cultures were nondiagnostic.",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 1,
+        "total_facts": 39,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          15
+        ]
+      }
+    },
+    "readability": {
+      "text": "You had low energy and poor appetite for several days. You had signs of a urinary tract infection. You had kidney failure. You had digitalis toxicity. \n\nYour white blood cell count was 11,700. This test counts the cells in your blood that help fight infection. Your hemoglobin level was 12.8. Your hematocrit level was 37.2. Your BUN level was 91. Your creatinine level was 2.2. Your sodium level was 131. Your potassium level was 5.1. This test checks a mineral that your cells, nerves, and muscles need to work the right way. Your Digoxin level was 4.1. \n\nYou received IV fluids and antibiotics. Antibiotics are medicines that fight bacterial infections. Your blood cultures were negative. Your kidney function got better. Your creatinine level dropped to 1 when you left the hospital. You started taking Digoxin again at a lower dose. \n\nYou had a urinary tract infection. You had low fluid levels. You had kidney failure. You had digitalis toxicity. You had narrowing of the aortic valve. You had heart failure. You had high blood pressure. You had long-term anemia. You had joint wear and tear. You had acid reflux. \n\nYou need help when you move around. You can eat any food you want. \n\nYour medicines are:\n- Lasix 40 mg every day\n- lisinopril 5 mg every day\n- digoxin 0.125 mg every day\n- Augmentin 875 mg 1 pill two times a day for 1 week\n- Nexium 40 mg every day\n- Elavil 10 mg at bedtime\n- Detrol 2 mg two times a day\n- potassium 10 mEq every day\n- diclofenac 50 mg two times a day\n\nYou will see Dr. X in the office as planned.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had low energy and poor appetite for several days.",
+            "label": "supported",
+            "evidence": "several days of lethargy and anorexia",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had signs of a urinary tract infection.",
+            "label": "supported",
+            "evidence": "She was found to have evidence of UTI.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had kidney failure.",
+            "label": "distorted",
+            "evidence": "She also has renal insufficiency",
+            "severity": "major"
+          },
+          {
+            "claim": "You had digitalis toxicity.",
+            "label": "supported",
+            "evidence": "She also has... digitalis toxicity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your white blood cell count was 11,700.",
+            "label": "supported",
+            "evidence": "White count 11,700",
+            "severity": "minor"
+          },
+          {
+            "claim": "This test counts the cells in your blood that help fight infection.",
+            "label": "background",
+            "evidence": "WBC - the numbers and types of WBC in the blood",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your hemoglobin level was 12.8.",
+            "label": "supported",
+            "evidence": "hemoglobin 12.8",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your hematocrit level was 37.2.",
+            "label": "supported",
+            "evidence": "hematocrit 37.2",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your BUN level was 91.",
+            "label": "supported",
+            "evidence": "BUN 91",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your creatinine level was 2.2.",
+            "label": "supported",
+            "evidence": "creatinine 2.2",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your sodium level was 131.",
+            "label": "supported",
+            "evidence": "sodium 131",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your potassium level was 5.1.",
+            "label": "supported",
+            "evidence": "potassium 5.1",
+            "severity": "minor"
+          },
+          {
+            "claim": "This test checks a mineral that your cells, nerves, and muscles need to work the right way.",
+            "label": "background",
+            "evidence": "Potassium is a mineral that your cells, nerves, and muscles need to function properly.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your Digoxin level was 4.1.",
+            "label": "supported",
+            "evidence": "Digoxin level of 4.1.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You received IV fluids and antibiotics.",
+            "label": "supported",
+            "evidence": "intravenous fluids and antibiotics were administered.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Antibiotics are medicines that fight bacterial infections.",
+            "label": "background",
+            "evidence": "Antibiotics are medicines that fight bacterial infections in people and animals.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood cultures were negative.",
+            "label": "supported",
+            "evidence": "Blood cultures were negative.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your kidney function got better.",
+            "label": "supported",
+            "evidence": "Renal function improved",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your creatinine level dropped to 1 when you left the hospital.",
+            "label": "supported",
+            "evidence": "creatinine down to 1 at the time of discharge.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You started taking Digoxin again at a lower dose.",
+            "label": "supported",
+            "evidence": "Digoxin was restarted at a lower dose.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a urinary tract infection.",
+            "label": "supported",
+            "evidence": "1. Urinary tract infection.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had low fluid levels.",
+            "label": "supported",
+            "evidence": "2. Volume depletion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had kidney failure.",
+            "label": "distorted",
+            "evidence": "3. Renal insufficiency.",
+            "severity": "major"
+          },
+          {
+            "claim": "You had digitalis toxicity.",
+            "label": "supported",
+            "evidence": "4. Digitalis toxicity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had narrowing of the aortic valve.",
+            "label": "supported",
+            "evidence": "1. Aortic valve stenosis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had heart failure.",
+            "label": "supported",
+            "evidence": "2. Congestive heart failure.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had high blood pressure.",
+            "label": "supported",
+            "evidence": "3. Hypertension.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had long-term anemia.",
+            "label": "supported",
+            "evidence": "4. Chronic anemia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had joint wear and tear.",
+            "label": "supported",
+            "evidence": "5. Degenerative joint disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had acid reflux.",
+            "label": "supported",
+            "evidence": "6. Gastroesophageal reflux disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You need help when you move around.",
+            "label": "supported",
+            "evidence": "Physical activity: With assistance.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You can eat any food you want.",
+            "label": "supported",
+            "evidence": "Diet: No restriction.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your medicines are Lasix 40 mg every day",
+            "label": "supported",
+            "evidence": "Lasix 40 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "lisinopril 5 mg every day",
+            "label": "supported",
+            "evidence": "lisinopril 5 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "digoxin 0.125 mg every day",
+            "label": "supported",
+            "evidence": "digoxin 0.125 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "Augmentin 875 mg 1 pill two times a day for 1 week",
+            "label": "supported",
+            "evidence": "Augmentin 875 mg 1 tablet twice a day for 1 week",
+            "severity": "minor"
+          },
+          {
+            "claim": "Nexium 40 mg every day",
+            "label": "supported",
+            "evidence": "Nexium 40 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "Elavil 10 mg at bedtime",
+            "label": "supported",
+            "evidence": "Elavil 10 mg at bedtime",
+            "severity": "minor"
+          },
+          {
+            "claim": "Detrol 2 mg two times a day",
+            "label": "supported",
+            "evidence": "Detrol 2 mg twice a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "potassium 10 mEq every day",
+            "label": "supported",
+            "evidence": "potassium 10 mEq daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "diclofenac 50 mg two times a day",
+            "label": "supported",
+            "evidence": "diclofenac 50 mg twice a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will see Dr. X in the office as planned.",
+            "label": "supported",
+            "evidence": "She will see Dr. X in the office as scheduled.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 14,
+            "fact": "Urine cultures were nondiagnostic.",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 0.9523809523809523,
+        "omission_count": 1,
+        "total_facts": 39,
+        "addition_count": 3,
+        "hallucination": true,
+        "needs_revision": true,
+        "false_coverage": [
+          14
+        ]
+      }
+    },
+    "refiner_1": {
+      "text": "You had low energy and poor appetite for several days. You had signs of a urinary tract infection. You had kidney failure. You had digitalis toxicity.\n\nYour white blood cell count was 11,700. This test counts the cells in your blood that help fight infection. Your hemoglobin level was 12.8. Your hematocrit level was 37.2. Your BUN level was 91. Your creatinine level was 2.2. Your sodium level was 131. Your potassium level was 5.1. This test checks a mineral that your cells, nerves, and muscles need to work the right way. Your Digoxin level was 4.1.\n\nYou received IV fluids and antibiotics. Antibiotics are medicines that fight bacterial infections. Your blood cultures were negative. Urine cultures were nondiagnostic. Your kidney function got better. Your creatinine level dropped to 1 when you left the hospital. You started taking Digoxin again at a lower dose.\n\nYou had a urinary tract infection. You had low fluid levels. You had kidney failure. You had digitalis toxicity. You had narrowing of the aortic valve. You had heart failure. You had high blood pressure. You had long-term anemia. You had joint wear and tear. You had acid reflux.\n\nYou need help when you move around. You can eat any food you want.\n\nYour medicines are:\n- Lasix 40 mg every day\n- lisinopril 5 mg every day\n- digoxin 0.125 mg every day\n- Augmentin 875 mg 1 pill two times a day for 1 week\n- Nexium 40 mg every day\n- Elavil 10 mg at bedtime\n- Detrol 2 mg two times a day\n- potassium 10 mEq every day\n- diclofenac 50 mg two times a day\n\nYou will see Dr. X in the office as planned.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had low energy and poor appetite for several days.",
+            "label": "supported",
+            "evidence": "Several days of lethargy and anorexia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had signs of a urinary tract infection.",
+            "label": "supported",
+            "evidence": "She was found to have evidence of UTI.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had kidney failure.",
+            "label": "distorted",
+            "evidence": "She also has renal insufficiency",
+            "severity": "major"
+          },
+          {
+            "claim": "You had digitalis toxicity.",
+            "label": "supported",
+            "evidence": "digitalis toxicity",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your white blood cell count was 11,700.",
+            "label": "supported",
+            "evidence": "White count 11,700",
+            "severity": "minor"
+          },
+          {
+            "claim": "This test counts the cells in your blood that help fight infection.",
+            "label": "background",
+            "evidence": "WBC - the numbers and types of WBC in the blood",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your hemoglobin level was 12.8.",
+            "label": "supported",
+            "evidence": "hemoglobin 12.8",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your hematocrit level was 37.2.",
+            "label": "supported",
+            "evidence": "hematocrit 37.2",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your BUN level was 91.",
+            "label": "supported",
+            "evidence": "BUN 91",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your creatinine level was 2.2.",
+            "label": "supported",
+            "evidence": "creatinine 2.2",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your sodium level was 131.",
+            "label": "supported",
+            "evidence": "sodium 131",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your potassium level was 5.1.",
+            "label": "supported",
+            "evidence": "potassium 5.1",
+            "severity": "minor"
+          },
+          {
+            "claim": "This test checks a mineral that your cells, nerves, and muscles need to work the right way.",
+            "label": "background",
+            "evidence": "Potassium is a mineral that your cells, nerves, and muscles need to function properly.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your Digoxin level was 4.1.",
+            "label": "supported",
+            "evidence": "Digoxin level of 4.1.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You received IV fluids and antibiotics.",
+            "label": "supported",
+            "evidence": "intravenous fluids and antibiotics were administered.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Antibiotics are medicines that fight bacterial infections.",
+            "label": "background",
+            "evidence": "Antibiotics are medicines that fight bacterial infections in people and animals.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood cultures were negative.",
+            "label": "supported",
+            "evidence": "Blood cultures were negative.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Urine cultures were nondiagnostic.",
+            "label": "supported",
+            "evidence": "Urine cultures were nondiagnostic.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your kidney function got better.",
+            "label": "supported",
+            "evidence": "Renal function improved",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your creatinine level dropped to 1 when you left the hospital.",
+            "label": "supported",
+            "evidence": "creatinine down to 1 at the time of discharge.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You started taking Digoxin again at a lower dose.",
+            "label": "supported",
+            "evidence": "Digoxin was restarted at a lower dose.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a urinary tract infection.",
+            "label": "supported",
+            "evidence": "Urinary tract infection.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had low fluid levels.",
+            "label": "supported",
+            "evidence": "Volume depletion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had kidney failure.",
+            "label": "distorted",
+            "evidence": "Renal insufficiency.",
+            "severity": "major"
+          },
+          {
+            "claim": "You had digitalis toxicity.",
+            "label": "supported",
+            "evidence": "Digitalis toxicity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had narrowing of the aortic valve.",
+            "label": "supported",
+            "evidence": "Aortic valve stenosis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had heart failure.",
+            "label": "supported",
+            "evidence": "Congestive heart failure.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had high blood pressure.",
+            "label": "supported",
+            "evidence": "Hypertension.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had long-term anemia.",
+            "label": "supported",
+            "evidence": "Chronic anemia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had joint wear and tear.",
+            "label": "supported",
+            "evidence": "Degenerative joint disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had acid reflux.",
+            "label": "supported",
+            "evidence": "Gastroesophageal reflux disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You need help when you move around.",
+            "label": "supported",
+            "evidence": "Physical activity: With assistance.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You can eat any food you want.",
+            "label": "supported",
+            "evidence": "Diet: No restriction.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your medicines are: Lasix 40 mg every day",
+            "label": "supported",
+            "evidence": "Lasix 40 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "lisinopril 5 mg every day",
+            "label": "supported",
+            "evidence": "lisinopril 5 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "digoxin 0.125 mg every day",
+            "label": "supported",
+            "evidence": "digoxin 0.125 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "Augmentin 875 mg 1 pill two times a day for 1 week",
+            "label": "supported",
+            "evidence": "Augmentin 875 mg 1 tablet twice a day for 1 week",
+            "severity": "minor"
+          },
+          {
+            "claim": "Nexium 40 mg every day",
+            "label": "supported",
+            "evidence": "Nexium 40 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "Elavil 10 mg at bedtime",
+            "label": "supported",
+            "evidence": "Elavil 10 mg at bedtime",
+            "severity": "minor"
+          },
+          {
+            "claim": "Detrol 2 mg two times a day",
+            "label": "supported",
+            "evidence": "Detrol 2 mg twice a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "potassium 10 mEq every day",
+            "label": "supported",
+            "evidence": "potassium 10 mEq daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "diclofenac 50 mg two times a day",
+            "label": "supported",
+            "evidence": "diclofenac 50 mg twice a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will see Dr. X in the office as planned.",
+            "label": "supported",
+            "evidence": "She will see Dr. X in the office as scheduled.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9534883720930233,
+        "omission_count": 0,
+        "total_facts": 39,
+        "addition_count": 3,
+        "hallucination": true,
+        "needs_revision": true,
+        "false_coverage": []
+      }
+    },
+    "refiner_2": {
+      "text": "You had low energy and poor appetite for several days. You had signs of a urinary tract infection. You had kidney failure. You had digitalis toxicity.\n\nYour white blood cell count was 11,700. This test counts the cells in your blood that help fight infection. Your hemoglobin level was 12.8. Your hematocrit level was 37.2. Your BUN level was 91. Your creatinine level was 2.2. Your sodium level was 131. Your potassium level was 5.1. This test checks a mineral that your cells, nerves, and muscles need to work the right way. Your Digoxin level was 4.1.\n\nYou received IV fluids and antibiotics. Antibiotics are medicines that fight bacterial infections. Your blood cultures were negative. Urine cultures were nondiagnostic. Your kidney function got better. Your creatinine level dropped to 1 when you left the hospital. You started taking Digoxin again at a lower dose.\n\nYou had a urinary tract infection. You had low fluid levels. You had kidney failure. You had digitalis toxicity. You had narrowing of the aortic valve. You had heart failure. You had high blood pressure. You had long-term anemia. You had joint wear and tear. You had acid reflux.\n\nYou need help when you move around. You can eat any food you want.\n\nYour medicines are:\n- Lasix 40 mg every day\n- lisinopril 5 mg every day\n- digoxin 0.125 mg every day\n- Augmentin 875 mg 1 pill two times a day for 1 week\n- Nexium 40 mg every day\n- Elavil 10 mg at bedtime\n- Detrol 2 mg two times a day\n- potassium 10 mEq every day\n- diclofenac 50 mg two times a day\n\nYou will see Dr. X in the office as planned.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had low energy and poor appetite for several days.",
+            "label": "supported",
+            "evidence": "Several days of lethargy and anorexia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had signs of a urinary tract infection.",
+            "label": "supported",
+            "evidence": "She was found to have evidence of UTI.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had kidney failure.",
+            "label": "distorted",
+            "evidence": "She also has renal insufficiency",
+            "severity": "major"
+          },
+          {
+            "claim": "You had digitalis toxicity.",
+            "label": "supported",
+            "evidence": "She also has renal insufficiency and digitalis toxicity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your white blood cell count was 11,700.",
+            "label": "supported",
+            "evidence": "White count 11,700",
+            "severity": "minor"
+          },
+          {
+            "claim": "This test counts the cells in your blood that help fight infection.",
+            "label": "background",
+            "evidence": "WBC - the numbers and types of WBC in the blood",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your hemoglobin level was 12.8.",
+            "label": "supported",
+            "evidence": "hemoglobin 12.8",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your hematocrit level was 37.2.",
+            "label": "supported",
+            "evidence": "hematocrit 37.2",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your BUN level was 91.",
+            "label": "supported",
+            "evidence": "BUN 91",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your creatinine level was 2.2.",
+            "label": "supported",
+            "evidence": "creatinine 2.2",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your sodium level was 131.",
+            "label": "supported",
+            "evidence": "sodium 131",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your potassium level was 5.1.",
+            "label": "supported",
+            "evidence": "potassium 5.1",
+            "severity": "minor"
+          },
+          {
+            "claim": "This test checks a mineral that your cells, nerves, and muscles need to work the right way.",
+            "label": "background",
+            "evidence": "Potassium is a mineral that your cells, nerves, and muscles need to function properly.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your Digoxin level was 4.1.",
+            "label": "supported",
+            "evidence": "Digoxin level of 4.1.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You received IV fluids and antibiotics.",
+            "label": "supported",
+            "evidence": "intravenous fluids and antibiotics were administered.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Antibiotics are medicines that fight bacterial infections.",
+            "label": "background",
+            "evidence": "Antibiotics are medicines that fight bacterial infections in people and animals.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood cultures were negative.",
+            "label": "supported",
+            "evidence": "Blood cultures were negative.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Urine cultures were nondiagnostic.",
+            "label": "supported",
+            "evidence": "Urine cultures were nondiagnostic.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your kidney function got better.",
+            "label": "supported",
+            "evidence": "Renal function improved",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your creatinine level dropped to 1 when you left the hospital.",
+            "label": "supported",
+            "evidence": "creatinine down to 1 at the time of discharge.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You started taking Digoxin again at a lower dose.",
+            "label": "supported",
+            "evidence": "Digoxin was restarted at a lower dose.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a urinary tract infection.",
+            "label": "supported",
+            "evidence": "1. Urinary tract infection.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had low fluid levels.",
+            "label": "supported",
+            "evidence": "2. Volume depletion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had kidney failure.",
+            "label": "distorted",
+            "evidence": "3. Renal insufficiency.",
+            "severity": "major"
+          },
+          {
+            "claim": "You had digitalis toxicity.",
+            "label": "supported",
+            "evidence": "4. Digitalis toxicity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had narrowing of the aortic valve.",
+            "label": "supported",
+            "evidence": "1. Aortic valve stenosis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had heart failure.",
+            "label": "supported",
+            "evidence": "2. Congestive heart failure.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had high blood pressure.",
+            "label": "supported",
+            "evidence": "3. Hypertension.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had long-term anemia.",
+            "label": "supported",
+            "evidence": "4. Chronic anemia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had joint wear and tear.",
+            "label": "supported",
+            "evidence": "5. Degenerative joint disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had acid reflux.",
+            "label": "supported",
+            "evidence": "6. Gastroesophageal reflux disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You need help when you move around.",
+            "label": "supported",
+            "evidence": "Physical activity: With assistance.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You can eat any food you want.",
+            "label": "supported",
+            "evidence": "Diet: No restriction.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your medicines are: Lasix 40 mg every day",
+            "label": "supported",
+            "evidence": "Lasix 40 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "lisinopril 5 mg every day",
+            "label": "supported",
+            "evidence": "lisinopril 5 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "digoxin 0.125 mg every day",
+            "label": "supported",
+            "evidence": "digoxin 0.125 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "Augmentin 875 mg 1 pill two times a day for 1 week",
+            "label": "supported",
+            "evidence": "Augmentin 875 mg 1 tablet twice a day for 1 week",
+            "severity": "minor"
+          },
+          {
+            "claim": "Nexium 40 mg every day",
+            "label": "supported",
+            "evidence": "Nexium 40 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "Elavil 10 mg at bedtime",
+            "label": "supported",
+            "evidence": "Elavil 10 mg at bedtime",
+            "severity": "minor"
+          },
+          {
+            "claim": "Detrol 2 mg two times a day",
+            "label": "supported",
+            "evidence": "Detrol 2 mg twice a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "potassium 10 mEq every day",
+            "label": "supported",
+            "evidence": "potassium 10 mEq daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "diclofenac 50 mg two times a day",
+            "label": "supported",
+            "evidence": "diclofenac 50 mg twice a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will see Dr. X in the office as planned.",
+            "label": "supported",
+            "evidence": "She will see Dr. X in the office as scheduled.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 15,
+            "fact": "Renal function improved",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 0.9534883720930233,
+        "omission_count": 1,
+        "total_facts": 39,
+        "addition_count": 3,
+        "hallucination": true,
+        "needs_revision": true,
+        "false_coverage": [
+          15
+        ]
+      }
+    },
+    "baseline": {
+      "text": "A 94-year-old woman who lives in a nursing home was admitted to the hospital because she had several days of low energy and a poor appetite, and she was found to have a urinary tract infection (an infection in the urinary system). She also had kidney problems (renal insufficiency) and too much heart medication in her body (digitalis toxicity). Her past medical, social, and family history, as well as her physical exam, can be found in her admission paperwork.\n\n**Lab Tests When Admitted:**\n* White blood cell count: 11,700\n* Hemoglobin: 12.8\n* Hematocrit: 37.2\n* BUN (a test of kidney function): 91\n* Creatinine (another test of kidney function): 2.2\n* Sodium: 131\n* Potassium: 5.1\n* Digoxin level (the amount of heart medication in the blood): 4.1\n\n**Hospital Stay:**\nThe patient was given fluids through an IV (intravenous line) and antibiotics (medicine to treat infections). Blood cultures (tests to check for germs in the blood) showed no infection. Urine cultures did not give a clear diagnosis. Her kidney function got better, with her creatinine level dropping to 1 by the time she left the hospital. Her heart medication (digoxin) was started again at a lower dose. Her condition improved, and she was stabilized and sent back to her assisted living home in good condition. There were no procedures done and no complications during her stay.\n\n**Main Diagnoses:**\n1. Urinary tract infection\n2. Volume depletion (not enough fluid in the body)\n3. Renal insufficiency (kidney problems)\n4. Digitalis toxicity (too much digitalis heart medication in the body)\n\n**Other Diagnoses:**\n1. Aortic valve stenosis (narrowing of a heart valve)\n2. Congestive heart failure (a condition where the heart does not pump blood as well as it should)\n3. Hypertension (high blood pressure)\n4. Chronic anemia (a long-term condition with a low red blood cell count)\n5. Degenerative joint disease (wear and tear of the joints)\n6. Gastroesophageal reflux disease (stomach acid backing up into the throat, also known as GERD)\n\n**Condition When Leaving the Hospital:**\nImproved and stable.\n\n**Discharge Plan:**\n* **Physical activity:** Walk or move with help (assistance).\n* **Diet:** No restrictions.\n* **Medications:** \n  * Lasix 40 mg once a day\n  * Lisinopril 5 mg once a day\n  * Digoxin 0.125 mg once a day\n  * Augmentin 875 mg (1 tablet, two times a day for 1 week)\n  * Nexium 40 mg once a day\n  * Elavil 10 mg at bedtime\n  * Detrol 2 mg two times a day\n  * Potassium 10 mEq once a day\n  * Diclofenac 50 mg two times a day\n* **Follow-up:** She will see Dr. X in the office as scheduled.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "A 94-year-old woman who lives in a nursing home was admitted to the hospital because she had several days of low energy and a poor appetite",
+            "label": "supported",
+            "evidence": "A 94-year-old female from the nursing home with several days of lethargy and anorexia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "she was found to have a urinary tract infection (an infection in the urinary system).",
+            "label": "supported",
+            "evidence": "She was found to have evidence of UTI.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She also had kidney problems (renal insufficiency) and too much heart medication in her body (digitalis toxicity).",
+            "label": "supported",
+            "evidence": "She also has renal insufficiency and digitalis toxicity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her past medical, social, and family history, as well as her physical exam, can be found in her admission paperwork.",
+            "label": "supported",
+            "evidence": "Past medical history, social history, family history, physical examination can be seen on the admission H&P.",
+            "severity": "minor"
+          },
+          {
+            "claim": "White blood cell count: 11,700",
+            "label": "supported",
+            "evidence": "White count 11,700",
+            "severity": "minor"
+          },
+          {
+            "claim": "Hemoglobin: 12.8",
+            "label": "supported",
+            "evidence": "hemoglobin 12.8",
+            "severity": "minor"
+          },
+          {
+            "claim": "Hematocrit: 37.2",
+            "label": "supported",
+            "evidence": "hematocrit 37.2",
+            "severity": "minor"
+          },
+          {
+            "claim": "BUN (a test of kidney function): 91",
+            "label": "supported",
+            "evidence": "BUN 91",
+            "severity": "minor"
+          },
+          {
+            "claim": "Creatinine (another test of kidney function): 2.2",
+            "label": "supported",
+            "evidence": "creatinine 2.2",
+            "severity": "minor"
+          },
+          {
+            "claim": "Sodium: 131",
+            "label": "supported",
+            "evidence": "sodium 131",
+            "severity": "minor"
+          },
+          {
+            "claim": "Potassium: 5.1",
+            "label": "supported",
+            "evidence": "potassium 5.1",
+            "severity": "minor"
+          },
+          {
+            "claim": "Digoxin level (the amount of heart medication in the blood): 4.1",
+            "label": "supported",
+            "evidence": "Digoxin level of 4.1.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient was given fluids through an IV (intravenous line) and antibiotics (medicine to treat infections).",
+            "label": "supported",
+            "evidence": "The patient was admitted and intravenous fluids and antibiotics were administered.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Blood cultures (tests to check for germs in the blood) showed no infection.",
+            "label": "supported",
+            "evidence": "Blood cultures were negative.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Urine cultures did not give a clear diagnosis.",
+            "label": "supported",
+            "evidence": "Urine cultures were nondiagnostic.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her kidney function got better, with her creatinine level dropping to 1 by the time she left the hospital.",
+            "label": "supported",
+            "evidence": "Renal function improved with creatinine down to 1 at the time of discharge.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her heart medication (digoxin) was started again at a lower dose.",
+            "label": "supported",
+            "evidence": "Digoxin was restarted at a lower dose.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her condition improved, and she was stabilized and sent back to her assisted living home in good condition.",
+            "label": "supported",
+            "evidence": "Her condition improved and she is stabilized and transferred back to assisted living in good condition.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were no procedures done and no complications during her stay.",
+            "label": "unsupported",
+            "evidence": "PROCEDURES: None.,COMPLICATIONS: None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Main Diagnosis 1: Urinary tract infection",
+            "label": "supported",
+            "evidence": "1. Urinary tract infection.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Main Diagnosis 2: Volume depletion (not enough fluid in the body)",
+            "label": "supported",
+            "evidence": "2. Volume depletion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Main Diagnosis 3: Renal insufficiency (kidney problems)",
+            "label": "supported",
+            "evidence": "3. Renal insufficiency.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Main Diagnosis 4: Digitalis toxicity (too much digitalis heart medication in the body)",
+            "label": "supported",
+            "evidence": "4. Digitalis toxicity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Other Diagnosis 1: Aortic valve stenosis (narrowing of a heart valve)",
+            "label": "supported",
+            "evidence": "1. Aortic valve stenosis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Other Diagnosis 2: Congestive heart failure (a condition where the heart does not pump blood as well as it should)",
+            "label": "supported",
+            "evidence": "2. Congestive heart failure.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Other Diagnosis 3: Hypertension (high blood pressure)",
+            "label": "supported",
+            "evidence": "3. Hypertension.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Other Diagnosis 4: Chronic anemia (a long-term condition with a low red blood cell count)",
+            "label": "supported",
+            "evidence": "4. Chronic anemia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Other Diagnosis 5: Degenerative joint disease (wear and tear of the joints)",
+            "label": "supported",
+            "evidence": "5. Degenerative joint disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Other Diagnosis 6: Gastroesophageal reflux disease (stomach acid backing up into the throat, also known as GERD)",
+            "label": "supported",
+            "evidence": "6. Gastroesophageal reflux disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Condition When Leaving the Hospital: Improved and stable.",
+            "label": "unsupported",
+            "evidence": "DISCHARGE CONDITION: Improved and stable.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Physical activity: Walk or move with help (assistance).",
+            "label": "supported",
+            "evidence": "Physical activity: With assistance.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Diet: No restrictions.",
+            "label": "supported",
+            "evidence": "Diet: No restriction.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Lasix 40 mg once a day",
+            "label": "supported",
+            "evidence": "Lasix 40 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "Lisinopril 5 mg once a day",
+            "label": "supported",
+            "evidence": "lisinopril 5 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "Digoxin 0.125 mg once a day",
+            "label": "supported",
+            "evidence": "digoxin 0.125 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "Augmentin 875 mg (1 tablet, two times a day for 1 week)",
+            "label": "supported",
+            "evidence": "Augmentin 875 mg 1 tablet twice a day for 1 week",
+            "severity": "minor"
+          },
+          {
+            "claim": "Nexium 40 mg once a day",
+            "label": "supported",
+            "evidence": "Nexium 40 mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "Elavil 10 mg at bedtime",
+            "label": "supported",
+            "evidence": "Elavil 10 mg at bedtime",
+            "severity": "minor"
+          },
+          {
+            "claim": "Detrol 2 mg two times a day",
+            "label": "supported",
+            "evidence": "Detrol 2 mg twice a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "Potassium 10 mEq once a day",
+            "label": "supported",
+            "evidence": "potassium 10 mEq daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "Diclofenac 50 mg two times a day",
+            "label": "supported",
+            "evidence": "diclofenac 50 mg twice a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "She will see Dr. X in the office as scheduled.",
+            "label": "supported",
+            "evidence": "She will see Dr. X in the office as scheduled.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9523809523809523,
+        "omission_count": 0,
+        "total_facts": 39,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "ConnectError: [Errno 8] nodename nor servname provided, or not known | cause: ConnectError(gaierror(8, 'nodename nor servname provided, or not known'))",
+  "atoms": [
+    {
+      "text": "several days of lethargy and anorexia",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "several days of lethargy and anorexia",
+      "fact_id": "F001",
+      "char_start": 66,
+      "char_end": 103
+    },
+    {
+      "text": "evidence of UTI",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "She was found to have evidence of UTI",
+      "fact_id": "F002",
+      "char_start": 105,
+      "char_end": 142
+    },
+    {
+      "text": "renal insufficiency",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "She also has renal insufficiency",
+      "fact_id": "F003",
+      "char_start": 144,
+      "char_end": 176
+    },
+    {
+      "text": "digitalis toxicity",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "digitalis toxicity",
+      "fact_id": "F004",
+      "char_start": 181,
+      "char_end": 199
+    },
+    {
+      "text": "White count 11,700",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "White count 11,700",
+      "fact_id": "F005",
+      "char_start": 378,
+      "char_end": 396
+    },
+    {
+      "text": "hemoglobin 12.8",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "hemoglobin 12.8",
+      "fact_id": "F006",
+      "char_start": 398,
+      "char_end": 413
+    },
+    {
+      "text": "hematocrit 37.2",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "hematocrit 37.2",
+      "fact_id": "F007",
+      "char_start": 415,
+      "char_end": 430
+    },
+    {
+      "text": "BUN 91",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "BUN 91",
+      "fact_id": "F008",
+      "char_start": 432,
+      "char_end": 438
+    },
+    {
+      "text": "creatinine 2.2",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "creatinine 2.2",
+      "fact_id": "F009",
+      "char_start": 440,
+      "char_end": 454
+    },
+    {
+      "text": "sodium 131",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "sodium 131",
+      "fact_id": "F010",
+      "char_start": 456,
+      "char_end": 466
+    },
+    {
+      "text": "potassium 5.1",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "potassium 5.1",
+      "fact_id": "F011",
+      "char_start": 468,
+      "char_end": 481
+    },
+    {
+      "text": "Digoxin level of 4.1",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Digoxin level of 4.1",
+      "fact_id": "F012",
+      "char_start": 483,
+      "char_end": 503
+    },
+    {
+      "text": "intravenous fluids and antibiotics were administered",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "intravenous fluids and antibiotics were administered",
+      "fact_id": "F013",
+      "char_start": 553,
+      "char_end": 605
+    },
+    {
+      "text": "Blood cultures were negative",
+      "type": "lab_value",
+      "assertion": "absent",
+      "source_quote": "Blood cultures were negative",
+      "fact_id": "F014",
+      "char_start": 607,
+      "char_end": 635
+    },
+    {
+      "text": "Renal function improved",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "Renal function improved",
+      "fact_id": "F016",
+      "char_start": 672,
+      "char_end": 695
+    },
+    {
+      "text": "creatinine down to 1 at the time of discharge",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "creatinine down to 1 at the time of discharge",
+      "fact_id": "F017",
+      "char_start": 701,
+      "char_end": 746
+    },
+    {
+      "text": "Digoxin was restarted at a lower dose",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Digoxin was restarted at a lower dose",
+      "fact_id": "F018",
+      "char_start": 748,
+      "char_end": 785
+    },
+    {
+      "text": "Urinary tract infection",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Urinary tract infection",
+      "fact_id": "F019",
+      "char_start": 913,
+      "char_end": 936
+    },
+    {
+      "text": "Volume depletion",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Volume depletion",
+      "fact_id": "F020",
+      "char_start": 941,
+      "char_end": 957
+    },
+    {
+      "text": "Renal insufficiency",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Renal insufficiency",
+      "fact_id": "F021",
+      "char_start": 962,
+      "char_end": 981
+    },
+    {
+      "text": "Digitalis toxicity",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Digitalis toxicity",
+      "fact_id": "F022",
+      "char_start": 986,
+      "char_end": 1004
+    },
+    {
+      "text": "Aortic valve stenosis",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Aortic valve stenosis",
+      "fact_id": "F023",
+      "char_start": 1030,
+      "char_end": 1051
+    },
+    {
+      "text": "Congestive heart failure",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Congestive heart failure",
+      "fact_id": "F024",
+      "char_start": 1056,
+      "char_end": 1080
+    },
+    {
+      "text": "Hypertension",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Hypertension",
+      "fact_id": "F025",
+      "char_start": 1085,
+      "char_end": 1097
+    },
+    {
+      "text": "Chronic anemia",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Chronic anemia",
+      "fact_id": "F026",
+      "char_start": 1102,
+      "char_end": 1116
+    },
+    {
+      "text": "Degenerative joint disease",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Degenerative joint disease",
+      "fact_id": "F027",
+      "char_start": 1121,
+      "char_end": 1147
+    },
+    {
+      "text": "Gastroesophageal reflux disease",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Gastroesophageal reflux disease",
+      "fact_id": "F028",
+      "char_start": 1152,
+      "char_end": 1183
+    },
+    {
+      "text": "Physical activity: With assistance",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "Physical activity: With assistance",
+      "fact_id": "F029",
+      "char_start": 1288,
+      "char_end": 1322
+    },
+    {
+      "text": "Diet: No restriction",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "Diet: No restriction",
+      "fact_id": "F030",
+      "char_start": 1325,
+      "char_end": 1345
+    },
+    {
+      "text": "Lasix 40 mg daily",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Lasix 40 mg daily",
+      "fact_id": "F031",
+      "char_start": 1361,
+      "char_end": 1378
+    },
+    {
+      "text": "lisinopril 5 mg daily",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "lisinopril 5 mg daily",
+      "fact_id": "F032",
+      "char_start": 1380,
+      "char_end": 1401
+    },
+    {
+      "text": "digoxin 0.125 mg daily",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "digoxin 0.125 mg daily",
+      "fact_id": "F033",
+      "char_start": 1403,
+      "char_end": 1425
+    },
+    {
+      "text": "Augmentin 875 mg 1 tablet twice a day for 1 week",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Augmentin 875 mg 1 tablet twice a day for 1 week",
+      "fact_id": "F034",
+      "char_start": 1427,
+      "char_end": 1475
+    },
+    {
+      "text": "Nexium 40 mg daily",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Nexium 40 mg daily",
+      "fact_id": "F035",
+      "char_start": 1477,
+      "char_end": 1495
+    },
+    {
+      "text": "Elavil 10 mg at bedtime",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Elavil 10 mg at bedtime",
+      "fact_id": "F036",
+      "char_start": 1497,
+      "char_end": 1520
+    },
+    {
+      "text": "Detrol 2 mg twice a day",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Detrol 2 mg twice a day",
+      "fact_id": "F037",
+      "char_start": 1522,
+      "char_end": 1545
+    },
+    {
+      "text": "potassium 10 mEq daily",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "potassium 10 mEq daily",
+      "fact_id": "F038",
+      "char_start": 1547,
+      "char_end": 1569
+    },
+    {
+      "text": "diclofenac 50 mg twice a day",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "diclofenac 50 mg twice a day",
+      "fact_id": "F039",
+      "char_start": 1574,
+      "char_end": 1602
+    },
+    {
+      "text": "She will see Dr. X in the office as scheduled",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "She will see Dr. X in the office as scheduled",
+      "fact_id": "F040",
+      "char_start": 1616,
+      "char_end": 1661
+    }
+  ],
+  "draft": {
+    "simplified_text": "You had several days of lethargy and anorexia. You had evidence of a urinary tract infection. You had renal insufficiency. You had digitalis toxicity. Your white blood cell count, which measures the numbers and types of cells in your blood that help your body fight infection, was 11,700. Your hemoglobin level was 12.8. Your hematocrit level was 37.2. Your BUN level was 91. Your creatinine level was 2.2. Your sodium level was 131. Your potassium level, which measures a mineral that your cells, nerves, and muscles need to function properly, was 5.1. You had a Digoxin level of 4.1. Intravenous fluids and antibiotics, which are medicines that fight bacterial infections, were administered. Your blood cultures were negative. Your renal function had improved. Your creatinine level was down to 1 at the time of discharge. Digoxin was restarted at a lower dose. You had a urinary tract infection. You had volume depletion. You had renal insufficiency. You had digitalis toxicity. You had aortic valve stenosis. You had congestive heart failure. You had hypertension. You had chronic anemia. You had degenerative joint disease. You had gastroesophageal reflux disease. Your physical activity instruction is with assistance. Your diet instruction is no restriction. You take Lasix 40 mg daily. You take lisinopril 5 mg daily. You take digoxin 0.125 mg daily. You take Augmentin 875 mg 1 tablet twice a day for 1 week. You take Nexium 40 mg daily. You take Elavil 10 mg at bedtime. You take Detrol 2 mg twice a day. You take potassium 10 mEq daily. You take diclofenac 50 mg twice a day. You will see Dr. X in the office as scheduled.",
+    "source_metadata": [
+      {
+        "title": "Blood Count Tests",
+        "url": "https://medlineplus.gov/bloodcounttests.html",
+        "section": "topic-summary",
+        "text": "Your blood contains red blood cells (RBC), white blood cells (WBC), and platelets. Blood count tests measure the number and types of cells in your blood. This helps doctors check on your overall health. The tests can also help to diagnose diseases and conditions such as anemia , infections, clotting problems, blood cancers, and immune system disorders . Specific types include tests for: RBC - the numbers, size, and types of RBC in the blood WBC - the numbers and types of WBC in the blood Platelets - the numbers and size of the platelets Hemoglobin - an iron-rich protein in red blood cells that carries oxygen Hematocrit - how much space red blood cells take up in your blood Reticulocyte count - how many young red blood cells are in your blood Mean corpuscular volume (MCV) - the average size of your red blood cells The complete blood count (CBC) includes most or all of these. The CBC is one of the most common blood tests. NIH: National Heart, Lung, and Blood Institute"
+      },
+      {
+        "title": "Potassium",
+        "url": "https://medlineplus.gov/potassium.html",
+        "section": "topic-summary",
+        "text": "Potassium is a mineral that your body needs to work properly. It is a type of electrolyte . It helps your nerves to function and muscles to contract. It helps your heartbeat stay regular. It also helps move nutrients into cells and waste products out of cells. A diet rich in potassium helps to offset some of sodium's harmful effects on blood pressure. Many people get all the potassium they need from what they eat and drink. Sources of potassium in the diet include: Leafy greens, such as spinach and collards Fruit from vines, such as grapes and blackberries Root vegetables, such as carrots and potatoes Citrus fruits, such as oranges and grapefruit Your kidneys help to keep the right amount of potassium in your body. If you have chronic kidney disease , your kidneys may not remove extra potassium from the blood. Some medicines also can raise your potassium level. You may need a special diet to lower the amount of potassium that you eat."
+      },
+      {
+        "title": "Potassium",
+        "url": "https://medlineplus.gov/potassium.html",
+        "section": "definition",
+        "text": "Potassium is a mineral that your cells, nerves, and muscles need to function properly. It helps your body regulate your blood pressure, heart rhythm and the water content in cells. It also helps with digestion. Most people get all the potassium they need from what they eat and drink. It is also available as a dietary supplement."
+      },
+      {
+        "title": "Antibiotics",
+        "url": "https://medlineplus.gov/antibiotics.html",
+        "section": "topic-summary",
+        "text": "What are antibiotics? Antibiotics are medicines that fight bacterial infections in people and animals. They work by killing the bacteria or by making it hard for the bacteria to grow and multiply. Antibiotics can be taken in different ways: Orally (by mouth). This could be pills, capsules, or liquids. Topically. This might be a cream, spray, or ointment that you put on your skin. It could also be eye ointment, eye drops, or ear drops. Through an injection or intravenously (IV). This is usually for more serious infections. What do antibiotics treat? Antibiotics only treat certain bacterial infections, such as strep throat, urinary tract infections , and E. coli . You may not need to take antibiotics for some bacterial infections. For example, you might not need them for many sinus infections or some ear infections . Taking antibiotics when they're not needed won't help you, and they can have side effects. Your health care provider can decide the best treatment for you when you're sick. Don't ask your provider to prescribe an antibiotic for you. Do antibiotics treat viral infections? Antibiotics do not work on viral infections."
+      },
+      {
+        "title": "Antibiotics",
+        "url": "https://medlineplus.gov/antibiotics.html",
+        "section": "topic-summary",
+        "text": "For example, you shouldn't take antibiotics for: Colds and runny noses, even if the mucus is thick, yellow, or green Most sore throats (except strep throat) Flu Most cases of bronchitis What are the side effects of antibiotics? The side effects of antibiotics range from minor to very severe. Some of the common side effects include: Rash Nausea Diarrhea Yeast infections More serious side effects can include: C. diff infections , which cause diarrhea that can lead to severe colon damage and sometimes even death Severe and life-threatening allergic reactions Antibiotic resistance infections Call your health care provider if you develop any side effects while taking your antibiotic. Why is it important to take antibiotics only when they're needed?"
+      },
+      {
+        "title": "Antibiotics",
+        "url": "https://medlineplus.gov/antibiotics.html",
+        "section": "topic-summary",
+        "text": "You should only take antibiotics when they are needed because they can cause side effects and can contribute to Antibiotic resistance infections . Antibiotic resistance happens when the bacteria change and become able to resist the effects of an antibiotic. This means that the bacteria continue to grow. How do I use antibiotics correctly? When you take antibiotics, it is important that you take them responsibly: Always follow the directions carefully. Finish your medicine even if you feel better. If you stop taking them too soon, some bacteria may survive and re-infect you. Don't save your antibiotics for later. Don't share your antibiotic with others. Don't take antibiotics prescribed for someone else. This may delay the best treatment for you, make you even sicker, or cause side effects. Centers for Disease Control and Prevention"
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F016",
+      "F017",
+      "F018",
+      "F019",
+      "F020",
+      "F021",
+      "F022",
+      "F023",
+      "F024",
+      "F025",
+      "F026",
+      "F027",
+      "F028",
+      "F029",
+      "F030",
+      "F031",
+      "F032",
+      "F033",
+      "F034",
+      "F035",
+      "F036",
+      "F037",
+      "F038",
+      "F039",
+      "F040"
+    ],
+    "review_warnings": [
+      "F001: 'lethargy' had no reference block and was paraphrased.",
+      "F001: 'anorexia' had no reference block and was paraphrased.",
+      "F002: 'urinary tract infection' had no reference block and was paraphrased.",
+      "F003: 'renal insufficiency' had no reference block and was paraphrased.",
+      "F004: 'digitalis toxicity' had no reference block and was paraphrased.",
+      "F005: 'White count' had no reference block and was paraphrased.",
+      "F006: 'hemoglobin' had no reference block and was paraphrased.",
+      "F007: 'hematocrit' had no reference block and was paraphrased.",
+      "F008: 'BUN' had no reference block and was paraphrased.",
+      "F009: 'creatinine' had no reference block and was paraphrased.",
+      "F010: 'sodium' had no reference block and was paraphrased.",
+      "F011: 'potassium' had no reference block and was paraphrased.",
+      "F012: 'Digoxin level' had no reference block and was paraphrased.",
+      "F013: 'intravenous fluids' had no reference block and was paraphrased.",
+      "F013: 'antibiotics' had no reference block and was paraphrased.",
+      "F014: 'Blood cultures' had no reference block and was paraphrased.",
+      "F016: 'renal function' had no reference block and was paraphrased.",
+      "F017: 'creatinine' had no reference block and was paraphrased.",
+      "F018: 'Digoxin' had no reference block and was paraphrased.",
+      "F019: 'Urinary tract infection' had no reference block and was paraphrased.",
+      "F020: 'Volume depletion' had no reference block and was paraphrased.",
+      "F021: 'Renal insufficiency' had no reference block and was paraphrased.",
+      "F022: 'Digitalis toxicity' had no reference block and was paraphrased.",
+      "F023: 'Aortic valve stenosis' had no reference block and was paraphrased.",
+      "F024: 'Congestive heart failure' had no reference block and was paraphrased.",
+      "F025: 'Hypertension' had no reference block and was paraphrased.",
+      "F026: 'Chronic anemia' had no reference block and was paraphrased.",
+      "F027: 'Degenerative joint disease' had no reference block and was paraphrased.",
+      "F028: 'Gastroesophageal reflux disease' had no reference block and was paraphrased.",
+      "F029: 'Physical activity' had no reference block and was paraphrased.",
+      "F029: 'With assistance' had no reference block and was paraphrased.",
+      "F030: 'Diet' had no reference block and was paraphrased.",
+      "F030: 'No restriction' had no reference block and was paraphrased.",
+      "F031: 'Lasix' had no reference block and was paraphrased.",
+      "F031: 'mg' had no reference block and was paraphrased.",
+      "F031: 'daily' had no reference block and was paraphrased.",
+      "F032: 'lisinopril' had no reference block and was paraphrased.",
+      "F032: 'mg' had no reference block and was paraphrased.",
+      "F032: 'daily' had no reference block and was paraphrased.",
+      "F033: 'digoxin' had no reference block and was paraphrased.",
+      "F033: 'mg' had no reference block and was paraphrased.",
+      "F033: 'daily' had no reference block and was paraphrased.",
+      "F034: 'Augmentin' had no reference block and was paraphrased.",
+      "F034: 'mg' had no reference block and was paraphrased.",
+      "F034: 'tablet' had no reference block and was paraphrased.",
+      "F034: 'twice a day' had no reference block and was paraphrased.",
+      "F034: 'for 1 week' had no reference block and was paraphrased.",
+      "F035: 'Nexium' had no reference block and was paraphrased.",
+      "F035: 'mg' had no reference block and was paraphrased.",
+      "F035: 'daily' had no reference block and was paraphrased.",
+      "F036: 'Elavil' had no reference block and was paraphrased.",
+      "F036: 'mg' had no reference block and was paraphrased.",
+      "F036: 'at bedtime' had no reference block and was paraphrased.",
+      "F037: 'Detrol' had no reference block and was paraphrased.",
+      "F037: 'mg' had no reference block and was paraphrased.",
+      "F037: 'twice a day' had no reference block and was paraphrased.",
+      "F038: 'potassium' had no reference block and was paraphrased.",
+      "F038: 'mEq' had no reference block and was paraphrased.",
+      "F038: 'daily' had no reference block and was paraphrased.",
+      "F039: 'diclofenac' had no reference block and was paraphrased.",
+      "F039: 'mg' had no reference block and was paraphrased.",
+      "F039: 'twice a day' had no reference block and was paraphrased.",
+      "F040: 'Dr. X' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You had low energy and poor appetite for several days. You had signs of a urinary tract infection. You had kidney failure. You had digitalis toxicity. \n\nYour white blood cell count was 11,700. This test counts the cells in your blood that help fight infection. Your hemoglobin level was 12.8. Your hematocrit level was 37.2. Your BUN level was 91. Your creatinine level was 2.2. Your sodium level was 131. Your potassium level was 5.1. This test checks a mineral that your cells, nerves, and muscles need to work the right way. Your Digoxin level was 4.1. \n\nYou received IV fluids and antibiotics. Antibiotics are medicines that fight bacterial infections. Your blood cultures were negative. Your kidney function got better. Your creatinine level dropped to 1 when you left the hospital. You started taking Digoxin again at a lower dose. \n\nYou had a urinary tract infection. You had low fluid levels. You had kidney failure. You had digitalis toxicity. You had narrowing of the aortic valve. You had heart failure. You had high blood pressure. You had long-term anemia. You had joint wear and tear. You had acid reflux. \n\nYou need help when you move around. You can eat any food you want. \n\nYour medicines are:\n- Lasix 40 mg every day\n- lisinopril 5 mg every day\n- digoxin 0.125 mg every day\n- Augmentin 875 mg 1 pill two times a day for 1 week\n- Nexium 40 mg every day\n- Elavil 10 mg at bedtime\n- Detrol 2 mg two times a day\n- potassium 10 mEq every day\n- diclofenac 50 mg two times a day\n\nYou will see Dr. X in the office as planned.",
+  "refiner": [
+    {
+      "changes": [
+        {
+          "problem_id": "F14",
+          "old_text": "Your blood cultures were negative.",
+          "new_text": "Your blood cultures were negative. Urine cultures were nondiagnostic."
+        }
+      ],
+      "unresolved": [
+        "C3",
+        "C23"
+      ],
+      "text": "You had low energy and poor appetite for several days. You had signs of a urinary tract infection. You had kidney failure. You had digitalis toxicity.\n\nYour white blood cell count was 11,700. This test counts the cells in your blood that help fight infection. Your hemoglobin level was 12.8. Your hematocrit level was 37.2. Your BUN level was 91. Your creatinine level was 2.2. Your sodium level was 131. Your potassium level was 5.1. This test checks a mineral that your cells, nerves, and muscles need to work the right way. Your Digoxin level was 4.1.\n\nYou received IV fluids and antibiotics. Antibiotics are medicines that fight bacterial infections. Your blood cultures were negative. Urine cultures were nondiagnostic. Your kidney function got better. Your creatinine level dropped to 1 when you left the hospital. You started taking Digoxin again at a lower dose.\n\nYou had a urinary tract infection. You had low fluid levels. You had kidney failure. You had digitalis toxicity. You had narrowing of the aortic valve. You had heart failure. You had high blood pressure. You had long-term anemia. You had joint wear and tear. You had acid reflux.\n\nYou need help when you move around. You can eat any food you want.\n\nYour medicines are:\n- Lasix 40 mg every day\n- lisinopril 5 mg every day\n- digoxin 0.125 mg every day\n- Augmentin 875 mg 1 pill two times a day for 1 week\n- Nexium 40 mg every day\n- Elavil 10 mg at bedtime\n- Detrol 2 mg two times a day\n- potassium 10 mEq every day\n- diclofenac 50 mg two times a day\n\nYou will see Dr. X in the office as planned."
+    },
+    {
+      "changes": [],
+      "unresolved": [
+        "C3",
+        "C24"
+      ],
+      "text": "You had low energy and poor appetite for several days. You had signs of a urinary tract infection. You had kidney failure. You had digitalis toxicity.\n\nYour white blood cell count was 11,700. This test counts the cells in your blood that help fight infection. Your hemoglobin level was 12.8. Your hematocrit level was 37.2. Your BUN level was 91. Your creatinine level was 2.2. Your sodium level was 131. Your potassium level was 5.1. This test checks a mineral that your cells, nerves, and muscles need to work the right way. Your Digoxin level was 4.1.\n\nYou received IV fluids and antibiotics. Antibiotics are medicines that fight bacterial infections. Your blood cultures were negative. Urine cultures were nondiagnostic. Your kidney function got better. Your creatinine level dropped to 1 when you left the hospital. You started taking Digoxin again at a lower dose.\n\nYou had a urinary tract infection. You had low fluid levels. You had kidney failure. You had digitalis toxicity. You had narrowing of the aortic valve. You had heart failure. You had high blood pressure. You had long-term anemia. You had joint wear and tear. You had acid reflux.\n\nYou need help when you move around. You can eat any food you want.\n\nYour medicines are:\n- Lasix 40 mg every day\n- lisinopril 5 mg every day\n- digoxin 0.125 mg every day\n- Augmentin 875 mg 1 pill two times a day for 1 week\n- Nexium 40 mg every day\n- Elavil 10 mg at bedtime\n- Detrol 2 mg two times a day\n- potassium 10 mEq every day\n- diclofenac 50 mg two times a day\n\nYou will see Dr. X in the office as planned."
+    }
+  ],
+  "done": true
+}

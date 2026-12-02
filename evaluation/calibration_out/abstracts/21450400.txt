@@ -1,0 +1,34 @@
+1. Cancer Lett. 2011 Jul 1;306(1):99-105. doi: 10.1016/j.canlet.2011.02.037. Epub
+ 2011 Mar 29.
+
+Tumoricidal bystander effect in the suicide gene therapy using mesenchymal stem 
+cells does not injure normal brain tissues.
+
+Amano S(1), Gu C, Koizumi S, Tokuyama T, Namba H.
+
+Author information:
+(1)Department of Neurosurgery, Hamamatsu University School of Medicine, 
+Handayama, Higashi-ku, Japan.
+
+In our previous rat study, an established intracranial C6 glioma was 
+successfully treated using intratumoral injection of mesenchymal stem cells 
+transduced with the herpes simplex virus-thymidine kinase gene (MSCtk) and 
+systemic administration of ganciclovir (GCV). In the present study, effect of 
+the "bystander effect" associated with the MSCtk/GCV strategy on the background 
+normal brain tissues was examined in both in vitro and in vivo conditions. Rat 
+MSCtk and C6 glioma cells were mixed and seeded on the rat primary neuron and 
+glia co-culture in the medium containing GCV to generate the bystander effect 
+and the numbers of background cells were counted on day 0, 2 and 7. Though the 
+number of MSCtk and C6 cells decreased rapidly due to the bystander effect, most 
+of the neurons and glias survived on day 7. Next, rats were intracranially 
+injected with the MSCtk and C6 cells and then intraperitoneally administered 
+with GCV for 7days. No remarkable histological abnormality including apoptosis 
+was observed in the background brain tissues near the injection site. The 
+present study has demonstrated that the tumoricidal bystander effect does not 
+injure the background normal brain tissue significantly and that the suicide 
+gene therapies are sufficiently safe.
+
+Copyright © 2011 Elsevier Ireland Ltd. All rights reserved.
+
+DOI: 10.1016/j.canlet.2011.02.037
+PMID: 21450400 [Indexed for MEDLINE]

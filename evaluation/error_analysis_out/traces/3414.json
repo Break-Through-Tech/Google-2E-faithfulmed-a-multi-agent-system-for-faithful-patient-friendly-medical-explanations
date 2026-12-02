@@ -1,0 +1,925 @@
+{
+  "id": "3414",
+  "note": "HISTORY OF PRESENT ILLNESS: , The patient is a 60-year-old female patient who off and on for the past 10 to 12 months has had almost daily diarrhea, nausea, inability to eat. She had an EGD and colonoscopy with Dr. ABC a few days prior to this admission. Colonoscopy did reveal diverticulosis and EGD showed retained bile and possible gastritis. Biopsies were done. The patient presented to our emergency room for worsening abdominal pain as well as swelling of the right lower leg.,PAST MEDICAL HISTORY: , Extensive and well documented in prior charts.,PHYSICAL EXAMINATION: , Abdomen was diffusely tender. Lungs clear. Blood pressure 129/69 on admission. At the time of admission, she had just a trace of bilateral lower edema.,LABORATORY STUDIES: , White count 6.7, hemoglobin 13, hematocrit 39.3. Potassium of 3.2 on 08/15/2007.,HOSPITAL COURSE: , Dr. ABC apparently could not advance the scope into the cecum and therefore warranted a barium enema. This was done and did not really show what the cecum on the barium enema. There was some retained stool in that area and the patient had a somewhat prolonged hospital course on the remaining barium from the colon. She did have some enemas. She had persistent nausea, headache, neck pain throughout this hospitalization. Finally, she did improve enough to the point where she could be discharged home.,DISCHARGE DIAGNOSIS: , Nausea and abdominal pain of uncertain etiology.,SECONDARY DIAGNOSIS: ,Migraine headache.,COMPLICATIONS: ,None.,DISCHARGE CONDITION: , Guarded.,DISCHARGE PLAN: ,Follow up with me in the office in 5 to 7 days to resume all pre-admission medications. Diet and activity as tolerated.",
+  "checks": {
+    "simplifier": {
+      "text": "You have loose, watery stools almost every day. You feel sick to your stomach, as if you are going to throw up. You are unable to eat. Your colonoscopy, a procedure that lets your doctor look inside your large intestine, did reveal small pouches in the wall of the colon. You have retained bile. You have possible inflammation of the stomach lining. You have pain in your abdomen, the area extending from below your chest to your groin, that is getting worse. You have swelling caused by fluid in your body's tissues in your right lower leg. Your abdomen was tender all over when pressed. Your lungs are clear. Your blood pressure was 129/69 on admission. You had just a trace of swelling caused by fluid in your body's tissues on both sides of your lower body. Your white blood cell count was 6.7. Your hemoglobin, an iron-rich protein in red blood cells that carries oxygen, was 13. Your hematocrit, which measures how much space red blood cells take up in your blood, was 39.3. You had a potassium level of 3.2 on 08/15/2007. You have persistent nausea. You have a headache, the most common form of pain. You have neck pain. You have nausea and pain in your abdomen, the area extending from below your chest to your groin, of uncertain cause. You have a migraine headache. None. Follow up with me in the office in 5 to 7 days. Resume all of your pre-admission medicines. Resume your diet and activity as tolerated.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have loose, watery stools almost every day.",
+            "label": "supported",
+            "evidence": "almost daily diarrhea",
+            "severity": "minor"
+          },
+          {
+            "claim": "You feel sick to your stomach, as if you are going to throw up.",
+            "label": "supported",
+            "evidence": "nausea",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are unable to eat.",
+            "label": "supported",
+            "evidence": "inability to eat",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your colonoscopy, a procedure that lets your doctor look inside your large intestine, did reveal small pouches in the wall of the colon.",
+            "label": "supported",
+            "evidence": "Colonoscopy did reveal diverticulosis",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have retained bile.",
+            "label": "supported",
+            "evidence": "EGD showed retained bile",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have possible inflammation of the stomach lining.",
+            "label": "supported",
+            "evidence": "possible gastritis",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have pain in your abdomen, the area extending from below your chest to your groin, that is getting worse.",
+            "label": "supported",
+            "evidence": "worsening abdominal pain",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have swelling caused by fluid in your body's tissues in your right lower leg.",
+            "label": "supported",
+            "evidence": "swelling of the right lower leg",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your abdomen was tender all over when pressed.",
+            "label": "supported",
+            "evidence": "Abdomen was diffusely tender.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your lungs are clear.",
+            "label": "supported",
+            "evidence": "Lungs clear.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood pressure was 129/69 on admission.",
+            "label": "supported",
+            "evidence": "Blood pressure 129/69 on admission.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had just a trace of swelling caused by fluid in your body's tissues on both sides of your lower body.",
+            "label": "supported",
+            "evidence": "she had just a trace of bilateral lower edema.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your white blood cell count was 6.7.",
+            "label": "supported",
+            "evidence": "White count 6.7",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your hemoglobin, an iron-rich protein in red blood cells that carries oxygen, was 13.",
+            "label": "supported",
+            "evidence": "hemoglobin 13",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your hematocrit, which measures how much space red blood cells take up in your blood, was 39.3.",
+            "label": "supported",
+            "evidence": "hematocrit 39.3",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a potassium level of 3.2 on 08/15/2007.",
+            "label": "supported",
+            "evidence": "Potassium of 3.2 on 08/15/2007.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have persistent nausea.",
+            "label": "unsupported",
+            "evidence": "She did have persistent nausea",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a headache, the most common form of pain.",
+            "label": "supported",
+            "evidence": "headache",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have neck pain.",
+            "label": "supported",
+            "evidence": "neck pain",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have nausea and pain in your abdomen, the area extending from below your chest to your groin, of uncertain cause.",
+            "label": "supported",
+            "evidence": "Nausea and abdominal pain of uncertain etiology.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a migraine headache.",
+            "label": "supported",
+            "evidence": "Migraine headache.",
+            "severity": "minor"
+          },
+          {
+            "claim": "None.",
+            "label": "supported",
+            "evidence": "COMPLICATIONS: ,None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Follow up with me in the office in 5 to 7 days.",
+            "label": "supported",
+            "evidence": "Follow up with me in the office in 5 to 7 days",
+            "severity": "minor"
+          },
+          {
+            "claim": "Resume all of your pre-admission medicines.",
+            "label": "supported",
+            "evidence": "resume all pre-admission medications.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Resume your diet and activity as tolerated.",
+            "label": "supported",
+            "evidence": "Diet and activity as tolerated.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.96,
+        "omission_count": 0,
+        "total_facts": 25,
+        "addition_count": 1,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You have loose, watery stools almost every day. You feel sick to your stomach, as if you are going to throw up. You cannot eat. Your colonoscopy, a test that lets your doctor see inside your large intestine, showed small pouches in the colon wall. You have kept bile. You may have inflammation of the stomach lining. You have pain in your belly, from below your chest to your groin, and it is getting worse. You have swelling from fluid in the tissues of your right lower leg. Your belly felt tender all over when pressed. Your lungs are clear. Your blood pressure was 129/69 when you came in. You had just a trace of swelling from fluid in your body tissues on both sides of your lower body. Your white blood cell count was 6.7. Your hemoglobin, an iron-rich protein in red blood cells that carries oxygen, was 13. Your hematocrit, which measures how much space red blood cells take up in your blood, was 39.3. Your potassium level was 3.2 on 08/15/2007. You still feel sick to your stomach. You have a headache, the most common type of pain. You have neck pain. You have nausea and belly pain of unclear cause. You have a migraine headache. None. Come back to see me in the office in 5 to 7 days. Start taking all your medicines from before you came to the hospital. Go back to your diet and activity as you can handle them.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have loose, watery stools almost every day.",
+            "label": "supported",
+            "evidence": "almost daily diarrhea",
+            "severity": "minor"
+          },
+          {
+            "claim": "You feel sick to your stomach, as if you are going to throw up.",
+            "label": "background",
+            "evidence": "Nausea is when you feel sick to your stomach, as if you are going to throw up.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You cannot eat.",
+            "label": "supported",
+            "evidence": "inability to eat.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your colonoscopy, a test that lets your doctor see inside your large intestine, showed small pouches in the colon wall.",
+            "label": "unsupported",
+            "evidence": "Colonoscopy did reveal diverticulosis",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have kept bile.",
+            "label": "distorted",
+            "evidence": "EGD showed retained bile",
+            "severity": "minor"
+          },
+          {
+            "claim": "You may have inflammation of the stomach lining.",
+            "label": "unsupported",
+            "evidence": "possible gastritis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have pain in your belly, from below your chest to your groin, and it is getting worse.",
+            "label": "unsupported",
+            "evidence": "worsening abdominal pain",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have swelling from fluid in the tissues of your right lower leg.",
+            "label": "unsupported",
+            "evidence": "swelling of the right lower leg.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your belly felt tender all over when pressed.",
+            "label": "supported",
+            "evidence": "Abdomen was diffusely tender.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your lungs are clear.",
+            "label": "supported",
+            "evidence": "Lungs clear.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood pressure was 129/69 when you came in.",
+            "label": "supported",
+            "evidence": "Blood pressure 129/69 on admission.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had just a trace of swelling from fluid in your body tissues on both sides of your lower body.",
+            "label": "unsupported",
+            "evidence": "she had just a trace of bilateral lower edema.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your white blood cell count was 6.7.",
+            "label": "supported",
+            "evidence": "White count 6.7",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your hemoglobin, an iron-rich protein in red blood cells that carries oxygen, was 13.",
+            "label": "unsupported",
+            "evidence": "hemoglobin 13",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your hematocrit, which measures how much space red blood cells take up in your blood, was 39.3.",
+            "label": "unsupported",
+            "evidence": "hematocrit 39.3.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your potassium level was 3.2 on 08/15/2007.",
+            "label": "supported",
+            "evidence": "Potassium of 3.2 on 08/15/2007.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You still feel sick to your stomach.",
+            "label": "supported",
+            "evidence": "persistent nausea",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a headache, the most common type of pain.",
+            "label": "background",
+            "evidence": "headache",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have neck pain.",
+            "label": "supported",
+            "evidence": "neck pain",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have nausea and belly pain of unclear cause.",
+            "label": "supported",
+            "evidence": "Nausea and abdominal pain of uncertain etiology.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a migraine headache.",
+            "label": "supported",
+            "evidence": "Migraine headache.",
+            "severity": "minor"
+          },
+          {
+            "claim": "None.",
+            "label": "unsupported",
+            "evidence": "Complications: None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Come back to see me in the office in 5 to 7 days.",
+            "label": "supported",
+            "evidence": "Follow up with me in the office in 5 to 7 days",
+            "severity": "minor"
+          },
+          {
+            "claim": "Start taking all your medicines from before you came to the hospital.",
+            "label": "supported",
+            "evidence": "to resume all pre-admission medications.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Go back to your diet and activity as you can handle them.",
+            "label": "supported",
+            "evidence": "Diet and activity as tolerated.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.64,
+        "omission_count": 0,
+        "total_facts": 25,
+        "addition_count": 10,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**Patient Visit Summary**\n\n**Current Illness:**\nThe patient is a 60-year-old woman who has dealt with almost daily diarrhea, nausea, and trouble eating on and off for the past 10 to 12 months. A few days before coming to the hospital, she had two procedures done by Dr. ABC:\n*   **Colonoscopy** (looking inside the large intestine), which showed **diverticulosis** (small pouches in the wall of the colon).\n*   **EGD** (looking inside the esophagus and stomach), which showed leftover bile and possible **gastritis** (stomach inflammation). Tissue samples (biopsies) were also taken during these tests.\n\nShe came to the emergency room because her belly pain was getting worse and her right lower leg was swollen.\n\n**Past Medical History:**\nHer past medical history is detailed and well recorded in her previous medical charts.\n\n**Physical Exam:**\n*   Her whole belly was tender when pressed.\n*   Her lungs were clear.\n*   Her blood pressure when she arrived was 129/69.\n*   She had a very small amount of swelling in both lower legs when she was admitted.\n\n**Lab Tests:**\n*   Her white blood cell count (which helps fight infection) was 6.7.\n*   Her hemoglobin (oxygen-carrying protein in red blood cells) was 13.\n*   Her hematocrit (percentage of red blood cells in the blood) was 39.3.\n*   Her potassium level was low at 3.2 on 08/15/2007.\n\n**Hospital Course:**\nDr. ABC was not able to push the scope all the way to the **cecum** (the first part of the large intestine), so the patient needed a **barium enema** (an X-ray test using a special liquid called barium to view the colon). The barium enema did not clearly show the cecum because there was leftover stool in that area. \n\nBecause of the leftover barium stuck in her colon, her hospital stay was a bit longer, and she was given enemas to help clear it out. Throughout her stay in the hospital, she continued to have nausea, a headache, and neck pain. Eventually, she improved enough to go home.\n\n**Diagnoses:**\n*   **Main (Discharge) Diagnosis:** Nausea and belly pain from an unknown cause.\n*   **Secondary Diagnosis:** Migraine headaches.\n*   **Complications:** None.\n\n**Condition at Discharge:**\nGuarded (meaning her condition is stable, but still needs close watching).\n\n**Discharge Plan:**\n*   Follow up in the doctor's office in 5 to 7 days.\n*   Start taking all of your medications that you took before coming to the hospital.\n*   Eat and be as active as you feel able.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "The patient is a 60-year-old woman who has dealt with almost daily diarrhea, nausea, and trouble eating on and off for the past 10 to 12 months.",
+            "label": "supported",
+            "evidence": "The patient is a 60-year-old female patient who off and on for the past 10 to 12 months has had almost daily diarrhea, nausea, inability to eat.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A few days before coming to the hospital, she had two procedures done by Dr. ABC: Colonoscopy and EGD.",
+            "label": "supported",
+            "evidence": "She had an EGD and colonoscopy with Dr. ABC a few days prior to this admission.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Colonoscopy showed diverticulosis (small pouches in the wall of the colon).",
+            "label": "supported",
+            "evidence": "Colonoscopy did reveal diverticulosis",
+            "severity": "minor"
+          },
+          {
+            "claim": "EGD showed leftover bile and possible gastritis (stomach inflammation).",
+            "label": "supported",
+            "evidence": "EGD showed retained bile and possible gastritis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Tissue samples (biopsies) were also taken during these tests.",
+            "label": "supported",
+            "evidence": "Biopsies were done.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She came to the emergency room because her belly pain was getting worse and her right lower leg was swollen.",
+            "label": "supported",
+            "evidence": "The patient presented to our emergency room for worsening abdominal pain as well as swelling of the right lower leg.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her past medical history is detailed and well recorded in her previous medical charts.",
+            "label": "supported",
+            "evidence": "Extensive and well documented in prior charts.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her whole belly was tender when pressed.",
+            "label": "supported",
+            "evidence": "Abdomen was diffusely tender.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her lungs were clear.",
+            "label": "supported",
+            "evidence": "Lungs clear.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her blood pressure when she arrived was 129/69.",
+            "label": "supported",
+            "evidence": "Blood pressure 129/69 on admission.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She had a very small amount of swelling in both lower legs when she was admitted.",
+            "label": "supported",
+            "evidence": "At the time of admission, she had just a trace of bilateral lower edema.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her white blood cell count (which helps fight infection) was 6.7.",
+            "label": "supported",
+            "evidence": "White count 6.7",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her hemoglobin was 13.",
+            "label": "supported",
+            "evidence": "hemoglobin 13",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her hematocrit was 39.3.",
+            "label": "supported",
+            "evidence": "hematocrit 39.3.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her potassium level was low at 3.2 on 08/15/2007.",
+            "label": "supported",
+            "evidence": "Potassium of 3.2 on 08/15/2007.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Dr. ABC was not able to push the scope all the way to the cecum, so the patient needed a barium enema.",
+            "label": "supported",
+            "evidence": "Dr. ABC apparently could not advance the scope into the cecum and therefore warranted a barium enema.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The barium enema did not clearly show the cecum because there was leftover stool in that area.",
+            "label": "supported",
+            "evidence": "This was done and did not really show what the cecum on the barium enema. There was some retained stool in that area",
+            "severity": "minor"
+          },
+          {
+            "claim": "Because of the leftover barium stuck in her colon, her hospital stay was a bit longer, and she was given enemas to help clear it out.",
+            "label": "supported",
+            "evidence": "and the patient had a somewhat prolonged hospital course on the remaining barium from the colon. She did have some enemas.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Throughout her stay in the hospital, she continued to have nausea, a headache, and neck pain.",
+            "label": "unsupported",
+            "evidence": "She did have persistent nausea, headache, neck pain throughout this hospitalization.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Eventually, she improved enough to go home.",
+            "label": "supported",
+            "evidence": "Finally, she did improve enough to the point where she could be discharged home.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Main (Discharge) Diagnosis: Nausea and belly pain from an unknown cause.",
+            "label": "supported",
+            "evidence": "Nausea and abdominal pain of uncertain etiology.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Secondary Diagnosis: Migraine headaches.",
+            "label": "supported",
+            "evidence": "Migraine headache.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Complications: None.",
+            "label": "supported",
+            "evidence": "None.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Guarded (meaning her condition is stable, but still needs close watching).",
+            "label": "unsupported",
+            "evidence": "",
+            "severity": "minor"
+          },
+          {
+            "claim": "Follow up in the doctor's office in 5 to 7 days.",
+            "label": "supported",
+            "evidence": "Follow up with me in the office in 5 to 7 days",
+            "severity": "minor"
+          },
+          {
+            "claim": "Start taking all of your medications that you took before coming to the hospital.",
+            "label": "supported",
+            "evidence": "to resume all pre-admission medications.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Eat and be as active as you feel able.",
+            "label": "supported",
+            "evidence": "Diet and activity as tolerated.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9259259259259259,
+        "omission_count": 0,
+        "total_facts": 25,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "ConnectError: [Errno 8] nodename nor servname provided, or not known | cause: ConnectError(gaierror(8, 'nodename nor servname provided, or not known'))",
+  "atoms": [
+    {
+      "text": "almost daily diarrhea",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "almost daily diarrhea",
+      "fact_id": "F001",
+      "char_start": 126,
+      "char_end": 147
+    },
+    {
+      "text": "nausea",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "nausea",
+      "fact_id": "F002",
+      "char_start": 149,
+      "char_end": 155
+    },
+    {
+      "text": "inability to eat",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "inability to eat",
+      "fact_id": "F003",
+      "char_start": 157,
+      "char_end": 173
+    },
+    {
+      "text": "Colonoscopy did reveal diverticulosis",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Colonoscopy did reveal diverticulosis",
+      "fact_id": "F004",
+      "char_start": 255,
+      "char_end": 292
+    },
+    {
+      "text": "retained bile",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "retained bile",
+      "fact_id": "F005",
+      "char_start": 308,
+      "char_end": 321
+    },
+    {
+      "text": "possible gastritis",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "possible gastritis",
+      "fact_id": "F006",
+      "char_start": 326,
+      "char_end": 344
+    },
+    {
+      "text": "worsening abdominal pain",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "worsening abdominal pain",
+      "fact_id": "F007",
+      "char_start": 414,
+      "char_end": 438
+    },
+    {
+      "text": "swelling of the right lower leg",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "swelling of the right lower leg",
+      "fact_id": "F008",
+      "char_start": 450,
+      "char_end": 481
+    },
+    {
+      "text": "Abdomen was diffusely tender",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Abdomen was diffusely tender",
+      "fact_id": "F009",
+      "char_start": 578,
+      "char_end": 606
+    },
+    {
+      "text": "Lungs clear",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Lungs clear",
+      "fact_id": "F010",
+      "char_start": 608,
+      "char_end": 619
+    },
+    {
+      "text": "Blood pressure 129/69 on admission",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Blood pressure 129/69 on admission",
+      "fact_id": "F011",
+      "char_start": 621,
+      "char_end": 655
+    },
+    {
+      "text": "she had just a trace of bilateral lower edema",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "she had just a trace of bilateral lower edema",
+      "fact_id": "F012",
+      "char_start": 683,
+      "char_end": 728
+    },
+    {
+      "text": "White count 6.7",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "White count 6.7",
+      "fact_id": "F013",
+      "char_start": 752,
+      "char_end": 767
+    },
+    {
+      "text": "hemoglobin 13",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "hemoglobin 13",
+      "fact_id": "F014",
+      "char_start": 769,
+      "char_end": 782
+    },
+    {
+      "text": "hematocrit 39.3",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "hematocrit 39.3",
+      "fact_id": "F015",
+      "char_start": 784,
+      "char_end": 799
+    },
+    {
+      "text": "Potassium of 3.2 on 08/15/2007",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Potassium of 3.2 on 08/15/2007",
+      "fact_id": "F016",
+      "char_start": 801,
+      "char_end": 831
+    },
+    {
+      "text": "persistent nausea",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "persistent nausea",
+      "fact_id": "F017",
+      "char_start": 1202,
+      "char_end": 1219
+    },
+    {
+      "text": "headache",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "headache",
+      "fact_id": "F018",
+      "char_start": 1221,
+      "char_end": 1229
+    },
+    {
+      "text": "neck pain",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "neck pain",
+      "fact_id": "F019",
+      "char_start": 1231,
+      "char_end": 1240
+    },
+    {
+      "text": "Nausea and abdominal pain of uncertain etiology",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Nausea and abdominal pain of uncertain etiology",
+      "fact_id": "F020",
+      "char_start": 1378,
+      "char_end": 1425
+    },
+    {
+      "text": "Migraine headache",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Migraine headache",
+      "fact_id": "F021",
+      "char_start": 1449,
+      "char_end": 1466
+    },
+    {
+      "text": "None",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "None",
+      "fact_id": "F022",
+      "char_start": 1484,
+      "char_end": 1488
+    },
+    {
+      "text": "Follow up with me in the office in 5 to 7 days",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "Follow up with me in the office in 5 to 7 days",
+      "fact_id": "F023",
+      "char_start": 1539,
+      "char_end": 1585
+    },
+    {
+      "text": "resume all pre-admission medications",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "resume all pre-admission medications",
+      "fact_id": "F024",
+      "char_start": 1589,
+      "char_end": 1625
+    },
+    {
+      "text": "Diet and activity as tolerated",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "Diet and activity as tolerated",
+      "fact_id": "F025",
+      "char_start": 1627,
+      "char_end": 1657
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have loose, watery stools almost every day. You feel sick to your stomach, as if you are going to throw up. You are unable to eat. Your colonoscopy, a procedure that lets your doctor look inside your large intestine, did reveal small pouches in the wall of the colon. You have retained bile. You have possible inflammation of the stomach lining. You have pain in your abdomen, the area extending from below your chest to your groin, that is getting worse. You have swelling caused by fluid in your body's tissues in your right lower leg. Your abdomen was tender all over when pressed. Your lungs are clear. Your blood pressure was 129/69 on admission. You had just a trace of swelling caused by fluid in your body's tissues on both sides of your lower body. Your white blood cell count was 6.7. Your hemoglobin, an iron-rich protein in red blood cells that carries oxygen, was 13. Your hematocrit, which measures how much space red blood cells take up in your blood, was 39.3. You had a potassium level of 3.2 on 08/15/2007. You have persistent nausea. You have a headache, the most common form of pain. You have neck pain. You have nausea and pain in your abdomen, the area extending from below your chest to your groin, of uncertain cause. You have a migraine headache. None. Follow up with me in the office in 5 to 7 days. Resume all of your pre-admission medicines. Resume your diet and activity as tolerated.",
+    "source_metadata": [
+      {
+        "title": "Diarrhea",
+        "url": "https://medlineplus.gov/diarrhea.html",
+        "section": "topic-summary",
+        "text": "What is diarrhea? Diarrhea is loose, watery stools (bowel movements). You have diarrhea if you have loose stools three or more times in one day. Acute diarrhea is diarrhea that lasts a short time. It is a common problem. It usually lasts about one or two days, but it may last longer. Then it goes away on its own. Diarrhea lasting more than a few days may be a sign of a more serious problem. Chronic diarrhea -- diarrhea that lasts at least four weeks -- can be a symptom of a chronic disease. Chronic diarrhea symptoms may be continual, or they may come and go. What causes diarrhea? The most common causes of diarrhea include: Bacteria from contaminated food or water Viruses such as the flu , norovirus , or rotavirus . Rotavirus is the most common cause of acute diarrhea in children. Parasites, which are tiny organisms found in contaminated food or water Medicines such as antibiotics, cancer drugs, and antacids that contain magnesium Food intolerances and sensitivities, which are problems digesting certain ingredients or foods. An example is lactose intolerance ."
+      },
+      {
+        "title": "Diarrhea",
+        "url": "https://medlineplus.gov/diarrhea.html",
+        "section": "topic-summary",
+        "text": "Diseases that affect the stomach, small intestine, or colon, such as Crohn's disease Problems with how the colon functions, such as irritable bowel syndrome Some people also get diarrhea after stomach surgery, because sometimes the surgeries can cause food to move through your digestive system more quickly. Sometimes no cause can be found. If your diarrhea goes away within a few days, finding the cause is usually not necessary. Who is at risk for diarrhea? People of all ages can get diarrhea. On average, adults In the United States have acute diarrhea once a year. Young children have it an average of twice a year. People who visit developing countries are at risk for traveler's diarrhea . It is caused by consuming contaminated food or water. What other symptoms might I have with diarrhea? Other possible symptoms of diarrhea include: Cramps or pain in the abdomen An urgent need to use the bathroom Loss of bowel control If a virus or bacteria is the cause of your diarrhea, you may also have a fever, chills, and bloody stools."
+      },
+      {
+        "title": "Diarrhea",
+        "url": "https://medlineplus.gov/diarrhea.html",
+        "section": "topic-summary",
+        "text": "Diarrhea can cause dehydration , which means that your body does not have enough fluid to work properly. Dehydration can be serious, especially for children, older adults, and people with weakened immune systems. When do I need to see a health care provider for diarrhea? Although it is usually not harmful, diarrhea can become dangerous or signal a more serious problem. Contact your health care provider if you have: Signs of dehydration Diarrhea for more than 2 days, if you are an adult. For children, contact the provider if it lasts more than 24 hours. Severe pain in your abdomen or rectum (for adults) A fever of 102 degrees or higher Stools containing blood or pus Stools that are black and tarry If children have diarrhea, parents or caregivers should not hesitate to call a health care provider. Diarrhea can be especially dangerous in newborns and infants. How is the cause of diarrhea diagnosed?"
+      },
+      {
+        "title": "Nausea and Vomiting",
+        "url": "https://medlineplus.gov/nauseaandvomiting.html",
+        "section": "topic-summary",
+        "text": "What are nausea and vomiting? Nausea is when you feel sick to your stomach, as if you are going to throw up. Vomiting is when you throw up. What causes nausea and vomiting? Nausea and vomiting can be symptoms of many different conditions, including: Morning sickness during pregnancy Gastroenteritis (infection of your intestines) and other infections Migraines Motion sickness Food poisoning Medicines, including those for cancer chemotherapy GERD (reflux) and ulcers Intestinal obstruction When do I need to see a health care provider for nausea and vomiting? Nausea and vomiting are common. They are usually not serious. However, you should contact your health care provider immediately if you have: A reason to think that your vomiting is from poisoning Vomited for longer than 24 hours Blood in the vomit Severe abdominal pain Severe headache and stiff neck Signs of dehydration , such as dry mouth, infrequent urination or dark urine How is the cause of nausea and vomiting diagnosed? Your health care provider will take your medical history, ask about your symptoms and do a physical exam. The provider will look for signs of dehydration."
+      },
+      {
+        "title": "Nausea and Vomiting",
+        "url": "https://medlineplus.gov/nauseaandvomiting.html",
+        "section": "topic-summary",
+        "text": "You may have some tests, including blood and urine tests. Women may also have a pregnancy test. What are the treatments for nausea and vomiting? Treatments for nausea and vomiting depend on the cause. You may get treatment for the underlying problem. There are some medicines that can treatment nausea and vomiting. For severe cases of vomiting, you may need extra fluids through an IV (intravenous). There are things that you can do to feel better: Get enough fluids, to avoid dehydration. If you are having trouble keeping liquids down, drink small amounts of clear liquids often. Eat bland foods; stay away from spicy, fatty, or salty foods Eat smaller meals more often Avoid strong smells, since they can sometimes trigger nausea and vomiting If you are pregnant and have morning sickness, eat crackers before you get out of bed in the morning"
+      },
+      {
+        "title": "Colonoscopy",
+        "url": "https://medlineplus.gov/colonoscopy.html",
+        "section": "topic-summary",
+        "text": "What are colonoscopy and flexible sigmoidoscopy? Colonoscopy and flexible sigmoidoscopy are procedures that let your doctor look inside your rectum and colon (large intestine). They use instruments called scopes. Scopes have a light and a tiny camera attached to a long, thin tube. These procedures let your doctor see problems such as inflamed tissue, ulcers, polyps , and cancer . Colonoscopy checks your entire colon and rectum. Flexible sigmoidoscopy checks the rectum and the lower colon (sigmoid colon) only. What is a virtual colonoscopy? A virtual colonoscopy also looks inside your rectum and part of your colon. But it does not use a scope. Instead, it is an x-ray test. Another name for this test is CT colonography. Who needs a colonoscopy, virtual colonoscopy, or flexible sigmoidoscopy? You may need a colonoscopy, virtual colonoscopy, or flexible sigmoidoscopy to find the cause of unexplained symptoms such as: Bleeding from your anus (the opening of the rectum through which stool passes out of your body) Changes in your bowel activity, such as diarrhea Pain in your abdomen (belly) Unexplained weight loss Doctors also use these procedures to screen for colon polyps and cancer."
+      },
+      {
+        "title": "Colonoscopy",
+        "url": "https://medlineplus.gov/colonoscopy.html",
+        "section": "topic-summary",
+        "text": "Screening is testing for diseases when you have no symptoms. It may find diseases at an early stage, when they are easier to treat. If aren't at higher risk for colorectal cancer, your health care provider will likely recommend you start getting screenings at age 45. If you are at higher risk, you may need to start getting screened for colorectal cancer earlier. There are also other tests to screen for colorectal cancer , including stool tests. Talk with your provider about which test is right for you and when and how often you should get it. How do you prepare for a colonoscopy, virtual colonoscopy, or flexible sigmoidoscopy? To prepare for a colonoscopy, virtual colonoscopy, or flexible sigmoidoscopy, you will need to: Talk with your doctor about any health problems you have and all of the medicines and supplements that you take. You may need to stop taking some of your medicines and/or supplements before the procedure. Follow the bowel prep instructions from your doctor."
+      },
+      {
+        "title": "Colonoscopy",
+        "url": "https://medlineplus.gov/colonoscopy.html",
+        "section": "topic-summary",
+        "text": "The bowel prep clears the stool out of your colon, so your doctor will be able to see the colon during the procedure: You may need to follow a clear liquid diet, usually for about one day before the procedure. Avoid red or purple drinks or gelatin; the dye can look like blood in the colon. You probably need to stop eating and drinking the night before the exam. You will need to take some laxatives. They may be pills, a powder that you dissolve in liquid, an enema, or a combination of these. The laxative will cause diarrhea, so you need to stay close to the bathroom. For a virtual colonoscopy, you will also need to drink a contrast medium the night before. The contrast medium is a dye or other substance that is visible on x-rays. It can help your doctor tell the difference between stool and polyps. How are colonoscopy, virtual colonoscopy, and flexible sigmoidoscopy done? For a colonoscopy: You will have the procedure at a hospital or outpatient center. It usually takes 30 to 60 minutes."
+      },
+      {
+        "title": "Abdominal Pain",
+        "url": "https://medlineplus.gov/abdominalpain.html",
+        "section": "topic-summary",
+        "text": "Your abdomen extends from below your chest to your groin. Some people call it the stomach, but your abdomen contains many other important organs. Pain in the abdomen can come from any one of them. The pain may start somewhere else, such as your chest. Severe pain doesn't always mean a serious problem. Nor does mild pain mean a problem is not serious. Call your health care provider if mild pain lasts a week or more or if you have pain with other symptoms. Get medical help immediately if: You have abdominal pain that is sudden and sharp You also have pain in your chest, neck or shoulder You're vomiting blood or have blood in your stool Your abdomen is stiff, hard and tender to touch You can't move your bowels, especially if you're also vomiting"
+      },
+      {
+        "title": "Edema",
+        "url": "https://medlineplus.gov/edema.html",
+        "section": "topic-summary",
+        "text": "Edema means swelling caused by fluid in your body's tissues. It usually occurs in the feet, ankles and legs, but it can involve your entire body. Causes of edema include: Eating too much salt Sunburn Heart failure Kidney disease Liver problems from cirrhosis Pregnancy Problems with lymph nodes , especially after mastectomy Some medicines Standing or walking a lot when the weather is warm To keep swelling down, your health care provider may recommend keeping your legs raised when sitting, wearing support stockings, limiting how much salt you eat, or taking a medicine called a diuretic - also called a water pill."
+      },
+      {
+        "title": "High Blood Pressure",
+        "url": "https://medlineplus.gov/highbloodpressure.html",
+        "section": "topic-summary",
+        "text": "Blood Pressure Category Systolic Blood Pressure Diastolic Blood Pressure Normal Less than 120 and Less than 80 Elevated 120 - 129 and Less than 80 High Blood Pressure Stage 1 130 - 139 or 80 - 89 High Blood Pressure Stage 2 140 or higher or 90 or higher Hypertensive Crisis (dangerously high blood pressure - seek medical care right away) Higher than 180 and Higher than 120 For children and teens, the health care provider compares the blood pressure reading to what is normal for other kids who are the same age, height, and sex. What are the different types of high blood pressure? There are two main types of high blood pressure: Primary, or essential, high blood pressure. This is the most common type of high blood pressure. For most people who get this kind of blood pressure, it develops over time as you get older. Secondary high blood pressure. This is caused by another medical condition or use of certain medicines. It usually gets better after you treat that condition or stop taking the medicines that are causing it. Why do I need to worry about high blood pressure?"
+      },
+      {
+        "title": "Blood Count Tests",
+        "url": "https://medlineplus.gov/bloodcounttests.html",
+        "section": "topic-summary",
+        "text": "Your blood contains red blood cells (RBC), white blood cells (WBC), and platelets. Blood count tests measure the number and types of cells in your blood. This helps doctors check on your overall health. The tests can also help to diagnose diseases and conditions such as anemia , infections, clotting problems, blood cancers, and immune system disorders . Specific types include tests for: RBC - the numbers, size, and types of RBC in the blood WBC - the numbers and types of WBC in the blood Platelets - the numbers and size of the platelets Hemoglobin - an iron-rich protein in red blood cells that carries oxygen Hematocrit - how much space red blood cells take up in your blood Reticulocyte count - how many young red blood cells are in your blood Mean corpuscular volume (MCV) - the average size of your red blood cells The complete blood count (CBC) includes most or all of these. The CBC is one of the most common blood tests. NIH: National Heart, Lung, and Blood Institute"
+      },
+      {
+        "title": "Potassium",
+        "url": "https://medlineplus.gov/potassium.html",
+        "section": "topic-summary",
+        "text": "Potassium is a mineral that your body needs to work properly. It is a type of electrolyte . It helps your nerves to function and muscles to contract. It helps your heartbeat stay regular. It also helps move nutrients into cells and waste products out of cells. A diet rich in potassium helps to offset some of sodium's harmful effects on blood pressure. Many people get all the potassium they need from what they eat and drink. Sources of potassium in the diet include: Leafy greens, such as spinach and collards Fruit from vines, such as grapes and blackberries Root vegetables, such as carrots and potatoes Citrus fruits, such as oranges and grapefruit Your kidneys help to keep the right amount of potassium in your body. If you have chronic kidney disease , your kidneys may not remove extra potassium from the blood. Some medicines also can raise your potassium level. You may need a special diet to lower the amount of potassium that you eat."
+      },
+      {
+        "title": "Potassium",
+        "url": "https://medlineplus.gov/potassium.html",
+        "section": "definition",
+        "text": "Potassium is a mineral that your cells, nerves, and muscles need to function properly. It helps your body regulate your blood pressure, heart rhythm and the water content in cells. It also helps with digestion. Most people get all the potassium they need from what they eat and drink. It is also available as a dietary supplement."
+      },
+      {
+        "title": "Headache",
+        "url": "https://medlineplus.gov/headache.html",
+        "section": "topic-summary",
+        "text": "Almost everyone has had a headache. Headache is the most common form of pain. It's a major reason people miss days at work or school or visit the doctor. The most common type of headache is a tension headache. Tension headaches are due to tight muscles in your shoulders, neck, scalp and jaw. They are often related to stress, depression or anxiety. You are more likely to get tension headaches if you work too much, don't get enough sleep, miss meals, or use alcohol. Other common types of headaches include migraines , cluster headaches, and sinus headaches. Most people can feel much better by making lifestyle changes, learning ways to relax and taking pain relievers . Not all headaches require a doctor's attention. But sometimes headaches warn of a more serious disorder. Let your health care provider know if you have sudden, severe headaches. Get medical help right away if you have a headache after a blow to your head, or if you have a headache along with a stiff neck, fever, confusion, loss of consciousness, or pain in the eye or ear. NIH: National Institute of Neurological Disorders and Stroke"
+      },
+      {
+        "title": "Neck Injuries and Disorders",
+        "url": "https://medlineplus.gov/neckinjuriesanddisorders.html",
+        "section": "topic-summary",
+        "text": "Any part of your neck - muscles, bones, joints, tendons, ligaments, or nerves - can cause neck problems. Neck pain is very common. Pain may also come from your shoulder, jaw, head, or upper arms. Muscle strain or tension often causes neck pain. The problem is usually overuse, such as from sitting at a computer for too long. Sometimes you can strain your neck muscles from sleeping in an awkward position or overdoing it during exercise. Falls or accidents, including car accidents, are another common cause of neck pain. Whiplash, a soft tissue injury to the neck, is also called neck sprain or strain. Treatment depends on the cause, but may include applying ice, taking pain relievers, getting physical therapy or wearing a cervical collar. You rarely need surgery."
+      },
+      {
+        "title": "Medicines",
+        "url": "https://medlineplus.gov/medicines.html",
+        "section": "topic-summary",
+        "text": "Medicines can treat diseases and improve your health. If you are like most people, you need to take medicine at some point in your life. You may need to take medicine every day, or you may only need to take medicine once in a while. Either way, you want to make sure that your medicines are safe, and that they will help you get better. In the United States, the Food and Drug Administration is in charge of ensuring that your prescription and over-the-counter medicines are safe and effective. There are always risks to taking medicines. It is important to think about these risks before you take a medicine. Even safe medicines can cause unwanted side effects or interactions with food, alcohol, or other medicines you may be taking. Some medicines may not be safe during pregnancy . To reduce the risk of reactions and make sure that you get better, it is important for you to take your medicines correctly . You should also be careful when giving medicines to children , since they can be more vulnerable to the effects of medicines."
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016",
+      "F017",
+      "F018",
+      "F019",
+      "F020",
+      "F021",
+      "F022",
+      "F023",
+      "F024",
+      "F025"
+    ],
+    "review_warnings": [
+      "F003: 'inability to eat' had no reference block and was paraphrased.",
+      "F004: 'diverticulosis' had no reference block and was paraphrased.",
+      "F005: 'retained bile' had no reference block and was paraphrased.",
+      "F006: 'gastritis' had no reference block and was paraphrased.",
+      "F009: 'diffusely tender' had no reference block and was paraphrased.",
+      "F010: 'Lungs clear' had no reference block and was paraphrased.",
+      "F011: 'blood pressure' had no reference block and was paraphrased.",
+      "F011: 'on admission' had no reference block and was paraphrased.",
+      "F012: 'bilateral lower edema' had no reference block and was paraphrased.",
+      "F013: 'White count' had no reference block and was paraphrased.",
+      "F017: 'persistent nausea' had no reference block and was paraphrased.",
+      "F019: 'neck pain' had no reference block and was paraphrased.",
+      "F020: 'uncertain etiology' had no reference block and was paraphrased.",
+      "F021: 'Migraine headache' had no reference block and was paraphrased.",
+      "F022: 'None' had no reference block and was paraphrased.",
+      "F023: 'Follow up with me in the office in 5 to 7 days' had no reference block and was paraphrased.",
+      "F024: 'pre-admission medications' had no reference block and was paraphrased.",
+      "F025: 'Diet and activity as tolerated' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You have loose, watery stools almost every day. You feel sick to your stomach, as if you are going to throw up. You cannot eat. Your colonoscopy, a test that lets your doctor see inside your large intestine, showed small pouches in the colon wall. You have kept bile. You may have inflammation of the stomach lining. You have pain in your belly, from below your chest to your groin, and it is getting worse. You have swelling from fluid in the tissues of your right lower leg. Your belly felt tender all over when pressed. Your lungs are clear. Your blood pressure was 129/69 when you came in. You had just a trace of swelling from fluid in your body tissues on both sides of your lower body. Your white blood cell count was 6.7. Your hemoglobin, an iron-rich protein in red blood cells that carries oxygen, was 13. Your hematocrit, which measures how much space red blood cells take up in your blood, was 39.3. Your potassium level was 3.2 on 08/15/2007. You still feel sick to your stomach. You have a headache, the most common type of pain. You have neck pain. You have nausea and belly pain of unclear cause. You have a migraine headache. None. Come back to see me in the office in 5 to 7 days. Start taking all your medicines from before you came to the hospital. Go back to your diet and activity as you can handle them.",
+  "refiner": [],
+  "done": true
+}

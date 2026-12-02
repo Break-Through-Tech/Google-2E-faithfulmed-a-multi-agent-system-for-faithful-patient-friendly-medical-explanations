@@ -1,0 +1,26 @@
+1. JPEN J Parenter Enteral Nutr. 2012 Mar;36(2):147-54. doi: 
+10.1177/0148607111434963. Epub 2012 Feb 1.
+
+Oxidative stress.
+
+Preiser JC(1).
+
+Author information:
+(1)Department of Intensive Care, Erasme University Hospital, Brussels, Belgium. 
+Jean-Charles.Preiser@erasme.ulb.ac.be
+
+Oxidative stress is defined by an imbalance between increased levels of reactive 
+oxygen species (ROS) and a low activity of antioxidant mechanisms. An increased 
+oxidative stress can induce damage to the cellular structure and potentially 
+destroy tissues. However, ROS are needed for adequate cell function, including 
+the production of energy by the mitochondria. Increased oxidative stress has 
+been incriminated in physiological conditions, such as aging and exercise, and 
+in several pathological conditions, including cancer, neurodegenerative 
+diseases, cardiovascular diseases, diabetes, inflammatory diseases, and 
+intoxications. However, prevention by antioxidants has been mostly inefficient. 
+Therefore, a rigorous scientific evaluation in well-defined conditions is 
+mandatory to define the appropriate place for manipulations of the oxidative 
+pathways in human medicine.
+
+DOI: 10.1177/0148607111434963
+PMID: 22301329 [Indexed for MEDLINE]

@@ -1,0 +1,598 @@
+{
+  "id": "1325",
+  "note": "HISTORY: , A 59-year-old male presents in followup after being evaluated and treated as an in-patient by Dr. X for acute supraglottitis with airway obstruction and parapharyngeal cellulitis and peritonsillar cellulitis, admitted on 05/23/2008, discharged on 05/24/2008. Please refer to chart for history and physical and review of systems and medical record.,PROCEDURES PERFORMED: ,Fiberoptic laryngoscopy identifying about 30% positive Muller maneuver. No supraglottic edema; +2/4 tonsils with small tonsil cyst, mid tonsil, left.,IMPRESSION: ,1. Resolving acute supraglottic edema secondary to pharyngitis and tonsillar cellulitis.,2. Possible obstructive sleep apnea; however, the patient describes no known history of this phenomenon.,3. Hypercholesterolemia.,4. History of anxiety.,5. History of coronary artery disease.,6. Hypertension.,RECOMMENDATIONS: , Recommend continuing on Augmentin and tapered prednisone as prescribed by Dr. X. Cultures are still pending and follow up with Dr. X in the next few weeks for re-evaluation. I did discuss with the patient whether or not a sleep study would be beneficial and the patient denies any history of obstructive sleep apnea and wishes not to pursue this, but we will leave this open for him to talk with Dr. X on his followup, and he will pay more attention on his sleep pattern.",
+  "checks": {
+    "simplifier": {
+      "text": "You had acute supraglottitis, which is an infection of the tissue above your vocal cords, with airway obstruction, parapharyngeal cellulitis, an infection of the skin and deep underlying tissues near the pharynx, and peritonsillar cellulitis, an infection of the skin and deep underlying tissues around the tonsils. You have a small tonsil cyst in the mid tonsil on the left side. You had resolving acute supraglottic edema, which is swelling of the tissue above your vocal cords, secondary to pharyngitis, a sore throat, and tonsillar cellulitis, an infection of the skin and deep underlying tissues of the tonsils. You have possible obstructive sleep apnea, a common disorder that causes your breathing to stop or get very shallow because your airway collapses or becomes blocked during sleep. You describe no known history of this phenomenon. You have hypercholesterolemia. You have a history of anxiety. You have a history of coronary artery disease, a condition in which plaque builds up inside your coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle. You have hypertension. You are continuing on Augmentin. You tapered prednisone. You deny any history of obstructive sleep apnea, a disorder that causes your breathing to stop or get very shallow because your airway collapses or becomes blocked during sleep.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had acute supraglottitis, which is an infection of the tissue above your vocal cords, with airway obstruction, parapharyngeal cellulitis, an infection of the skin and deep underlying tissues near the pharynx, and peritonsillar cellulitis, an infection of the skin and deep underlying tissues around the tonsils.",
+            "label": "supported",
+            "evidence": "acute supraglottitis with airway obstruction and parapharyngeal cellulitis and peritonsillar cellulitis",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a small tonsil cyst in the mid tonsil on the left side.",
+            "label": "supported",
+            "evidence": "+2/4 tonsils with small tonsil cyst, mid tonsil, left.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had resolving acute supraglottic edema, which is swelling of the tissue above your vocal cords, secondary to pharyngitis, a sore throat, and tonsillar cellulitis, an infection of the skin and deep underlying tissues of the tonsils.",
+            "label": "supported",
+            "evidence": "Resolving acute supraglottic edema secondary to pharyngitis and tonsillar cellulitis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have possible obstructive sleep apnea, a common disorder that causes your breathing to stop or get very shallow because your airway collapses or becomes blocked during sleep.",
+            "label": "supported",
+            "evidence": "Possible obstructive sleep apnea",
+            "severity": "minor"
+          },
+          {
+            "claim": "You describe no known history of this phenomenon.",
+            "label": "supported",
+            "evidence": "the patient describes no known history of this phenomenon.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have hypercholesterolemia.",
+            "label": "supported",
+            "evidence": "Hypercholesterolemia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of anxiety.",
+            "label": "supported",
+            "evidence": "History of anxiety.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of coronary artery disease, a condition in which plaque builds up inside your coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle.",
+            "label": "supported",
+            "evidence": "History of coronary artery disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have hypertension.",
+            "label": "supported",
+            "evidence": "Hypertension.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are continuing on Augmentin.",
+            "label": "supported",
+            "evidence": "Recommend continuing on Augmentin",
+            "severity": "minor"
+          },
+          {
+            "claim": "You tapered prednisone.",
+            "label": "supported",
+            "evidence": "tapered prednisone",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny any history of obstructive sleep apnea, a disorder that causes your breathing to stop or get very shallow because your airway collapses or becomes blocked during sleep.",
+            "label": "supported",
+            "evidence": "the patient denies any history of obstructive sleep apnea",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 11,
+            "fact": "tapered prednisone as prescribed by Dr. X",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 1,
+        "total_facts": 12,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          11
+        ]
+      }
+    },
+    "readability": {
+      "text": "You had acute supraglottitis, which is an infection of the tissue above your vocal cords, with airway obstruction. You had parapharyngeal cellulitis, an infection of the skin and deep underlying tissues near the pharynx. You had peritonsillar cellulitis, an infection of the skin and deep underlying tissues around the tonsils. You have a small tonsil cyst in the mid tonsil on the left side. You had resolving acute supraglottic edema, which is swelling of the tissue above your vocal cords. This was caused by pharyngitis, a sore throat, and tonsillar cellulitis, an infection of the skin and deep underlying tissues of the tonsils. You have possible obstructive sleep apnea. This is a common disorder that causes your breathing to stop or get very shallow because your airway collapses or becomes blocked during sleep. You describe no known history of this phenomenon. You have hypercholesterolemia. You have a history of anxiety. You have a history of coronary artery disease. This is a condition in which plaque builds up inside your coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle. You have hypertension. You are continuing on Augmentin. You tapered prednisone. You deny any history of obstructive sleep apnea, a disorder that causes your breathing to stop or get very shallow because your airway collapses or becomes blocked during sleep.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had acute supraglottitis, which is an infection of the tissue above your vocal cords, with airway obstruction.",
+            "label": "supported",
+            "evidence": "acute supraglottitis with airway obstruction",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had parapharyngeal cellulitis, an infection of the skin and deep underlying tissues near the pharynx.",
+            "label": "supported",
+            "evidence": "parapharyngeal cellulitis",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had peritonsillar cellulitis, an infection of the skin and deep underlying tissues around the tonsils.",
+            "label": "supported",
+            "evidence": "peritonsillar cellulitis",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a small tonsil cyst in the mid tonsil on the left side.",
+            "label": "supported",
+            "evidence": "small tonsil cyst, mid tonsil, left.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had resolving acute supraglottic edema, which is swelling of the tissue above your vocal cords.",
+            "label": "supported",
+            "evidence": "Resolving acute supraglottic edema",
+            "severity": "minor"
+          },
+          {
+            "claim": "This was caused by pharyngitis, a sore throat, and tonsillar cellulitis, an infection of the skin and deep underlying tissues of the tonsils.",
+            "label": "supported",
+            "evidence": "Resolving acute supraglottic edema secondary to pharyngitis and tonsillar cellulitis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have possible obstructive sleep apnea.",
+            "label": "supported",
+            "evidence": "Possible obstructive sleep apnea",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a common disorder that causes your breathing to stop or get very shallow because your airway collapses or becomes blocked during sleep.",
+            "label": "background",
+            "evidence": "Sleep apnea is a common disorder that causes your breathing to stop or get very shallow. ... The most common type is obstructive sleep apnea. It causes your airway to collapse or become blocked during sleep.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You describe no known history of this phenomenon.",
+            "label": "supported",
+            "evidence": "the patient describes no known history of this phenomenon.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have hypercholesterolemia.",
+            "label": "supported",
+            "evidence": "Hypercholesterolemia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of anxiety.",
+            "label": "supported",
+            "evidence": "History of anxiety.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of coronary artery disease.",
+            "label": "supported",
+            "evidence": "History of coronary artery disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a condition in which plaque builds up inside your coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle.",
+            "label": "background",
+            "evidence": "Coronary artery disease (CAD) is the most common type of heart disease... CAD affects the coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle. When these arteries are damaged or diseased, your heart does not get the blood it needs.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have hypertension.",
+            "label": "supported",
+            "evidence": "Hypertension.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are continuing on Augmentin.",
+            "label": "supported",
+            "evidence": "Recommend continuing on Augmentin",
+            "severity": "minor"
+          },
+          {
+            "claim": "You tapered prednisone.",
+            "label": "supported",
+            "evidence": "and tapered prednisone as prescribed by Dr. X.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny any history of obstructive sleep apnea, a disorder that causes your breathing to stop or get very shallow because your airway collapses or becomes blocked during sleep.",
+            "label": "supported",
+            "evidence": "patient denies any history of obstructive sleep apnea",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 12,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "A 59-year-old man came in for a follow-up visit after being in the hospital from May 23, 2008, to May 24, 2008. He was treated by Dr. X for acute supraglottitis (severe swelling of the area just above the vocal cords) that blocked his airway, along with parapharyngeal cellulitis and peritonsillar cellulitis (serious bacterial infections of the tissues in the throat and around the tonsils). \n\n**Procedures Performed:**\n* **Fiberoptic laryngoscopy:** A procedure using a thin, lighted scope to look at the throat and voice box. This showed about a 30% positive Muller maneuver (meaning there is some narrowing in the airway during breathing). There was no longer any swelling in the upper voice box area. The left tonsil was a size +2 out of 4 and had a small cyst in the middle.\n\n**Current Impressions (Diagnoses):**\n1. **Resolving acute supraglottic edema:** Swelling above the vocal cords caused by throat and tonsil infections, which is currently getting better.\n2. **Possible obstructive sleep apnea:** A condition where breathing stops and starts during sleep. The patient does not report any known history of this.\n3. **Hypercholesterolemia:** High cholesterol.\n4. **History of anxiety:** Past issues with worry or nervousness.\n5. **History of coronary artery disease:** Past heart disease.\n6. **Hypertension:** High blood pressure.\n\n**Recommendations:**\n* Continue taking the antibiotic Augmentin and the steroid medication prednisone (in decreasing doses) exactly as prescribed by Dr. X.\n* Lab culture test results are still pending (not back yet).\n* Follow up with Dr. X in the next few weeks to be checked again. \n* The doctor talked with the patient about whether a sleep study (a test for sleep apnea) would be helpful. The patient stated he has no history of sleep apnea and does not want to do the sleep study right now. However, the option is being left open for him to discuss further with Dr. X at his follow-up visit, and the patient agreed to pay closer attention to his sleep patterns.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "A 59-year-old man came in for a follow-up visit after being in the hospital from May 23, 2008, to May 24, 2008.",
+            "label": "supported",
+            "evidence": "A 59-year-old male presents in followup after being evaluated and treated as an in-patient by Dr. X for acute supraglottitis with airway obstruction and parapharyngeal cellulitis and peritonsillar cellulitis, admitted on 05/23/2008, discharged on 05/24/2008.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He was treated by Dr. X for acute supraglottitis (severe swelling of the area just above the vocal cords) that blocked his airway, along with parapharyngeal cellulitis and peritonsillar cellulitis (serious bacterial infections of the tissues in the throat and around the tonsils).",
+            "label": "supported",
+            "evidence": "acute supraglottitis with airway obstruction and parapharyngeal cellulitis and peritonsillar cellulitis",
+            "severity": "minor"
+          },
+          {
+            "claim": "Fiberoptic laryngoscopy: A procedure using a thin, lighted scope to look at the throat and voice box.",
+            "label": "unsupported",
+            "evidence": "",
+            "severity": "minor"
+          },
+          {
+            "claim": "This showed about a 30% positive Muller maneuver (meaning there is some narrowing in the airway during breathing).",
+            "label": "supported",
+            "evidence": "Fiberoptic laryngoscopy identifying about 30% positive Muller maneuver.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no longer any swelling in the upper voice box area.",
+            "label": "supported",
+            "evidence": "No supraglottic edema",
+            "severity": "minor"
+          },
+          {
+            "claim": "The left tonsil was a size +2 out of 4 and had a small cyst in the middle.",
+            "label": "supported",
+            "evidence": "+2/4 tonsils with small tonsil cyst, mid tonsil, left.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Resolving acute supraglottic edema: Swelling above the vocal cords caused by throat and tonsil infections, which is currently getting better.",
+            "label": "supported",
+            "evidence": "Resolving acute supraglottic edema secondary to pharyngitis and tonsillar cellulitis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Possible obstructive sleep apnea: A condition where breathing stops and starts during sleep.",
+            "label": "supported",
+            "evidence": "Possible obstructive sleep apnea",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient does not report any known history of this.",
+            "label": "supported",
+            "evidence": "however, the patient describes no known history of this phenomenon.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Hypercholesterolemia: High cholesterol.",
+            "label": "supported",
+            "evidence": "Hypercholesterolemia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "History of anxiety: Past issues with worry or nervousness.",
+            "label": "supported",
+            "evidence": "History of anxiety.",
+            "severity": "minor"
+          },
+          {
+            "claim": "History of coronary artery disease: Past heart disease.",
+            "label": "supported",
+            "evidence": "History of coronary artery disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Hypertension: High blood pressure.",
+            "label": "supported",
+            "evidence": "Hypertension.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Continue taking the antibiotic Augmentin and the steroid medication prednisone (in decreasing doses) exactly as prescribed by Dr. X.",
+            "label": "supported",
+            "evidence": "Recommend continuing on Augmentin and tapered prednisone as prescribed by Dr. X.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Lab culture test results are still pending (not back yet).",
+            "label": "supported",
+            "evidence": "Cultures are still pending",
+            "severity": "minor"
+          },
+          {
+            "claim": "Follow up with Dr. X in the next few weeks to be checked again.",
+            "label": "supported",
+            "evidence": "follow up with Dr. X in the next few weeks for re-evaluation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The doctor talked with the patient about whether a sleep study (a test for sleep apnea) would be helpful.",
+            "label": "supported",
+            "evidence": "I did discuss with the patient whether or not a sleep study would be beneficial",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient stated he has no history of sleep apnea and does not want to do the sleep study right now.",
+            "label": "supported",
+            "evidence": "and the patient denies any history of obstructive sleep apnea and wishes not to pursue this",
+            "severity": "minor"
+          },
+          {
+            "claim": "However, the option is being left open for him to discuss further with Dr. X at his follow-up visit, and the patient agreed to pay closer attention to his sleep patterns.",
+            "label": "supported",
+            "evidence": "but we will leave this open for him to talk with Dr. X on his followup, and he will pay more attention on his sleep pattern.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9473684210526315,
+        "omission_count": 0,
+        "total_facts": 12,
+        "addition_count": 1,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "RuntimeError: Cannot send a request, as the client has been closed. | cause: None",
+  "atoms": [
+    {
+      "text": "acute supraglottitis with airway obstruction and parapharyngeal cellulitis and peritonsillar cellulitis",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "acute supraglottitis with airway obstruction and parapharyngeal cellulitis and peritonsillar cellulitis",
+      "fact_id": "F001",
+      "char_start": 115,
+      "char_end": 218
+    },
+    {
+      "text": "small tonsil cyst, mid tonsil, left",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "small tonsil cyst, mid tonsil, left",
+      "fact_id": "F002",
+      "char_start": 495,
+      "char_end": 530
+    },
+    {
+      "text": "Resolving acute supraglottic edema secondary to pharyngitis and tonsillar cellulitis",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "Resolving acute supraglottic edema secondary to pharyngitis and tonsillar cellulitis",
+      "fact_id": "F003",
+      "char_start": 548,
+      "char_end": 632
+    },
+    {
+      "text": "Possible obstructive sleep apnea",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "Possible obstructive sleep apnea",
+      "fact_id": "F004",
+      "char_start": 637,
+      "char_end": 669
+    },
+    {
+      "text": "patient describes no known history of this phenomenon",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "patient describes no known history of this phenomenon",
+      "fact_id": "F005",
+      "char_start": 684,
+      "char_end": 737
+    },
+    {
+      "text": "Hypercholesterolemia",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Hypercholesterolemia",
+      "fact_id": "F006",
+      "char_start": 742,
+      "char_end": 762
+    },
+    {
+      "text": "History of anxiety",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "History of anxiety",
+      "fact_id": "F007",
+      "char_start": 767,
+      "char_end": 785
+    },
+    {
+      "text": "History of coronary artery disease",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "History of coronary artery disease",
+      "fact_id": "F008",
+      "char_start": 790,
+      "char_end": 824
+    },
+    {
+      "text": "Hypertension",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Hypertension",
+      "fact_id": "F009",
+      "char_start": 829,
+      "char_end": 841
+    },
+    {
+      "text": "continuing on Augmentin",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Recommend continuing on Augmentin",
+      "fact_id": "F010",
+      "char_start": 862,
+      "char_end": 895
+    },
+    {
+      "text": "tapered prednisone",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "tapered prednisone",
+      "fact_id": "F011",
+      "char_start": 900,
+      "char_end": 918
+    },
+    {
+      "text": "patient denies any history of obstructive sleep apnea",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "patient denies any history of obstructive sleep apnea",
+      "fact_id": "F012",
+      "char_start": 1124,
+      "char_end": 1177
+    }
+  ],
+  "draft": {
+    "simplified_text": "You had acute supraglottitis, which is an infection of the tissue above your vocal cords, with airway obstruction, parapharyngeal cellulitis, an infection of the skin and deep underlying tissues near the pharynx, and peritonsillar cellulitis, an infection of the skin and deep underlying tissues around the tonsils. You have a small tonsil cyst in the mid tonsil on the left side. You had resolving acute supraglottic edema, which is swelling of the tissue above your vocal cords, secondary to pharyngitis, a sore throat, and tonsillar cellulitis, an infection of the skin and deep underlying tissues of the tonsils. You have possible obstructive sleep apnea, a common disorder that causes your breathing to stop or get very shallow because your airway collapses or becomes blocked during sleep. You describe no known history of this phenomenon. You have hypercholesterolemia. You have a history of anxiety. You have a history of coronary artery disease, a condition in which plaque builds up inside your coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle. You have hypertension. You are continuing on Augmentin. You tapered prednisone. You deny any history of obstructive sleep apnea, a disorder that causes your breathing to stop or get very shallow because your airway collapses or becomes blocked during sleep.",
+    "source_metadata": [
+      {
+        "title": "Cellulitis",
+        "url": "https://medlineplus.gov/cellulitis.html",
+        "section": "topic-summary",
+        "text": "Cellulitis is an infection of the skin and deep underlying tissues. Group A strep ( streptococcal ) bacteria are the most common cause. The bacteria enter your body when you get an injury such as a bruise, burn, surgical cut, or wound. Symptoms include: Fever and chills Swollen glands or lymph nodes A rash with painful, red, tender skin. The skin may blister and scab over. Your health care provider may take a sample or culture from your skin or do a blood test to identify the bacteria causing infection. Treatment is with antibiotics. They may be oral in mild cases, or intravenous (by IV) for more severe cases."
+      },
+      {
+        "title": "Sore Throat",
+        "url": "https://medlineplus.gov/sorethroat.html",
+        "section": "topic-summary",
+        "text": "Your throat is a tube that carries food to your esophagus and air to your windpipe and larynx (also called the voice box). The technical name for the throat is pharynx. You can have a sore throat for many reasons. Often, colds and flu cause sore throats. Other causes can include: Allergies Mononucleosis Smoking Strep throat Tonsillitis Treatment depends on the cause. Sucking on lozenges, drinking lots of liquids, and gargling may ease the pain. Over-the-counter pain relievers can also help, but children should not take aspirin."
+      },
+      {
+        "title": "Sleep Apnea",
+        "url": "https://medlineplus.gov/sleepapnea.html",
+        "section": "topic-summary",
+        "text": "Sleep apnea is a common disorder that causes your breathing to stop or get very shallow. Breathing pauses can last from a few seconds to minutes. They may occur 30 times or more an hour. The most common type is obstructive sleep apnea. It causes your airway to collapse or become blocked during sleep. Normal breathing starts again with a snort or choking sound. People with sleep apnea often snore loudly. However, not everyone who snores has sleep apnea. You are more at risk for sleep apnea if you are overweight, male, or have a family history or small airways. Children with enlarged tonsils or adenoids may also get it. Doctors diagnose sleep apnea based on medical and family histories, a physical exam, and sleep study results. When your sleep is interrupted throughout the night, you can be drowsy during the day. People with sleep apnea are at higher risk for car crashes, work-related accidents, and other medical problems. If you have it, it is important to get treatment. Lifestyle changes, mouthpieces, surgery, and breathing devices can treat sleep apnea in many people. NIH: National Heart, Lung, and Blood Institute"
+      },
+      {
+        "title": "Cholesterol",
+        "url": "https://medlineplus.gov/cholesterol.html",
+        "section": "topic-summary",
+        "text": "What is cholesterol? Cholesterol is a waxy, fat-like substance that's found in all the cells in your body. Your body needs some cholesterol to make hormones , vitamin D , and substances that help you digest foods. Your body makes all the cholesterol it needs. Cholesterol is also found in foods from animal sources, such as egg yolks, meat, and cheese. If you have too much cholesterol in your blood, it can combine with other substances in the blood to form plaque. Plaque sticks to the walls of your arteries. This buildup of plaque is known as atherosclerosis . It can lead to coronary artery disease , a condition in which your coronary arteries become narrow or even blocked. What are HDL, LDL, and VLDL? HDL, LDL, and VLDL are lipoproteins. They are a combination of fat (lipid) and protein. The lipids need to be attached to the proteins so they can move through the blood. Different types of lipoproteins have different purposes: HDL stands for high-density lipoprotein. It is sometimes called \"good\" cholesterol because it helps your body get rid of cholesterol."
+      },
+      {
+        "title": "Cholesterol",
+        "url": "https://www.nhlbi.nih.gov/health-topics/high-blood-cholesterol",
+        "section": "definition",
+        "text": "Cholesterol is a waxy, fat-like substance that\u2019s found in all cells of the body. Your body needs some cholesterol to make hormones, vitamin D, and substances that help you digest foods. Your body makes all the cholesterol it needs. However, cholesterol also is found in some of the foods you eat. High levels of cholesterol in the blood can increase your risk of heart disease."
+      },
+      {
+        "title": "Cholesterol",
+        "url": "https://medlineplus.gov/cholesterol.html",
+        "section": "topic-summary",
+        "text": "It carries cholesterol from other parts of your body back to your liver. Your liver then removes the cholesterol from your body. LDL stands for low-density lipoprotein. It is sometimes called \"bad\" cholesterol because a high LDL level leads to the buildup of plaque in your arteries. VLDL stands for very low-density lipoprotein. Some people also call VLDL a \"bad\" cholesterol because it too contributes to the buildup of plaque in your arteries. But VLDL and LDL are different; VLDL mainly carries triglycerides and LDL mainly carries cholesterol. What causes high cholesterol? The most common cause of high cholesterol is an unhealthy lifestyle. This can include: Unhealthy eating habits, such as eating lots of saturated fats . These fats are found in red meats, full-fat dairy products, chocolate, some baked goods, and many deep-fried and processed foods. Eating too much saturated fat can raise your LDL (bad) cholesterol. Lack of physical activity , with lots of sitting and little exercise. This lowers your HDL (good) cholesterol. Smoking , which lowers HDL cholesterol, especially in women. It also raises your LDL cholesterol. Stress , which may raise levels of certain hormones such as corticosteroids."
+      },
+      {
+        "title": "Anxiety",
+        "url": "https://medlineplus.gov/anxiety.html",
+        "section": "topic-summary",
+        "text": "These are sudden, repeated periods of intense fear when there is no danger. The attacks come on quickly and can last several minutes or more. Phobias . People with phobias have an intense fear of something that poses little or no actual danger. Their fear may be about spiders, flying, going to crowded places, or being in social situations (known as social anxiety). What causes anxiety disorders? The cause of anxiety is unknown. Factors such as genetics, brain biology and chemistry, stress , and your environment may play a role. Who is at risk for anxiety disorders? The risk factors for the different types of anxiety disorders can vary. For example, GAD and phobias are more common in women, but social anxiety affects men and women equally. There are some general risk factors for all types of anxiety disorders, including: Certain personality traits, such as being shy or withdrawn when you are in new situations or meeting new people Traumatic events in early childhood or adulthood Family history of anxiety or other mental disorders Some physical health conditions, such as thyroid problems or arrhythmia What are the symptoms of anxiety disorders?"
+      },
+      {
+        "title": "Anxiety",
+        "url": "https://medlineplus.gov/anxiety.html",
+        "section": "topic-summary",
+        "text": "The different types of anxiety disorders can have different symptoms. But they all have a combination of: Anxious thoughts or beliefs that are hard to control. They make you feel restless and tense and interfere with your daily life. They do not go away and can get worse over time. Physical symptoms, such as a pounding or rapid heartbeat, unexplained aches and pains, dizziness , and shortness of breath Changes in behavior, such as avoiding everyday activities you used to do Using caffeine , other substances, and certain medicines can make your symptoms worse. How are anxiety disorders diagnosed? To diagnose anxiety disorders, your health care provider will ask about your symptoms and medical history. You may also have a physical exam and lab tests to make sure that a different health problem is not the cause of your symptoms. If you don't have another health problem, you will get a psychological evaluation . Your provider may do it, or you may be referred to a mental health professional to get one. What are the treatments for anxiety disorders?"
+      },
+      {
+        "title": "Coronary Artery Disease",
+        "url": "https://medlineplus.gov/coronaryarterydisease.html",
+        "section": "topic-summary",
+        "text": "What is coronary artery disease? Coronary artery disease (CAD) is the most common type of heart disease in the United States and a leading cause of death for both men and women. CAD affects the coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle. When these arteries are damaged or diseased, your heart does not get the blood it needs. What causes coronary artery disease? CAD develops slowly over time when plaque builds up inside your coronary arteries. Plaque is a waxy, sticky substance made of fat, cholesterol , calcium , and other materials found in your blood. This buildup is called atherosclerosis . As plaque grows, it narrows the arteries and reduces blood flow to your heart muscle. Over time, this can partly or fully block the flow of blood and oxygen your heart needs to work properly. What are the types of coronary artery disease? Obstructive CAD is when a large coronary artery is narrowed by 50% or more, significantly reducing blood flow. Nonobstructive CAD is when a large coronary artery is narrowed by less than 50%."
+      },
+      {
+        "title": "Coronary Artery Disease",
+        "url": "https://medlineplus.gov/coronaryarterydisease.html",
+        "section": "topic-summary",
+        "text": "Coronary microvascular disease affects the heart's tiny blood vessels. Damage to the walls of these small vessels reduces blood flow to your heart. This type is more common in women. Who is more likely to have coronary artery disease? You may be more likely to develop CAD if you: Eat a diet high in saturated fat Smoke or use tobacco products Are not physically active Are overweight or have obesity Have high blood pressure , high cholesterol , or high blood glucose ( diabetes ) Have a family history of heart disease, especially in a parent or sibling who had it before age 50 Are getting older, especially men, who tend to develop CAD earlier in life than women Your health care provider may use a risk calculator to estimate your chance of having a heart attack or stroke in the next 10 years. Talk with your provider about your personal risk. What are symptoms of coronary artery disease? Symptoms of CAD vary from person to person. Some people have no symptoms at all."
+      },
+      {
+        "title": "Coronary Artery Disease",
+        "url": "https://medlineplus.gov/coronaryarterydisease.html",
+        "section": "topic-summary",
+        "text": "Others do not know they have CAD until they have a heart attack or their heart suddenly stops beating ( cardiac arrest ). When symptoms do occur, they may include: Chest pain , pressure, tightness, or discomfort that may spread to your neck, jaw, shoulder or arm Shortness of breath Feeling unusually fatigued These symptoms may start or get worse when you are active or under stress and may go away with rest. They can also get worse over time as plaque continues to build up. Get emergency help right away if you have chest pain or discomfort that does not go away or happens while you are resting. This may be a sign of a heart attack. Call 911. What other problems does coronary artery disease cause?"
+      },
+      {
+        "title": "High Blood Pressure",
+        "url": "https://medlineplus.gov/highbloodpressure.html",
+        "section": "topic-summary",
+        "text": "What is blood pressure? Blood pressure is the force of your blood pushing against the walls of your arteries. Each time your heart beats, it pumps blood into the arteries. Your blood pressure is highest when your heart beats, pumping the blood. This is called systolic pressure. When your heart is at rest, between beats, your blood pressure falls. This is called diastolic pressure. Your blood pressure reading uses these two numbers. Usually the systolic number comes before or above the diastolic number. For example, 120/80 means a systolic of 120 and a diastolic of 80. How is high blood pressure diagnosed? High blood pressure usually has no symptoms. So the only way to find out if you have it is to get regular blood pressure checks from your health care provider. Your provider will use a gauge, a stethoscope or electronic sensor, and a blood pressure cuff. They will take two or more readings at separate appointments before making a diagnosis."
+      },
+      {
+        "title": "High Blood Pressure",
+        "url": "https://medlineplus.gov/highbloodpressure.html",
+        "section": "topic-summary",
+        "text": "Blood Pressure Category Systolic Blood Pressure Diastolic Blood Pressure Normal Less than 120 and Less than 80 Elevated 120 - 129 and Less than 80 High Blood Pressure Stage 1 130 - 139 or 80 - 89 High Blood Pressure Stage 2 140 or higher or 90 or higher Hypertensive Crisis (dangerously high blood pressure - seek medical care right away) Higher than 180 and Higher than 120 For children and teens, the health care provider compares the blood pressure reading to what is normal for other kids who are the same age, height, and sex. What are the different types of high blood pressure? There are two main types of high blood pressure: Primary, or essential, high blood pressure. This is the most common type of high blood pressure. For most people who get this kind of blood pressure, it develops over time as you get older. Secondary high blood pressure. This is caused by another medical condition or use of certain medicines. It usually gets better after you treat that condition or stop taking the medicines that are causing it. Why do I need to worry about high blood pressure?"
+      },
+      {
+        "title": "High Blood Pressure",
+        "url": "https://medlineplus.gov/highbloodpressure.html",
+        "section": "topic-summary",
+        "text": "When your blood pressure stays high over time, it causes the heart to pump harder and work overtime, possibly leading to serious health problems such as heart attack , stroke , heart failure , and kidney failure . What are the treatments for high blood pressure? Treatments for high blood pressure include heart-healthy lifestyle changes and medicines . You will work with your provider to come up with a treatment plan. It may include only the lifestyle changes. These changes, such as heart-healthy eating and exercise, can be very effective. But sometimes the changes do not control or lower your high blood pressure. Then you may need to take medicine. There are different types of blood pressure medicines. Some people need to take more than one type. If your high blood pressure is caused by another medical condition or medicine, treating that condition or stopping the medicine may lower your blood pressure. NIH: National Heart, Lung, and Blood Institute"
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012"
+    ],
+    "review_warnings": [
+      "F001: 'acute supraglottitis' had no reference block and was paraphrased.",
+      "F001: 'airway obstruction' had no reference block and was paraphrased.",
+      "F001: 'parapharyngeal cellulitis' had no reference block and was paraphrased.",
+      "F001: 'peritonsillar cellulitis' had no reference block and was paraphrased.",
+      "F002: 'small tonsil cyst' had no reference block and was paraphrased.",
+      "F002: 'mid tonsil' had no reference block and was paraphrased.",
+      "F002: 'left' had no reference block and was paraphrased.",
+      "F003: 'resolving' had no reference block and was paraphrased.",
+      "F003: 'acute supraglottic edema' had no reference block and was paraphrased.",
+      "F003: 'secondary to' had no reference block and was paraphrased.",
+      "F003: 'tonsillar cellulitis' had no reference block and was paraphrased.",
+      "F005: 'phenomenon' had no reference block and was paraphrased.",
+      "F006: 'hypercholesterolemia' had no reference block and was paraphrased.",
+      "F009: 'hypertension' had no reference block and was paraphrased.",
+      "F010: 'Augmentin' had no reference block and was paraphrased.",
+      "F010: 'continuing' had no reference block and was paraphrased.",
+      "F011: 'prednisone' had no reference block and was paraphrased.",
+      "F011: 'tapered' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You had acute supraglottitis, which is an infection of the tissue above your vocal cords, with airway obstruction. You had parapharyngeal cellulitis, an infection of the skin and deep underlying tissues near the pharynx. You had peritonsillar cellulitis, an infection of the skin and deep underlying tissues around the tonsils. You have a small tonsil cyst in the mid tonsil on the left side. You had resolving acute supraglottic edema, which is swelling of the tissue above your vocal cords. This was caused by pharyngitis, a sore throat, and tonsillar cellulitis, an infection of the skin and deep underlying tissues of the tonsils. You have possible obstructive sleep apnea. This is a common disorder that causes your breathing to stop or get very shallow because your airway collapses or becomes blocked during sleep. You describe no known history of this phenomenon. You have hypercholesterolemia. You have a history of anxiety. You have a history of coronary artery disease. This is a condition in which plaque builds up inside your coronary arteries, which are the blood vessels that carry blood and oxygen to your heart muscle. You have hypertension. You are continuing on Augmentin. You tapered prednisone. You deny any history of obstructive sleep apnea, a disorder that causes your breathing to stop or get very shallow because your airway collapses or becomes blocked during sleep.",
+  "refiner": [],
+  "done": true
+}

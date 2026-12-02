@@ -1,0 +1,63 @@
+1. Mutagenesis. 2016 Nov;31(6):677-685. doi: 10.1093/mutage/gew039. Epub 2016 Aug
+ 10.
+
+RUNX2 mutation impairs bone remodelling of dental follicle cells and periodontal 
+ligament cells in patients with cleidocranial dysplasia.
+
+Sun X(1), Wang X(1), Zhang C(1), Liu Y(1), Yang X(2), Yan W(3), Liu Z(4), Wang 
+Y(5), Zheng S(6).
+
+Author information:
+(1)Department of Preventive Dentistry, Peking University School and Hospital of 
+Stomatology, National Engineering Laboratory for Digital and Material Technology 
+of Stomatology, Beijing Key Laboratory of Digital Stomatology, 22 Zhongguancun 
+Avenue South, Haidian District, Beijing 100081, People's Republic of China.
+(2)Department of Stomatology, Dongzhimen Hospital of Beijing University of 
+Chinese Medicine, 5 Haiyuncang Lane, Dongcheng District, Beijing 100081, 
+People's Republic of China.
+(3)Outpatient Center of Peking University School and Hospital of Stomatology, 
+A37 Xishiku Street, Xicheng District, Beijing 100081, People's Republic of 
+China.
+(4)Department of Prosthodontics, Peking University School and Hospital of 
+Stomatology, National Engineering Laboratory for Digital and Material Technology 
+of Stomatology, Beijing Key Laboratory of Digital Stomatology, 22 Zhongguancun 
+Avenue South, Haidian District, Beijing 100081, People's Republic of China and.
+(5)Central Laboratory, Peking University School and Hospital of Stomatology, 
+National Engineering Laboratory for Digital and Material Technology of 
+Stomatology, Beijing Key Laboratory of Digital Stomatology, 22 Zhongguancun 
+Avenue South, Haidian District, Beijing 100081, People's Republic of China.
+(6)Department of Preventive Dentistry, Peking University School and Hospital of 
+Stomatology, National Engineering Laboratory for Digital and Material Technology 
+of Stomatology, Beijing Key Laboratory of Digital Stomatology, 22 Zhongguancun 
+Avenue South, Haidian District, Beijing 100081, People's Republic of China, 
+zhengsg86@gmail.com.
+
+RUNX2 is an important osteo-specific factor with crucial functions in bone 
+formation and remodelling as well as resorption of teeth. Heterozygous mutation 
+of RUNX2 can cause cleidocranial dysplasia (CCD), a systemic disease with 
+extensive skeletal dysplasia and abnormality of tooth growth. In our study, 
+dental follicle cells (DFCs) and periodontal ligament cells (PDLCs) were 
+isolated, cultured and identified from one patient with CCD and compared with 
+normal controls. This CCD patient was confirmed to have a heterozygous 
+frameshift mutation of RUNX2 (c.514delT, p.Ser172fs) in the previous study. The 
+results showed that the proliferation abilities of DFCs and PDLCs were both 
+disturbed by the RUNX2 mutation in the CCD patient compared with the normal 
+control. A co-culture system of these cells with human peripheral blood 
+mononuclear cells was then used to investigate the effect of RUNX2 mutation on 
+osteoclastogenesis. We found that the RUNX2 mutation in CCD reduced the 
+expression of osteoclast-related genes, such as RUNX2, CTR, CTSK, RANKL and OPG 
+The ability of osteoclastogenesis in DFCs and PDLCs detected by 
+tartrate-resistant acid phosphatase staining in the co-culture system was also 
+reduced by the RUNX2 mutation compared with the normal control. These outcomes 
+indicate that the RUNX2 mutation disturbs the modulatory effects of DFCs and 
+PDLCs on the differentiation of osteoclasts and osteoblasts, thereby interfering 
+with bone remodelling. These effects may contribute in part to the pathological 
+manifestations of retention of primary teeth and delayed eruption of permanent 
+teeth in patients with CCD.
+
+© The Author 2016. Published by Oxford University Press on behalf of the UK 
+Environmental Mutagen Society. All rights reserved. For permissions, please 
+e-mail: journals.permissions@oup.com.
+
+DOI: 10.1093/mutage/gew039
+PMID: 27509906 [Indexed for MEDLINE]

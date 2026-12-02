@@ -1,0 +1,35 @@
+1. Hum Mol Genet. 2007 Aug 15;16(16):2004-10. doi: 10.1093/hmg/ddm148. Epub 2007 
+Jun 21.
+
+Non-disjunction of chromosome 13.
+
+Bugge M(1), Collins A, Hertz JM, Eiberg H, Lundsteen C, Brandt CA, Bak M, Hansen 
+C, Delozier CD, Lespinasse J, Tranebjaerg L, Hahnemann JM, Rasmussen K, 
+Bruun-Petersen G, Duprez L, Tommerup N, Petersen MB.
+
+Author information:
+(1)Wilhelm Johannsen Centre for Functional Genome Research, Department of 
+Cellular and Molecular Medicine, University of Copenhagen, Denmark. 
+mb@imbg.ku.dk
+
+We performed a molecular study with 21 microsatellites on a sample of 82 trisomy 
+13 conceptuses, the largest number of cases studied to date. The parental origin 
+was determined in every case and in 89% the extra chromosome 13 was of maternal 
+origin with an almost equal number of maternal MI and MII errors. The latter 
+finding is unique among human autosomal trisomies, where maternal MI (trisomies 
+15, 16, 21, 22) or MII (trisomy 18) errors dominate. Of the nine paternally 
+derived cases five were of MII origin but none arose from MI errors. There was 
+some evidence for elevated maternal age in cases with maternal meiotic origin 
+for liveborn infants. Maternal and paternal ages were elevated in cases with 
+paternal meiotic origin. This is in contrast to results from a similar study of 
+non-disjunction of trisomy 21 where paternal but not maternal age was elevated. 
+We find clear evidence for reduced recombination in both maternal MI and MII 
+errors and the former is associated with a significant number of tetrads (33%) 
+that are nullichiasmate, which do not appear to be a feature of normal 
+chromosome 13 meiosis. This study supports the evidence for subtle 
+chromosome-specific influences on the mechanisms that determine non-disjunction 
+of human chromosomes, consistent with the diversity of findings for other 
+trisomies.
+
+DOI: 10.1093/hmg/ddm148
+PMID: 17584770 [Indexed for MEDLINE]

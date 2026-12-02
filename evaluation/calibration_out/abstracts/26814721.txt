@@ -1,0 +1,25 @@
+1. Curr Opin Pulm Med. 2016 Mar;22(2):119-24. doi: 10.1097/MCP.0000000000000240.
+
+An update on pharmacologic management of chronic obstructive pulmonary disease.
+
+Patel HJ(1).
+
+Author information:
+(1)Division of Pulmonary and Critical Care Medicine, University of Texas 
+Southwestern, Dallas, Texas, USA.
+
+PURPOSE OF REVIEW: Chronic obstructive pulmonary disease (COPD) is a widespread 
+disease process with important clinical and economic implications. This review 
+will summarize new pharmacotherapy for the treatment of COPD.
+RECENT FINDINGS: Several recent clinical trials have led to the approval of new 
+inhaler therapies for COPD. Many of these are specifically targeting combination 
+long-acting β-agonists and long-acting muscarinic antagonists for late stage 
+COPD.
+SUMMARY: Several new bronchodilators are available on the market, especially in 
+combination form. The new drug combinations have positive data though clinical 
+relevance, and comparisons to available and well established therapies are still 
+needed. Specifically, translating improved forced expiratory volume into 
+meaningful clinical outcomes remains challenging.
+
+DOI: 10.1097/MCP.0000000000000240
+PMID: 26814721 [Indexed for MEDLINE]

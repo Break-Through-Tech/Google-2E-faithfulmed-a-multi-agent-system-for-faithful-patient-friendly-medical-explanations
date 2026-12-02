@@ -1,0 +1,836 @@
+{
+  "id": "540",
+  "note": "PREOPERATIVE DIAGNOSES:,1. Partial rotator cuff tear with impingement syndrome.,2. Degenerative osteoarthritis of acromioclavicular joint, left shoulder, rule out slap lesion.,POSTOPERATIVE DIAGNOSES:,1. Partial rotator cuff tear with impingement syndrome.,2. Degenerative osteoarthritis of acromioclavicular joint, left shoulder.,PROCEDURE PERFORMED:,1. Arthroscopy with arthroscopic rotator cuff debridement.,2. Anterior acromioplasty.,3. Mumford procedure left shoulder.,SPECIFICATIONS: , The entire operative procedure was done in Inpatient Operative Suite, Room #1 at ABCD General Hospital. This was done in a modified beach chair position with interscalene and subsequent general anesthetic.,HISTORY AND GROSS FINDINGS: , This is a 38-year-old morbidly obese white male suffering increasing pain in his left shoulder for a number of months prior to surgical intervention. He was refractory to conservative outpatient therapy. He had injection of his AC joint, which removed symptoms but was not long lasting. After discussing the alternatives of the care as well as advantages and disadvantages, risks, complications, and expectations, he elected to undergo the above-stated procedure on this date.,Intraarticular viewing of the joint revealed a partial rotator cuff tear on the supraspinatus insertion on the joint side. All else was noted to be intact including the glenohumeral joint, the long head of the biceps, and the labrum. The remainder of the rotator cuff observed was noted to be intact. Subacromially, the patient was noted to have increased synovitis. Degenerative changes were noted upon observation of the distal clavicle.,OPERATIVE PROCEDURE: , The patient was laid supine upon the operative table. After receiving interscalene block anesthetic by Anesthesia Department, the patient was placed in modified beach chair position. He was prepped and draped in the usual sterile manner. Portals were created posteriorly and anteriorly from outside to in. A full and complete diagnostic intraarticular arthroscopy was carried out. Debridement was carried out through a 3.5 meniscal shaver to the 4.2 meniscal shaver to the undersurface of the partial tear of the rotator cuff. Retrospectively it was approximately 25% of the generalized thickness.,Attention was then turned to the subacromial region. The scope was directed subacromially. A portal was created laterally. Ultimately, the patient needed a general anesthetic once we were closer to the distal clavicle. Gross bursectomy was carried out with a 4.2 meniscal shaver. #18-gauge spinal needles have been placed to outline the anterior acromion prior to this.,It was difficult to control the patient's blood pressure with systolics ranging anywhere from 165 or 170 up to 200. Because of this and difficulties with his anesthetic, it was elected to change to an open procedure. Thus, the patient was anesthetized safely and secured. An oblique incision was carried at the cross Langer's line across the outlet of the shoulder through the skin and subcutaneous tissue. Hemostasis was controlled via electrocoagulation. Flaps were created. Anterior deltoid was reflected inferiorly. Anterior acromioplasty was carried out with a saw then a Micro-Aire and then a beaver-tail rasp. An excellent decompression was present. CA ligament had been previously resected. We then took the incision over the distal clavicle. The end of the distal clavicle approximately 12 mm to 14 mm was isolated and removed with the Micro-Aire saw. The beaver-tail rasp was utilized to smooth off the edges. Pain buster catheter was placed deep to closure of the AC capsule and then to the deltoid with interrupted #1 Vicryl. Transosseous sutures were placed across the acromion and the deltoid was elevated and closed with the same. A superficial running #2-0 Vicryl suture was utilized for deltoid closure distally. Interrupted #2-0 Vicryl was utilized to subcutaneous fat closure, running #4-0 subcuticular stitch for skin closure and Adaptic, 4x4s, ABDs, and Elastoplast tape placed for compression dressing. 0.25% Marcaine was flooded into the joint prior to the skin closure. Pain buster catheter was hooked up. The patient's arm was placed in arm sling. He was safely transferred to the PACU in apparent satisfactory condition. Expected surgical prognosis on this patient is fair.",
+  "checks": {
+    "simplifier": {
+      "text": "Partial rotator cuff tear with impingement syndrome Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder There is a possible rule out slap lesion. Partial rotator cuff tear with impingement syndrome Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder Arthroscopy with arthroscopic rotator cuff debridement Anterior acromioplasty Mumford procedure left shoulder increasing pain in his left shoulder for a number of months prior to surgical intervention He was refractory to conservative outpatient therapy injection of his AC joint, which removed symptoms but was not long lasting partial rotator cuff tear on the supraspinatus insertion on the joint side glenohumeral joint, the long head of the biceps, and the labrum increased synovitis Degenerative changes were noted upon observation of the distal clavicle systolics ranging anywhere from 165 or 170 up to 200 CA ligament had been previously resected Pain buster catheter was placed deep to closure of the AC capsule and then to the deltoid 0.25% Marcaine was flooded into the joint prior to the skin closure",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Partial rotator cuff tear with impingement syndrome",
+            "label": "supported",
+            "evidence": "Partial rotator cuff tear with impingement syndrome.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder",
+            "label": "background",
+            "evidence": "Osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints...",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a possible rule out slap lesion.",
+            "label": "supported",
+            "evidence": "rule out slap lesion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Partial rotator cuff tear with impingement syndrome",
+            "label": "supported",
+            "evidence": "Partial rotator cuff tear with impingement syndrome.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder",
+            "label": "unsupported",
+            "evidence": "Degenerative osteoarthritis of acromioclavicular joint, left shoulder",
+            "severity": "minor"
+          },
+          {
+            "claim": "Arthroscopy with arthroscopic rotator cuff debridement",
+            "label": "supported",
+            "evidence": "Arthroscopy with arthroscopic rotator cuff debridement.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Anterior acromioplasty",
+            "label": "supported",
+            "evidence": "Anterior acromioplasty.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Mumford procedure left shoulder",
+            "label": "supported",
+            "evidence": "Mumford procedure left shoulder.",
+            "severity": "minor"
+          },
+          {
+            "claim": "increasing pain in his left shoulder for a number of months prior to surgical intervention",
+            "label": "supported",
+            "evidence": "increasing pain in his left shoulder for a number of months prior to surgical intervention.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He was refractory to conservative outpatient therapy",
+            "label": "supported",
+            "evidence": "He was refractory to conservative outpatient therapy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "injection of his AC joint, which removed symptoms but was not long lasting",
+            "label": "supported",
+            "evidence": "He had injection of his AC joint, which removed symptoms but was not long lasting.",
+            "severity": "minor"
+          },
+          {
+            "claim": "partial rotator cuff tear on the supraspinatus insertion on the joint side",
+            "label": "supported",
+            "evidence": "partial rotator cuff tear on the supraspinatus insertion on the joint side.",
+            "severity": "minor"
+          },
+          {
+            "claim": "glenohumeral joint, the long head of the biceps, and the labrum",
+            "label": "supported",
+            "evidence": "glenohumeral joint, the long head of the biceps, and the labrum.",
+            "severity": "minor"
+          },
+          {
+            "claim": "increased synovitis",
+            "label": "supported",
+            "evidence": "increased synovitis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Degenerative changes were noted upon observation of the distal clavicle",
+            "label": "supported",
+            "evidence": "Degenerative changes were noted upon observation of the distal clavicle.",
+            "severity": "minor"
+          },
+          {
+            "claim": "systolics ranging anywhere from 165 or 170 up to 200",
+            "label": "supported",
+            "evidence": "systolics ranging anywhere from 165 or 170 up to 200.",
+            "severity": "minor"
+          },
+          {
+            "claim": "CA ligament had been previously resected",
+            "label": "supported",
+            "evidence": "CA ligament had been previously resected.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Pain buster catheter was placed deep to closure of the AC capsule and then to the deltoid",
+            "label": "supported",
+            "evidence": "Pain buster catheter was placed deep to closure of the AC capsule and then to the deltoid",
+            "severity": "minor"
+          },
+          {
+            "claim": "0.25% Marcaine was flooded into the joint prior to the skin closure",
+            "label": "supported",
+            "evidence": "0.25% Marcaine was flooded into the joint prior to the skin closure.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9473684210526315,
+        "omission_count": 0,
+        "total_facts": 19,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "Partial rotator cuff tear with impingement syndrome. Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder. There is a possible rule out slap lesion. Partial rotator cuff tear with impingement syndrome. Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder. Arthroscopy with arthroscopic rotator cuff debridement. Anterior acromioplasty. Mumford procedure left shoulder. He had increasing pain in his left shoulder for a number of months prior to surgical intervention. He was refractory to conservative outpatient therapy. He had an injection of his AC joint, which removed symptoms but was not long lasting. He had a partial rotator cuff tear on the supraspinatus insertion on the joint side. The glenohumeral joint, the long head of the biceps, and the labrum had increased synovitis. Degenerative changes were noted upon observation of the distal clavicle. His systolics ranged anywhere from 165 or 170 up to 200. The CA ligament had been previously resected. A Pain buster catheter was placed deep to closure of the AC capsule and then to the deltoid. 0.25% Marcaine was flooded into the joint prior to the skin closure.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Partial rotator cuff tear with impingement syndrome.",
+            "label": "supported",
+            "evidence": "Partial rotator cuff tear with impingement syndrome.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder.",
+            "label": "unsupported",
+            "evidence": "Degenerative osteoarthritis of acromioclavicular joint, left shoulder",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a possible rule out slap lesion.",
+            "label": "supported",
+            "evidence": "rule out slap lesion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Partial rotator cuff tear with impingement syndrome.",
+            "label": "supported",
+            "evidence": "Partial rotator cuff tear with impingement syndrome.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder.",
+            "label": "unsupported",
+            "evidence": "Degenerative osteoarthritis of acromioclavicular joint, left shoulder.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Arthroscopy with arthroscopic rotator cuff debridement.",
+            "label": "supported",
+            "evidence": "Arthroscopy with arthroscopic rotator cuff debridement.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Anterior acromioplasty.",
+            "label": "supported",
+            "evidence": "Anterior acromioplasty.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Mumford procedure left shoulder.",
+            "label": "supported",
+            "evidence": "Mumford procedure left shoulder.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He had increasing pain in his left shoulder for a number of months prior to surgical intervention.",
+            "label": "supported",
+            "evidence": "suffering increasing pain in his left shoulder for a number of months prior to surgical intervention.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He was refractory to conservative outpatient therapy.",
+            "label": "supported",
+            "evidence": "He was refractory to conservative outpatient therapy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He had an injection of his AC joint, which removed symptoms but was not long lasting.",
+            "label": "supported",
+            "evidence": "He had injection of his AC joint, which removed symptoms but was not long lasting.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He had a partial rotator cuff tear on the supraspinatus insertion on the joint side.",
+            "label": "supported",
+            "evidence": "a partial rotator cuff tear on the supraspinatus insertion on the joint side.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The glenohumeral joint, the long head of the biceps, and the labrum had increased synovitis.",
+            "label": "distorted",
+            "evidence": "All else was noted to be intact including the glenohumeral joint, the long head of the biceps, and the labrum. The remainder of the rotator cuff observed was noted to be intact. Subacromially, the patient was noted to have increased synovitis.",
+            "severity": "major"
+          },
+          {
+            "claim": "Degenerative changes were noted upon observation of the distal clavicle.",
+            "label": "supported",
+            "evidence": "Degenerative changes were noted upon observation of the distal clavicle.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His systolics ranged anywhere from 165 or 170 up to 200.",
+            "label": "supported",
+            "evidence": "systolics ranging anywhere from 165 or 170 up to 200.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The CA ligament had been previously resected.",
+            "label": "supported",
+            "evidence": "CA ligament had been previously resected.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A Pain buster catheter was placed deep to closure of the AC capsule and then to the deltoid.",
+            "label": "supported",
+            "evidence": "Pain buster catheter was placed deep to closure of the AC capsule and then to the deltoid",
+            "severity": "minor"
+          },
+          {
+            "claim": "0.25% Marcaine was flooded into the joint prior to the skin closure.",
+            "label": "supported",
+            "evidence": "0.25% Marcaine was flooded into the joint prior to the skin closure.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.8333333333333334,
+        "omission_count": 0,
+        "total_facts": 19,
+        "addition_count": 2,
+        "hallucination": true,
+        "needs_revision": true,
+        "false_coverage": []
+      }
+    },
+    "refiner_1": {
+      "text": "Partial rotator cuff tear with impingement syndrome. Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder. There is a possible rule out slap lesion. Partial rotator cuff tear with impingement syndrome. Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder. Arthroscopy with arthroscopic rotator cuff debridement. Anterior acromioplasty. Mumford procedure left shoulder. He had increasing pain in his left shoulder for a number of months prior to surgical intervention. He was refractory to conservative outpatient therapy. He had an injection of his AC joint, which removed symptoms but was not long lasting. He had a partial rotator cuff tear on the supraspinatus insertion on the joint side. The glenohumeral joint, the long head of the biceps, and the labrum were intact, while subacromially the patient had increased synovitis. Degenerative changes were noted upon observation of the distal clavicle. His systolics ranged anywhere from 165 or 170 up to 200. The CA ligament had been previously resected. A Pain buster catheter was placed deep to closure of the AC capsule and then to the deltoid. 0.25% Marcaine was flooded into the joint prior to the skin closure.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Partial rotator cuff tear with impingement syndrome.",
+            "label": "supported",
+            "evidence": "Partial rotator cuff tear with impingement syndrome.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder.",
+            "label": "unsupported",
+            "evidence": "Degenerative osteoarthritis of acromioclavicular joint, left shoulder",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a possible rule out slap lesion.",
+            "label": "supported",
+            "evidence": "rule out slap lesion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Partial rotator cuff tear with impingement syndrome.",
+            "label": "supported",
+            "evidence": "Partial rotator cuff tear with impingement syndrome.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder.",
+            "label": "unsupported",
+            "evidence": "Degenerative osteoarthritis of acromioclavicular joint, left shoulder.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Arthroscopy with arthroscopic rotator cuff debridement.",
+            "label": "supported",
+            "evidence": "Arthroscopy with arthroscopic rotator cuff debridement.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Anterior acromioplasty.",
+            "label": "supported",
+            "evidence": "Anterior acromioplasty.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Mumford procedure left shoulder.",
+            "label": "supported",
+            "evidence": "Mumford procedure left shoulder.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He had increasing pain in his left shoulder for a number of months prior to surgical intervention.",
+            "label": "supported",
+            "evidence": "suffering increasing pain in his left shoulder for a number of months prior to surgical intervention.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He was refractory to conservative outpatient therapy.",
+            "label": "supported",
+            "evidence": "He was refractory to conservative outpatient therapy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He had an injection of his AC joint, which removed symptoms but was not long lasting.",
+            "label": "supported",
+            "evidence": "He had injection of his AC joint, which removed symptoms but was not long lasting.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He had a partial rotator cuff tear on the supraspinatus insertion on the joint side.",
+            "label": "supported",
+            "evidence": "a partial rotator cuff tear on the supraspinatus insertion on the joint side.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The glenohumeral joint, the long head of the biceps, and the labrum were intact, while subacromially the patient had increased synovitis.",
+            "label": "supported",
+            "evidence": "All else was noted to be intact including the glenohumeral joint, the long head of the biceps, and the labrum. The remainder of the rotator cuff observed was noted to be intact. Subacromially, the patient was noted to have increased synovitis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Degenerative changes were noted upon observation of the distal clavicle.",
+            "label": "supported",
+            "evidence": "Degenerative changes were noted upon observation of the distal clavicle.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His systolics ranged anywhere from 165 or 170 up to 200.",
+            "label": "supported",
+            "evidence": "systolics ranging anywhere from 165 or 170 up to 200.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The CA ligament had been previously resected.",
+            "label": "supported",
+            "evidence": "CA ligament had been previously resected.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A Pain buster catheter was placed deep to closure of the AC capsule and then to the deltoid.",
+            "label": "supported",
+            "evidence": "Pain buster catheter was placed deep to closure of the AC capsule and then to the deltoid",
+            "severity": "minor"
+          },
+          {
+            "claim": "0.25% Marcaine was flooded into the joint prior to the skin closure.",
+            "label": "supported",
+            "evidence": "0.25% Marcaine was flooded into the joint prior to the skin closure.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.8888888888888888,
+        "omission_count": 0,
+        "total_facts": 19,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**Diagnoses Before and After Surgery:**\n1. A partial tear of the rotator cuff (a group of muscles and tendons that hold the shoulder in place) along with \"impingement syndrome,\" which means the tendon gets pinched when you move your arm.\n2. Wear-and-tear arthritis (degenerative osteoarthritis) in the joint where the collarbone meets the top of the shoulder (called the AC joint) in the left shoulder. Doctors also checked for a labrum tear (called a SLAP lesion), but it was not listed as a final diagnosis.\n\n**Surgeries Performed on the Left Shoulder:**\n1. **Arthroscopy with arthroscopic rotator cuff debridement:** Looking inside the shoulder joint with a small camera and cleaning up the partially torn rotator cuff (about 25% of its thickness).\n2. **Anterior acromioplasty:** Shaving down a part of the shoulder bone (the acromion) to stop it from pinching the tendon.\n3. **Mumford procedure:** Removing the end of the collarbone (about 12 mm to 14 mm) to treat arthritis in the AC joint.\n\n**Where and How the Surgery Was Done:**\nThe surgery took place in Room #1 at ABCD General Hospital. The patient is a 38-year-old white male with severe obesity. Before surgery, he had increasing left shoulder pain for several months that did not get better with non-surgical treatments. An injection in his AC joint temporarily stopped the pain, but it did not last. After discussing the risks and benefits, he chose to have the surgery.\n\nHe was first given a nerve-blocking medicine in his neck (interscalene block) and placed sitting up like he was in a beach chair. Doctors used a camera (arthroscopy) to look inside the joint. They found the partial rotator cuff tear on the undersurface (about 25% thick), but the main shoulder joint, biceps tendon, and labrum looked normal. They saw inflamed tissue (synovitis) and wear-and-tear changes on the end of the collarbone. They cleaned up the tendon tear using small shaver tools. \n\nDuring the surgery, the patient\u2019s blood pressure rose high (between 165/170 and 200), and there were difficulties with the numbing medicine. Because of this, he was given a full general anesthetic (put completely to sleep) and the surgery was changed from a camera-only procedure to an open surgery with a skin cut.\n\nDuring the open procedure, the surgeon cut through the skin and muscle to reach the shoulder. They shaved the front part of the acromion bone with a saw and removed about 12 mm to 14 mm of the end of the collarbone. They smoothed the edges with a special tool. A ligament (CA ligament) was also cut away. \n\nBefore closing, they placed a pain-relief tube (Pain buster catheter) to help manage pain and put numbing medicine (0.25% Marcaine) into the joint. The cuts in the muscle and skin were closed with stitches, and a compression bandage and arm sling were applied. \n\n**After Surgery:**\nThe patient was safely moved to the recovery room (PACU) looking stable and satisfactory. His expected outlook (prognosis) for recovery is fair.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "A partial tear of the rotator cuff along with impingement syndrome",
+            "label": "supported",
+            "evidence": "Partial rotator cuff tear with impingement syndrome",
+            "severity": "minor"
+          },
+          {
+            "claim": "Wear-and-tear arthritis in the AC joint in the left shoulder",
+            "label": "supported",
+            "evidence": "Degenerative osteoarthritis of acromioclavicular joint, left shoulder",
+            "severity": "minor"
+          },
+          {
+            "claim": "Doctors also checked for a labrum tear, but it was not listed as a final diagnosis",
+            "label": "supported",
+            "evidence": "rule out slap lesion",
+            "severity": "minor"
+          },
+          {
+            "claim": "Arthroscopy with arthroscopic rotator cuff debridement: cleaning up the partially torn rotator cuff (about 25% of its thickness)",
+            "label": "supported",
+            "evidence": "Arthroscopy with arthroscopic rotator cuff debridement",
+            "severity": "minor"
+          },
+          {
+            "claim": "Anterior acromioplasty: shaving down a part of the shoulder bone to stop it from pinching the tendon",
+            "label": "supported",
+            "evidence": "Anterior acromioplasty",
+            "severity": "minor"
+          },
+          {
+            "claim": "Mumford procedure: removing the end of the collarbone (about 12 mm to 14 mm) to treat arthritis in the AC joint",
+            "label": "supported",
+            "evidence": "Mumford procedure left shoulder",
+            "severity": "minor"
+          },
+          {
+            "claim": "The surgery took place in Room #1 at ABCD General Hospital",
+            "label": "supported",
+            "evidence": "Inpatient Operative Suite, Room #1 at ABCD General Hospital",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient is a 38-year-old white male with severe obesity",
+            "label": "supported",
+            "evidence": "38-year-old morbidly obese white male",
+            "severity": "minor"
+          },
+          {
+            "claim": "Before surgery, he had increasing left shoulder pain for several months that did not get better with non-surgical treatments",
+            "label": "supported",
+            "evidence": "increasing pain in his left shoulder for a number of months prior to surgical intervention. He was refractory to conservative outpatient therapy",
+            "severity": "minor"
+          },
+          {
+            "claim": "An injection in his AC joint temporarily stopped the pain, but it did not last",
+            "label": "supported",
+            "evidence": "injection of his AC joint, which removed symptoms but was not long lasting",
+            "severity": "minor"
+          },
+          {
+            "claim": "After discussing the risks and benefits, he chose to have the surgery",
+            "label": "supported",
+            "evidence": "After discussing the alternatives of the care as well as advantages and disadvantages, risks, complications, and expectations, he elected to undergo the above-stated procedure on this date",
+            "severity": "minor"
+          },
+          {
+            "claim": "He was first given a nerve-blocking medicine in his neck and placed sitting up like he was in a beach chair",
+            "label": "unsupported",
+            "evidence": "interscalene block and subsequent general anesthetic... modified beach chair position",
+            "severity": "minor"
+          },
+          {
+            "claim": "They found the partial rotator cuff tear on the undersurface (about 25% thick), but the main shoulder joint, biceps tendon, and labrum looked normal",
+            "label": "supported",
+            "evidence": "partial rotator cuff tear on the supraspinatus insertion on the joint side... All else was noted to be intact including the glenohumeral joint, the long head of the biceps, and the labrum",
+            "severity": "minor"
+          },
+          {
+            "claim": "They saw inflamed tissue and wear-and-tear changes on the end of the collarbone",
+            "label": "supported",
+            "evidence": "increased synovitis. Degenerative changes were noted upon observation of the distal clavicle",
+            "severity": "minor"
+          },
+          {
+            "claim": "They cleaned up the tendon tear using small shaver tools",
+            "label": "supported",
+            "evidence": "Debridement was carried out through a 3.5 meniscal shaver to the 4.2 meniscal shaver to the undersurface of the partial tear of the rotator cuff",
+            "severity": "minor"
+          },
+          {
+            "claim": "During the surgery, the patient\u2019s blood pressure rose high (between 165/170 and 200), and there were difficulties with the numbing medicine",
+            "label": "supported",
+            "evidence": "difficult to control the patient's blood pressure with systolics ranging anywhere from 165 or 170 up to 200. Because of this and difficulties with his anesthetic",
+            "severity": "minor"
+          },
+          {
+            "claim": "Because of this, he was given a full general anesthetic and the surgery was changed from a camera-only procedure to an open surgery with a skin cut",
+            "label": "supported",
+            "evidence": "it was elected to change to an open procedure. Thus, the patient was anesthetized safely and secured",
+            "severity": "minor"
+          },
+          {
+            "claim": "During the open procedure, the surgeon cut through the skin and muscle to reach the shoulder",
+            "label": "supported",
+            "evidence": "An oblique incision was carried at the cross Langer's line across the outlet of the shoulder through the skin and subcutaneous tissue... Anterior deltoid was reflected inferiorly",
+            "severity": "minor"
+          },
+          {
+            "claim": "They shaved the front part of the acromion bone with a saw and removed about 12 mm to 14 mm of the end of the collarbone",
+            "label": "supported",
+            "evidence": "Anterior acromioplasty was carried out with a saw... end of the distal clavicle approximately 12 mm to 14 mm was isolated and removed with the Micro-Aire saw",
+            "severity": "minor"
+          },
+          {
+            "claim": "They smoothed the edges with a special tool",
+            "label": "supported",
+            "evidence": "beaver-tail rasp was utilized to smooth off the edges",
+            "severity": "minor"
+          },
+          {
+            "claim": "A ligament was also cut away",
+            "label": "supported",
+            "evidence": "CA ligament had been previously resected",
+            "severity": "minor"
+          },
+          {
+            "claim": "Before closing, they placed a pain-relief tube to help manage pain and put numbing medicine into the joint",
+            "label": "supported",
+            "evidence": "Pain buster catheter was placed deep to closure of the AC capsule... 0.25% Marcaine was flooded into the joint prior to the skin closure",
+            "severity": "minor"
+          },
+          {
+            "claim": "The cuts in the muscle and skin were closed with stitches, and a compression bandage and arm sling were applied",
+            "label": "supported",
+            "evidence": "interrupted #1 Vicryl... running #4-0 subcuticular stitch for skin closure and Adaptic, 4x4s, ABDs, and Elastoplast tape placed for compression dressing... arm in arm sling",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient was safely moved to the recovery room looking stable and satisfactory",
+            "label": "supported",
+            "evidence": "safely transferred to the PACU in apparent satisfactory condition",
+            "severity": "minor"
+          },
+          {
+            "claim": "His expected outlook for recovery is fair",
+            "label": "supported",
+            "evidence": "Expected surgical prognosis on this patient is fair",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.96,
+        "omission_count": 0,
+        "total_facts": 19,
+        "addition_count": 1,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "ConnectError: [Errno 8] nodename nor servname provided, or not known | cause: ConnectError(gaierror(8, 'nodename nor servname provided, or not known'))",
+  "atoms": [
+    {
+      "text": "Partial rotator cuff tear with impingement syndrome",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Partial rotator cuff tear with impingement syndrome.",
+      "fact_id": "F001",
+      "char_start": 27,
+      "char_end": 79
+    },
+    {
+      "text": "Degenerative osteoarthritis of acromioclavicular joint, left shoulder",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Degenerative osteoarthritis of acromioclavicular joint, left shoulder",
+      "fact_id": "F002",
+      "char_start": 83,
+      "char_end": 152
+    },
+    {
+      "text": "rule out slap lesion",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "rule out slap lesion.",
+      "fact_id": "F003",
+      "char_start": 154,
+      "char_end": 175
+    },
+    {
+      "text": "Partial rotator cuff tear with impingement syndrome",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Partial rotator cuff tear with impingement syndrome.",
+      "fact_id": "F004",
+      "char_start": 204,
+      "char_end": 256
+    },
+    {
+      "text": "Degenerative osteoarthritis of acromioclavicular joint, left shoulder",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Degenerative osteoarthritis of acromioclavicular joint, left shoulder.",
+      "fact_id": "F005",
+      "char_start": 260,
+      "char_end": 330
+    },
+    {
+      "text": "Arthroscopy with arthroscopic rotator cuff debridement",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Arthroscopy with arthroscopic rotator cuff debridement.",
+      "fact_id": "F006",
+      "char_start": 355,
+      "char_end": 410
+    },
+    {
+      "text": "Anterior acromioplasty",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Anterior acromioplasty.",
+      "fact_id": "F007",
+      "char_start": 414,
+      "char_end": 437
+    },
+    {
+      "text": "Mumford procedure left shoulder",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Mumford procedure left shoulder.",
+      "fact_id": "F008",
+      "char_start": 441,
+      "char_end": 473
+    },
+    {
+      "text": "increasing pain in his left shoulder for a number of months prior to surgical intervention",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "increasing pain in his left shoulder for a number of months prior to surgical intervention.",
+      "fact_id": "F009",
+      "char_start": 786,
+      "char_end": 877
+    },
+    {
+      "text": "He was refractory to conservative outpatient therapy",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "He was refractory to conservative outpatient therapy.",
+      "fact_id": "F010",
+      "char_start": 878,
+      "char_end": 931
+    },
+    {
+      "text": "injection of his AC joint, which removed symptoms but was not long lasting",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "injection of his AC joint, which removed symptoms but was not long lasting.",
+      "fact_id": "F011",
+      "char_start": 939,
+      "char_end": 1014
+    },
+    {
+      "text": "partial rotator cuff tear on the supraspinatus insertion on the joint side",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "partial rotator cuff tear on the supraspinatus insertion on the joint side.",
+      "fact_id": "F012",
+      "char_start": 1252,
+      "char_end": 1327
+    },
+    {
+      "text": "glenohumeral joint, the long head of the biceps, and the labrum",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "All else was noted to be intact including the glenohumeral joint, the long head of the biceps, and the labrum.",
+      "fact_id": "F013",
+      "char_start": 1328,
+      "char_end": 1438
+    },
+    {
+      "text": "increased synovitis",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "the patient was noted to have increased synovitis.",
+      "fact_id": "F014",
+      "char_start": 1521,
+      "char_end": 1571
+    },
+    {
+      "text": "Degenerative changes were noted upon observation of the distal clavicle",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Degenerative changes were noted upon observation of the distal clavicle.",
+      "fact_id": "F015",
+      "char_start": 1572,
+      "char_end": 1644
+    },
+    {
+      "text": "systolics ranging anywhere from 165 or 170 up to 200",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "systolics ranging anywhere from 165 or 170 up to 200.",
+      "fact_id": "F016",
+      "char_start": 2698,
+      "char_end": 2751
+    },
+    {
+      "text": "CA ligament had been previously resected",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "CA ligament had been previously resected.",
+      "fact_id": "F017",
+      "char_start": 3293,
+      "char_end": 3334
+    },
+    {
+      "text": "Pain buster catheter was placed deep to closure of the AC capsule and then to the deltoid",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Pain buster catheter was placed deep to closure of the AC capsule and then to the deltoid with interrupted #1 Vicryl.",
+      "fact_id": "F018",
+      "char_start": 3556,
+      "char_end": 3673
+    },
+    {
+      "text": "0.25% Marcaine was flooded into the joint prior to the skin closure",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "0.25% Marcaine was flooded into the joint prior to the skin closure.",
+      "fact_id": "F019",
+      "char_start": 4061,
+      "char_end": 4129
+    }
+  ],
+  "draft": {
+    "simplified_text": "Partial rotator cuff tear with impingement syndrome Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder There is a possible rule out slap lesion. Partial rotator cuff tear with impingement syndrome Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder Arthroscopy with arthroscopic rotator cuff debridement Anterior acromioplasty Mumford procedure left shoulder increasing pain in his left shoulder for a number of months prior to surgical intervention He was refractory to conservative outpatient therapy injection of his AC joint, which removed symptoms but was not long lasting partial rotator cuff tear on the supraspinatus insertion on the joint side glenohumeral joint, the long head of the biceps, and the labrum increased synovitis Degenerative changes were noted upon observation of the distal clavicle systolics ranging anywhere from 165 or 170 up to 200 CA ligament had been previously resected Pain buster catheter was placed deep to closure of the AC capsule and then to the deltoid 0.25% Marcaine was flooded into the joint prior to the skin closure",
+    "source_metadata": [
+      {
+        "title": "Osteoarthritis",
+        "url": "https://medlineplus.gov/osteoarthritis.html",
+        "section": "topic-summary",
+        "text": "What is osteoarthritis? Osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints, usually in the hands, knees, hips, neck, and lower back. It's the most common type of arthritis. In a healthy joint, the ends of the bones are covered with a smooth, slippery tissue called cartilage. The cartilage pads the bones and helps them glide easily when you move the joint. With osteoarthritis, the cartilage breaks down and becomes rough. Sometimes, all the cartilage wears away and the bones rub together. Bumps of extra bone called bone spurs may grow in the joint area. There is no cure for osteoarthritis. It usually gets worse slowly. But there's a lot you can do to manage the symptoms. What are the symptoms of osteoarthritis? Osteoarthritis affects people in different ways, and not everyone has pain. The most common symptoms are: Pain when you move, which often gets better with rest Stiffness, especially for the first 30 minutes after you get up from resting Swollen joints, especially after using the joint a lot Less movement in the joint than normal A joint that feels loose or unstable What causes osteoarthritis?"
+      },
+      {
+        "title": "Osteoarthritis",
+        "url": "https://medlineplus.gov/osteoarthritis.html",
+        "section": "topic-summary",
+        "text": "Researchers aren't sure what causes osteoarthritis. They think that it could be caused by a combination of factors in the body and the environment. Your chance of developing osteoarthritis increases with age. They also know that some people are more likely to develop it than others. Who is more likely to develop osteoarthritis? Things that make you more likely to develop osteoarthritis include: Aging. Osteoarthritis can happen at any age, but the chance of getting it increases in middle-aged adults and older. After age 50, it is more common in women than in men. Being overweight. Extra weight puts more stress on your joints. Having a past injury or surgery on a joint. This is often the cause of osteoarthritis in younger adults. Doing a lot of activities that overuse the joint. This includes sports with a lot of jumping, twisting, running, or throwing. Having a joint that doesn't line up correctly. A family history of osteoarthritis. Some people inherit genetic changes that increase their chance of developing osteoarthritis. How is osteoarthritis diagnosed? There is no specific test for osteoarthritis."
+      },
+      {
+        "title": "Osteoarthritis",
+        "url": "https://medlineplus.gov/osteoarthritis.html",
+        "section": "topic-summary",
+        "text": "To find out if you have osteoarthritis, your provider: Will ask about your symptoms and medical history Will do a physical exam May use x-rays or other imaging tests to look at your joints May order lab tests to make sure that a different problem isn't causing your symptoms What are the treatments for osteoarthritis? The goal of treating osteoarthritis is to ease your pain, help you move better, and stop it from getting worse."
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016",
+      "F017",
+      "F018",
+      "F019"
+    ],
+    "review_warnings": [
+      "F001: 'Partial rotator cuff tear' had no reference block and was paraphrased.",
+      "F001: 'impingement syndrome' had no reference block and was paraphrased.",
+      "F002: 'Degenerative osteoarthritis' had no reference block and was paraphrased.",
+      "F002: 'acromioclavicular joint' had no reference block and was paraphrased.",
+      "F003: 'rule out slap lesion' had no reference block and was paraphrased.",
+      "F004: 'Partial rotator cuff tear' had no reference block and was paraphrased.",
+      "F004: 'impingement syndrome' had no reference block and was paraphrased.",
+      "F005: 'Degenerative osteoarthritis' had no reference block and was paraphrased.",
+      "F005: 'acromioclavicular joint' had no reference block and was paraphrased.",
+      "F006: 'Arthroscopy' had no reference block and was paraphrased.",
+      "F006: 'arthroscopic rotator cuff debridement' had no reference block and was paraphrased.",
+      "F007: 'Anterior acromioplasty' had no reference block and was paraphrased.",
+      "F008: 'Mumford procedure' had no reference block and was paraphrased.",
+      "F010: 'refractory' had no reference block and was paraphrased.",
+      "F010: 'conservative outpatient therapy' had no reference block and was paraphrased.",
+      "F011: 'AC joint' had no reference block and was paraphrased.",
+      "F012: 'partial rotator cuff tear' had no reference block and was paraphrased.",
+      "F012: 'supraspinatus insertion' had no reference block and was paraphrased.",
+      "F013: 'glenohumeral joint' had no reference block and was paraphrased.",
+      "F013: 'long head of the biceps' had no reference block and was paraphrased.",
+      "F013: 'labrum' had no reference block and was paraphrased.",
+      "F014: 'synovitis' had no reference block and was paraphrased.",
+      "F015: 'Degenerative changes' had no reference block and was paraphrased.",
+      "F015: 'distal clavicle' had no reference block and was paraphrased.",
+      "F016: 'systolics' had no reference block and was paraphrased.",
+      "F017: 'CA ligament' had no reference block and was paraphrased.",
+      "F017: 'resected' had no reference block and was paraphrased.",
+      "F018: 'Pain buster catheter' had no reference block and was paraphrased.",
+      "F018: 'AC capsule' had no reference block and was paraphrased.",
+      "F018: 'deltoid' had no reference block and was paraphrased.",
+      "F019: '0.25% Marcaine' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "Partial rotator cuff tear with impingement syndrome. Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder. There is a possible rule out slap lesion. Partial rotator cuff tear with impingement syndrome. Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder. Arthroscopy with arthroscopic rotator cuff debridement. Anterior acromioplasty. Mumford procedure left shoulder. He had increasing pain in his left shoulder for a number of months prior to surgical intervention. He was refractory to conservative outpatient therapy. He had an injection of his AC joint, which removed symptoms but was not long lasting. He had a partial rotator cuff tear on the supraspinatus insertion on the joint side. The glenohumeral joint, the long head of the biceps, and the labrum had increased synovitis. Degenerative changes were noted upon observation of the distal clavicle. His systolics ranged anywhere from 165 or 170 up to 200. The CA ligament had been previously resected. A Pain buster catheter was placed deep to closure of the AC capsule and then to the deltoid. 0.25% Marcaine was flooded into the joint prior to the skin closure.",
+  "refiner": [
+    {
+      "changes": [
+        {
+          "problem_id": "C13",
+          "old_text": "The glenohumeral joint, the long head of the biceps, and the labrum had increased synovitis.",
+          "new_text": "The glenohumeral joint, the long head of the biceps, and the labrum were intact, while subacromially the patient had increased synovitis."
+        }
+      ],
+      "unresolved": [
+        "C2",
+        "C5"
+      ],
+      "text": "Partial rotator cuff tear with impingement syndrome. Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder. There is a possible rule out slap lesion. Partial rotator cuff tear with impingement syndrome. Degenerative osteoarthritis, sometimes called OA, is a type of arthritis that only affects the joints of the acromioclavicular joint, left shoulder. Arthroscopy with arthroscopic rotator cuff debridement. Anterior acromioplasty. Mumford procedure left shoulder. He had increasing pain in his left shoulder for a number of months prior to surgical intervention. He was refractory to conservative outpatient therapy. He had an injection of his AC joint, which removed symptoms but was not long lasting. He had a partial rotator cuff tear on the supraspinatus insertion on the joint side. The glenohumeral joint, the long head of the biceps, and the labrum were intact, while subacromially the patient had increased synovitis. Degenerative changes were noted upon observation of the distal clavicle. His systolics ranged anywhere from 165 or 170 up to 200. The CA ligament had been previously resected. A Pain buster catheter was placed deep to closure of the AC capsule and then to the deltoid. 0.25% Marcaine was flooded into the joint prior to the skin closure."
+    }
+  ],
+  "done": true
+}

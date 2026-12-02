@@ -1,432 +1,734 @@
 [
   {
-    "id": "134|M3|4|24997032",
+    "id": "145|M24|2|27085692",
+    "question_id": "145",
+    "question": "What are the side effects of opdivo treatment for melanoma?",
+    "sentence": "These include immune-related adverse events such as myasthenia gravis, hepatitis, pneumonitis, and acute renal failure.",
+    "pmid": "27085692",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "These include immune-related adverse events such as myasthenia gravis, hepatitis, pneumonitis, and acute renal failure.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "151|M18|1|20523842",
+    "question_id": "151",
+    "question": "what has turned my skin gray and scaly?",
+    "sentence": "The skin changes could be due to various conditions, including ashy dermatosis, argyria, hypothyroidism, or exogenous causes such as contact with certain plants, occupational agents, trauma, or infection.",
+    "pmid": "20523842",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The skin changes could be due to various conditions, including ashy dermatosis",
+        "label": "supported",
+        "evidence": "Ashy dermatosis, also known as erythema dyschromicum perstans, is a peculiar, slowly progressive, idiopathic dermal melanosis.",
+        "severity": "minor"
+      },
+      {
+        "claim": "The skin changes could be due to argyria",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "major"
+      },
+      {
+        "claim": "The skin changes could be due to hypothyroidism",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "major"
+      },
+      {
+        "claim": "The skin changes could be due to exogenous causes such as contact with certain plants, occupational agents, trauma, or infection",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "133|M4|3|24858999",
+    "question_id": "133",
+    "question": "What are the short and long term effects of surgery and its complexity for women with ovarian cyst?",
+    "sentence": "Long-term effects can include a higher risk of infertility, as well as a lower success rate for in vitro fertilization (IVF) and intracytoplasmic sperm injection (ICSI) treatments.",
+    "pmid": "24858999",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Long-term effects can include a higher risk of infertility",
+        "label": "supported",
+        "evidence": "It is particularly important to monitor ovarian reserve long-term for patients who wish to conceive in the future and to suggest a variety of infertility treatments appropriate for their ovarian reserve.",
+        "severity": "minor"
+      },
+      {
+        "claim": "as well as a lower success rate for in vitro fertilization (IVF) and intracytoplasmic sperm injection (ICSI) treatments.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "121|M24|6|30764034",
+    "question_id": "121",
+    "question": "how can i lower my cortisol level?",
+    "sentence": "Critical illness-related corticosteroid insufficiency involves insufficient circulating cortisol and impaired cellular utilization of cortisol, highlighting the need for careful monitoring in critically ill patients.",
+    "pmid": "30764034",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Critical illness-related corticosteroid insufficiency involves insufficient circulating cortisol and impaired cellular utilization of cortisol",
+        "label": "supported",
+        "evidence": "Patients with critical illness-related corticosteroid insufficiency not only have insufficient circulating cortisol but also have impaired cellular utilization of cortisol.",
+        "severity": "minor"
+      },
+      {
+        "claim": "highlighting the need for careful monitoring in critically ill patients",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "154|M26|3|23149383",
+    "question_id": "154",
+    "question": "how to breathe when you are short of breath?",
+    "sentence": "This method has been shown to enhance exercise capacity and provide subjective relief from breathlessness in patients with chronic obstructive pulmonary disease (COPD).",
+    "pmid": "23149383",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "This method has been shown to enhance exercise capacity in patients with chronic obstructive pulmonary disease (COPD)",
+        "label": "supported",
+        "evidence": "Volitional pursed lips breathing in patients with stable chronic obstructive pulmonary disease improves exercise capacity.",
+        "severity": "minor"
+      },
+      {
+        "claim": "This method provides subjective relief from breathlessness in patients with chronic obstructive pulmonary disease (COPD)",
+        "label": "distorted",
+        "evidence": "There was no difference in VAS scores.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "134|M14|3|28617710",
     "question_id": "134",
-    "sentence": "The exact cause is unknown, but it is believed to be related to a combination of factors, including genetic predisposition, sensomotoric dysfunction, altered enteric inflammation, and immune activation, as well as disturbance of the brain-gut interaction.",
-    "pmid": "24997032",
+    "question": "what are the symptoms and treatments for ibs?",
+    "sentence": "Treatment options for IBS typically start with lifestyle and dietary changes, particularly the low-FODMAP diet, which has been shown to alleviate symptoms.",
+    "pmid": "28617710",
     "human": "supported",
     "split": "dev",
     "verifier": "not_supported",
     "claims": [
       {
-        "claim": "The exact cause is unknown, but it is believed to be related to a combination of factors, including genetic predisposition, sensomotoric dysfunction, altered enteric inflammation, and immune activation, as well as disturbance of the brain-gut interaction.",
+        "claim": "Treatment options for IBS typically start with lifestyle and dietary changes, particularly the low-FODMAP diet",
+        "label": "supported",
+        "evidence": "The low FODMAP diet is now recognized as first-line therapy for treatment of irritable bowel syndrome",
+        "severity": "minor"
+      },
+      {
+        "claim": "the low-FODMAP diet has been shown to alleviate symptoms.",
         "label": "unsupported",
-        "evidence": "Not mentioned in the original source.",
-        "severity": "major"
+        "evidence": "alleviating or minimize symptoms",
+        "severity": "minor"
       }
     ]
   },
   {
-    "id": "154|M24|8|25607119",
+    "id": "145|M1|4|37700996",
+    "question_id": "145",
+    "question": "What are the side effects of opdivo treatment for melanoma?",
+    "sentence": "Immune-related adverse events (irAEs) can also occur, affecting various organs, including the skin, gastrointestinal tract, liver, endocrine system, and other organ systems.",
+    "pmid": "37700996",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Immune-related adverse events (irAEs) can also occur, affecting various organs, including the skin, gastrointestinal tract, liver, endocrine system, and other organ systems.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "122|M11|2|37449521",
+    "question_id": "122",
+    "question": "what is a t wave abnormality?",
+    "sentence": "The T wave represents the repolarization of the ventricles, and abnormalities in this wave can indicate various heart conditions, such as myocardial infarction, coronary artery disease, or other cardiac problems.",
+    "pmid": "37449521",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The T wave represents the repolarization of the ventricles",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      },
+      {
+        "claim": "abnormalities in this wave can indicate various heart conditions, such as myocardial infarction, coronary artery disease, or other cardiac problems",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "134|M20|6|21616041",
+    "question_id": "134",
+    "question": "what are the symptoms and treatments for ibs?",
+    "sentence": "A stepwise management approach is often advocated, starting with general management principles and progressing to pharmacotherapy and combination therapies as needed.",
+    "pmid": "21616041",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "A stepwise management approach is often advocated, starting with general management principles and progressing to pharmacotherapy and combination therapies as needed.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "154|M13|3|37653574",
     "question_id": "154",
-    "sentence": "Overall, incorporating these breathing exercises can provide significant symptomatic relief and improve respiratory function.",
-    "pmid": "25607119",
-    "human": "supported",
-    "split": "dev",
-    "verifier": "contradicted",
-    "claims": [
-      {
-        "claim": "Overall, incorporating these breathing exercises can provide significant symptomatic relief and improve respiratory function.",
-        "label": "distorted",
-        "evidence": "Studies have demonstrated that SK can play an important role in promoting a healthy lifestyle by improving immunity, antioxidant status, hormonal status, and brain functioning.",
-        "severity": "major"
-      }
-    ]
-  },
-  {
-    "id": "133|M3|4|37900072",
-    "question_id": "133",
-    "sentence": "However, the impact of surgery on fertility can be minimized by selecting the appropriate surgery for the patient, careful tissue handling, limited use of electrosurgery, and employing microsurgical techniques with advanced laparoscopic or robotic surgery, which can simplify complex minimally invasive fertility-sparing procedures.",
-    "pmid": "37900072",
+    "question": "how to breathe when you are short of breath?",
+    "sentence": "Diaphragmatic breathing and pursed-lip breathing are commonly used techniques.",
+    "pmid": "37653574",
     "human": "supported",
     "split": "dev",
     "verifier": "not_supported",
     "claims": [
       {
-        "claim": "However, the impact of surgery on fertility can be minimized by selecting the appropriate surgery for the patient, careful tissue handling, limited use of electrosurgery, and employing microsurgical techniques with advanced laparoscopic or robotic surgery, which can simplify complex minimally invasive fertility-sparing procedures.",
+        "claim": "Diaphragmatic breathing and pursed-lip breathing are commonly used techniques.",
         "label": "unsupported",
         "evidence": "Not mentioned in the original source.",
-        "severity": "major"
-      }
-    ]
-  },
-  {
-    "id": "123|M6|5|18435798",
-    "question_id": "123",
-    "sentence": "Molecular analysis of FBN1 is essential for confirming the diagnosis and guiding clinical management.",
-    "pmid": "18435798",
-    "human": "supported",
-    "split": "dev",
-    "verifier": "not_supported",
-    "claims": [
-      {
-        "claim": "Molecular analysis of FBN1 is essential for confirming the diagnosis and guiding clinical management.",
-        "label": "background",
-        "evidence": "",
         "severity": "minor"
       }
     ]
   },
   {
-    "id": "120|M18|2|32007456",
-    "question_id": "120",
-    "sentence": "It can also be a symptom of a more serious underlying condition such as multiple sclerosis, malignancy, stroke, cervical artery dissection, rupture of a normal spleen, or other conditions that can cause cough-induced complications affecting various systems of the body.",
-    "pmid": "32007456",
-    "human": "supported",
-    "split": "dev",
-    "verifier": "contradicted",
-    "claims": [
-      {
-        "claim": "It can also be a symptom of a more serious underlying condition such as multiple sclerosis, malignancy, stroke, cervical artery dissection, rupture of a normal spleen, or other conditions that can cause cough-induced complications affecting various systems of the body.",
-        "label": "distorted",
-        "evidence": "Other seemingly benign entities may mask a serious underlying pathology (eg, cough headache, cough syncope).",
-        "severity": "major"
-      }
-    ]
-  },
-  {
-    "id": "143|M6|3|26098083",
-    "question_id": "143",
-    "sentence": "Rehabilitation tailored to disease stages, such as aerobic and resistance exercises in early stages and task-specific training in middle stages, can mitigate symptom severity and improve functional status.",
-    "pmid": "26098083",
-    "human": "supported",
-    "split": "dev",
-    "verifier": "not_supported",
-    "claims": [
-      {
-        "claim": "Rehabilitation tailored to disease stages, such as aerobic and resistance exercises in early stages and task-specific training in middle stages, can mitigate symptom severity and improve functional status.",
-        "label": "unsupported",
-        "evidence": "",
-        "severity": "major"
-      }
-    ]
-  },
-  {
-    "id": "136|M24|8|20003341",
-    "question_id": "136",
-    "sentence": "Cetylated fatty acid cream with menthol and transcutaneous electrical nerve stimulation can alleviate pain in conditions like tennis elbow.",
-    "pmid": "20003341",
-    "human": "supported",
-    "split": "dev",
-    "verifier": "not_supported",
-    "claims": [
-      {
-        "claim": "Cetylated fatty acid cream with menthol and transcutaneous electrical nerve stimulation can alleviate pain in conditions like tennis elbow.",
-        "label": "unsupported",
-        "evidence": "Not mentioned in the original source.",
-        "severity": "major"
-      }
-    ]
-  },
-  {
-    "id": "120|M7|1|24799517",
-    "question_id": "120",
-    "sentence": "Left-sided facial numbness can be caused by various conditions, including viral infections like varicella-zoster virus reactivation, which can lead to facial pain, swelling, and rash.",
-    "pmid": "24799517",
-    "human": "supported",
-    "split": "dev",
-    "verifier": "contradicted",
-    "claims": [
-      {
-        "claim": "Left-sided facial numbness can be caused by various conditions, including viral infections like varicella-zoster virus reactivation, which can lead to facial pain, swelling, and rash.",
-        "label": "distorted",
-        "evidence": "A 57-year-old man developed 3 days of left facial pain and swelling with left-sided hearing loss followed by a painful, unilateral, erythematous, and vesicular rash...",
-        "severity": "major"
-      }
-    ]
-  },
-  {
-    "id": "116|M1|5|28126502",
-    "question_id": "116",
-    "sentence": "Furthermore, alternative treatments such as hypoglossal nerve stimulation, body positioning, and oxygen treatment may also be effective.",
-    "pmid": "28126502",
-    "human": "supported",
-    "split": "dev",
-    "verifier": "contradicted",
-    "claims": [
-      {
-        "claim": "Furthermore, alternative treatments such as hypoglossal nerve stimulation, body positioning, and oxygen treatment may also be effective.",
-        "label": "distorted",
-        "evidence": "Electrical stimulation of the hypoglossal nerve is a promising treatment approach for moderate to severe OSAHS. Avoiding the supine position during sleep and reducing the overnight rostral fluid shift from the legs to the neck can also achieve a partial improvement of sleep-disordered breathing.",
-        "severity": "major"
-      }
-    ]
-  },
-  {
-    "id": "154|M11|4|27220949",
+    "id": "154|M16|1|22319896",
     "question_id": "154",
-    "sentence": "The article does not provide a specific breathing technique to help slow down breathing and make it more relaxed.",
-    "pmid": "27220949",
-    "human": "contradicted",
-    "split": "dev",
-    "verifier": "supported",
-    "claims": [
-      {
-        "claim": "The article does not provide a specific breathing technique to help slow down breathing and make it more relaxed.",
-        "label": "supported",
-        "evidence": "They described six main strategies for coping with episodes of breathlessness: reduction of physical exertion, cognitive and psychological strategies, breathing techniques and positions, air and oxygen, drugs and medical devices, and environmental and other strategies.",
-        "severity": "minor"
-      }
-    ]
-  },
-  {
-    "id": "131|M26|6|16303295",
-    "question_id": "131",
-    "sentence": "While formoterol is generally well-tolerated, its safety profile necessitates careful monitoring, especially at higher doses or in vulnerable populations.",
-    "pmid": "16303295",
-    "human": "contradicted",
+    "question": "how to breathe when you are short of breath?",
+    "sentence": "When experiencing shortness of breath, individuals can try slow, deep breathing techniques to alleviate symptoms.",
+    "pmid": "22319896",
+    "human": "supported",
     "split": "dev",
     "verifier": "not_supported",
     "claims": [
       {
-        "claim": "While formoterol is generally well-tolerated, its safety profile necessitates careful monitoring, especially at higher doses or in vulnerable populations.",
-        "label": "background",
+        "claim": "When experiencing shortness of breath, individuals can try slow, deep breathing techniques to alleviate symptoms.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "148|M24|3|22460356",
+    "question_id": "148",
+    "question": "why do i bruise so easily?",
+    "sentence": "Connective tissue disorders, including Ehlers-Danlos Syndrome and benign hypermobility syndromes, are known causes.",
+    "pmid": "22460356",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Connective tissue disorders, including Ehlers-Danlos Syndrome and benign hypermobility syndromes, are known causes.",
+        "label": "unsupported",
         "evidence": "",
         "severity": "minor"
       }
     ]
   },
   {
-    "id": "129|M18|3|34854616",
-    "question_id": "129",
-    "sentence": "Stopping metoprolol abruptly is not particularly associated with emergent bradycardia.",
-    "pmid": "34854616",
-    "human": "contradicted",
+    "id": "134|M24|6|16836950",
+    "question_id": "134",
+    "question": "what are the symptoms and treatments for ibs?",
+    "sentence": "Antispasmodics and peppermint oil can relieve general IBS pain.",
+    "pmid": "16836950",
+    "human": "supported",
     "split": "dev",
-    "verifier": "supported",
+    "verifier": "contradicted",
     "claims": [
       {
-        "claim": "Stopping metoprolol abruptly is not particularly associated with emergent bradycardia.",
+        "claim": "Antispasmodics and peppermint oil can relieve general IBS pain.",
+        "label": "distorted",
+        "evidence": "Dicyclomine and hyoscyamine, the two myorelaxants available in the United States, have not been proven effective in reducing abdominal pain in patients with IBS. The efficacy of peppermint oil is debated, but methodological problems with existing studies preclude definitive judgment.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "122|M24|6|26523363",
+    "question_id": "122",
+    "question": "what is a t wave abnormality?",
+    "sentence": "They predict future cardiovascular events and cardiovascular mortality, with NSSTTAs being independent risk markers for cardiovascular disease, increased cardiovascular mortality, all-cause mortality, and stroke risk.",
+    "pmid": "26523363",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "They predict future cardiovascular events and cardiovascular mortality",
         "label": "supported",
-        "evidence": "Stopping metoprolol abruptly is not particularly associated with emergent bradycardia.",
+        "evidence": "Isolated negative T waves in the general population is a powerful predicting factor of cardiac mortality and coronary heart disease.",
+        "severity": "minor"
+      },
+      {
+        "claim": "NSSTTAs being independent risk markers for cardiovascular disease, increased cardiovascular mortality, all-cause mortality, and stroke risk",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "134|M4|4|33651094",
+    "question_id": "134",
+    "question": "what are the symptoms and treatments for ibs?",
+    "sentence": "Treatment options are varied and often focused on symptom relief, including lifestyle modifications, dietary changes, fiber supplements, antispasmodics, antidiarrheals, laxatives, and probiotics.",
+    "pmid": "33651094",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Treatment options are varied and often focused on symptom relief, including lifestyle modifications, dietary changes, fiber supplements, antispasmodics, antidiarrheals, laxatives, and probiotics.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "149|M6|3|28120083",
+    "question_id": "149",
+    "question": "what is the best test to rule out a lumbar disc herniation?",
+    "sentence": "Magnetic Resonance Imaging (MRI) remains the gold standard for confirming lumbar disc herniation due to its high sensitivity and specificity, providing detailed anatomical information that physical tests alone cannot offer.",
+    "pmid": "28120083",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Magnetic Resonance Imaging (MRI) remains the gold standard for confirming lumbar disc herniation due to its high sensitivity and specificity, providing detailed anatomical information that physical tests alone cannot offer.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "148|M17|4|24426369",
+    "question_id": "148",
+    "question": "why do i bruise so easily?",
+    "sentence": "Other conditions that can cause easy bruising include acquired factor VIII inhibitor, a rare condition that can cause bleeding and bruising due to a deficiency of factor VIII.",
+    "pmid": "24426369",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Other conditions that can cause easy bruising include acquired factor VIII inhibitor",
+        "label": "supported",
+        "evidence": "Acquired factor VIII inhibitor is a very rare cause of easy bruisability",
+        "severity": "minor"
+      },
+      {
+        "claim": "acquired factor VIII inhibitor is a rare condition that can cause bleeding and bruising due to a deficiency of factor VIII",
+        "label": "distorted",
+        "evidence": "Acquired factor VIII inhibitor is a very rare cause of easy bruisability, muscular hematomas, and subsequent anemia in the elderly patient population.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "151|M21|5|21276385",
+    "question_id": "151",
+    "question": "what has turned my skin gray and scaly?",
+    "sentence": "Other possible causes include nutritional deficiencies, such as pellagra, or paraneoplastic syndromes.",
+    "pmid": "21276385",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Other possible causes include nutritional deficiencies, such as pellagra",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "or paraneoplastic syndromes",
+        "label": "supported",
+        "evidence": "Acquired ichthyosis starts later in life and can also be a paraneoplastic presentation.",
         "severity": "minor"
       }
     ]
   },
   {
-    "id": "130|M16|5|36279177",
-    "question_id": "130",
-    "sentence": "Furthermore, oxidative stress has been linked to insulin resistance, a common feature of PCOS, and may contribute to the development of cardiovascular disease and other metabolic complications.",
-    "pmid": "36279177",
-    "human": "contradicted",
+    "id": "121|M17|5|32204833",
+    "question_id": "121",
+    "question": "how can i lower my cortisol level?",
+    "sentence": "Exercise, particularly physical activity, has also been shown to reduce cortisol levels, with a study finding that 12 weeks of exercise reduced salivary morning cortisol levels in patients with depression.",
+    "pmid": "32204833",
+    "human": "supported",
     "split": "dev",
-    "verifier": "supported",
+    "verifier": "not_supported",
     "claims": [
       {
-        "claim": "Furthermore, oxidative stress has been linked to insulin resistance, a common feature of PCOS, and may contribute to the development of cardiovascular disease and other metabolic complications.",
+        "claim": "Exercise, particularly physical activity, has also been shown to reduce cortisol levels",
         "label": "supported",
-        "evidence": "This review focuses on characteristic markers of OS in PCOS and the relationship between OS and PCOS related to insulin resistance (IR), hyperandrogenemia, obesity, chronic inflammation, cardiovascular diseases, and cancer.",
+        "evidence": "Activities such as focusing on positive characteristics, art/music therapies, mindfulness, yoga and engaging with nature and/or physical activity have been shown to reduce stress and enhance well-being. It is thought that patterns of cortisol secretion, which are regulated by the brain, are a key mediator of stress-disease",
         "severity": "minor"
+      },
+      {
+        "claim": "with a study finding that 12 weeks of exercise reduced salivary morning cortisol levels in patients with depression.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
       }
     ]
   },
   {
-    "id": "127|M23|2|16143811",
+    "id": "127|M21|5|18535928",
     "question_id": "127",
-    "sentence": "However, there has been no significant breakthrough in these two forms of therapy.",
-    "pmid": "16143811",
-    "human": "contradicted",
-    "split": "dev",
-    "verifier": "supported",
-    "claims": [
-      {
-        "claim": "However, there has been no significant breakthrough in these two forms of therapy.",
-        "label": "supported",
-        "evidence": "there has been no significant breakthrough in these two forms of therapy.",
-        "severity": "minor"
-      }
-    ]
-  },
-  {
-    "id": "142|M20|1|30052747",
-    "question_id": "142",
-    "sentence": "Nonsteroidal anti-inflammatory drugs (NSAIDs), steroids, phenylpropanolamines, some antidepressants, and sibutramine can often be avoided, as they raise blood pressure in a significant proportion of those who take them.",
-    "pmid": "30052747",
-    "human": "contradicted",
+    "question": "what effects does gene therapy have on an organism?",
+    "sentence": "However, gene therapy is still a relatively new and developing field, and there are many challenges and risks associated with it, including the potential for adverse reactions, unintended consequences, and the need for careful regulation and oversight.",
+    "pmid": "18535928",
+    "human": "supported",
     "split": "dev",
     "verifier": "not_supported",
     "claims": [
       {
-        "claim": "Nonsteroidal anti-inflammatory drugs (NSAIDs), steroids, phenylpropanolamines, some antidepressants, and sibutramine can often be avoided, as they raise blood pressure in a significant proportion of those who take them.",
-        "label": "background",
+        "claim": "gene therapy is still a relatively new and developing field",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      },
+      {
+        "claim": "there are many challenges and risks associated with it, including the potential for adverse reactions, unintended consequences, and the need for careful regulation and oversight",
+        "label": "unsupported",
         "evidence": "",
         "severity": "minor"
       }
     ]
   },
   {
-    "id": "125|M7|1|31555556",
-    "question_id": "125",
-    "sentence": "Tamsulosin is primarily used to treat lower urinary tract symptoms (LUTS) associated with benign prostatic hyperplasia (BPH) as it is the most popular uroselective alpha adrenoceptor antagonist for this condition.",
-    "pmid": "31555556",
-    "human": "contradicted",
-    "split": "dev",
-    "verifier": "supported",
-    "claims": [
-      {
-        "claim": "Tamsulosin is primarily used to treat lower urinary tract symptoms (LUTS) associated with benign prostatic hyperplasia (BPH) as it is the most popular uroselective alpha adrenoceptor antagonist for this condition.",
-        "label": "supported",
-        "evidence": "Tamsulosin remains the single most popular uroselective alpha adrenoceptor antagonist approved for the treatment of lower urinary tract symptoms (LUTS) attributable to benign prostatic hyperplasia (BPH).",
-        "severity": "minor"
-      }
-    ]
-  },
-  {
-    "id": "131|M18|3|16892777",
-    "question_id": "131",
-    "sentence": "Actually the text does not mention that the side effects are not significant.",
-    "pmid": "16892777",
-    "human": "contradicted",
-    "split": "dev",
-    "verifier": "supported",
-    "claims": [
-      {
-        "claim": "Actually the text does not mention that the side effects are not significant.",
-        "label": "supported",
-        "evidence": "Clinical data also demonstrate that formoterol is safe and well tolerated even in high doses, with an adverse event profile similar to that of SABAs.",
-        "severity": "minor"
-      }
-    ]
-  },
-  {
-    "id": "142|M24|8|32918434",
-    "question_id": "142",
-    "sentence": "Rifampin interacts with antihypertensive drugs, potentially altering their effectiveness.",
-    "pmid": "32918434",
-    "human": "contradicted",
-    "split": "dev",
-    "verifier": "supported",
-    "claims": [
-      {
-        "claim": "Rifampin interacts with antihypertensive drugs, potentially altering their effectiveness.",
-        "label": "supported",
-        "evidence": "We postulate that rifampicin has attenuated the therapeutic effect of amlodipine via potent induction of hepatic CYP3A4",
-        "severity": "minor"
-      }
-    ]
-  },
-  {
-    "id": "131|M7|1|23744625",
-    "question_id": "131",
-    "sentence": "The side effects of using formoterol include an increased number of asthma-related events in children, although this finding was not statistically significant.",
-    "pmid": "23744625",
-    "human": "contradicted",
-    "split": "dev",
-    "verifier": "supported",
-    "claims": [
-      {
-        "claim": "The side effects of using formoterol include an increased number of asthma-related events in children, although this finding was not statistically significant.",
-        "label": "supported",
-        "evidence": "Although a greater number of asthma-related events were reported in children receiving regular formoterol, this finding was not statistically significant (Peto OR 1.49, 95% CI 0.48 to 4.61, low-quality evidence).",
-        "severity": "minor"
-      }
-    ]
-  },
-  {
-    "id": "142|M21|1|25618128",
-    "question_id": "142",
-    "sentence": "Nonsteroidal anti-inflammatory drugs (NSAIDs), steroids, oestroprogestinic agents, immunosuppressants, erythropoietin, inhibitors of angiogenesis, anti-HIV agents, and some high-density lipoprotein-raising agents can cause hypertension and/or blunt the effect of antihypertensive treatment.",
-    "pmid": "25618128",
-    "human": "contradicted",
+    "id": "127|M26|3|15827576",
+    "question_id": "127",
+    "question": "what effects does gene therapy have on an organism?",
+    "sentence": "However, gene therapy can also pose risks, including immune reactions, insertional mutagenesis, and oncogenicity, as seen in some SCID patients who developed leukemia.",
+    "pmid": "15827576",
+    "human": "supported",
     "split": "dev",
     "verifier": "not_supported",
     "claims": [
       {
-        "claim": "Nonsteroidal anti-inflammatory drugs (NSAIDs), steroids, oestroprogestinic agents, immunosuppressants, erythropoietin, inhibitors of angiogenesis, anti-HIV agents, and some high-density lipoprotein-raising agents can cause hypertension and/or blunt the effect of antihypertensive treatment.",
-        "label": "background",
-        "evidence": "",
-        "severity": "minor"
+        "claim": "However, gene therapy can also pose risks, including immune reactions, insertional mutagenesis, and oncogenicity, as seen in some SCID patients who developed leukemia.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
       }
     ]
   },
   {
-    "id": "142|M20|1|30052747",
-    "question_id": "142",
-    "sentence": "Nonsteroidal anti-inflammatory drugs (NSAIDs), steroids, phenylpropanolamines, some antidepressants, and sibutramine can often be avoided, as they raise blood pressure in a significant proportion of those who take them.",
-    "pmid": "30052747",
-    "human": "contradicted",
-    "split": "dev",
-    "verifier": "not_supported",
-    "claims": [
-      {
-        "claim": "Nonsteroidal anti-inflammatory drugs (NSAIDs), steroids, phenylpropanolamines, some antidepressants, and sibutramine can often be avoided, as they raise blood pressure in a significant proportion of those who take them.",
-        "label": "background",
-        "evidence": "",
-        "severity": "minor"
-      }
-    ]
-  },
-  {
-    "id": "131|M7|1|23744625",
-    "question_id": "131",
-    "sentence": "The side effects of using formoterol include an increased number of asthma-related events in children, although this finding was not statistically significant.",
-    "pmid": "23744625",
-    "human": "contradicted",
-    "split": "dev",
-    "verifier": "supported",
-    "claims": [
-      {
-        "claim": "The side effects of using formoterol include an increased number of asthma-related events in children, although this finding was not statistically significant.",
-        "label": "supported",
-        "evidence": "Although a greater number of asthma-related events were reported in children receiving regular formoterol, this finding was not statistically significant (Peto OR 1.49, 95% CI 0.48 to 4.61, low-quality evidence).",
-        "severity": "minor"
-      }
-    ]
-  },
-  {
-    "id": "133|M16|5|26213861",
-    "question_id": "133",
-    "sentence": "The complexity of the surgery, including the use of advanced techniques such as single-port access laparoscopy, may also impact ovarian reserve.",
-    "pmid": "26213861",
-    "human": "contradicted",
-    "split": "dev",
-    "verifier": "supported",
-    "claims": [
-      {
-        "claim": "The complexity of the surgery, including the use of advanced techniques such as single-port access laparoscopy, may also impact ovarian reserve.",
-        "label": "supported",
-        "evidence": "Surgical technique of endometrioma excision impacts on the ovarian reserve. Single-port access laparoscopy versus multiport access laparoscopy: a case control study.",
-        "severity": "minor"
-      }
-    ]
-  },
-  {
-    "id": "154|M8|6|16281658",
+    "id": "154|M17|1|17667021",
     "question_id": "154",
-    "sentence": "Controlled breathing techniques, including PLB and DB, are often included in rehabilitation programs for COPD patients.",
-    "pmid": "16281658",
-    "human": "contradicted",
+    "question": "how to breathe when you are short of breath?",
+    "sentence": "To manage shortness of breath, try breathing techniques such as pursed-lips breathing, diaphragmatic breathing, and box breathing.",
+    "pmid": "17667021",
+    "human": "supported",
     "split": "dev",
-    "verifier": "supported",
+    "verifier": "not_supported",
     "claims": [
       {
-        "claim": "Controlled breathing techniques, including PLB and DB, are often included in rehabilitation programs for COPD patients.",
+        "claim": "To manage shortness of breath, try breathing techniques such as pursed-lips breathing",
         "label": "supported",
-        "evidence": "Breathing techniques are included in the rehabilitation program of patients with chronic obstructive pulmonary disease (COPD).",
+        "evidence": "Pursed-lips breathing provided sustained improvement in exertional dyspnea and physical function.",
+        "severity": "minor"
+      },
+      {
+        "claim": "diaphragmatic breathing",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "box breathing",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
         "severity": "minor"
       }
     ]
   },
   {
-    "id": "130|M26|1|23303572",
-    "question_id": "130",
-    "sentence": "Polycystic ovary syndrome (PCOS) is strongly linked to oxidative stress (OS), with numerous studies indicating elevated levels of oxidative biomarkers in affected women.",
-    "pmid": "23303572",
+    "id": "125|M24|7|28721281",
+    "question_id": "125",
+    "question": "what is tamsulosin used for?",
+    "sentence": "Overall, tamsulosin plays a significant role in both BPH management and the treatment of distal ureteral stones.",
+    "pmid": "28721281",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Tamsulosin plays a significant role in BPH management.",
+        "label": "supported",
+        "evidence": "Currently alpha1-adrenoceptor blockers (AB) are widely used as first-line therapy to improve lower urinary tract symptoms (LUTS) associated with benign prostatic hyperplasia (BPH). We compared the efficacy and safety profile of tamsulosin, alfuzosin and silodosin in LUTS due to BPH.",
+        "severity": "minor"
+      },
+      {
+        "claim": "Tamsulosin plays a significant role in the treatment of distal ureteral stones.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "151|M10|4|26838584",
+    "question_id": "151",
+    "question": "what has turned my skin gray and scaly?",
+    "sentence": "The specific gray-sallow tone you mentioned has been observed in cases where individuals exhibit symptoms like bloating, although no thyroid issues were present.",
+    "pmid": "26838584",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "The specific gray-sallow tone you mentioned has been observed in cases where individuals exhibit symptoms like bloating, although no thyroid issues were present.",
+        "label": "distorted",
+        "evidence": "She had dry, gray-sallow skin and bloated abdomen... Antibodies to thyroglobulin and thyroid peroxidase were positive, suggesting Hashimoto's thyroiditis.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "123|M7|2|15598221",
+    "question_id": "123",
+    "question": "what is fbn1 mutation?",
+    "sentence": "The R2726W mutation is one specific example that has been linked to isolated skeletal features and high stature in individuals with Marfan syndrome.",
+    "pmid": "15598221",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "The R2726W mutation is one specific example that has been linked to isolated skeletal features and high stature in individuals with Marfan syndrome.",
+        "label": "distorted",
+        "evidence": "The R2726W mutation in the fibrillin 1 (FBN1, Marfan syndrome) gene segregates with isolated skeletal features of Marfan syndrome and/or high stature. Here we report a family in which two out of four individuals, an 18-year-old son and his mother, a 41-year-old woman, had the R2726W mutation of FBN1. Both family members carrying the mutation were of average height.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "151|M21|2|31220891",
+    "question_id": "151",
+    "question": "what has turned my skin gray and scaly?",
+    "sentence": "Ashy dermatosis is characterized by gray-colored macules on the trunk, neck, face, and upper extremities, while argyria is a blue-gray pigmentation caused by prolonged silver exposure.",
+    "pmid": "31220891",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Ashy dermatosis is characterized by gray-colored macules on the trunk, neck, face, and upper extremities",
+        "label": "supported",
+        "evidence": "Ashy dermatosis is characterized by asymptomatic, symmetrically-distributed, gray-colored macules located on the trunk, neck, face, and upper extremities.",
+        "severity": "minor"
+      },
+      {
+        "claim": "argyria is a blue-gray pigmentation caused by prolonged silver exposure",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "131|M8|3|22779932",
+    "question_id": "131",
+    "question": "what are side effects of using formoterol?",
+    "sentence": "Less frequent side effects include cough, polyuria, peripheral edema, tachycardia, and dyspepsia.",
+    "pmid": "22779932",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Less frequent side effects include cough, polyuria",
+        "label": "supported",
+        "evidence": "Poliuri and cough were less frequently reported reactions.",
+        "severity": "minor"
+      },
+      {
+        "claim": "peripheral edema",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "tachycardia",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "dyspepsia",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "127|M29|4|21751556",
+    "question_id": "127",
+    "question": "what effects does gene therapy have on an organism?",
+    "sentence": "It has been used to treat various diseases, including infectious diseases such as Kawasaki disease, toxic epidermolysis, Stevens-Johnson syndrome, and infections caused by certain bacteria and viruses.",
+    "pmid": "21751556",
+    "human": "supported",
+    "split": "dev",
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "It has been used to treat various diseases, including infectious diseases such as Kawasaki disease, toxic epidermolysis, Stevens-Johnson syndrome, and infections caused by certain bacteria and viruses.",
+        "label": "distorted",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "121|M17|2|23696104",
+    "question_id": "121",
+    "question": "how can i lower my cortisol level?",
+    "sentence": "These interventions have been shown to reduce cortisol levels in various studies, with mindfulness and meditation being the most effective.",
+    "pmid": "23696104",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "These interventions have been shown to reduce cortisol levels in various studies",
+        "label": "supported",
+        "evidence": "The basal cortisol level decreased significantly in the IBMT but not in relaxation group after 2 and 4 weeks of training.",
+        "severity": "minor"
+      },
+      {
+        "claim": "mindfulness and meditation being the most effective",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "118|M24|5|33662355",
+    "question_id": "118",
+    "question": "how long does a minor cornea injury take to heal without medical attention?",
+    "sentence": "In rabbits, corneal re-epithelialization is observed within 5 days, and tear protein profiles correlate with wound closure in a similar timeframe.",
+    "pmid": "33662355",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "In rabbits, corneal re-epithelialization is observed within 5 days",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "tear protein profiles correlate with wound closure in a similar timeframe",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "133|M6|3|27436368",
+    "question_id": "133",
+    "question": "What are the short and long term effects of surgery and its complexity for women with ovarian cyst?",
+    "sentence": "The choice of hemostatic method during surgery is crucial; bipolar electrocoagulation is associated with greater ovarian reserve damage compared to suturing.",
+    "pmid": "27436368",
     "human": "contradicted",
     "split": "dev",
     "verifier": "supported",
     "claims": [
       {
-        "claim": "Polycystic ovary syndrome (PCOS) is strongly linked to oxidative stress (OS), with numerous studies indicating elevated levels of oxidative biomarkers in affected women.",
+        "claim": "The choice of hemostatic method during surgery is crucial; bipolar electrocoagulation is associated with greater ovarian reserve damage compared to suturing.",
         "label": "supported",
-        "evidence": "Circulating markers of oxidative stress are abnormal in women with PCOS independent of weight excess. This finding suggests that oxidative stress may participate in the pathophysiology of this common disorder.",
+        "evidence": "Bipolar electrocoagulation is more destructive compared with hemostatic suture.",
         "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "149|M15|1|23091677",
+    "question_id": "149",
+    "question": "what is the best test to rule out a lumbar disc herniation?",
+    "sentence": "The best test to rule out a lumbar disc herniation is likely an MRI.",
+    "pmid": "23091677",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The best test to rule out a lumbar disc herniation is likely an MRI.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "121|M4|3|21749556",
+    "question_id": "121",
+    "question": "how can i lower my cortisol level?",
+    "sentence": "Additionally, activities such as focusing on positive characteristics, art/music therapies, and engaging with nature and/or physical activity have been shown to reduce stress and enhance well-being.",
+    "pmid": "21749556",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Additionally, activities such as focusing on positive characteristics, art/music therapies, and engaging with nature and/or physical activity have been shown to reduce stress and enhance well-being.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
       }
     ]
   },
   {
     "id": "119|M30|3|35853985",
     "question_id": "119",
+    "question": "what drug or combination of drugs is most popular for treating stage 4 copd?",
     "sentence": "The snippets mention salmeterol, but do not provide enough information to determine its popularity or effectiveness in stage 4 COPD specifically.",
     "pmid": "35853985",
     "human": "contradicted",
@@ -442,69 +744,505 @@
     ]
   },
   {
-    "id": "142|M11|1|30052747",
-    "question_id": "142",
-    "sentence": "Nonsteroidal anti-inflammatory drugs (NSAIDs), steroids, phenylpropanolamines, some antidepressants, and sibutramine can often be avoided, as they raise blood pressure in a significant proportion of those who take them.",
-    "pmid": "30052747",
+    "id": "149|M20|1|20166095",
+    "question_id": "149",
+    "question": "what is the best test to rule out a lumbar disc herniation?",
+    "sentence": "The best test to rule out a lumbar disc herniation is the Straight Leg Raise (SLR) test, which has a high sensitivity of 0.92 and specificity of 0.28.",
+    "pmid": "20166095",
     "human": "contradicted",
     "split": "dev",
-    "verifier": "not_supported",
+    "verifier": "supported",
     "claims": [
       {
-        "claim": "Nonsteroidal anti-inflammatory drugs (NSAIDs), steroids, phenylpropanolamines, some antidepressants, and sibutramine can often be avoided, as they raise blood pressure in a significant proportion of those who take them.",
-        "label": "background",
-        "evidence": "",
+        "claim": "The best test to rule out a lumbar disc herniation is the Straight Leg Raise (SLR) test",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "the Straight Leg Raise (SLR) test has a high sensitivity of 0.92",
+        "label": "supported",
+        "evidence": "In surgical populations, characterized by a high prevalence of disc herniation (58% to 98%), the SLR showed high sensitivity (pooled estimate 0.92, 95% CI: 0.87 to 0.95)",
+        "severity": "minor"
+      },
+      {
+        "claim": "the Straight Leg Raise (SLR) test has a specificity of 0.28",
+        "label": "supported",
+        "evidence": "with widely varying specificity (0.10 to 1.00, pooled estimate 0.28, 95% CI: 0.18 to 0.40)",
         "severity": "minor"
       }
     ]
   },
   {
-    "id": "131|M4|2|18321744",
+    "id": "131|M18|3|16892777",
     "question_id": "131",
-    "sentence": "High doses of formoterol may cause systemic effects such as decreased plasma potassium, increased serum glucose, and small increases in mean QTc interval.",
-    "pmid": "18321744",
-    "human": "contradicted",
-    "split": "dev",
-    "verifier": "supported",
-    "claims": [
-      {
-        "claim": "High doses of formoterol may cause systemic effects such as decreased plasma potassium, increased serum glucose, and small increases in mean QTc interval.",
-        "label": "supported",
-        "evidence": "Formoterol caused a significantly greater decrease in serum potassium than BDP/formoterol or placebo... For glucose, the mean maximum increase after formoterol treatment was 0.4 mmol/l... high cumulative doses of the HFA modulite beclomethasone dipropionate/formoterol combination inhaler in asthmatic patients",
-        "severity": "minor"
-      }
-    ]
-  },
-  {
-    "id": "142|M11|1|30052747",
-    "question_id": "142",
-    "sentence": "Nonsteroidal anti-inflammatory drugs (NSAIDs), steroids, phenylpropanolamines, some antidepressants, and sibutramine can often be avoided, as they raise blood pressure in a significant proportion of those who take them.",
-    "pmid": "30052747",
+    "question": "what are side effects of using formoterol?",
+    "sentence": "Actually the text does not mention that the side effects are not significant.",
+    "pmid": "16892777",
     "human": "contradicted",
     "split": "dev",
     "verifier": "not_supported",
     "claims": [
       {
-        "claim": "Nonsteroidal anti-inflammatory drugs (NSAIDs), steroids, phenylpropanolamines, some antidepressants, and sibutramine can often be avoided, as they raise blood pressure in a significant proportion of those who take them.",
-        "label": "background",
+        "claim": "The text does not mention that the side effects are not significant.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "133|M9|7|19249702",
+    "question_id": "133",
+    "question": "What are the short and long term effects of surgery and its complexity for women with ovarian cyst?",
+    "sentence": "However, the extent of damage to ovarian reserve can vary depending on the type of cyst and the surgical technique used.",
+    "pmid": "19249702",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "However, the extent of damage to ovarian reserve can vary depending on the type of cyst and the surgical technique used.",
+        "label": "supported",
+        "evidence": "Currently, no definitive data clarify whether the damage to the ovarian reserve, observed in patient with endometrioma, is related to the surgical procedure, to the previous presence of the cyst, or both. Electrosurgial coagulation during hemostasis could play an important role in terms of damage to ovarian stroma and vascularization.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "134|M1|6|20074154",
+    "question_id": "134",
+    "question": "what are the symptoms and treatments for ibs?",
+    "sentence": "A stepwise management approach is often advocated, starting with general management principles and progressing to pharmacotherapy and combination therapies as needed.",
+    "pmid": "20074154",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "A stepwise management approach is often advocated, starting with general management principles and progressing to pharmacotherapy and combination therapies as needed.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "118|M4|1|15259527",
+    "question_id": "118",
+    "question": "how long does a minor cornea injury take to heal without medical attention?",
+    "sentence": "Minor corneal abrasions usually heal within 48 hours without complications or eye damage.",
+    "pmid": "15259527",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Minor corneal abrasions usually heal within 48 hours without complications or eye damage.",
+        "label": "supported",
+        "evidence": "Most corneal abrasions heal in 24 to 72 hours and rarely progress to corneal erosion or infection.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "134|M4|3|34128613",
+    "question_id": "134",
+    "question": "what are the symptoms and treatments for ibs?",
+    "sentence": "Diagnosis is typically made on clinical grounds, using symptom-based criteria such as the Rome criteria, and excluding organic disease.",
+    "pmid": "34128613",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Diagnosis is typically made on clinical grounds, using symptom-based criteria such as the Rome criteria, and excluding organic disease.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "149|M11|2|18391677",
+    "question_id": "149",
+    "question": "what is the best test to rule out a lumbar disc herniation?",
+    "sentence": "However, the Slump test is more sensitive (0.84) than the SLR (0.52) in patients with lumbar disc herniations, but the SLR is a slightly more specific test (0.89) than the Slump test (0.83).",
+    "pmid": "18391677",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The Slump test is more sensitive (0.84) than the SLR (0.52) in patients with lumbar disc herniations.",
+        "label": "supported",
+        "evidence": "The Slump test was found to be more sensitive (0.84) than the SLR (0.52) in the patients with lumbar disc herniations.",
+        "severity": "minor"
+      },
+      {
+        "claim": "The SLR is a slightly more specific test (0.89) than the Slump test (0.83).",
+        "label": "supported",
+        "evidence": "However, the SLR was found to be a slightly more specific test (0.89) than the Slump test (0.83).",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "121|M29|4|25566365",
+    "question_id": "121",
+    "question": "how can i lower my cortisol level?",
+    "sentence": "However, nature engagement, which can cultivate positive states of mind, was not found to be correlated with reduced stress levels in one study.",
+    "pmid": "25566365",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Nature engagement can cultivate positive states of mind.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "minor"
+      },
+      {
+        "claim": "Nature engagement was not found to be correlated with reduced stress levels in one study.",
+        "label": "unsupported",
         "evidence": "",
         "severity": "minor"
       }
     ]
   },
   {
-    "id": "130|M16|1|37337194",
-    "question_id": "130",
-    "sentence": "Polycystic ovary syndrome (PCOS) is indeed linked to oxidative stress, as evidenced by multiple studies.",
-    "pmid": "37337194",
+    "id": "149|M20|2|18391677",
+    "question_id": "149",
+    "question": "what is the best test to rule out a lumbar disc herniation?",
+    "sentence": "However, the Slump test is more sensitive (0.84) than the SLR (0.52) in patients with lumbar disc herniations, but the SLR is a slightly more specific test (0.89) than the Slump test (0.83).",
+    "pmid": "18391677",
     "human": "contradicted",
     "split": "dev",
     "verifier": "supported",
     "claims": [
       {
-        "claim": "Polycystic ovary syndrome (PCOS) is indeed linked to oxidative stress, as evidenced by multiple studies.",
+        "claim": "The Slump test is more sensitive (0.84) than the SLR (0.52) in patients with lumbar disc herniations",
         "label": "supported",
-        "evidence": "Polycystic ovary syndrome (PCOS) is often accompanied by increased oxidative stress levels",
+        "evidence": "The Slump test was found to be more sensitive (0.84) than the SLR (0.52) in the patients with lumbar disc herniations.",
+        "severity": "minor"
+      },
+      {
+        "claim": "the SLR is a slightly more specific test (0.89) than the Slump test (0.83)",
+        "label": "supported",
+        "evidence": "However, the SLR was found to be a slightly more specific test (0.89) than the Slump test (0.83).",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "133|M24|7|29724140",
+    "question_id": "133",
+    "question": "What are the short and long term effects of surgery and its complexity for women with ovarian cyst?",
+    "sentence": "While AMH reduction post-surgery does not significantly affect pregnancy rates, pre-operative assessment of ovarian reserve is useful.",
+    "pmid": "29724140",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "AMH reduction post-surgery does not significantly affect pregnancy rates",
+        "label": "supported",
+        "evidence": "There was no statistically significant difference in AMH serum levels between pregnant and non-pregnant women, neither before nor after surgery. AMH did not appear to have a predictive role on reproductive outcome.",
+        "severity": "minor"
+      },
+      {
+        "claim": "pre-operative assessment of ovarian reserve is useful",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "131|M6|2|16303295",
+    "question_id": "131",
+    "question": "what are side effects of using formoterol?",
+    "sentence": "Common adverse effects include headache, tremor, palpitations, muscle cramps, and hypokalemia.",
+    "pmid": "16303295",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Common adverse effects include headache, tremor, palpitations, and muscle cramps.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "Common adverse effects include hypokalemia.",
+        "label": "supported",
+        "evidence": "Both agents were associated with decreased plasma potassium",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "121|M3|2|24049209",
+    "question_id": "121",
+    "question": "how can i lower my cortisol level?",
+    "sentence": "However, the association of cortisol and mindfulness has yet to be rigorously evaluated, and findings are inconclusive.",
+    "pmid": "24049209",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The association of cortisol and mindfulness has yet to be rigorously evaluated, and findings are inconclusive.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "129|M6|2|16223079",
+    "question_id": "129",
+    "question": "what are side effects for suddenly stopping metoprolol?",
+    "sentence": "Additionally, sudden cessation may precipitate severe psychiatric symptoms such as delirium, with complex visual and auditory hallucinations resolving rapidly upon stopping the drug.",
+    "pmid": "16223079",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "sudden cessation may precipitate severe psychiatric symptoms such as delirium, with complex visual and auditory hallucinations resolving rapidly upon stopping the drug.",
+        "label": "supported",
+        "evidence": "During admission the patient appeared to be suffering from a delirium with complex visual and auditory hallucinations... Revision of medication use led to the stopping of metoprolol... Within 24 hours the delirium had disappeared completely. The relationship between stopping metoprolol and the disappearance of the psychosis appeared to be a causal one",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "121|M29|4|19592515",
+    "question_id": "121",
+    "question": "how can i lower my cortisol level?",
+    "sentence": "However, nature engagement, which can cultivate positive states of mind, was not found to be correlated with reduced stress levels in one study.",
+    "pmid": "19592515",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "nature engagement, which can cultivate positive states of mind, was not found to be correlated with reduced stress levels in one study",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "131|M6|2|15707858",
+    "question_id": "131",
+    "question": "what are side effects of using formoterol?",
+    "sentence": "Common adverse effects include headache, tremor, palpitations, muscle cramps, and hypokalemia.",
+    "pmid": "15707858",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Common adverse effects include headache, tremor, palpitations, muscle cramps, and hypokalemia.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "125|M30|3|20642551",
+    "question_id": "125",
+    "question": "what is tamsulosin used for?",
+    "sentence": "Additionally, tamsulosin has been studied in pediatric patients with bladder issues, indicating its broader application in managing urinary symptoms.",
+    "pmid": "20642551",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "tamsulosin has been studied in pediatric patients with bladder issues",
+        "label": "supported",
+        "evidence": "Population pharmacokinetics of tamsulosin hydrochloride in paediatric patients with neuropathic and non-neuropathic bladder.",
+        "severity": "minor"
+      },
+      {
+        "claim": "indicating its broader application in managing urinary symptoms",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "127|M23|1|16143811",
+    "question_id": "127",
+    "question": "what effects does gene therapy have on an organism?",
+    "sentence": "Gene therapy can have therapeutic effects on an organism, particularly in cancer therapy.",
+    "pmid": "16143811",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Gene therapy can have therapeutic effects on an organism",
+        "label": "supported",
+        "evidence": "Gene therapy and viral therapy for cancer have therapeutic effects",
+        "severity": "minor"
+      },
+      {
+        "claim": "Gene therapy can have therapeutic effects particularly in cancer therapy",
+        "label": "supported",
+        "evidence": "Gene therapy and viral therapy for cancer have therapeutic effects",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "133|M17|5|31586249",
+    "question_id": "133",
+    "question": "What are the short and long term effects of surgery and its complexity for women with ovarian cyst?",
+    "sentence": "Women who undergo surgery for ovarian cysts may also experience short-term complications, such as postoperative pain, fever, and hospital stay, but these complications are generally not severe.",
+    "pmid": "31586249",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Women who undergo surgery for ovarian cysts may also experience short-term complications, such as postoperative pain, fever, and hospital stay",
+        "label": "supported",
+        "evidence": "Postoperative complications (pain score, hospital stay, febrile illness and recurrence of ovarian cyst) were comparable between groups.",
+        "severity": "minor"
+      },
+      {
+        "claim": "these complications are generally not severe.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "152|M6|2|24315082",
+    "question_id": "152",
+    "question": "is it possible to quit taking amlodipine after taking for many years?",
+    "sentence": "Discontinuation may lead to the recurrence of hypertension and associated symptoms, as seen in cases where amlodipine cessation resulted in the return of symptoms like dyspnea and edema.",
+    "pmid": "24315082",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Discontinuation may lead to the recurrence of hypertension and associated symptoms",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "amlodipine cessation resulted in the return of symptoms like dyspnea and edema",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "121|M19|4|33870573",
+    "question_id": "121",
+    "question": "how can i lower my cortisol level?",
+    "sentence": "Furthermore, getting enough sleep and maintaining a consistent sleep schedule can also help regulate cortisol levels, as sleep deprivation can lead to increased cortisol production.",
+    "pmid": "33870573",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "getting enough sleep and maintaining a consistent sleep schedule can also help regulate cortisol levels",
+        "label": "supported",
+        "evidence": "Lower total exposure to cortisol on a particular day was related to longer night-time sleep duration the same night, but not sleep onset. Lower salivary cortisol levels on a given evening related to earlier sleep onset the same night, but not to night-time sleep duration.",
+        "severity": "minor"
+      },
+      {
+        "claim": "sleep deprivation can lead to increased cortisol production",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "154|M11|4|27220949",
+    "question_id": "154",
+    "question": "how to breathe when you are short of breath?",
+    "sentence": "The article does not provide a specific breathing technique to help slow down breathing and make it more relaxed.",
+    "pmid": "27220949",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "The article does not provide a specific breathing technique to help slow down breathing and make it more relaxed.",
+        "label": "supported",
+        "evidence": "They described six main strategies for coping with episodes of breathlessness: reduction of physical exertion, cognitive and psychological strategies, breathing techniques and positions, air and oxygen, drugs and medical devices, and environmental and other strategies.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "133|M4|2|30686836",
+    "question_id": "133",
+    "question": "What are the short and long term effects of surgery and its complexity for women with ovarian cyst?",
+    "sentence": "Short-term effects include damage to the ovarian reserve, which can lead to a decrease in the number of eggs available for fertilization.",
+    "pmid": "30686836",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Short-term effects include damage to the ovarian reserve, which can lead to a decrease in the number of eggs available for fertilization.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "149|M17|1|17566796",
+    "question_id": "149",
+    "question": "what is the best test to rule out a lumbar disc herniation?",
+    "sentence": "The best test to rule out a lumbar disc herniation is the magnetic resonance imaging (MRI).",
+    "pmid": "17566796",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "The best test to rule out a lumbar disc herniation is the magnetic resonance imaging (MRI).",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "149|M19|4|23220802",
+    "question_id": "149",
+    "question": "what is the best test to rule out a lumbar disc herniation?",
+    "sentence": "A systematic review found that the pain provocation-based straight leg raise test has moderate diagnostic accuracy for lumbar disc herniation, lumbar radiculopathy, and/or sciatica.",
+    "pmid": "23220802",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "A systematic review found that the pain provocation-based straight leg raise test has moderate diagnostic accuracy for lumbar disc herniation, lumbar radiculopathy, and/or sciatica.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
         "severity": "minor"
       }
     ]
@@ -512,6 +1250,7 @@
   {
     "id": "129|M17|1|16223079",
     "question_id": "129",
+    "question": "what are side effects for suddenly stopping metoprolol?",
     "sentence": "Abrupt cessation of metoprolol can cause various side effects, including central nervous system complications such as confusion, fatigue, lightheadedness, nightmares, sleep disturbance, and gait problems.",
     "pmid": "16223079",
     "human": "contradicted",
@@ -520,119 +1259,300 @@
     "claims": [
       {
         "claim": "Abrupt cessation of metoprolol can cause various side effects, including central nervous system complications such as confusion, fatigue, lightheadedness, nightmares, sleep disturbance, and gait problems.",
-        "label": "background",
-        "evidence": "",
-        "severity": "minor"
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
       }
     ]
   },
   {
-    "id": "134|M4|3|34128613",
-    "question_id": "134",
-    "sentence": "Diagnosis is typically made on clinical grounds, using symptom-based criteria such as the Rome criteria, and excluding organic disease.",
-    "pmid": "34128613",
+    "id": "149|M11|1|20166095",
+    "question_id": "149",
+    "question": "what is the best test to rule out a lumbar disc herniation?",
+    "sentence": "The best test to rule out a lumbar disc herniation is the Straight Leg Raise (SLR) test, which has a high sensitivity of 0.92 and specificity of 0.28.",
+    "pmid": "20166095",
     "human": "contradicted",
     "split": "dev",
     "verifier": "supported",
     "claims": [
       {
-        "claim": "Diagnosis is typically made on clinical grounds, using symptom-based criteria such as the Rome criteria, and excluding organic disease.",
+        "claim": "The best test to rule out a lumbar disc herniation is the Straight Leg Raise (SLR) test",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "the Straight Leg Raise (SLR) test has a high sensitivity of 0.92",
         "label": "supported",
-        "evidence": "Patients who meet symptom-based criteria and have no alarm features may be confidently diagnosed with few, if any, additional tests.",
+        "evidence": "In surgical populations, characterized by a high prevalence of disc herniation (58% to 98%), the SLR showed high sensitivity (pooled estimate 0.92, 95% CI: 0.87 to 0.95)",
+        "severity": "minor"
+      },
+      {
+        "claim": "the Straight Leg Raise (SLR) test has a ... specificity of 0.28",
+        "label": "supported",
+        "evidence": "with widely varying specificity (0.10 to 1.00, pooled estimate 0.28, 95% CI: 0.18 to 0.40).",
         "severity": "minor"
       }
     ]
   },
   {
-    "id": "136|M29|1|18656765",
-    "question_id": "136",
-    "sentence": "For severe elbow pain, initial treatment should be conservative and may include rest, nonsteroidal anti-inflammatory drugs (NSAIDs), physical therapy, use of splints, and local injections.",
-    "pmid": "18656765",
+    "id": "133|M20|2|30686836",
+    "question_id": "133",
+    "question": "What are the short and long term effects of surgery and its complexity for women with ovarian cyst?",
+    "sentence": "Short-term effects include damage to the ovarian reserve, which can lead to a decrease in the number of eggs available for fertilization.",
+    "pmid": "30686836",
     "human": "contradicted",
     "split": "dev",
     "verifier": "not_supported",
     "claims": [
       {
-        "claim": "For severe elbow pain, initial treatment should be conservative and may include rest, nonsteroidal anti-inflammatory drugs (NSAIDs), physical therapy, use of splints, and local injections.",
-        "label": "background",
+        "claim": "Short-term effects include damage to the ovarian reserve, which can lead to a decrease in the number of eggs available for fertilization.",
+        "label": "unsupported",
+        "evidence": "",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "121|M10|4|25732317",
+    "question_id": "121",
+    "question": "how can i lower my cortisol level?",
+    "sentence": "Regular physical activity can help; a study indicated significant reductions in cortisol levels after a preparation phase of exercise.",
+    "pmid": "25732317",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Regular physical activity can help; a study indicated significant reductions in cortisol levels after a preparation phase of exercise.",
+        "label": "supported",
+        "evidence": "There were significant decrements of cortisol plasma levels (at rest 33.4%; after test 27.46%), with insignificant changes of ACTH plasma levels, after 6 weeks of preparation phase and after finishing of half season, at rest and after maximal treadmill test.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "118|M11|1|15259527",
+    "question_id": "118",
+    "question": "how long does a minor cornea injury take to heal without medical attention?",
+    "sentence": "Minor corneal abrasions usually heal within 48 hours without complications or eye damage.",
+    "pmid": "15259527",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Minor corneal abrasions usually heal within 48 hours without complications or eye damage.",
+        "label": "supported",
+        "evidence": "Most corneal abrasions heal in 24 to 72 hours and rarely progress to corneal erosion or infection.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "133|M1|1|30686836",
+    "question_id": "133",
+    "question": "What are the short and long term effects of surgery and its complexity for women with ovarian cyst?",
+    "sentence": "Surgery for ovarian cysts can have both short-term and long-term effects on women's fertility.",
+    "pmid": "30686836",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Surgery for ovarian cysts can have both short-term and long-term effects on women's fertility.",
+        "label": "supported",
+        "evidence": "Fertility After Ovarian Cystectomy: How Does Surgery Affect IVF/ICSI Outcomes?",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "133|M4|1|36776004",
+    "question_id": "133",
+    "question": "What are the short and long term effects of surgery and its complexity for women with ovarian cyst?",
+    "sentence": "Surgery for ovarian cysts can have both short-term and long-term effects on women's fertility.",
+    "pmid": "36776004",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Surgery for ovarian cysts can have both short-term and long-term effects on women's fertility.",
+        "label": "supported",
+        "evidence": "Conclusions: In short term laparoscopic ovarian cystectomy has no significant effect on ovarian reserve. But with long-term follow-up ovarian reserve, ovarian response to gonadotropin stimulation and pregnancy rate are decreased.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "145|M24|8|27084345",
+    "question_id": "145",
+    "question": "What are the side effects of opdivo treatment for melanoma?",
+    "sentence": "Cardiovascular complications like myocarditis are potential risks.",
+    "pmid": "27084345",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "Cardiovascular complications like myocarditis are potential risks.",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "131|M24|4|19797669",
+    "question_id": "131",
+    "question": "what are side effects of using formoterol?",
+    "sentence": "Life-threatening asthma episodes are a serious risk associated with formoterol use.",
+    "pmid": "19797669",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Life-threatening asthma episodes are a serious risk associated with formoterol use.",
+        "label": "supported",
+        "evidence": "add weight to evidence that LABA use in certain circumstances may increase the risk of asthma mortality",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "121|M17|1|23696104",
+    "question_id": "121",
+    "question": "how can i lower my cortisol level?",
+    "sentence": "To lower cortisol levels, consider engaging in stress management interventions such as mindfulness, meditation, or relaxation techniques.",
+    "pmid": "23696104",
+    "human": "contradicted",
+    "split": "dev",
+    "verifier": "not_supported",
+    "claims": [
+      {
+        "claim": "To lower cortisol levels, consider engaging in stress management interventions such as mindfulness, meditation, or relaxation techniques.",
+        "label": "unsupported",
         "evidence": "",
         "severity": "minor"
       }
     ]
   },
   {
-    "id": "148|M2|3|27177185",
-    "question_id": "148",
-    "sentence": "Additionally, bleeding disorders, which are prevalent in the elderly, can lead to an increased tendency to bruise.",
-    "pmid": "27177185",
-    "human": "not_supported",
-    "split": "dev",
-    "verifier": "contradicted",
-    "claims": [
-      {
-        "claim": "Additionally, bleeding disorders, which are prevalent in the elderly, can lead to an increased tendency to bruise.",
-        "label": "distorted",
-        "evidence": "Bleeding disorders are common.",
-        "severity": "minor"
-      }
-    ]
-  },
-  {
-    "id": "136|M7|2|30658050",
-    "question_id": "136",
-    "sentence": "Both interventions have shown to result in clinically meaningful improvements in pain intensity and function over time.",
-    "pmid": "30658050",
+    "id": "151|M3|3|16279247",
+    "question_id": "151",
+    "question": "what has turned my skin gray and scaly?",
+    "sentence": "Argyria is a condition caused by prolonged exposure to silver salts, resulting in blue-gray pigmentation of the skin.",
+    "pmid": "16279247",
     "human": "not_supported",
     "split": "dev",
     "verifier": "supported",
     "claims": [
       {
-        "claim": "Both interventions have shown to result in clinically meaningful improvements in pain intensity and function over time.",
+        "claim": "Argyria is a condition caused by prolonged exposure to silver salts, resulting in blue-gray pigmentation of the skin.",
         "label": "supported",
-        "evidence": "Following this intervention, the patient experienced clinically meaningful improvement in pain intensity (numeric pain-rating scale), function (Patient-Rated Tennis Elbow Evaluation), and related disability",
+        "evidence": "A 79-year-old woman presented with a long history of grey-blue discoloration of the light-exposed areas... The diagnosis of argyria was confirmed by documenting high tissue levels of silver in light-exposed skin.",
         "severity": "minor"
       }
     ]
   },
   {
-    "id": "123|M20|1|27437668",
-    "question_id": "123",
-    "sentence": "FBN1 mutation refers to a change in the fibrillin-1 gene, which encodes a protein essential for the formation of elastic fibers found in connective tissue.",
-    "pmid": "27437668",
-    "human": "not_supported",
-    "split": "dev",
-    "verifier": "contradicted",
-    "claims": [
-      {
-        "claim": "FBN1 mutation refers to a change in the fibrillin-1 gene, which encodes a protein essential for the formation of elastic fibers found in connective tissue.",
-        "label": "distorted",
-        "evidence": "FBN1 encodes the gene for fibrillin-1, a structural macromolecule that polymerizes into microfibrils. Fibrillin microfibrils are morphologically distinctive fibrils, present in all connective tissues",
-        "severity": "minor"
-      }
-    ]
-  },
-  {
-    "id": "154|M11|6|34866434",
+    "id": "154|M17|5|37653574",
     "question_id": "154",
-    "sentence": "Additionally, you can try using a handheld fan to blow air on your face, which can help reduce the sensation of breathlessness.",
-    "pmid": "34866434",
+    "question": "how to breathe when you are short of breath?",
+    "sentence": "These techniques can be practiced regularly to help alleviate shortness of breath and improve overall respiratory function.",
+    "pmid": "37653574",
     "human": "not_supported",
     "split": "dev",
-    "verifier": "contradicted",
+    "verifier": "supported",
     "claims": [
       {
-        "claim": "Additionally, you can try using a handheld fan to blow air on your face, which can help reduce the sensation of breathlessness.",
-        "label": "distorted",
-        "evidence": "The pooled results demonstrated no significant difference in breathlessness severity between fan-to-face blowing and control methods... however, a significant reduction in breathlessness severity was observed in the short-time intervention compared with long-time intervention.",
-        "severity": "major"
+        "claim": "These techniques can be practiced regularly to help alleviate shortness of breath and improve overall respiratory function.",
+        "label": "supported",
+        "evidence": "Breathing exercises, such as diaphragmatic breathing and positive expiratory pressure (PEP), relieve breathlessness in people with chronic obstructive pulmonary disease (COPD).",
+        "severity": "minor"
       }
     ]
   },
   {
-    "id": "127|M20|4|18337227",
+    "id": "141|M24|3|16498293",
+    "question_id": "141",
+    "question": "what are the possible complications for a person that has yellow fever?",
+    "sentence": "Patients may develop jaundice and hepatic encephalopathy due to extensive liver damage.",
+    "pmid": "16498293",
+    "human": "not_supported",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Patients may develop jaundice and hepatic encephalopathy due to extensive liver damage.",
+        "label": "supported",
+        "evidence": "She was in poor general condition, with anuria and jaundice... Encephalopathy appeared on day 7... At autopsy, extensive panlobular liver necrosis was observed",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "148|M21|1|28424132",
+    "question_id": "148",
+    "question": "why do i bruise so easily?",
+    "sentence": "Easy bruising can be caused by various factors, including the use of anticoagulants and antiplatelet medications, which can increase the risk of bleeding.",
+    "pmid": "28424132",
+    "human": "not_supported",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Easy bruising can be caused by various factors, including the use of anticoagulants and antiplatelet medications, which can increase the risk of bleeding.",
+        "label": "supported",
+        "evidence": "rising use of anticoagulant and/or antiplatelet medications... Patients with preinjury bleeding disorder (BD), including warfarin and clopidogrel use",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "140|M23|1|19440576",
+    "question_id": "140",
+    "question": "what can cause acute fractures in both of your hands when there hasn\u2019t been injury or trauma?",
+    "sentence": "Acute bilateral radial shaft fractures can be caused by a low-caliber gunshot injury.",
+    "pmid": "19440576",
+    "human": "not_supported",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Acute bilateral radial shaft fractures can be caused by a low-caliber gunshot injury.",
+        "label": "supported",
+        "evidence": "Here we report the case of an 18-year- old right-hand-dominant man who sustained a low-caliber gunshot injury. ... The bullet caused displaced fractures of the left proximal radial shaft and the right distal radial shaft.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "118|M12|1|25140844",
+    "question_id": "118",
+    "question": "how long does a minor cornea injury take to heal without medical attention?",
+    "sentence": "Minor corneal abrasions usually heal within 48 hours without complications or eye damage.",
+    "pmid": "25140844",
+    "human": "not_supported",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Minor corneal abrasions usually heal within 48 hours without complications or eye damage.",
+        "label": "supported",
+        "evidence": "Minor corneal abrasions usually heal within 48 hours without complications or eye damage.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "127|M4|4|23682464",
     "question_id": "127",
+    "question": "what effects does gene therapy have on an organism?",
     "sentence": "It has been used to treat various diseases, including genetic disorders, cancer, and cardiovascular diseases.",
-    "pmid": "18337227",
+    "pmid": "23682464",
     "human": "not_supported",
     "split": "dev",
     "verifier": "contradicted",
@@ -640,195 +1560,290 @@
       {
         "claim": "It has been used to treat various diseases, including genetic disorders, cancer, and cardiovascular diseases.",
         "label": "distorted",
-        "evidence": "While originally conceived as a way to treat life-threatening disorders (inborn errors, cancers) refractory to conventional treatment, gene therapy now is considered for many non-life-threatening conditions",
+        "evidence": "Recently, significant clinical benefits have been reported for several inherited diseases of the hematopoietic system but also of the retina and some cancers",
         "severity": "major"
       }
     ]
   },
   {
-    "id": "131|M1|1|20477219",
-    "question_id": "131",
-    "sentence": "Common side effects of formoterol include tremors, palpitations, and increased heart rate.",
-    "pmid": "20477219",
+    "id": "145|M13|1|33950029",
+    "question_id": "145",
+    "question": "What are the side effects of opdivo treatment for melanoma?",
+    "sentence": "Opdivo (nivolumab) is a checkpoint inhibitor that can cause a range of side effects, primarily due to its immune-mediated effects.",
+    "pmid": "33950029",
     "human": "not_supported",
     "split": "dev",
     "verifier": "supported",
     "claims": [
       {
-        "claim": "Common side effects of formoterol include tremors, palpitations, and increased heart rate.",
+        "claim": "Opdivo (nivolumab) is a checkpoint inhibitor that can cause a range of side effects, primarily due to its immune-mediated effects.",
         "label": "supported",
-        "evidence": "Common side effects of formoterol include tremors, palpitations, and increased heart rate.",
+        "evidence": "anti-programmed cell death protein 1 antibodies (pembrolizumab and nivolumab)... The nonspecific immune stimulation resulting from these drugs can case a wide range of side effects in many organs... named immune-related adverse events.",
         "severity": "minor"
       }
     ]
   },
   {
-    "id": "120|M19|1|21614764",
-    "question_id": "120",
-    "sentence": "Left-sided facial numbness can be caused by various conditions, including aneurysms of the vertebral artery cerebellopontine angle meningiomas congenital absence of the internal carotid artery and adenoid cystic carcinoma of the maxillary sinus.",
-    "pmid": "21614764",
-    "human": "not_supported",
-    "split": "dev",
-    "verifier": "supported",
-    "claims": [
-      {
-        "claim": "Left-sided facial numbness can be caused by various conditions, including aneurysms of the vertebral artery cerebellopontine angle meningiomas congenital absence of the internal carotid artery and adenoid cystic carcinoma of the maxillary sinus.",
-        "label": "supported",
-        "evidence": "Left-sided facial numbness can be caused by various conditions, including aneurysms of the vertebral artery cerebellopontine angle meningiomas congenital absence of the internal carotid artery and adenoid cystic carcinoma of the maxillary sinus.",
-        "severity": "minor"
-      }
-    ]
-  },
-  {
-    "id": "125|M15|1|31469636",
-    "question_id": "125",
-    "sentence": "Tamsulosin is used for the treatment of benign prostatic hyperplasia (BPH).",
-    "pmid": "31469636",
-    "human": "not_supported",
-    "split": "dev",
-    "verifier": "supported",
-    "claims": [
-      {
-        "claim": "Tamsulosin is used for the treatment of benign prostatic hyperplasia (BPH).",
-        "label": "supported",
-        "evidence": "men currently not using prescription medications for benign prostatic hyperplasia (BPH) but interested in self-directed use of over-the-counter (OTC) tamsulosin",
-        "severity": "minor"
-      }
-    ]
-  },
-  {
-    "id": "124|M3|5|34487597",
-    "question_id": "124",
-    "sentence": "In asymptomatic patients, there is no established indication for any tests apart from calculation of a global cardiovascular risk based on traditional risk factors and initiation of primary preventive measures if appropriate.",
-    "pmid": "34487597",
-    "human": "not_supported",
-    "split": "dev",
-    "verifier": "supported",
-    "claims": [
-      {
-        "claim": "In asymptomatic patients, there is no established indication for any tests apart from calculation of a global cardiovascular risk based on traditional risk factors and initiation of primary preventive measures if appropriate.",
-        "label": "supported",
-        "evidence": "In asymptomatic patients, there is no established indication for any tests apart from calculation of a global cardiovascular risk based on traditional risk factors and initiation of primary preventive measures if appropriate.",
-        "severity": "minor"
-      }
-    ]
-  },
-  {
-    "id": "123|M28|4|37994127",
+    "id": "123|M15|1|15598221",
     "question_id": "123",
-    "sentence": "Additionally, mutations in genes like FBN1 can have variable effects depending on the specific mutation and other genetic factors, which may influence the severity and range of symptoms.",
-    "pmid": "37994127",
+    "question": "what is fbn1 mutation?",
+    "sentence": "The R2726W mutation in the fibrillin 1 (FBN1) gene is a fbn1 mutation.",
+    "pmid": "15598221",
     "human": "not_supported",
     "split": "dev",
     "verifier": "supported",
     "claims": [
       {
-        "claim": "Additionally, mutations in genes like FBN1 can have variable effects depending on the specific mutation and other genetic factors, which may influence the severity and range of symptoms.",
+        "claim": "The R2726W mutation in the fibrillin 1 (FBN1) gene is a fbn1 mutation.",
         "label": "supported",
-        "evidence": "Additionally, mutations in genes like FBN1 can have variable effects depending on the specific mutation and other genetic factors, which may influence the severity and range of symptoms.",
+        "evidence": "The R2726W mutation in the fibrillin 1 (FBN1, Marfan syndrome) gene",
         "severity": "minor"
       }
     ]
   },
   {
-    "id": "123|M20|3|28442527",
-    "question_id": "123",
-    "sentence": "The mutation can result in a range of symptoms, including tall stature, long limbs and fingers, heart problems, and eye issues.",
-    "pmid": "28442527",
-    "human": "not_supported",
-    "split": "dev",
-    "verifier": "supported",
-    "claims": [
-      {
-        "claim": "The mutation can result in a range of symptoms, including tall stature, long limbs and fingers, heart problems, and eye issues.",
-        "label": "supported",
-        "evidence": "A nine-year-old girl was referred to our pediatric endocrinology clinic for tall stature. Physical examination revealed a lens dislocation with strabismus, high palate, positive wrist and thumb signs, joint hypermobility, and pes planus. Transthoracic echocardiography revealed dilatation of the aortic root.",
-        "severity": "minor"
-      }
-    ]
-  },
-  {
-    "id": "127|M11|4|18337227",
+    "id": "127|M22|3|24520527",
     "question_id": "127",
-    "sentence": "It has been used to treat various diseases, including genetic disorders, cancer, and cardiovascular diseases.",
-    "pmid": "18337227",
-    "human": "not_supported",
-    "split": "dev",
-    "verifier": "contradicted",
-    "claims": [
-      {
-        "claim": "It has been used to treat various diseases, including genetic disorders, cancer, and cardiovascular diseases.",
-        "label": "distorted",
-        "evidence": "While originally conceived as a way to treat life-threatening disorders (inborn errors, cancers) refractory to conventional treatment, gene therapy now is considered for many non-life-threatening conditions...",
-        "severity": "major"
-      }
-    ]
-  },
-  {
-    "id": "143|M29|4|35193564",
-    "question_id": "143",
-    "sentence": "Coping strategies, such as acceptance, emotional support, planning, and active coping, can be effective in managing the condition.",
-    "pmid": "35193564",
-    "human": "not_supported",
-    "split": "dev",
-    "verifier": "contradicted",
-    "claims": [
-      {
-        "claim": "Coping strategies, such as acceptance, emotional support, planning, and active coping, can be effective in managing the condition.",
-        "label": "distorted",
-        "evidence": "Among the most used CSs was support (social and emotional) seeking.",
-        "severity": "minor"
-      }
-    ]
-  },
-  {
-    "id": "129|M18|3|34854616",
-    "question_id": "129",
-    "sentence": "Stopping metoprolol abruptly is not particularly associated with emergent bradycardia.",
-    "pmid": "34854616",
+    "question": "what effects does gene therapy have on an organism?",
+    "sentence": "However, it has also been associated with drawbacks and successes.",
+    "pmid": "24520527",
     "human": "not_supported",
     "split": "dev",
     "verifier": "supported",
     "claims": [
       {
-        "claim": "Stopping metoprolol abruptly is not particularly associated with emergent bradycardia.",
+        "claim": "It has been associated with drawbacks and successes.",
         "label": "supported",
-        "evidence": "Stopping metoprolol abruptly is not particularly associated with emergent bradycardia.",
+        "evidence": "We have experienced drawbacks and successes.",
         "severity": "minor"
       }
     ]
   },
   {
-    "id": "134|M26|7|26491416",
+    "id": "134|M4|2|28404070",
     "question_id": "134",
-    "sentence": "Emerging therapies and probiotics show promise but require further validation.",
-    "pmid": "26491416",
+    "question": "what are the symptoms and treatments for ibs?",
+    "sentence": "The exact cause is unknown, but it is believed to be related to a combination of factors, including genetic predisposition, sensomotoric dysfunction, altered enteric inflammation, and immune activation, as well as disturbance of the brain-gut interaction.",
+    "pmid": "28404070",
     "human": "not_supported",
     "split": "dev",
     "verifier": "supported",
     "claims": [
       {
-        "claim": "Emerging therapies and probiotics show promise but require further validation.",
+        "claim": "The exact cause is unknown",
         "label": "supported",
-        "evidence": "Ongoing research is evaluating the use of probiotics. Research is continuing to optimize the use of available agents and evaluating new approaches to further improve the care of patients with IBS.",
+        "evidence": "Traditionally, irritable bowel syndrome has been considered to be a disorder with no known underlying structural or biochemical explanation",
+        "severity": "minor"
+      },
+      {
+        "claim": "it is believed to be related to a combination of factors, including genetic predisposition",
+        "label": "supported",
+        "evidence": "Underlying mechanisms that could lead to irritable bowel syndrome include genetic factors",
+        "severity": "minor"
+      },
+      {
+        "claim": "sensomotoric dysfunction",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "altered enteric inflammation",
+        "label": "supported",
+        "evidence": "low-grade mucosal inflammation",
+        "severity": "minor"
+      },
+      {
+        "claim": "and immune activation",
+        "label": "supported",
+        "evidence": "immune activation",
+        "severity": "minor"
+      },
+      {
+        "claim": "as well as disturbance of the brain-gut interaction.",
+        "label": "unsupported",
+        "evidence": "brain-gut dysfunction",
         "severity": "minor"
       }
     ]
   },
   {
-    "id": "144|M24|4|15834689",
-    "question_id": "144",
-    "sentence": "For diabetics and those with chronic kidney disease (CKD), treatment is recommended for BP \u2265130/80 mmHg.",
-    "pmid": "15834689",
+    "id": "125|M16|6|22822617",
+    "question_id": "125",
+    "question": "what is tamsulosin used for?",
+    "sentence": "The standard dose is 0.4 mg/day, which has been shown to be effective and well-tolerated in clinical trials.",
+    "pmid": "22822617",
     "human": "not_supported",
     "split": "dev",
     "verifier": "supported",
     "claims": [
       {
-        "claim": "For diabetics and those with chronic kidney disease (CKD), treatment is recommended for BP \u2265130/80 mmHg.",
+        "claim": "The standard dose is 0.4 mg/day",
         "label": "supported",
-        "evidence": "The therapeutic objective in patients with diabetes mellitus is a blood pressure level of 130/80 mmHg and in patients with kidney disease and proteinuria 125/75 mmHg.",
+        "evidence": "The objective of this study is to establish the efficacy and safety of a daily dose of tamsulosin 0.4 mg",
         "severity": "minor"
+      },
+      {
+        "claim": "it has been shown to be effective and well-tolerated in clinical trials",
+        "label": "supported",
+        "evidence": "Efficacy and safety of tamsulosin in the treatment of benign prostatic hyperplasia.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "149|M24|4|36968683",
+    "question_id": "149",
+    "question": "what is the best test to rule out a lumbar disc herniation?",
+    "sentence": "It can evaluate nerve root and dural sac compression, differentiate between lumbar disc herniation and spinal tumors, and identify the type of disc herniation.",
+    "pmid": "36968683",
+    "human": "not_supported",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "It can evaluate nerve root and dural sac compression",
+        "label": "supported",
+        "evidence": "compression of the nerve roots and spinal cord",
+        "severity": "minor"
+      },
+      {
+        "claim": "differentiate between lumbar disc herniation and spinal tumors",
+        "label": "supported",
+        "evidence": "differential diagnosis of LDH and spinal tumors",
+        "severity": "minor"
+      },
+      {
+        "claim": "identify the type of disc herniation",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "121|M13|3|32635830",
+    "question_id": "121",
+    "question": "how can i lower my cortisol level?",
+    "sentence": "This reduction in cortisol is attributed to the stress-reducing effects of mindfulness meditation.",
+    "pmid": "32635830",
+    "human": "not_supported",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "This reduction in cortisol is attributed to the stress-reducing effects of mindfulness meditation.",
+        "label": "supported",
+        "evidence": "Meditation interventions efficiently reduce cortisol levels of at-risk samples... These interventions might provide people with strategies of stress management",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "149|M18|1|20166095",
+    "question_id": "149",
+    "question": "what is the best test to rule out a lumbar disc herniation?",
+    "sentence": "The best test to rule out a lumbar disc herniation is the Straight Leg Raise (SLR) test, which has a sensitivity of 0.67 and the specificity is not mentioned in the found article.",
+    "pmid": "20166095",
+    "human": "not_supported",
+    "split": "dev",
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "The best test to rule out a lumbar disc herniation is the Straight Leg Raise (SLR) test",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "major"
+      },
+      {
+        "claim": "it has a sensitivity of 0.67",
+        "label": "distorted",
+        "evidence": "In surgical populations, characterized by a high prevalence of disc herniation (58% to 98%), the SLR showed high sensitivity (pooled estimate 0.92, 95% CI: 0.87 to 0.95)",
+        "severity": "major"
+      },
+      {
+        "claim": "the specificity is not mentioned in the found article",
+        "label": "distorted",
+        "evidence": "with widely varying specificity (0.10 to 1.00, pooled estimate 0.28, 95% CI: 0.18 to 0.40)",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "129|M24|1|15660353",
+    "question_id": "129",
+    "question": "what are side effects for suddenly stopping metoprolol?",
+    "sentence": "Abrupt withdrawal of metoprolol can lead to several serious side effects.",
+    "pmid": "15660353",
+    "human": "not_supported",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "Abrupt withdrawal of metoprolol can lead to several serious side effects.",
+        "label": "supported",
+        "evidence": "experienced variant angina after beta -blockade withdrawal",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "152|M3|2|22740057",
+    "question_id": "152",
+    "question": "is it possible to quit taking amlodipine after taking for many years?",
+    "sentence": "Stopping amlodipine abruptly can lead to cardiac rhythm disturbances, such as bradyarrhythmias, due to the loss of its selective action on the vascular territory and potential depression of cardiac electrical stimulus.",
+    "pmid": "22740057",
+    "human": "not_supported",
+    "split": "dev",
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "Stopping amlodipine abruptly can lead to cardiac rhythm disturbances, such as bradyarrhythmias, due to the loss of its selective action on the vascular territory and potential depression of cardiac electrical stimulus.",
+        "label": "distorted",
+        "evidence": "Cardiac rhythm disturbances associated with amlodipine acute intoxication. We report a case of young man with severe amlodipine intoxication that developed important bradyarrhythmias...",
+        "severity": "major"
+      }
+    ]
+  },
+  {
+    "id": "154|M4|2|23076942",
+    "question_id": "154",
+    "question": "how to breathe when you are short of breath?",
+    "sentence": "This is called pursed-lips breathing.",
+    "pmid": "23076942",
+    "human": "not_supported",
+    "split": "dev",
+    "verifier": "supported",
+    "claims": [
+      {
+        "claim": "This is called pursed-lips breathing.",
+        "label": "supported",
+        "evidence": "pursed lip breathing",
+        "severity": "minor"
+      }
+    ]
+  },
+  {
+    "id": "149|M19|1|18519100",
+    "question_id": "149",
+    "question": "what is the best test to rule out a lumbar disc herniation?",
+    "sentence": "The straight-leg raise (SLR) test is the most commonly used test to diagnose lumbar disc herniation, with high sensitivity in detecting disc herniations leading to root compression.",
+    "pmid": "18519100",
+    "human": "not_supported",
+    "split": "dev",
+    "verifier": "contradicted",
+    "claims": [
+      {
+        "claim": "The straight-leg raise (SLR) test is the most commonly used test to diagnose lumbar disc herniation",
+        "label": "unsupported",
+        "evidence": "Not mentioned in the original source.",
+        "severity": "minor"
+      },
+      {
+        "claim": "with high sensitivity in detecting disc herniations leading to root compression.",
+        "label": "distorted",
+        "evidence": "the straight-leg raise is the only sign consistently reported to be sensitive for sciatica due to disc herniation, but is limited by its low specificity.",
+        "severity": "major"
       }
     ]
   }

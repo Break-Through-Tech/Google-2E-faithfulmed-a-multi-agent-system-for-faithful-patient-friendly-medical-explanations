@@ -1,0 +1,87 @@
+1. JAMA Oncol. 2018 Jan 1;4(1):98-101. doi: 10.1001/jamaoncol.2017.2391.
+
+Measuring Toxic Effects and Time to Treatment Failure for Nivolumab Plus 
+Ipilimumab in Melanoma.
+
+Shoushtari AN(1)(2), Friedman CF(1)(2), Navid-Azarbaijani P(1)(2), Postow 
+MA(1)(2), Callahan MK(1)(2), Momtaz P(1)(2), Panageas KS(3), Wolchok JD(1)(2), 
+Chapman PB(1)(2).
+
+Author information:
+(1)Department of Medicine, Melanoma, and Immunotherapeutics Service, Memorial 
+Sloan Kettering Cancer Center, New York, New York.
+(2)Weill Cornell Medical College, New York, New York.
+(3)Department of Epidemiology and Biostatistics, Memorial Sloan Kettering Cancer 
+Center, New York, New York.
+
+IMPORTANCE: Nivolumab plus ipilimumab (nivo + ipi) is a standard treatment of 
+advanced melanoma. Two randomized trials describe high objective response rates 
+by Response Evaluation Criteria in Solid Tumors. The trials assessed toxic 
+effects using the Common Terminology Criteria for Adverse Events (CTCAE), which 
+may underestimate incidence of clinically significant immune-related adverse 
+events (AEs).
+OBJECTIVE: To describe detailed toxic effects and time to treatment failure of 
+patients with melanoma treated with nivo + ipi in a prospective cohort.
+DESIGN, SETTING, AND PARTICIPANTS: A cohort of 64 adults with advanced or 
+unresectable melanoma were examined at a single tertiary cancer and enrolled in 
+an expanded access program of nivo + ipi conducted from December 2014 to January 
+2016.
+INTERVENTIONS: Intravenous nivolumab (1 mg/kg) and ipilimumab (3 mg/kg) 
+administered every 3 weeks for up to 4 doses, followed by nivolumab (3 mg/kg) 
+every 2 weeks or pembrolizumab (2 mg/kg) every 3 weeks until unacceptable toxic 
+effects, disease progression, or complete response.
+MAIN OUTCOMES AND MEASURES: Clinically significant immune-related AEs were 
+defined as CTCAE grade 2 or higher or any immune-related AEs requiring systemic 
+steroids. Time to treatment failure was defined as the interval between 
+initiating therapy and the earliest of clinical progression, new locally 
+directed or systemic treatment other than anti-programmed cell death 1 protein 
+(anti-PD-1) monotherapy, or death.
+RESULTS: Overall 64 adults with advanced or unresectable melanoma were enrolled 
+(male to female ratio, 1:1; median [range] age, 56 [22-82] years); 25 patients 
+(39%) received all 4 doses of nivo + ipi, and 31 patients (48%) received no 
+maintenance anti-PD-1 therapy. Most who discontinued treatment (n = 31 [80%]) 
+stopped because of toxic effects. Among those patients who were progression free 
+at 12 weeks, time to treatment failure was similar between those who did or did 
+not modify therapy for toxic effects. Fifty-eight patients (91%) had a 
+clinically significant immune-related AE (median, 2/patient), and 46 patients 
+(72%) required systemic steroids. Infliximab or mycophenolate was required in 16 
+patients (25%) for steroid-refractory immune-related AEs. Seven patients (11%) 
+developed hyperglycemia, 32 patients (50%) had an emergency department visit, 
+and 23 patients (36%) required a hospital admission related to an immune-related 
+AE. Four of 31 patients (13%) who stopped combination therapy early for toxic 
+effects developed a new, clinically significant immune-related AE more than 16 
+weeks after the last treatment.
+CONCLUSIONS AND RELEVANCE: We observed a 91% incidence of clinically significant 
+immune-related AEs leading to frequent emergency department visits, 
+hospitalizations, and systemic immunosuppression. Immuno-oncology trials should 
+routinely report these metrics. Most patients do not tolerate 4 doses of 
+nivo + ipi; however, 4 doses may not be required for clinical benefit.
+
+DOI: 10.1001/jamaoncol.2017.2391
+PMCID: PMC5833656
+PMID: 28817755 [Indexed for MEDLINE]
+
+Conflict of interest statement: Conflict of Interest Disclosures: Dr Shoushtari 
+declares institutional research funding from Bristol-Myers Squibb (BMS) and 
+Immunocore; he either presently serves or has served on advisory boards for BMS, 
+Immunocore, Vaccinex, and Castle Biosciences. Dr Friedman declares institutional 
+research funding and travel expenses from BMS. Dr Postow declares honoraria from 
+BMS, Merck; institutional research funding from BMS, Novartis, Array Biopharma, 
+Infinity Pharmaceuticals; travel expenses from BMS; and presently serves or has 
+served in advisory and/or consulting roles for BMS, Novartis, and Amgen. Dr 
+Callahan declares employment of an immediate family member by BMS and Celgene; 
+institutional research funding by BMS; and presently served or has served in 
+advisory and/or consulting roles for AstraZeneca. Dr Wolchok declares stock or 
+other ownership in Potenza Pharmaceuticals and Vesuvius Pharmaceuticals; 
+honorarium from Regeneron; institutional research support from BMS; travel 
+expenses from BMS, Chugai Pharma, Roche, Janssen, Kadmon, Regeneron; and serves 
+or has served in advisory and/or consulting roles for BMS, Merck, MedImmune, 
+ZIOPHARM Oncology, Polynoma, Polaris, Jounce Therapeutics, Genentech, FStar, 
+Beigene, Advaxis, Sellas Life Sciences, Lilly, Potenza Therapeutics, Tizona 
+Therapeutics Inc, Amgen, AstraZeneca, and Chugai Pharma. Dr Chapman declares 
+honoraria from BMS, GlaxoSmithKline, Genentech/Roche, Provectus, Momenta 
+Pharmaceuticals, and Daiichi Sankyo; research funding from BMS, Genentech/Roche, 
+GlaxoSmithKline, and Pfizer; travel expenses from BMS; and serves or has served 
+in advisory and/or consulting roles for BMS, GlaxoSmithKline, Genentech/Roche, 
+Daiichi Sankyo, Provectus, and Momenta Pharmaceuticals. No other conflicts are 
+reported.

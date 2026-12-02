@@ -1,0 +1,42 @@
+1. Reproduction. 2019 Jan;157(1):R15-R31. doi: 10.1530/REP-18-0318.
+
+Meiotic nondisjunction and sperm aneuploidy in humans.
+
+Ioannou D(1)(2), Fortun J(3), Tempest HG(1)(4).
+
+Author information:
+(1)Department of Human and Molecular Genetics, Herbert Wertheim College of 
+Medicine, Florida International University, Miami, Florida, USA.
+(2)IVF Florida Reproductive Associates, Margate, Florida, USA.
+(3)Department of Cellular Biology and Pharmacology, Herbert Wertheim College of 
+Medicine, Florida International University, Miami, Florida, USA.
+(4)Biomolecular Sciences Institute, Florida International University, Miami, 
+Florida, USA.
+
+Infertility is relatively common affecting approximately 1-in-6 couples. 
+Although the genetic basis of infertility is increasingly being uncovered, the 
+contribution of male infertility often remains unexplained. The leading cause of 
+pregnancy loss and cognitive impairment in humans is chromosome aneuploidy. 
+Sperm aneuploidy is routinely evaluated by fluorescence in situ hybridization. 
+The majority of studies have reported similar findings, namely: (1) all men 
+produce aneuploid sperm; (2) certain chromosomes are more prone to undergo 
+chromosome nondisjunction; (3) infertile men typically have significantly higher 
+levels of sperm aneuploidy compared to controls and (4) the level of aneuploidy 
+is often correlated with the severity of the infertility. Despite this, sperm 
+aneuploidy screening is rarely evaluated in the infertility clinic. Within 
+recent years, there appears to be renewed interest in the clinical relevance of 
+sperm aneuploidy. We shall examine the gender differences in meiosis between the 
+sexes and explore why less emphasis is placed on the paternal contribution to 
+aneuploidy. Increased sperm aneuploidy is often perceived to be modest and not 
+clinically relevant, compared to the female contribution. However, even small 
+increases in sperm aneuploidy may impact fertility and IVF cycle outcomes. 
+Evidence demonstrating the clinical relevance of sperm aneuploidy will be 
+discussed, as well as some of the challenges precluding widespread clinical 
+implementation. Technological developments that may lead to widespread clinical 
+implementation will be discussed. Recommendations will be suggested for specific 
+patient groups that may benefit from sperm aneuploidy screening and whether 
+preimplantation genetic testing for aneuploidy should be discussed with these 
+patients.
+
+DOI: 10.1530/REP-18-0318
+PMID: 30390610 [Indexed for MEDLINE]

@@ -1,0 +1,25 @@
+1. Adv Surg. 2022 Sep;56(1):151-168. doi: 10.1016/j.yasu.2022.02.006.
+
+What Surgeons Need to Know About Gene Therapy for Cancer.
+
+Sivarajah S(1), Emerick K(1), Kaufman HL(2).
+
+Author information:
+(1)Department of Otolaryngology, Massachusetts Eye and Ear Infirmary, 243 
+Charles Street Boston, MA 02114 USA.
+(2)Division of Gastrointestinal and Oncologic Surgery, Massachusetts General 
+Hospital, 55 Fruit Street, Yawkey 7E, Boston, MA 02114, USA. Electronic address: 
+HLKaufman@mgh.harvard.edu.
+
+The broad field of gene therapy offers numerous innovative approaches for cancer 
+treatment. An understanding of the different modalities including gene 
+replacement therapy, cancer vaccines, oncolytic viruses, cellular therapy, and 
+gene editing is essential for managing patients with neoplastic disease. As in 
+other areas of oncology, the surgeon plays a pivotal role in the diagnosis and 
+treatment of the disease. This review focuses on what the clinical surgeon needs 
+to know to optimize the benefit of gene therapy for patients with cancer.
+
+Copyright © 2022 Elsevier Inc. All rights reserved.
+
+DOI: 10.1016/j.yasu.2022.02.006
+PMID: 36096566 [Indexed for MEDLINE]

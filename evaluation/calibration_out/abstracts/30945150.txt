@@ -1,0 +1,45 @@
+1. Musculoskelet Surg. 2020 Apr;104(1):81-86. doi: 10.1007/s12306-019-00601-6.
+Epub  2019 Apr 3.
+
+Arthroscopic release for the severely stiff elbow.
+
+Temporin K(1), Shimada K(2)(3), Oura K(2), Owaki H(2)(4).
+
+Author information:
+(1)Department of Orthopaedic Surgery, Japan Community Healthcare Organization 
+Osaka Hospital, 4-2-78, Fukushima, Fukushima-ku, Osaka, 553-0003, Japan. 
+ko-tempo@umin.ac.jp.
+(2)Department of Orthopaedic Surgery, Japan Community Healthcare Organization 
+Osaka Hospital, 4-2-78, Fukushima, Fukushima-ku, Osaka, 553-0003, Japan.
+(3)Department of Emergency/Sports Medicine, Japan Community Healthcare 
+Organization Osaka Hospital, 4-2-78, Fukushima, Fukushima-ku, Osaka, 553-0003, 
+Japan.
+(4)Department of Rheumatology, Japan Community Healthcare Organization Osaka 
+Hospital, 4-2-78, Fukushima, Fukushima-ku, Osaka, 553-0003, Japan.
+
+BACKGROUND: Arthroscopic release for the stiff elbow has been widely used, but 
+there are no reports limited to severe stiffness. The purpose of this study was 
+to investigate the outcomes of severe cases.
+MATERIALS AND METHODS: Ten patients with 10 severely stiff elbows defined by a 
+limited arc of ≤ 60° underwent this arthroscopic release. Causes of stiffness 
+were post-traumatic stiffness (one patient), osteoarthritis (three patients), 
+and rheumatoid arthritis (six patients). Using arthroscopy, the capsule 
+contracture and the intra-articular fibrosis were removed and the impinging 
+osteophyte and part of the radial head were resected. For four patients with 
+preoperative ulnar nerve symptoms or contracture of the posterior oblique 
+ligament of the medial collateral ligament, mini-open ulnar nerve neurolysis and 
+release of the posterior oblique ligament were performed. Patients were followed 
+up for an average of 24 months.
+RESULTS: Arthroscopic release could be performed without any intraoperative 
+complications. Range of motion for the elbow significantly improved from 95° of 
+flexion and - 55° of extension to 109° of flexion and - 32° of extension. The 
+Mayo Elbow Performance Score also improved from 56 points to 80 points. Two 
+patients underwent a second arthroscopic surgery and gained further arc of 
+motion. One patient showed osteophyte reformation and needed revision open 
+surgery 1 year after the initial surgery.
+CONCLUSIONS: Arthroscopic release for the severely stiff elbow could improve 
+range of motion. Careful attention should be given during surgery to avoid 
+complications such as intramuscular bleeding or nerve damage.
+
+DOI: 10.1007/s12306-019-00601-6
+PMID: 30945150 [Indexed for MEDLINE]

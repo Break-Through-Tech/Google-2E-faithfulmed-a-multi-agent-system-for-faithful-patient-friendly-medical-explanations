@@ -1,0 +1,19 @@
+1. Clin Case Rep. 2015 Jul;3(7):594-7. doi: 10.1002/ccr3.242. Epub 2015 May 26.
+
+Isolated deep T-wave inversion on an electrocardiogram with normal wall motion.
+
+Aoki Y(1), Kodera S(1), Shakya S(1), Ishiwaki H(1), Ikeda M(2), Kanda J(1).
+
+Author information:
+(1)Department of Cardiology, Asahi General Hospital Chiba, Japan.
+(2)Department of Medical Informatics, Kagawa University Hospital Kagawa, Japan.
+
+The electrocardiogram (ECG) of a 73-year-old, asymptomatic woman showed deep 
+T-wave inversion. The complete workup was negative. Ten years later, she 
+developed takotsubo cardiomyopathy with abnormal ECG again. Isolated deep T-wave 
+inversion might be an aftereffect of takotsubo cardiomyopathy that does not 
+warrant an invasive workup.
+
+DOI: 10.1002/ccr3.242
+PMCID: PMC4527803
+PMID: 26273449

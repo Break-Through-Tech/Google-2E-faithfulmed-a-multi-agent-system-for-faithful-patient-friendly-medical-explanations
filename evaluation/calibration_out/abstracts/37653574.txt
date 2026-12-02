@@ -1,0 +1,37 @@
+1. Int J Nurs Pract. 2023 Dec;29(6):e13198. doi: 10.1111/ijn.13198. Epub 2023 Aug
+ 31.
+
+Breathing better: A tech-monitored study of positive expiratory pressure and 
+reading aloud for chronic obstructive pulmonary disease.
+
+Özden G(1), Parlar Kılıç S(1).
+
+Author information:
+(1)Faculty of Nursing, Department of Internal Medicine Nursing, İnönü 
+University, Malatya, Turkey.
+
+BACKGROUND: Breathing exercises, such as diaphragmatic breathing and positive 
+expiratory pressure (PEP), relieve breathlessness in people with chronic 
+obstructive pulmonary disease (COPD).
+AIM: This study aimed to investigate the effects of breathing exercises with PEP 
+and reading aloud on vital signs, fatigue level, severity of dyspnoea and 
+respiratory function parameters in patients with COPD.
+DESIGN: The study followed a randomized controlled trial of COPD patients from a 
+single hospital in eastern Turkey.
+METHODS: The study included 103 patients who were randomly assigned to receive 
+pre-reading exercises, breathing exercises with a PEP device or no intervention 
+for 8 weeks.
+RESULTS: The use of a PEP device improved oxygen saturation, forced expiratory 
+volume in 1 s (FEV1 ) and FEV1 /forced vital capacity (FVC) values and reduced 
+fatigue and dyspnoea severity. Reading aloud lowered the mean arterial pressure 
+and reduced fatigue and dyspnoea severity.
+CONCLUSION: The study concludes that PEP devices and reading aloud can improve 
+respiratory function in patients with COPD. Additionally, reading aloud is an 
+accessible, easy-to-implement and economically feasible method for treating COPD 
+symptoms.
+
+© 2023 The Authors. International Journal of Nursing Practice published by John 
+Wiley & Sons Australia, Ltd.
+
+DOI: 10.1111/ijn.13198
+PMID: 37653574 [Indexed for MEDLINE]

@@ -1,0 +1,41 @@
+1. Pract Neurol. 2022 Feb;22(1):32-41. doi: 10.1136/practneurol-2021-003074. Epub
+ 2021 Aug 19.
+
+Huntington's disease: diagnosis and management.
+
+Stoker TB(1), Mason SL(2), Greenland JC(2), Holden ST(3), Santini H(4), Barker 
+RA(2)(5).
+
+Author information:
+(1)John van Geest Centre for Brain Repair, Department of Clinical Neurosciences, 
+University of Cambridge, Cambridge, UK tbs26@cantab.net.
+(2)John van Geest Centre for Brain Repair, Department of Clinical Neurosciences, 
+University of Cambridge, Cambridge, UK.
+(3)Department of Clinical Genetics, Addenbrooke's Hospital, Cambridge, UK.
+(4)Huntington Disease Association, Liverpool, UK.
+(5)Wellcome Trust Medical Research Council - Cambridge Stem Cell Institute, 
+Cambridge, UK.
+
+Huntington's disease (HD) is an inherited neurodegenerative disease 
+characterised by neuropsychiatric symptoms, a movement disorder (most commonly 
+choreiform) and progressive cognitive impairment. The diagnosis is usually 
+confirmed through identification of an increased CAG repeat length in the 
+huntingtin gene in a patient with clinical features of the condition. Though 
+diagnosis is usually straightforward, unusual presentations can occur, and it 
+can be difficult to know when someone has transitioned from being an 
+asymptomatic carrier into the disease state. This has become increasingly 
+important recently, with several putative disease-modifying therapies entering 
+trials. A growing number of conditions can mimic HD, including rare genetic 
+causes, which must be considered in the event of a negative HD genetic test. 
+Patients are best managed in specialist multidisciplinary clinics, including 
+when considering genetic testing. Current treatments are symptomatic, and 
+largely directed at the chorea and neurobehavioural problems, although 
+supporting trial evidence for these is often limited.
+
+© Author(s) (or their employer(s)) 2022. No commercial re-use. See rights and 
+permissions. Published by BMJ.
+
+DOI: 10.1136/practneurol-2021-003074
+PMID: 34413240 [Indexed for MEDLINE]
+
+Conflict of interest statement: Competing interests: None declared.

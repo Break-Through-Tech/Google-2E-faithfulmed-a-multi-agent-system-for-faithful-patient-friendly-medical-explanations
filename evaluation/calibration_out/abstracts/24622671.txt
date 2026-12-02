@@ -1,0 +1,74 @@
+1. Lancet Diabetes Endocrinol. 2014 Jan;2(1):76-89. doi: 
+10.1016/S2213-8587(13)70165-7. Epub 2013 Dec 6.
+
+Vitamin D status and ill health: a systematic review.
+
+Autier P(1), Boniol M(2), Pizot C(3), Mullie P(4).
+
+Author information:
+(1)International Prevention Research Institute, Lyon, France; Strathclyde 
+Institute of Global Public Health at International Prevention Research 
+Institute, Lyon, France. Electronic address: philippe.autier@i-pri.org.
+(2)International Prevention Research Institute, Lyon, France; Strathclyde 
+Institute of Global Public Health at International Prevention Research 
+Institute, Lyon, France.
+(3)International Prevention Research Institute, Lyon, France.
+(4)International Prevention Research Institute, Lyon, France; Faculty of 
+Physical Education and Physiotherapy, Vrije Universiteit Brussel, Brussels, 
+Belgium.
+
+Comment in
+    Lancet Diabetes Endocrinol. 2014 Jan;2(1):1. doi: 
+10.1016/S2213-8587(13)70164-5.
+    Lancet Diabetes Endocrinol. 2014 Apr;2(4):273-274. doi: 
+10.1016/S2213-8587(14)70044-0.
+    Lancet Diabetes Endocrinol. 2014 Apr;2(4):273. doi: 
+10.1016/S2213-8587(14)70017-8.
+    Lancet Diabetes Endocrinol. 2014 Apr;2(4):274-275. doi: 
+10.1016/S2213-8587(14)70048-8.
+    Lancet Diabetes Endocrinol. 2014 Apr;2(4):275-276. doi: 
+10.1016/S2213-8587(14)70049-X.
+    Lancet Diabetes Endocrinol. 2014 Apr;2(4):e10. doi: 
+10.1016/S2213-8587(14)70042-7.
+    Lancet Diabetes Endocrinol. 2014 Apr;2(4):e8-e9. doi: 
+10.1016/S2213-8587(14)70047-6.
+    Lancet Diabetes Endocrinol. 2014 Apr;2(4):e8. doi: 
+10.1016/S2213-8587(14)70043-9.
+    Lancet Diabetes Endocrinol. 2014 Apr;2(4):e9-e10. doi: 
+10.1016/S2213-8587(14)70046-4.
+    Lancet Diabetes Endocrinol. 2014 Apr;2(4):e9. doi: 
+10.1016/S2213-8587(14)70045-2.
+    Public Health Nutr. 2016 Feb;19(3):409-14. doi: 10.1017/S1368980014002304.
+
+Low serum concentrations of 25-hydroxyvitamin D (25[OH]D) have been associated 
+with many non-skeletal disorders. However, whether low 25(OH)D is the cause or 
+result of ill health is not known. We did a systematic search of prospective and 
+intervention studies that assessed the effect of 25(OH)D concentrations on 
+non-skeletal health outcomes in individuals aged 18 years or older. We 
+identified 290 prospective cohort studies (279 on disease occurrence or 
+mortality, and 11 on cancer characteristics or survival), and 172 randomised 
+trials of major health outcomes and of physiological parameters related to 
+disease risk or inflammatory status. Investigators of most prospective studies 
+reported moderate to strong inverse associations between 25(OH)D concentrations 
+and cardiovascular diseases, serum lipid concentrations, inflammation, glucose 
+metabolism disorders, weight gain, infectious diseases, multiple sclerosis, mood 
+disorders, declining cognitive function, impaired physical functioning, and 
+all-cause mortality. High 25(OH)D concentrations were not associated with a 
+lower risk of cancer, except colorectal cancer. Results from intervention 
+studies did not show an effect of vitamin D supplementation on disease 
+occurrence, including colorectal cancer. In 34 intervention studies including 
+2805 individuals with mean 25(OH)D concentration lower than 50 nmol/L at 
+baseline supplementation with 50 μg per day or more did not show better results. 
+Supplementation in elderly people (mainly women) with 20 μg vitamin D per day 
+seemed to slightly reduce all-cause mortality. The discrepancy between 
+observational and intervention studies suggests that low 25(OH)D is a marker of 
+ill health. Inflammatory processes involved in disease occurrence and clinical 
+course would reduce 25(OH)D, which would explain why low vitamin D status is 
+reported in a wide range of disorders. In elderly people, restoration of vitamin 
+D deficits due to ageing and lifestyle changes induced by ill health could 
+explain why low-dose supplementation leads to slight gains in survival.
+
+Copyright © 2014 Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/S2213-8587(13)70165-7
+PMID: 24622671 [Indexed for MEDLINE]

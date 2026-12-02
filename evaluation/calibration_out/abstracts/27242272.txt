@@ -1,0 +1,40 @@
+1. J Sleep Res. 2016 Dec;25(6):731-738. doi: 10.1111/jsr.12430. Epub 2016 May 30.
+
+Impact of continuous positive airway pressure (CPAP) on quality of life in 
+patients with obstructive sleep apnea (OSA).
+
+Batool-Anwar S(1), Goodwin JL(2), Kushida CA(3), Walsh JA(4), Simon RD(5), 
+Nichols DA(3), Quan SF(1)(2).
+
+Author information:
+(1)Division of Sleep and Circadian Disorders Medicine, Brigham and Women's 
+Hospital and Division of Sleep Medicine, Harvard Medical School, Boston, MA, 
+USA.
+(2)Arizona Respiratory Center, University of Arizona College of Medicine, 
+Tucson, AZ, USA.
+(3)Stanford University, Stanford, CA, USA.
+(4)St Luke's Hospital, Chesterfield, MO, USA.
+(5)St Mary Medical Center, Walla Walla, WA, USA.
+
+Obstructive sleep apnea is a chronic illness with increasing prevalence. In 
+addition to associated cardiovascular comorbidities, obstructive sleep apnea 
+syndrome has been linked to poor quality of life, occupational accidents, and 
+motor vehicle crashes secondary to excessive daytime sleepiness. Although 
+continuous positive airway pressure is the gold standard for sleep apnea 
+treatment, its effects on quality of life are not well defined. In the current 
+study we investigated the effects of treatment on quality of life using the data 
+from the Apnea Positive Pressure Long-term Efficacy Study (APPLES), a randomized 
+controlled trial of continuous positive airway pressure (CPAP) versus sham CPAP. 
+The Calgary Sleep Apnea Quality of Life Index (SAQLI) was used to assess quality 
+of life. Overall we found no significant improvement in quality of life among 
+sleep apnea patients after CPAP treatment. However, after stratifying by OSA 
+severity, it was found that long-term improvement in quality of life might occur 
+with the use of CPAP in people with severe and possibly moderate sleep apnea, 
+and no demonstrable improvement in quality of life was noted among participants 
+with mild obstructive sleep apnea.
+
+© 2016 European Sleep Research Society.
+
+DOI: 10.1111/jsr.12430
+PMCID: PMC5436801
+PMID: 27242272 [Indexed for MEDLINE]

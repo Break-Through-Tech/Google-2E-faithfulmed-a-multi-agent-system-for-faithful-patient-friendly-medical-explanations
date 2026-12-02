@@ -21,10 +21,12 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-DATA = Path("data/medaesqa_v1.json")
+DATA = Path("../data/medaesqa_v1.json")
 OUT = Path("calibration_out")
+RESULTS = OUT / "results_v3.json"   # v3: question passed in, bigger sample
 SENT_KEY = "answer_sentence"   # confirmed from the dataset
-PER_LABEL = 60                 # pairs sampled per human label (contradicting is rare, so we balance)
+PER_LABEL = {"supported": 150, "contradicted": 100, "not_supported": 150}   # contradicting only has ~100 clean pairs
+MODEL = None                   # e.g. a stronger Gemini model; None uses verifier.py's default
 SEED = 0
 SECONDS_BETWEEN_CALLS = 4.5    # free tier allows 15 requests per minute; set to 0 on a paid key
 
@@ -56,15 +58,22 @@ def build_pairs():
                     label = HUMAN_MAP.get(str(c.get("evidence_relation")).lower())
                     if label:
                         rows.append({"id": f"{q['question_id']}|{system}|{s['answer_sentence_id']}|{c['cited_pmid']}",
-                                     "question_id": q["question_id"], "sentence": re.sub(r"\s*\[[\d,\s]+\]", "", s[sent_key]),   # drop "[22014867]" citation tags
+                                     "question_id": q["question_id"], "question": q.get("question", ""), "sentence": re.sub(r"\s*\[[\d,\s]+\]", "", s[sent_key]),   # drop "[22014867]" citation tags
                                      "pmid": str(c["cited_pmid"]), "human": label})
+    # The same (sentence, PMID) can appear more than once. Keep one copy; drop it if the labels disagree.
+    by_id = {}
+    for r in rows:
+        by_id.setdefault(r["id"], []).append(r)
+    conflicting = [i for i, group in by_id.items() if len({r["human"] for r in group}) > 1]
+    rows = [group[0] for i, group in by_id.items() if i not in conflicting]
+    print(f"Dropped {len(conflicting)} pairs with conflicting human labels")
     print("All pairs:", Counter(r["human"] for r in rows))
 
     random.seed(SEED)
     sample = []
     for label in ("supported", "contradicted", "not_supported"):
         group = [r for r in rows if r["human"] == label]
-        sample += random.sample(group, min(PER_LABEL, len(group)))
+        sample += random.sample(group, min(PER_LABEL[label], len(group)))
 
     # Split by question so the dev set (for prompt tuning) never shares questions with the test set
     questions = sorted({r["question_id"] for r in sample})
@@ -76,6 +85,7 @@ def build_pairs():
     OUT.mkdir(exist_ok=True)
     (OUT / "pairs.json").write_text(json.dumps(sample, indent=2), encoding="utf-8")
     print("Sampled:", Counter((r["split"], r["human"]) for r in sample))
+    print("Example question:", sample[0]["question"][:80] or "MISSING: set the question key in build_pairs")
 
 
 def fetch_abstracts():
@@ -97,7 +107,8 @@ def collapse(report) -> str:
     labels = [c.label for c in report.claims]
     if "distorted" in labels:
         return "contradicted"
-    if labels and all(l == "supported" for l in labels):
+    # Majority rule: experts judged the whole sentence, so one unbacked detail shouldn't sink it
+    if labels.count("supported") > len(labels) / 2:
         return "supported"
     return "not_supported"   # unsupported, or background (no reference material is given here)
 
@@ -108,7 +119,7 @@ def run_verifier(split=None):
     from faithfulmed.agents.verifier import verify
 
     pairs = json.loads((OUT / "pairs.json").read_text(encoding="utf-8"))
-    results_path = OUT / "results.json"
+    results_path = RESULTS
     results = json.loads(results_path.read_text()) if results_path.exists() else {}
 
     in_split = [p for p in pairs if not split or p["split"] == split]
@@ -119,12 +130,14 @@ def run_verifier(split=None):
     for i, p in enumerate(todo, 1):
         source = (OUT / "abstracts" / f"{p['pmid']}.txt").read_text(encoding="utf-8")
         # The Verifier needs at least one fact; omissions are ignored in calibration.
-        atoms = [{"text": p["sentence"], "type": "finding"}]
+        # Don't use the sentence itself here: the model quoted it back as "evidence".
+        atoms = [{"text": "(no facts to check in calibration)", "type": "finding"}]
         # Add any other required SimplifiedOutput fields here if validation complains.
         draft = SimplifiedOutput(simplified_text=p["sentence"], source_metadata=[], atoms_covered=[])
         for attempt in range(3):
             try:
-                report = verify(source, atoms, draft)
+                report = verify(source, atoms, draft, question=p.get("question", ""),
+                                **({"model": MODEL} if MODEL else {}))
                 results[p["id"]] = {"verifier": collapse(report),
                                     "claims": [c.model_dump() for c in report.claims]}
                 break
@@ -149,8 +162,12 @@ def score(split=None):
     from sklearn.metrics import cohen_kappa_score, confusion_matrix
 
     pairs = json.loads((OUT / "pairs.json").read_text(encoding="utf-8"))
-    results = json.loads((OUT / "results.json").read_text(encoding="utf-8"))
-    done = [p for p in pairs if p["id"] in results and (not split or p["split"] == split)]
+    results = json.loads(RESULTS.read_text(encoding="utf-8"))
+    in_split = [p for p in pairs if not split or p["split"] == split]
+    done = [p for p in in_split if p["id"] in results]
+    if len(done) < len(in_split):   # failed pairs (e.g. 429s) are not scored; rerun `run` to retry them
+        missing = Counter(p["human"] for p in in_split if p["id"] not in results)
+        print(f"WARNING: {len(in_split) - len(done)} pairs have no result and are left out: {dict(missing)}")
     human = [p["human"] for p in done]
     model = [results[p["id"]]["verifier"] for p in done]
 

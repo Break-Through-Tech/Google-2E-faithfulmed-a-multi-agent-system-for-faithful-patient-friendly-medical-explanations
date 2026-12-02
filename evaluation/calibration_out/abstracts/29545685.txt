@@ -1,0 +1,39 @@
+1. J Phys Ther Sci. 2018 Feb;30(2):238-241. doi: 10.1589/jpts.30.238. Epub 2018
+Feb  20.
+
+Oxygen cost of thoracic and diaphragmatic breathing during hyperventilation in 
+healthy males.
+
+Ishii N(1)(2), Tomita K(1)(3), Suetake S(3), Okuno Y(3), Kawamura K(1), 
+Takeshima R(4), Ohse H(1), Imura S(5).
+
+Author information:
+(1)Graduate School of Health Science, Ibaraki Prefectural University of Health 
+Sciences: 4669-2 Ami, Ibaraki 300-0394, Japan.
+(2)Ibaraki Prefectural Central Hospital, Japan.
+(3)Department of Physical Therapy, Ibaraki Prefectural University of Health 
+Sciences, Japan.
+(4)Center for Medical Sciences, Ibaraki Prefectural University of Health 
+Sciences, Japan.
+(5)Master Course of Science in Physical Therapy, Takasaki University of Health 
+and Welfare Graduate School of Health Care, Japan.
+
+[Purpose] It is unclear whether diaphragmatic breathing (DB) results in lower 
+respiratory muscle oxygen consumption during dynamic exercise. The purpose of 
+this study was to compare oxygen consumption in the respiratory muscles (VO2rm) 
+with thoracic breathing (TB) and with DB, in healthy males during 
+hyperventilation. [Subjects and Methods] Ten healthy men participated in this 
+study. The subjects sat on a chair with the backrest reclined at an angle of 60 
+degrees. Respiratory parameters were measured breath by breath, using an expired 
+gas analyzer. Oxygen consumption was measured for three minutes during quiet 
+breathing. Measurements during TB and DB were performed for one minute each, 
+after connecting a rebreather loading device. The breathing pattern was analyzed 
+by inductance plethysmography, using transducer bands placed over the chest and 
+abdomen that recorded thoracoabdominal movements. [Results] Both ΔVO2/body 
+weight and VO2rm decreased significantly with DB when compared to that with TB, 
+during hyperventilation. [Conclusion] DB results in less respiratory muscle 
+oxygen consumption, even during dynamic exercise.
+
+DOI: 10.1589/jpts.30.238
+PMCID: PMC5851354
+PMID: 29545685

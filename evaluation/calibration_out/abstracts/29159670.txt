@@ -1,0 +1,38 @@
+1. Chromosome Res. 2018 Sep;26(3):153-162. doi: 10.1007/s10577-017-9567-7. Epub 
+2017 Nov 20.
+
+Analysis of B chromosome nondisjunction induced by the r-X1 deficiency in maize.
+
+Tseng SH(1), Peng SF(2), Cheng YM(3).
+
+Author information:
+(1)Department of Agronomy, National Chung Hsing University, 250 Kuo Kuang Road, 
+Taichung, 402, Taiwan.
+(2)Department of Medical Research, China Medical University Hospital, Taichung, 
+Taiwan.
+(3)Department of Agronomy, National Chung Hsing University, 250 Kuo Kuang Road, 
+Taichung, 402, Taiwan. ymcheng@dragon.nchu.edu.tw.
+
+The maize B chromosome typically undergoes nondisjunction during the second 
+microspore division. For normal A chromosomes, the r-X1 deficiency in maize can 
+induce nondisjunction during the second megaspore and first microspore 
+divisions. However, it is not known whether the r-X1 deficiency also induces 
+nondisjunction of the maize B chromosome during these cell divisions. To answer 
+this question, chromosome numbers were determined in the progeny of r-X1/R-r 
+female parents carrying two B chromosomes. Some of the r-X1-lacking progeny 
+(21.2%) contained zero or two B chromosomes. However, a much higher percentage 
+of the r-X1-containing progeny (43.4%) exhibited zero or two B chromosomes, but 
+none displayed more than two B chromosomes. Thus, the results indicated that the 
+r-X1 deficiency could also induce nondisjunction of the B chromosome during the 
+second megaspore division; moreover, the B chromosome in itself could undergo 
+nondisjunction during the same division. In addition, pollen grains from plants 
+with two B chromosomes lacking or exhibiting the r-X1 deficiency were compared 
+via pollen fluorescence in situ hybridization (FISH) using a B 
+chromosome-specific probe. The results revealed that the r-X1 deficiency could 
+induce the occurrence of B chromosome nondisjunction during the first microspore 
+division and that the B chromosome in itself could undergo nondisjunction during 
+the same division at a lower frequency. Our data shed more light on the behavior 
+of the maize B chromosome during cell division.
+
+DOI: 10.1007/s10577-017-9567-7
+PMID: 29159670 [Indexed for MEDLINE]

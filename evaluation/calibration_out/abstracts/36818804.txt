@@ -1,0 +1,56 @@
+1. Int J Endocrinol. 2023 Feb 10;2023:2565031. doi: 10.1155/2023/2565031. 
+eCollection 2023.
+
+Levothyroxine Timing during Ramadan: A Randomized Clinical Trial.
+
+Mahzari M(1)(2)(3), Al Remthi F(2)(3)(4), Ajwah I(2)(3), Al Hazmi M(2)(3), Moafa 
+W(2)(3), Al Shahrani A(1)(2)(3), Al Shehri S(1)(2)(3), Badri M(2)(5).
+
+Author information:
+(1)College of Medicine, King Saud Bin Abdulaziz University for Health Sciences, 
+Riyadh, Saudi Arabia.
+(2)King Abdullah International Medical Research Center, Riyadh, Saudi Arabia.
+(3)Department of Medicine, Ministry of the National Guard-Health Affairs, 
+Riyadh, Saudi Arabia.
+(4)Diabetes and Endocrine Center, King Abdullah Hospital, Ministry of Health, 
+Bisha, Saudi Arabia.
+(5)Department of Epidemiology and Biostatistics, College of Public Health and 
+Health Informatics, King Saud Bin Abdulaziz University for Health Sciences, 
+Riyadh, Saudi Arabia.
+
+INTRODUCTION: Hypothyroidism requires lifelong thyroid hormone replacement with 
+levothyroxine. For most hypothyroid patients fasting during Ramadan, compliance 
+with the administration procedure is a challenge. This study aimed to determine 
+the impact of different administration times of levothyroxine on 
+thyroid-stimulating hormone (TSH) and free T4 (FT4) levels before and after the 
+holy month of Ramadan. Materials and Methodology. Hypothyroid patients taking 
+levothyroxine were randomized to 3 groups during Ramadan: group 1, 30 minutes 
+before the iftar meal; group 2, 3-4 hours after the iftar meal, with no food 
+taken for at least 1 hour after the meal; group 3, they were not given specific 
+instructions for taking levothyroxine during Ramadan. Thyroid function tests 
+were performed within 2 weeks before Ramadan and within 2 weeks after Ramadan. 
+Pre- and post-Ramadan TSH and free T4 levels were compared. Mixed-effects 
+analyzes were performed to identify factors associated with changes in TSH and 
+FT4 levels.
+RESULTS: Compliance was lower in patients taking levothyroxine 3-4 hours after 
+iftar. In addition, the majority of patients who had not received a specific 
+recommendation took levothyroxine 30 minutes before iftar. There was a 
+statistically significant increase in TSH (P=0.006) and FT4 (P=0.044) levels 
+after Ramadan. In multivariate analysis, the cause of hypothyroidism 
+(Hashimoto's; postthyroidectomy; compared to postradioactive iodine) and 
+levothyroxine dose significantly affected FT4 levels. In contrast, no variable 
+was significantly associated with TSH level. The timing of levothyroxine intake 
+during Ramadan did not significantly affect TSH or FT4 levels.
+CONCLUSION: TSH and FT4 significantly increased after Ramadan. However, the 
+timing of levothyroxine intake per se had no influence on TSH or free T4 levels. 
+Therefore, hypothyroid patients might take levothyroxine either 30 minutes or 
+3-4 hours after iftar with no meal for 1 hour, depending on preference.
+
+Copyright © 2023 Moeber Mahzari et al.
+
+DOI: 10.1155/2023/2565031
+PMCID: PMC9937748
+PMID: 36818804
+
+Conflict of interest statement: All authors declare that there are no conflicts 
+of interest.

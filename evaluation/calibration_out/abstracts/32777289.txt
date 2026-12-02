@@ -1,0 +1,64 @@
+1. Pulm Pharmacol Ther. 2020 Aug;63:101932. doi: 10.1016/j.pupt.2020.101932. Epub
+ 2020 Aug 7.
+
+Fixed-dose combination of three drugs, i.e. LABA/LAMA/ICS for COPD: Results of a 
+real-world study from India.
+
+Salvi S(1), Deb AK(2), Agarwal M(3), Tummuru VR(4), Kodgule R(1), Hemalatha 
+VS(5), Awasthi AK(6), Suraj KP(7), Pavitran VK(8), Mourya SP(9), Thomas P(10), 
+Vaidya A(11), Chhowala S(12), Gogtay J(11).
+
+Author information:
+(1)Chest Research Foundation, Pune, India.
+(2)Sudbhavana Hospital, Varanasi, India.
+(3)Om Surgical Center & Maternity Home, Varanasi, India.
+(4)Eesha Multispeciality Hospital, Hyderabad, India.
+(5)Sree Narayana Institute of Medical Sciences, Ernakulam, India.
+(6)Ajantha Hospitals & IVF Centre Pvt. Ltd., Lucknow, India.
+(7)Institute of Chest Diseases, Kozhikode, India.
+(8)KVM Multispeciality Hospital, Chirtihala, India.
+(9)Lal Hospital & Heart Centre, Lucknow, India.
+(10)Madonna Hospital and Research Centre, Ernakulam, India.
+(11)Cipla Ltd, Mumbai, India.
+(12)Cipla Ltd, Mumbai, India. Electronic address: sushmeeta@cipla.com.
+
+BACKGROUND: The use of triple therapy with inhaled corticosteroids, long-acting 
+beta-agonist and long-acting antimuscarinics has been shown to be beneficial in 
+COPD patients who continue to have symptoms and exacerbations, despite receiving 
+dual bronchodilator combinations. This study assessed the real-world 
+effectiveness and safety of once-daily, fixed-dose combination of 
+Tiotropium/Formoterol/Ciclesonide (TFC) (18 mcg/12 mcg/400 mcg) via dry powder 
+inhaler (DPI) or metered dose inhaler (MDI) in patients with COPD.
+PATIENTS AND METHODS: In this 24-week, open-label, prospective, non-comparative, 
+multicentre, real-world study, COPD patients requiring triple therapy as judged 
+by their physician, were enrolled. The primary endpoint was mean change from 
+baseline in pre-dose Forced Expiratory Volume in 1 s (FEV1) at week 24. Pre and 
+post-dose (30 min) FEV1, Forced Vital capacity (FVC), COPD Assessment Test 
+(CAT), modified Medical Research Council (mMRC) score and safety were also 
+evaluated. A post-hoc analysis was conducted to evaluate the efficacy of the 
+triple drug combination among smoker and non-smoker COPD patients.
+RESULTS: Out of the 297 patients enrolled [mean age 61 ± 10 years; 84.8% males; 
+55.2% smokers and post-dose FEV1 (% predicted) 39 ± 16%], 253 completed the 
+study. Mean change in pre-dose FEV1 from baseline to week 24 increased 
+significantly after administering the triple drug combination [580 ± 600 mL, 95% 
+CI (510, 650 mL), p < 0.0001]. The increase in the pre-dose FEV1 was significant 
+at all time points (p < 0.0001). Similar improvements were seen in pre-dose FVC, 
+post-dose FEV1 and post-dose FVC across all time points. CAT scores and the 
+proportion of patients with improved mMRC score improved at all visits. The 
+post-hoc analysis showed that TFC significantly increased pre-dose FEV1 both 
+among smokers [mean change 200 ± 430 mL, 95% CI (130, 270 mL), p < 0.0001] as 
+well as non-smokers [990 ± 470 mL, 95% CI (900, 1070 mL), p < 0.0001] at week 
+24. This difference was significant from week 12 onwards. Mean change in pre and 
+post-dose FEV1 and FVC was significant across all visits between the two groups. 
+At week 24, CAT score reduced significantly from baseline (overall: -6.6 ± 6.07; 
+smokers: -5.17 + 6.96; non-smokers: 8.06 ± 4.44; all p < 0.0001). The mean 
+difference between the two groups was 2.88 (p < 0.0001) at week 24. TFC was well 
+tolerated.
+CONCLUSION: In this real world, multicentre study in India, TFC significantly 
+improved lung function, symptoms and quality of life among all patients with 
+COPD, but the effect was more pronounced among non-smoker COPD patients.
+
+Copyright © 2020 Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/j.pupt.2020.101932
+PMID: 32777289 [Indexed for MEDLINE]

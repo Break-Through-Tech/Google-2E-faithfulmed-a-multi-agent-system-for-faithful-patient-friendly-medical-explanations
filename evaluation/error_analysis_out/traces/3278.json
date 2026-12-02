@@ -1,0 +1,2177 @@
+{
+  "id": "3278",
+  "note": "HISTORY: , Patient is a 21-year-old white woman who presented with a chief complaint of chest pain. She had been previously diagnosed with hyperthyroidism. Upon admission, she had complaints of constant left sided chest pain that radiated to her left arm. She had been experiencing palpitations and tachycardia. She had no diaphoresis, no nausea, vomiting, or dyspnea.,She had a significant TSH of 0.004 and a free T4 of 19.3. Normal ranges for TSH and free T4 are 0.5-4.7 \u00b5IU/mL and 0.8-1.8 ng/dL, respectively. Her symptoms started four months into her pregnancy as tremors, hot flashes, agitation, and emotional inconsistency. She gained 16 pounds during her pregnancy and has lost 80 pounds afterwards. She complained of sweating, but has experienced no diarrhea and no change in appetite. She was given isosorbide mononitrate and IV steroids in the ER.,FAMILY HISTORY:, Diabetes, Hypertension, Father had a Coronary Artery Bypass Graph (CABG) at age 34.,SOCIAL HISTORY:, She had a baby five months ago. She smokes a half pack a day. She denies alcohol and drug use.,MEDICATIONS:, Citalopram 10mg once daily for depression; low dose tramadol PRN pain.,PHYSICAL EXAMINATION: , Temperature 98.4; Pulse 123; Respiratory Rate 16; Blood Pressure 143/74.,HEENT: She has exophthalmos and could not close her lids completely.,Cardiovascular: tachycardia.,Neurologic: She had mild hyperreflexiveness.,LAB:, All labs within normal limits with the exception of Sodium 133, Creatinine 0.2, TSH 0.004, Free T4 19.3 EKG showed sinus tachycardia with a rate of 122. Urine pregnancy test was negative.,HOSPITAL COURSE: , After admission, she was given propranolol at 40mg daily and continued on telemetry. On the 2nd day of treatment, the patient still complained of chest pain. EKG again showed tachycardia. Propranolol was increased from 40mg daily to 60mg twice daily., A I-123 thyroid uptake scan demonstrated an increased thyroid uptake of 90% at 4 hours and 94% at 24 hours. The normal range for 4-hour uptake is 5-15% and 15-25% for 24-hour uptake. Endocrine consult recommended radioactive I-131 for treatment of Graves disease.,Two days later she received 15.5mCi of I-131. She was to return home after the iodine treatment. She was instructed to avoid contact with her baby for the next week and to cease breast feeding.,ASSESSMENT / PLAN:,1. Treatment of hyperthyroidism. Patient underwent radioactive iodine 131 ablation therapy.,2. Management of cardiac symptoms stemming from hyperthyroidism. Patient was discharged on propranolol 60mg, one tablet twice daily.,3. Monitor patient for complications of I-131 therapy such as hypothyroidism. She should return to Endocrine Clinic in six weeks to have thyroid function tests performed. Long-term follow-up includes thyroid function tests at 6-12 month intervals.,4. Prevention of pregnancy for one year post I-131 therapy. Patient was instructed to use 2 forms of birth control and was discharged an oral contraceptive, taken one tablet daily.,5. Monitor ocular health. Patient was given methylcellulose ophthalmic, one drop in each eye daily. She should follow up in 6 weeks with the Ophthalmology clinic.,6. Management of depression. Patient will be continued on citalopram 10 mg.",
+  "checks": {
+    "simplifier": {
+      "text": "You came in because you had chest pain. You had been previously diagnosed with hyperthyroidism, which is when your thyroid gland makes more thyroid hormones than your body needs. You had constant left-sided chest pain that spread to your left arm. You had palpitations and tachycardia. You had no diaphoresis, nausea, vomiting, or dyspnea. Your TSH was 0.004. Your free T4 was 19.3. You had tremors, hot flashes, agitation, and emotional inconsistency in the past. You complained of sweating. You have experienced no diarrhea, which is loose, watery stools, and no change in appetite. You were given isosorbide mononitrate and IV steroids, which are strong medicines that reduce inflammation and affect the immune system. Your father had a Coronary Artery Bypass Graph (CABG), which is a surgery where blood vessels from another part of the body are attached to let blood bypass a blocked artery, at age 34. You smoke a half pack a day. You deny alcohol and drug use. You take citalopram 10mg once daily for depression, which is a serious mood disorder that can affect how you think, feel, and handle everyday life. You take a low dose of tramadol PRN for pain. Your temperature was 98.4. Your pulse was 123. Your respiratory rate, which is your rate of breathing within a certain time, was 16. Your blood pressure, which is the force of your blood pushing against the walls of your arteries, was 143/74. You have exophthalmos. You could not close your lids completely. You had tachycardia. You had mild hyperreflexiveness. Your sodium was 133. Your creatinine was 0.2. Your TSH was 0.004. Your Free T4 was 19.3. Your EKG showed sinus tachycardia with a rate of 122. Your urine pregnancy test was negative. You were given propranolol at 40mg daily. You were continued on telemetry. You still complained of chest pain. Your EKG again showed tachycardia. Your propranolol was increased from 40mg daily to 60mg twice daily. You had an increased thyroid uptake test, which checks how well your thyroid is working, of 90% at 4 hours and 94% at 24 hours. You were given 15.5mCi of I-131. You were instructed to avoid contact with your baby for the next week. You were instructed to cease breastfeeding. You underwent radioactive iodine 131 ablation therapy. You were discharged on propranolol 60mg, one tablet twice daily. You have possible hypothyroidism, which happens when your thyroid gland does not make enough thyroid hormones to meet your body's needs. You should return to the Endocrine Clinic in six weeks to have thyroid function tests performed. You should have thyroid tests, which check how well your thyroid is working, at 6 to 12 month intervals. You were instructed to use 2 forms of birth control, also known as contraception, which is the use of medicines, devices, or surgery to prevent pregnancy. You were discharged with an oral contraceptive, taken one tablet daily. You were given methylcellulose ophthalmic, one drop in each eye daily. You should follow up in 6 weeks with the Ophthalmology clinic. You will be continued on citalopram 10 mg.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You came in because you had chest pain.",
+            "label": "supported",
+            "evidence": "Patient is a 21-year-old white woman who presented with a chief complaint of chest pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had been previously diagnosed with hyperthyroidism, which is when your thyroid gland makes more thyroid hormones than your body needs.",
+            "label": "supported",
+            "evidence": "She had been previously diagnosed with hyperthyroidism.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had constant left-sided chest pain that spread to your left arm.",
+            "label": "supported",
+            "evidence": "Upon admission, she had complaints of constant left sided chest pain that radiated to her left arm.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had palpitations and tachycardia.",
+            "label": "supported",
+            "evidence": "She had been experiencing palpitations and tachycardia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no diaphoresis, nausea, vomiting, or dyspnea.",
+            "label": "supported",
+            "evidence": "She had no diaphoresis, no nausea, vomiting, or dyspnea.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your TSH was 0.004.",
+            "label": "supported",
+            "evidence": "She had a significant TSH of 0.004",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your free T4 was 19.3.",
+            "label": "supported",
+            "evidence": "and a free T4 of 19.3.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had tremors, hot flashes, agitation, and emotional inconsistency in the past.",
+            "label": "supported",
+            "evidence": "Her symptoms started four months into her pregnancy as tremors, hot flashes, agitation, and emotional inconsistency.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You complained of sweating.",
+            "label": "supported",
+            "evidence": "She complained of sweating",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have experienced no diarrhea, which is loose, watery stools, and no change in appetite.",
+            "label": "supported",
+            "evidence": "but has experienced no diarrhea and no change in appetite.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given isosorbide mononitrate and IV steroids, which are strong medicines that reduce inflammation and affect the immune system.",
+            "label": "supported",
+            "evidence": "She was given isosorbide mononitrate and IV steroids in the ER.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your father had a Coronary Artery Bypass Graph (CABG), which is a surgery where blood vessels from another part of the body are attached to let blood bypass a blocked artery, at age 34.",
+            "label": "supported",
+            "evidence": "Father had a Coronary Artery Bypass Graph (CABG) at age 34.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You smoke a half pack a day.",
+            "label": "supported",
+            "evidence": "She smokes a half pack a day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny alcohol and drug use.",
+            "label": "supported",
+            "evidence": "She denies alcohol and drug use.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take citalopram 10mg once daily for depression, which is a serious mood disorder that can affect how you think, feel, and handle everyday life.",
+            "label": "supported",
+            "evidence": "Citalopram 10mg once daily for depression",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take a low dose of tramadol PRN for pain.",
+            "label": "supported",
+            "evidence": "low dose tramadol PRN pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your temperature was 98.4.",
+            "label": "supported",
+            "evidence": "Temperature 98.4",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pulse was 123.",
+            "label": "supported",
+            "evidence": "Pulse 123",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your respiratory rate, which is your rate of breathing within a certain time, was 16.",
+            "label": "supported",
+            "evidence": "Respiratory Rate 16",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood pressure, which is the force of your blood pushing against the walls of your arteries, was 143/74.",
+            "label": "supported",
+            "evidence": "Blood Pressure 143/74.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have exophthalmos.",
+            "label": "supported",
+            "evidence": "She has exophthalmos",
+            "severity": "minor"
+          },
+          {
+            "claim": "You could not close your lids completely.",
+            "label": "supported",
+            "evidence": "and could not close her lids completely.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had tachycardia.",
+            "label": "supported",
+            "evidence": "Cardiovascular: tachycardia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had mild hyperreflexiveness.",
+            "label": "supported",
+            "evidence": "Neurologic: She had mild hyperreflexiveness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your sodium was 133.",
+            "label": "supported",
+            "evidence": "Sodium 133",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your creatinine was 0.2.",
+            "label": "supported",
+            "evidence": "Creatinine 0.2",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your TSH was 0.004.",
+            "label": "supported",
+            "evidence": "TSH 0.004",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your Free T4 was 19.3.",
+            "label": "supported",
+            "evidence": "Free T4 19.3",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your EKG showed sinus tachycardia with a rate of 122.",
+            "label": "supported",
+            "evidence": "EKG showed sinus tachycardia with a rate of 122.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your urine pregnancy test was negative.",
+            "label": "supported",
+            "evidence": "Urine pregnancy test was negative.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given propranolol at 40mg daily.",
+            "label": "supported",
+            "evidence": "she was given propranolol at 40mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were continued on telemetry.",
+            "label": "supported",
+            "evidence": "and continued on telemetry.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You still complained of chest pain.",
+            "label": "supported",
+            "evidence": "the patient still complained of chest pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your EKG again showed tachycardia.",
+            "label": "supported",
+            "evidence": "EKG again showed tachycardia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your propranolol was increased from 40mg daily to 60mg twice daily.",
+            "label": "supported",
+            "evidence": "Propranolol was increased from 40mg daily to 60mg twice daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had an increased thyroid uptake test, which checks how well your thyroid is working, of 90% at 4 hours and 94% at 24 hours.",
+            "label": "supported",
+            "evidence": "A I-123 thyroid uptake scan demonstrated an increased thyroid uptake of 90% at 4 hours and 94% at 24 hours.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given 15.5mCi of I-131.",
+            "label": "supported",
+            "evidence": "Two days later she received 15.5mCi of I-131.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were instructed to avoid contact with her baby for the next week.",
+            "label": "supported",
+            "evidence": "She was instructed to avoid contact with her baby for the next week",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were instructed to cease breastfeeding.",
+            "label": "supported",
+            "evidence": "and to cease breast feeding.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You underwent radioactive iodine 131 ablation therapy.",
+            "label": "supported",
+            "evidence": "Patient underwent radioactive iodine 131 ablation therapy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were discharged on propranolol 60mg, one tablet twice daily.",
+            "label": "supported",
+            "evidence": "Patient was discharged on propranolol 60mg, one tablet twice daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have possible hypothyroidism, which happens when your thyroid gland does not make enough thyroid hormones to meet your body's needs.",
+            "label": "supported",
+            "evidence": "Monitor patient for complications of I-131 therapy such as hypothyroidism.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You should return to the Endocrine Clinic in six weeks to have thyroid function tests performed.",
+            "label": "supported",
+            "evidence": "She should return to Endocrine Clinic in six weeks to have thyroid function tests performed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You should have thyroid tests, which check how well your thyroid is working, at 6 to 12 month intervals.",
+            "label": "supported",
+            "evidence": "Long-term follow-up includes thyroid function tests at 6-12 month intervals.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were instructed to use 2 forms of birth control, also known as contraception, which is the use of medicines, devices, or surgery to prevent pregnancy.",
+            "label": "supported",
+            "evidence": "Patient was instructed to use 2 forms of birth control",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were discharged with an oral contraceptive, taken one tablet daily.",
+            "label": "supported",
+            "evidence": "and was discharged an oral contraceptive, taken one tablet daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given methylcellulose ophthalmic, one drop in each eye daily.",
+            "label": "supported",
+            "evidence": "Patient was given methylcellulose ophthalmic, one drop in each eye daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You should follow up in 6 weeks with the Ophthalmology clinic.",
+            "label": "supported",
+            "evidence": "She should follow up in 6 weeks with the Ophthalmology clinic.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will be continued on citalopram 10 mg.",
+            "label": "supported",
+            "evidence": "Patient will be continued on citalopram 10 mg.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 12,
+            "fact": "Father had a Coronary Artery Bypass Graph (CABG) at age 34",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 38,
+            "fact": "She was instructed to avoid contact with her baby for the next week",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 2,
+        "total_facts": 49,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          12,
+          38
+        ]
+      }
+    },
+    "readability": {
+      "text": "You came in because you had chest pain. You had a past diagnosis of hyperthyroidism. This is when your thyroid gland makes more thyroid hormones than your body needs. You had constant left-sided chest pain. It spread to your left arm. You had palpitations and tachycardia. You had no diaphoresis, nausea, vomiting, or dyspnea. Your TSH was 0.004. Your free T4 was 19.3. You had tremors, hot flashes, agitation, and emotional inconsistency in the past. You complained of sweating. You have experienced no diarrhea, which is loose, watery stools, and no change in appetite. \n\nYou were given isosorbide mononitrate and IV steroids. These are strong medicines that reduce inflammation and affect the immune system. Your father had a Coronary Artery Bypass Graft (CABG) at age 34. This is a surgery where blood vessels from another part of the body are attached to let blood bypass a blocked artery. You smoke a half pack a day. You deny alcohol and drug use. You take citalopram 10mg once daily for depression. Depression is a serious mood disorder that can affect how you think, feel, and handle everyday life. You take a low dose of tramadol PRN for pain. \n\nYour temperature was 98.4. Your pulse was 123. Your respiratory rate, which is your rate of breathing within a certain time, was 16. Your blood pressure, which is the force of your blood pushing against the walls of your arteries, was 143/74. You have exophthalmos. You could not close your lids completely. You had tachycardia. You had mild hyperreflexiveness. Your sodium was 133. Your creatinine was 0.2. Your TSH was 0.004. Your Free T4 was 19.3. Your EKG showed sinus tachycardia with a rate of 122. Your urine pregnancy test was negative. \n\nYou were given propranolol at 40mg daily. You were continued on telemetry. You still complained of chest pain. Your EKG again showed tachycardia. Your propranolol was increased from 40mg daily to 60mg twice daily. You had an increased thyroid uptake test, which checks how well your thyroid is working, of 90% at 4 hours and 94% at 24 hours. You were given 15.5mCi of I-131. You were instructed to avoid contact with your baby for the next week. You were instructed to cease breastfeeding. You underwent radioactive iodine 131 ablation therapy. \n\nYou were discharged on propranolol 60mg, one tablet twice daily. You have possible hypothyroidism. This happens when your thyroid gland does not make enough thyroid hormones to meet your body's needs. You should return to the Endocrine Clinic in six weeks to have thyroid function tests performed. You should have thyroid tests, which check how well your thyroid is working, at 6 to 12 month intervals. You were instructed to use 2 forms of birth control, also known as contraception. Contraception is the use of medicines, devices, or surgery to prevent pregnancy. You were discharged with an oral contraceptive, taken one tablet daily. You were given methylcellulose ophthalmic, one drop in each eye daily. You should follow up in 6 weeks with the Ophthalmology clinic. You will be continued on citalopram 10 mg.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You came in because you had chest pain.",
+            "label": "supported",
+            "evidence": "Patient is a 21-year-old white woman who presented with a chief complaint of chest pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a past diagnosis of hyperthyroidism.",
+            "label": "supported",
+            "evidence": "She had been previously diagnosed with hyperthyroidism.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is when your thyroid gland makes more thyroid hormones than your body needs.",
+            "label": "background",
+            "evidence": "Hyperthyroidism, or overactive thyroid, happens when your thyroid gland makes more thyroid hormones than your body needs.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had constant left-sided chest pain.",
+            "label": "supported",
+            "evidence": "Upon admission, she had complaints of constant left sided chest pain",
+            "severity": "minor"
+          },
+          {
+            "claim": "It spread to your left arm.",
+            "label": "supported",
+            "evidence": "that radiated to her left arm.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had palpitations and tachycardia.",
+            "label": "supported",
+            "evidence": "She had been experiencing palpitations and tachycardia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no diaphoresis, nausea, vomiting, or dyspnea.",
+            "label": "supported",
+            "evidence": "She had no diaphoresis, no nausea, vomiting, or dyspnea.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your TSH was 0.004.",
+            "label": "supported",
+            "evidence": "She had a significant TSH of 0.004",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your free T4 was 19.3.",
+            "label": "supported",
+            "evidence": "and a free T4 of 19.3.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had tremors, hot flashes, agitation, and emotional inconsistency in the past.",
+            "label": "supported",
+            "evidence": "Her symptoms started four months into her pregnancy as tremors, hot flashes, agitation, and emotional inconsistency.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You complained of sweating.",
+            "label": "supported",
+            "evidence": "She complained of sweating,",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have experienced no diarrhea, which is loose, watery stools, and no change in appetite.",
+            "label": "supported",
+            "evidence": "has experienced no diarrhea and no change in appetite.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given isosorbide mononitrate and IV steroids.",
+            "label": "supported",
+            "evidence": "She was given isosorbide mononitrate and IV steroids in the ER.",
+            "severity": "minor"
+          },
+          {
+            "claim": "These are strong medicines that reduce inflammation and affect the immune system.",
+            "label": "unsupported",
+            "evidence": "Not mentioned in the original source.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your father had a Coronary Artery Bypass Graft (CABG) at age 34.",
+            "label": "supported",
+            "evidence": "Father had a Coronary Artery Bypass Graph (CABG) at age 34.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a surgery where blood vessels from another part of the body are attached to let blood bypass a blocked artery.",
+            "label": "background",
+            "evidence": "During surgery, the surgeon takes healthy blood vessels from another part of your body. These blood vessels are attached to blood vessels above and below the blocked artery to let blood bypass (get around) the blockage.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You smoke a half pack a day.",
+            "label": "supported",
+            "evidence": "She smokes a half pack a day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny alcohol and drug use.",
+            "label": "supported",
+            "evidence": "She denies alcohol and drug use.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take citalopram 10mg once daily for depression.",
+            "label": "supported",
+            "evidence": "Citalopram 10mg once daily for depression;",
+            "severity": "minor"
+          },
+          {
+            "claim": "Depression is a serious mood disorder that can affect how you think, feel, and handle everyday life.",
+            "label": "unsupported",
+            "evidence": "Depression is a serious mood disorder . As one of the most common mental disorders in the United States, depression can affect how you think, feel, and your everyday life.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take a low dose of tramadol PRN for pain.",
+            "label": "supported",
+            "evidence": "low dose tramadol PRN pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your temperature was 98.4.",
+            "label": "supported",
+            "evidence": "Temperature 98.4;",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pulse was 123.",
+            "label": "supported",
+            "evidence": "Pulse 123;",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your respiratory rate, which is your rate of breathing within a certain time, was 16.",
+            "label": "supported",
+            "evidence": "Respiratory Rate 16;",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood pressure, which is the force of your blood pushing against the walls of your arteries, was 143/74.",
+            "label": "supported",
+            "evidence": "Blood Pressure 143/74.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have exophthalmos.",
+            "label": "supported",
+            "evidence": "She has exophthalmos",
+            "severity": "minor"
+          },
+          {
+            "claim": "You could not close your lids completely.",
+            "label": "supported",
+            "evidence": "and could not close her lids completely.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had tachycardia.",
+            "label": "supported",
+            "evidence": "Cardiovascular: tachycardia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had mild hyperreflexiveness.",
+            "label": "supported",
+            "evidence": "Neurologic: She had mild hyperreflexiveness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your sodium was 133.",
+            "label": "supported",
+            "evidence": "Sodium 133,",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your creatinine was 0.2.",
+            "label": "supported",
+            "evidence": "Creatinine 0.2,",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your TSH was 0.004.",
+            "label": "supported",
+            "evidence": "TSH 0.004,",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your Free T4 was 19.3.",
+            "label": "supported",
+            "evidence": "Free T4 19.3",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your EKG showed sinus tachycardia with a rate of 122.",
+            "label": "supported",
+            "evidence": "EKG showed sinus tachycardia with a rate of 122.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your urine pregnancy test was negative.",
+            "label": "supported",
+            "evidence": "Urine pregnancy test was negative.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given propranolol at 40mg daily.",
+            "label": "supported",
+            "evidence": "she was given propranolol at 40mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were continued on telemetry.",
+            "label": "supported",
+            "evidence": "and continued on telemetry.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You still complained of chest pain.",
+            "label": "supported",
+            "evidence": "the patient still complained of chest pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your EKG again showed tachycardia.",
+            "label": "supported",
+            "evidence": "EKG again showed tachycardia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your propranolol was increased from 40mg daily to 60mg twice daily.",
+            "label": "supported",
+            "evidence": "Propranolol was increased from 40mg daily to 60mg twice daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had an increased thyroid uptake test, which checks how well your thyroid is working, of 90% at 4 hours and 94% at 24 hours.",
+            "label": "supported",
+            "evidence": "A I-123 thyroid uptake scan demonstrated an increased thyroid uptake of 90% at 4 hours and 94% at 24 hours.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given 15.5mCi of I-131.",
+            "label": "supported",
+            "evidence": "Two days later she received 15.5mCi of I-131.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were instructed to avoid contact with her baby for the next week.",
+            "label": "supported",
+            "evidence": "She was instructed to avoid contact with her baby for the next week",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were instructed to cease breastfeeding.",
+            "label": "supported",
+            "evidence": "and to cease breast feeding.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You underwent radioactive iodine 131 ablation therapy.",
+            "label": "supported",
+            "evidence": "Patient underwent radioactive iodine 131 ablation therapy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were discharged on propranolol 60mg, one tablet twice daily.",
+            "label": "supported",
+            "evidence": "Patient was discharged on propranolol 60mg, one tablet twice daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have possible hypothyroidism.",
+            "label": "supported",
+            "evidence": "3. Monitor patient for complications of I-131 therapy such as hypothyroidism.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This happens when your thyroid gland does not make enough thyroid hormones to meet your body's needs.",
+            "label": "background",
+            "evidence": "Hypothyroidism, or underactive thyroid, happens when your thyroid gland doesn't make enough thyroid hormones to meet your body's needs.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You should return to the Endocrine Clinic in six weeks to have thyroid function tests performed.",
+            "label": "supported",
+            "evidence": "She should return to Endocrine Clinic in six weeks to have thyroid function tests performed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You should have thyroid tests, which check how well your thyroid is working, at 6 to 12 month intervals.",
+            "label": "supported",
+            "evidence": "Long-term follow-up includes thyroid function tests at 6-12 month intervals.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were instructed to use 2 forms of birth control, also known as contraception.",
+            "label": "supported",
+            "evidence": "Patient was instructed to use 2 forms of birth control",
+            "severity": "minor"
+          },
+          {
+            "claim": "Contraception is the use of medicines, devices, or surgery to prevent pregnancy.",
+            "label": "background",
+            "evidence": "Birth control, also known as contraception, is the use of medicines, devices, or surgery to prevent pregnancy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were discharged with an oral contraceptive, taken one tablet daily.",
+            "label": "supported",
+            "evidence": "and was discharged an oral contraceptive, taken one tablet daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given methylcellulose ophthalmic, one drop in each eye daily.",
+            "label": "supported",
+            "evidence": "Patient was given methylcellulose ophthalmic, one drop in each eye daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You should follow up in 6 weeks with the Ophthalmology clinic.",
+            "label": "supported",
+            "evidence": "She should follow up in 6 weeks with the Ophthalmology clinic.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will be continued on citalopram 10 mg.",
+            "label": "supported",
+            "evidence": "Patient will be continued on citalopram 10 mg.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 12,
+            "fact": "Diabetes, Hypertension",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 13,
+            "fact": "She had a baby five months ago.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 18,
+            "fact": "She gained 16 pounds during her pregnancy and has lost 80 pounds afterwards.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 37,
+            "fact": "Normal ranges for TSH and free T4 are 0.5-4.7 \u00b5IU/mL and 0.8-1.8 ng/dL, respectively.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 38,
+            "fact": "The normal range for 4-hour uptake is 5-15% and 15-25% for 24-hour uptake.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 39,
+            "fact": "Endocrine consult recommended radioactive I-131 for treatment of Graves disease.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 40,
+            "fact": "She was to return home after the iodine treatment.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 48,
+            "fact": "Prevention of pregnancy for one year post I-131 therapy.",
+            "severity": "major"
+          }
+        ],
+        "faithfulness_score": 0.9642857142857143,
+        "omission_count": 8,
+        "total_facts": 49,
+        "addition_count": 6,
+        "hallucination": false,
+        "needs_revision": true,
+        "false_coverage": [
+          12,
+          13,
+          18,
+          37,
+          38,
+          39,
+          40,
+          48
+        ]
+      }
+    },
+    "refiner_1": {
+      "text": "You came in because you had chest pain. You had a past diagnosis of hyperthyroidism. This is when your thyroid gland makes more thyroid hormones than your body needs. You had constant left-sided chest pain. It spread to your left arm. You had palpitations and tachycardia. You had no diaphoresis, nausea, vomiting, or dyspnea. Your TSH was 0.004. Your free T4 was 19.3. You had tremors, hot flashes, agitation, and emotional inconsistency in the past. You complained of sweating. You have experienced no diarrhea, which is loose, watery stools, and no change in appetite.\n\nYou were given isosorbide mononitrate and IV steroids. Your father had a Coronary Artery Bypass Graft (CABG) at age 34. This is a surgery where blood vessels from another part of the body are attached to let blood bypass a blocked artery. You smoke a half pack a day. You deny alcohol and drug use. You take citalopram 10mg once daily for depression. You take a low dose of tramadol PRN for pain.\n\nYour temperature was 98.4. Your pulse was 123. Your respiratory rate, which is your rate of breathing within a certain time, was 16. Your blood pressure, which is the force of your blood pushing against the walls of your arteries, was 143/74. You have exophthalmos. You could not close your lids completely. You had tachycardia. You had mild hyperreflexiveness. Your sodium was 133. Your creatinine was 0.2. Your TSH was 0.004. Your Free T4 was 19.3. Your EKG showed sinus tachycardia with a rate of 122. Your urine pregnancy test was negative.\n\nYou were given propranolol at 40mg daily. You were continued on telemetry. You still complained of chest pain. Your EKG again showed tachycardia. Your propranolol was increased from 40mg daily to 60mg twice daily. You had an increased thyroid uptake test, which checks how well your thyroid is working, of 90% at 4 hours and 94% at 24 hours. You were given 15.5mCi of I-131. You were instructed to avoid contact with your baby for the next week. You were instructed to cease breastfeeding. You underwent radioactive iodine 131 ablation therapy.\n\nYou were discharged on propranolol 60mg, one tablet twice daily. You have possible hypothyroidism. This happens when your thyroid gland does not make enough thyroid hormones to meet your body's needs. You should return to the Endocrine Clinic in six weeks to have thyroid function tests performed. You should have thyroid tests, which check how well your thyroid is working, at 6 to 12 month intervals. You were instructed to use 2 forms of birth control, also known as contraception. Contraception is the use of medicines, devices, or surgery to prevent pregnancy. You were discharged with an oral contraceptive, taken one tablet daily. You were given methylcellulose ophthalmic, one drop in each eye daily. You should follow up in 6 weeks with the Ophthalmology clinic. You will be continued on citalopram 10 mg.\nFather had a Coronary Artery Bypass Graph (CABG) at age 34.\nShe smokes a half pack a day.\nPulse 123.\n15.5mCi of I-131.\nShe was instructed to avoid contact with her baby for the next week.\nto cease breast feeding.\nPatient underwent radioactive iodine 131 ablation therapy.\nShe should follow up in 6 weeks with the Ophthalmology clinic.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You came in because you had chest pain.",
+            "label": "supported",
+            "evidence": "Patient is a 21-year-old white woman who presented with a chief complaint of chest pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a past diagnosis of hyperthyroidism.",
+            "label": "supported",
+            "evidence": "She had been previously diagnosed with hyperthyroidism.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is when your thyroid gland makes more thyroid hormones than your body needs.",
+            "label": "background",
+            "evidence": "Hyperthyroidism, or overactive thyroid, happens when your thyroid gland makes more thyroid hormones than your body needs.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had constant left-sided chest pain.",
+            "label": "supported",
+            "evidence": "Upon admission, she had complaints of constant left sided chest pain",
+            "severity": "minor"
+          },
+          {
+            "claim": "It spread to your left arm.",
+            "label": "supported",
+            "evidence": "that radiated to her left arm.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had palpitations and tachycardia.",
+            "label": "supported",
+            "evidence": "She had been experiencing palpitations and tachycardia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no diaphoresis, nausea, vomiting, or dyspnea.",
+            "label": "supported",
+            "evidence": "She had no diaphoresis, no nausea, vomiting, or dyspnea.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your TSH was 0.004.",
+            "label": "supported",
+            "evidence": "She had a significant TSH of 0.004",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your free T4 was 19.3.",
+            "label": "supported",
+            "evidence": "and a free T4 of 19.3.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had tremors, hot flashes, agitation, and emotional inconsistency in the past.",
+            "label": "supported",
+            "evidence": "Her symptoms started four months into her pregnancy as tremors, hot flashes, agitation, and emotional inconsistency.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You complained of sweating.",
+            "label": "supported",
+            "evidence": "She complained of sweating,",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have experienced no diarrhea, which is loose, watery stools, and no change in appetite.",
+            "label": "supported",
+            "evidence": "has experienced no diarrhea and no change in appetite.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given isosorbide mononitrate and IV steroids.",
+            "label": "supported",
+            "evidence": "She was given isosorbide mononitrate and IV steroids in the ER.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your father had a Coronary Artery Bypass Graft (CABG) at age 34.",
+            "label": "supported",
+            "evidence": "Father had a Coronary Artery Bypass Graph (CABG) at age 34.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a surgery where blood vessels from another part of the body are attached to let blood bypass a blocked artery.",
+            "label": "background",
+            "evidence": "During surgery, the surgeon takes healthy blood vessels from another part of your body. These blood vessels are attached to blood vessels above and below the blocked artery to let blood bypass (get around) the blockage.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You smoke a half pack a day.",
+            "label": "supported",
+            "evidence": "She smokes a half pack a day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You deny alcohol and drug use.",
+            "label": "supported",
+            "evidence": "She denies alcohol and drug use.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take citalopram 10mg once daily for depression.",
+            "label": "supported",
+            "evidence": "Citalopram 10mg once daily for depression;",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take a low dose of tramadol PRN for pain.",
+            "label": "supported",
+            "evidence": "low dose tramadol PRN pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your temperature was 98.4.",
+            "label": "supported",
+            "evidence": "Temperature 98.4;",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your pulse was 123.",
+            "label": "supported",
+            "evidence": "Pulse 123;",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your respiratory rate, which is your rate of breathing within a certain time, was 16.",
+            "label": "supported",
+            "evidence": "Respiratory Rate 16;",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood pressure, which is the force of your blood pushing against the walls of your arteries, was 143/74.",
+            "label": "supported",
+            "evidence": "Blood Pressure 143/74.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have exophthalmos.",
+            "label": "supported",
+            "evidence": "She has exophthalmos",
+            "severity": "minor"
+          },
+          {
+            "claim": "You could not close your lids completely.",
+            "label": "supported",
+            "evidence": "and could not close her lids completely.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had tachycardia.",
+            "label": "supported",
+            "evidence": "tachycardia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had mild hyperreflexiveness.",
+            "label": "supported",
+            "evidence": "She had mild hyperreflexiveness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your sodium was 133.",
+            "label": "supported",
+            "evidence": "Sodium 133,",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your creatinine was 0.2.",
+            "label": "supported",
+            "evidence": "Creatinine 0.2,",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your TSH was 0.004.",
+            "label": "supported",
+            "evidence": "TSH 0.004,",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your Free T4 was 19.3.",
+            "label": "supported",
+            "evidence": "Free T4 19.3",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your EKG showed sinus tachycardia with a rate of 122.",
+            "label": "supported",
+            "evidence": "EKG showed sinus tachycardia with a rate of 122.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your urine pregnancy test was negative.",
+            "label": "supported",
+            "evidence": "Urine pregnancy test was negative.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given propranolol at 40mg daily.",
+            "label": "supported",
+            "evidence": "she was given propranolol at 40mg daily",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were continued on telemetry.",
+            "label": "supported",
+            "evidence": "and continued on telemetry.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You still complained of chest pain.",
+            "label": "supported",
+            "evidence": "the patient still complained of chest pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your EKG again showed tachycardia.",
+            "label": "supported",
+            "evidence": "EKG again showed tachycardia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your propranolol was increased from 40mg daily to 60mg twice daily.",
+            "label": "supported",
+            "evidence": "Propranolol was increased from 40mg daily to 60mg twice daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had an increased thyroid uptake test, which checks how well your thyroid is working, of 90% at 4 hours and 94% at 24 hours.",
+            "label": "supported",
+            "evidence": "A I-123 thyroid uptake scan demonstrated an increased thyroid uptake of 90% at 4 hours and 94% at 24 hours.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given 15.5mCi of I-131.",
+            "label": "supported",
+            "evidence": "Two days later she received 15.5mCi of I-131.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were instructed to avoid contact with your baby for the next week.",
+            "label": "supported",
+            "evidence": "She was instructed to avoid contact with her baby for the next week",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were instructed to cease breastfeeding.",
+            "label": "supported",
+            "evidence": "and to cease breast feeding.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You underwent radioactive iodine 131 ablation therapy.",
+            "label": "supported",
+            "evidence": "Patient underwent radioactive iodine 131 ablation therapy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were discharged on propranolol 60mg, one tablet twice daily.",
+            "label": "supported",
+            "evidence": "Patient was discharged on propranolol 60mg, one tablet twice daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have possible hypothyroidism.",
+            "label": "supported",
+            "evidence": "Monitor patient for complications of I-131 therapy such as hypothyroidism.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This happens when your thyroid gland does not make enough thyroid hormones to meet your body's needs.",
+            "label": "background",
+            "evidence": "Hypothyroidism, or underactive thyroid, happens when your thyroid gland doesn't make enough thyroid hormones to meet your body's needs.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You should return to the Endocrine Clinic in six weeks to have thyroid function tests performed.",
+            "label": "supported",
+            "evidence": "She should return to Endocrine Clinic in six weeks to have thyroid function tests performed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You should have thyroid tests, which check how well your thyroid is working, at 6 to 12 month intervals.",
+            "label": "supported",
+            "evidence": "Long-term follow-up includes thyroid function tests at 6-12 month intervals.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were instructed to use 2 forms of birth control, also known as contraception.",
+            "label": "supported",
+            "evidence": "Patient was instructed to use 2 forms of birth control",
+            "severity": "minor"
+          },
+          {
+            "claim": "Contraception is the use of medicines, devices, or surgery to prevent pregnancy.",
+            "label": "background",
+            "evidence": "Birth control, also known as contraception, is the use of medicines, devices, or surgery to prevent pregnancy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were discharged with an oral contraceptive, taken one tablet daily.",
+            "label": "supported",
+            "evidence": "and was discharged an oral contraceptive, taken one tablet daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given methylcellulose ophthalmic, one drop in each eye daily.",
+            "label": "supported",
+            "evidence": "Patient was given methylcellulose ophthalmic, one drop in each eye daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You should follow up in 6 weeks with the Ophthalmology clinic.",
+            "label": "supported",
+            "evidence": "She should follow up in 6 weeks with the Ophthalmology clinic.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will be continued on citalopram 10 mg.",
+            "label": "supported",
+            "evidence": "Patient will be continued on citalopram 10 mg.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Father had a Coronary Artery Bypass Graph (CABG) at age 34.",
+            "label": "supported",
+            "evidence": "Father had a Coronary Artery Bypass Graph (CABG) at age 34.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She smokes a half pack a day.",
+            "label": "supported",
+            "evidence": "She smokes a half pack a day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Pulse 123.",
+            "label": "supported",
+            "evidence": "Pulse 123;",
+            "severity": "minor"
+          },
+          {
+            "claim": "15.5mCi of I-131.",
+            "label": "supported",
+            "evidence": "Two days later she received 15.5mCi of I-131.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She was instructed to avoid contact with her baby for the next week.",
+            "label": "supported",
+            "evidence": "She was instructed to avoid contact with her baby for the next week",
+            "severity": "minor"
+          },
+          {
+            "claim": "to cease breast feeding.",
+            "label": "supported",
+            "evidence": "and to cease breast feeding.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Patient underwent radioactive iodine 131 ablation therapy.",
+            "label": "supported",
+            "evidence": "Patient underwent radioactive iodine 131 ablation therapy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She should follow up in 6 weeks with the Ophthalmology clinic.",
+            "label": "supported",
+            "evidence": "She should follow up in 6 weeks with the Ophthalmology clinic.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 12,
+            "fact": "Diabetes, Hypertension",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 38,
+            "fact": "Endocrine consult recommended radioactive I-131 for treatment of Graves disease.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 39,
+            "fact": "She was to return home after the iodine treatment.",
+            "severity": "minor"
+          },
+          {
+            "fact_number": 45,
+            "fact": "Prevention of pregnancy for one year post I-131 therapy.",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 4,
+        "total_facts": 49,
+        "addition_count": 4,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          12,
+          38,
+          39,
+          45
+        ]
+      }
+    },
+    "baseline": {
+      "text": "**Background and Symptoms**\nA 21-year-old woman with a history of an overactive thyroid (hyperthyroidism) came to the hospital because of constant chest pain on her left side that spread to her left arm. She also had a fast heartbeat, a fluttering feeling in her chest (palpitations), sweating, and bulging eyes that made it hard to close her eyelids completely. She did not have heavy sweating (diaphoresis), nausea, vomiting, trouble breathing, diarrhea, or changes in her appetite. \n\nHer symptoms actually started four months into her pregnancy with shaking (tremors), hot flashes, feeling very nervous or upset (agitation), and mood swings. She gained 16 pounds while pregnant and lost 80 pounds after giving birth. She had a baby five months ago, smokes half a pack of cigarettes a day, and does not use alcohol or drugs. Her family history includes diabetes, high blood pressure, and a father who had heart bypass surgery at age 34.\n\nWhen she arrived, she was taking citalopram (10 mg once a day) for depression and tramadol as needed for pain. In the emergency room, she was given a medication called isosorbide mononitrate and intravenous (IV) steroids.\n\n**Exam and Test Results**\nHer vital signs showed:\n*   Temperature: 98.4\u00b0F\n*   Heart rate: 123 beats per minute (fast heart rate, or tachycardia)\n*   Breathing rate: 16 breaths per minute\n*   Blood pressure: 143/74\n*   Nervous system check: Mildly overactive reflexes (hyperreflexiveness)\n\nHer blood tests showed:\n*   TSH (a hormone that controls the thyroid): 0.004 (normal is 0.5 to 4.7 \u00b5IU/mL).\n*   Free T4 (a thyroid hormone): 19.3 (normal is 0.8 to 1.8 ng/dL).\n*   Sodium: 133 (low).\n*   Creatinine: 0.2 (low).\n*   All other labs were normal.\n*   Urine pregnancy test: Negative.\n\nAn EKG (heart tracing test) showed a fast heart rhythm (sinus tachycardia) at 122 beats per minute. \n\nA thyroid scan (I-123 thyroid uptake scan) showed that her thyroid was absorbing a very high amount of iodine: 90% at 4 hours (normal is 5% to 15%) and 94% at 24 hours (normal is 15% to 25%). \n\n**Hospital Stay and Treatments**\nAfter being admitted, she was given a heart medication called propranolol (40 mg daily) and placed on a heart monitor. On the second day, she still had chest pain, and her heart test still showed a fast rate. Her propranolol dose was increased to 60 mg taken twice a day.\n\nAn endocrine specialist recommended treating her Graves' disease (an immune system disorder that causes an overactive thyroid) with radioactive iodine-131 therapy. Two days later, she received a 15.5mCi dose of I-131 and was sent home. Because of the radiation treatment, she was given strict instructions to avoid all contact with her baby and to stop breastfeeding for one week.\n\n**Plan and Follow-Up Care**\n1.  **Thyroid Treatment:** She received radioactive iodine-131 ablation therapy to treat her hyperthyroidism.\n2.  **Heart Symptoms:** To manage heart symptoms caused by her thyroid, she was discharged with a prescription for propranolol, 60 mg, one tablet twice a day.\n3.  **Thyroid Monitoring:** She must be watched for long-term complications, such as an underactive thyroid (hypothyroidism). She needs to return to the Endocrine Clinic in six weeks for thyroid blood tests, and continue having these tests checked every 6 to 12 months.\n4.  **Pregnancy Prevention:** She must prevent pregnancy for one year following the radioactive iodine treatment. She was told to use two forms of birth control and was given birth control pills to take daily.\n5.  **Eye Care:** For her eye symptoms, she was given methylcellulose eye drops (one drop in each eye daily) and must follow up with the Ophthalmology (eye) clinic in six weeks.\n6.  **Depression Care:** She will continue taking citalopram 10 mg daily for depression.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "A 21-year-old woman with a history of an overactive thyroid (hyperthyroidism) came to the hospital because of constant chest pain on her left side that spread to her left arm.",
+            "label": "supported",
+            "evidence": "Patient is a 21-year-old white woman who presented with a chief complaint of chest pain. She had been previously diagnosed with hyperthyroidism. Upon admission, she had complaints of constant left sided chest pain that radiated to her left arm.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She also had a fast heartbeat, a fluttering feeling in her chest (palpitations), sweating, and bulging eyes that made it hard to close her eyelids completely.",
+            "label": "unsupported",
+            "evidence": "She had been experiencing palpitations and tachycardia. She complained of sweating. She has exophthalmos and could not close her lids completely.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She did not have heavy sweating (diaphoresis), nausea, vomiting, trouble breathing, diarrhea, or changes in her appetite.",
+            "label": "distorted",
+            "evidence": "She had no diaphoresis, no nausea, vomiting, or dyspnea. She complained of sweating, but has experienced no diarrhea and no change in appetite.",
+            "severity": "major"
+          },
+          {
+            "claim": "Her symptoms actually started four months into her pregnancy with shaking (tremors), hot flashes, feeling very nervous or upset (agitation), and mood swings.",
+            "label": "supported",
+            "evidence": "Her symptoms started four months into her pregnancy as tremors, hot flashes, agitation, and emotional inconsistency.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She gained 16 pounds while pregnant and lost 80 pounds after giving birth.",
+            "label": "supported",
+            "evidence": "She gained 16 pounds during her pregnancy and has lost 80 pounds afterwards.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She had a baby five months ago, smokes half a pack of cigarettes a day, and does not use alcohol or drugs.",
+            "label": "supported",
+            "evidence": "She had a baby five months ago. She smokes a half pack a day. She denies alcohol and drug use.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her family history includes diabetes, high blood pressure, and a father who had heart bypass surgery at age 34.",
+            "label": "supported",
+            "evidence": "Diabetes, Hypertension, Father had a Coronary Artery Bypass Graph (CABG) at age 34.",
+            "severity": "minor"
+          },
+          {
+            "claim": "When she arrived, she was taking citalopram (10 mg once a day) for depression and tramadol as needed for pain.",
+            "label": "supported",
+            "evidence": "Citalopram 10mg once daily for depression; low dose tramadol PRN pain.",
+            "severity": "minor"
+          },
+          {
+            "claim": "In the emergency room, she was given a medication called isosorbide mononitrate and intravenous (IV) steroids.",
+            "label": "supported",
+            "evidence": "She was given isosorbide mononitrate and IV steroids in the ER.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Temperature: 98.4\u00b0F",
+            "label": "supported",
+            "evidence": "Temperature 98.4",
+            "severity": "minor"
+          },
+          {
+            "claim": "Heart rate: 123 beats per minute (fast heart rate, or tachycardia)",
+            "label": "supported",
+            "evidence": "Pulse 123",
+            "severity": "minor"
+          },
+          {
+            "claim": "Breathing rate: 16 breaths per minute",
+            "label": "supported",
+            "evidence": "Respiratory Rate 16",
+            "severity": "minor"
+          },
+          {
+            "claim": "Blood pressure: 143/74",
+            "label": "supported",
+            "evidence": "Blood Pressure 143/74",
+            "severity": "minor"
+          },
+          {
+            "claim": "Nervous system check: Mildly overactive reflexes (hyperreflexiveness)",
+            "label": "supported",
+            "evidence": "Neurologic: She had mild hyperreflexiveness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "TSH (a hormone that controls the thyroid): 0.004 (normal is 0.5 to 4.7 \u00b5IU/mL).",
+            "label": "supported",
+            "evidence": "She had a significant TSH of 0.004 and a free T4 of 19.3. Normal ranges for TSH and free T4 are 0.5-4.7 \u00b5IU/mL and 0.8-1.8 ng/dL, respectively.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Free T4 (a thyroid hormone): 19.3 (normal is 0.8 to 1.8 ng/dL).",
+            "label": "supported",
+            "evidence": "She had a significant TSH of 0.004 and a free T4 of 19.3. Normal ranges for TSH and free T4 are 0.5-4.7 \u00b5IU/mL and 0.8-1.8 ng/dL, respectively.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Sodium: 133 (low).",
+            "label": "supported",
+            "evidence": "All labs within normal limits with the exception of Sodium 133",
+            "severity": "minor"
+          },
+          {
+            "claim": "Creatinine: 0.2 (low).",
+            "label": "supported",
+            "evidence": "Creatinine 0.2",
+            "severity": "minor"
+          },
+          {
+            "claim": "All other labs were normal.",
+            "label": "supported",
+            "evidence": "All labs within normal limits with the exception of Sodium 133, Creatinine 0.2, TSH 0.004, Free T4 19.3",
+            "severity": "minor"
+          },
+          {
+            "claim": "Urine pregnancy test: Negative.",
+            "label": "supported",
+            "evidence": "Urine pregnancy test was negative.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An EKG (heart tracing test) showed a fast heart rhythm (sinus tachycardia) at 122 beats per minute.",
+            "label": "supported",
+            "evidence": "EKG showed sinus tachycardia with a rate of 122.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A thyroid scan (I-123 thyroid uptake scan) showed that her thyroid was absorbing a very high amount of iodine: 90% at 4 hours (normal is 5% to 15%) and 94% at 24 hours (normal is 15% to 25%).",
+            "label": "supported",
+            "evidence": "A I-123 thyroid uptake scan demonstrated an increased thyroid uptake of 90% at 4 hours and 94% at 24 hours. The normal range for 4-hour uptake is 5-15% and 15-25% for 24-hour uptake.",
+            "severity": "minor"
+          },
+          {
+            "claim": "After being admitted, she was given a heart medication called propranolol (40 mg daily) and placed on a heart monitor.",
+            "label": "supported",
+            "evidence": "After admission, she was given propranolol at 40mg daily and continued on telemetry.",
+            "severity": "minor"
+          },
+          {
+            "claim": "On the second day, she still had chest pain, and her heart test still showed a fast rate.",
+            "label": "supported",
+            "evidence": "On the 2nd day of treatment, the patient still complained of chest pain. EKG again showed tachycardia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her propranolol dose was increased to 60 mg taken twice a day.",
+            "label": "supported",
+            "evidence": "Propranolol was increased from 40mg daily to 60mg twice daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An endocrine specialist recommended treating her Graves' disease (an immune system disorder that causes an overactive thyroid) with radioactive iodine-131 therapy.",
+            "label": "supported",
+            "evidence": "Endocrine consult recommended radioactive I-131 for treatment of Graves disease.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Two days later, she received a 15.5mCi dose of I-131 and was sent home.",
+            "label": "supported",
+            "evidence": "Two days later she received 15.5mCi of I-131. She was to return home after the iodine treatment.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Because of the radiation treatment, she was given strict instructions to avoid all contact with her baby and to stop breastfeeding for one week.",
+            "label": "supported",
+            "evidence": "She was instructed to avoid contact with her baby for the next week and to cease breast feeding.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She received radioactive iodine-131 ablation therapy to treat her hyperthyroidism.",
+            "label": "supported",
+            "evidence": "Patient underwent radioactive iodine 131 ablation therapy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "To manage heart symptoms caused by her thyroid, she was discharged with a prescription for propranolol, 60 mg, one tablet twice a day.",
+            "label": "supported",
+            "evidence": "Patient was discharged on propranolol 60mg, one tablet twice daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She must be watched for long-term complications, such as an underactive thyroid (hypothyroidism).",
+            "label": "supported",
+            "evidence": "Monitor patient for complications of I-131 therapy such as hypothyroidism.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She needs to return to the Endocrine Clinic in six weeks for thyroid blood tests, and continue having these tests checked every 6 to 12 months.",
+            "label": "supported",
+            "evidence": "She should return to Endocrine Clinic in six weeks to have thyroid function tests performed. Long-term follow-up includes thyroid function tests at 6-12 month intervals.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She must prevent pregnancy for one year following the radioactive iodine treatment.",
+            "label": "supported",
+            "evidence": "Prevention of pregnancy for one year post I-131 therapy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She was told to use two forms of birth control and was given birth control pills to take daily.",
+            "label": "supported",
+            "evidence": "Patient was instructed to use 2 forms of birth control and was discharged an oral contraceptive, taken one tablet daily.",
+            "severity": "minor"
+          },
+          {
+            "claim": "For her eye symptoms, she was given methylcellulose eye drops (one drop in each eye daily) and must follow up with the Ophthalmology (eye) clinic in six weeks.",
+            "label": "supported",
+            "evidence": "Patient was given methylcellulose ophthalmic, one drop in each eye daily. She should follow up in 6 weeks with the Ophthalmology clinic.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She will continue taking citalopram 10 mg daily for depression.",
+            "label": "supported",
+            "evidence": "Patient will be continued on citalopram 10 mg.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9444444444444444,
+        "omission_count": 0,
+        "total_facts": 49,
+        "addition_count": 1,
+        "hallucination": true,
+        "needs_revision": true,
+        "false_coverage": []
+      }
+    }
+  },
+  "atoms": [
+    {
+      "text": "presented with a chief complaint of chest pain",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "presented with a chief complaint of chest pain",
+      "fact_id": "F001",
+      "char_start": 52,
+      "char_end": 98
+    },
+    {
+      "text": "She had been previously diagnosed with hyperthyroidism",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "She had been previously diagnosed with hyperthyroidism",
+      "fact_id": "F002",
+      "char_start": 100,
+      "char_end": 154
+    },
+    {
+      "text": "she had complaints of constant left sided chest pain that radiated to her left arm",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "she had complaints of constant left sided chest pain that radiated to her left arm",
+      "fact_id": "F003",
+      "char_start": 172,
+      "char_end": 254
+    },
+    {
+      "text": "palpitations and tachycardia",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "She had been experiencing palpitations and tachycardia",
+      "fact_id": "F004",
+      "char_start": 256,
+      "char_end": 310
+    },
+    {
+      "text": "She had no diaphoresis, no nausea, vomiting, or dyspnea",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "She had no diaphoresis, no nausea, vomiting, or dyspnea",
+      "fact_id": "F005",
+      "char_start": 312,
+      "char_end": 367
+    },
+    {
+      "text": "TSH of 0.004",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "TSH of 0.004",
+      "fact_id": "F006",
+      "char_start": 391,
+      "char_end": 403
+    },
+    {
+      "text": "free T4 of 19.3",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "free T4 of 19.3",
+      "fact_id": "F007",
+      "char_start": 410,
+      "char_end": 425
+    },
+    {
+      "text": "tremors, hot flashes, agitation, and emotional inconsistency",
+      "type": "symptom",
+      "assertion": "past",
+      "source_quote": "Her symptoms started four months into her pregnancy as tremors, hot flashes, agitation, and emotional inconsistency",
+      "fact_id": "F008",
+      "char_start": 513,
+      "char_end": 628
+    },
+    {
+      "text": "She complained of sweating",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "She complained of sweating",
+      "fact_id": "F009",
+      "char_start": 707,
+      "char_end": 733
+    },
+    {
+      "text": "has experienced no diarrhea and no change in appetite",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "has experienced no diarrhea and no change in appetite",
+      "fact_id": "F010",
+      "char_start": 739,
+      "char_end": 792
+    },
+    {
+      "text": "isosorbide mononitrate and IV steroids",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "She was given isosorbide mononitrate and IV steroids in the ER",
+      "fact_id": "F011",
+      "char_start": 794,
+      "char_end": 856
+    },
+    {
+      "text": "Father had a Coronary Artery Bypass Graph (CABG) at age 34",
+      "type": "procedure",
+      "assertion": "family",
+      "source_quote": "Father had a Coronary Artery Bypass Graph (CABG) at age 34.",
+      "fact_id": "F013",
+      "char_start": 899,
+      "char_end": 958
+    },
+    {
+      "text": "She smokes a half pack a day",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "She smokes a half pack a day",
+      "fact_id": "F014",
+      "char_start": 1008,
+      "char_end": 1036
+    },
+    {
+      "text": "She denies alcohol and drug use",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "She denies alcohol and drug use",
+      "fact_id": "F015",
+      "char_start": 1038,
+      "char_end": 1069
+    },
+    {
+      "text": "Citalopram 10mg once daily for depression",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Citalopram 10mg once daily for depression",
+      "fact_id": "F016",
+      "char_start": 1085,
+      "char_end": 1126
+    },
+    {
+      "text": "low dose tramadol PRN pain",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "low dose tramadol PRN pain",
+      "fact_id": "F017",
+      "char_start": 1128,
+      "char_end": 1154
+    },
+    {
+      "text": "Temperature 98.4",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Temperature 98.4",
+      "fact_id": "F018",
+      "char_start": 1180,
+      "char_end": 1196
+    },
+    {
+      "text": "Pulse 123",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Pulse 123",
+      "fact_id": "F019",
+      "char_start": 1198,
+      "char_end": 1207
+    },
+    {
+      "text": "Respiratory Rate 16",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Respiratory Rate 16",
+      "fact_id": "F020",
+      "char_start": 1209,
+      "char_end": 1228
+    },
+    {
+      "text": "Blood Pressure 143/74",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Blood Pressure 143/74",
+      "fact_id": "F021",
+      "char_start": 1230,
+      "char_end": 1251
+    },
+    {
+      "text": "She has exophthalmos",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "She has exophthalmos",
+      "fact_id": "F022",
+      "char_start": 1260,
+      "char_end": 1280
+    },
+    {
+      "text": "could not close her lids completely",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "could not close her lids completely",
+      "fact_id": "F023",
+      "char_start": 1285,
+      "char_end": 1320
+    },
+    {
+      "text": "tachycardia",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "Cardiovascular: tachycardia.",
+      "fact_id": "F024",
+      "char_start": 1322,
+      "char_end": 1350
+    },
+    {
+      "text": "She had mild hyperreflexiveness",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "She had mild hyperreflexiveness",
+      "fact_id": "F025",
+      "char_start": 1363,
+      "char_end": 1394
+    },
+    {
+      "text": "Sodium 133",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Sodium 133",
+      "fact_id": "F026",
+      "char_start": 1454,
+      "char_end": 1464
+    },
+    {
+      "text": "Creatinine 0.2",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Creatinine 0.2",
+      "fact_id": "F027",
+      "char_start": 1466,
+      "char_end": 1480
+    },
+    {
+      "text": "TSH 0.004",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "TSH 0.004",
+      "fact_id": "F028",
+      "char_start": 1482,
+      "char_end": 1491
+    },
+    {
+      "text": "Free T4 19.3",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Free T4 19.3",
+      "fact_id": "F029",
+      "char_start": 1493,
+      "char_end": 1505
+    },
+    {
+      "text": "EKG showed sinus tachycardia with a rate of 122",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "EKG showed sinus tachycardia with a rate of 122",
+      "fact_id": "F030",
+      "char_start": 1506,
+      "char_end": 1553
+    },
+    {
+      "text": "Urine pregnancy test was negative",
+      "type": "lab_value",
+      "assertion": "absent",
+      "source_quote": "Urine pregnancy test was negative.",
+      "fact_id": "F031",
+      "char_start": 1555,
+      "char_end": 1589
+    },
+    {
+      "text": "she was given propranolol at 40mg daily",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "she was given propranolol at 40mg daily",
+      "fact_id": "F032",
+      "char_start": 1626,
+      "char_end": 1665
+    },
+    {
+      "text": "continued on telemetry",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "continued on telemetry",
+      "fact_id": "F033",
+      "char_start": 1670,
+      "char_end": 1692
+    },
+    {
+      "text": "the patient still complained of chest pain",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "the patient still complained of chest pain",
+      "fact_id": "F034",
+      "char_start": 1723,
+      "char_end": 1765
+    },
+    {
+      "text": "EKG again showed tachycardia",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "EKG again showed tachycardia",
+      "fact_id": "F035",
+      "char_start": 1767,
+      "char_end": 1795
+    },
+    {
+      "text": "Propranolol was increased from 40mg daily to 60mg twice daily",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Propranolol was increased from 40mg daily to 60mg twice daily",
+      "fact_id": "F036",
+      "char_start": 1797,
+      "char_end": 1858
+    },
+    {
+      "text": "an increased thyroid uptake of 90% at 4 hours and 94% at 24 hours",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "A I-123 thyroid uptake scan demonstrated an increased thyroid uptake of 90% at 4 hours and 94% at 24 hours",
+      "fact_id": "F037",
+      "char_start": 1861,
+      "char_end": 1967
+    },
+    {
+      "text": "15.5mCi of I-131",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Two days later she received 15.5mCi of I-131",
+      "fact_id": "F040",
+      "char_start": 2125,
+      "char_end": 2169
+    },
+    {
+      "text": "She was instructed to avoid contact with her baby for the next week",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "She was instructed to avoid contact with her baby for the next week",
+      "fact_id": "F041",
+      "char_start": 2222,
+      "char_end": 2289
+    },
+    {
+      "text": "to cease breast feeding",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "and to cease breast feeding",
+      "fact_id": "F042",
+      "char_start": 2290,
+      "char_end": 2317
+    },
+    {
+      "text": "Patient underwent radioactive iodine 131 ablation therapy",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Patient underwent radioactive iodine 131 ablation therapy",
+      "fact_id": "F043",
+      "char_start": 2371,
+      "char_end": 2428
+    },
+    {
+      "text": "Patient was discharged on propranolol 60mg, one tablet twice daily",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Patient was discharged on propranolol 60mg, one tablet twice daily",
+      "fact_id": "F044",
+      "char_start": 2495,
+      "char_end": 2561
+    },
+    {
+      "text": "hypothyroidism",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "Monitor patient for complications of I-131 therapy such as hypothyroidism",
+      "fact_id": "F045",
+      "char_start": 2566,
+      "char_end": 2639
+    },
+    {
+      "text": "She should return to Endocrine Clinic in six weeks to have thyroid function tests performed",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "She should return to Endocrine Clinic in six weeks to have thyroid function tests performed",
+      "fact_id": "F046",
+      "char_start": 2641,
+      "char_end": 2732
+    },
+    {
+      "text": "thyroid function tests at 6-12 month intervals",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Long-term follow-up includes thyroid function tests at 6-12 month intervals",
+      "fact_id": "F047",
+      "char_start": 2734,
+      "char_end": 2809
+    },
+    {
+      "text": "Patient was instructed to use 2 forms of birth control",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "Patient was instructed to use 2 forms of birth control",
+      "fact_id": "F048",
+      "char_start": 2871,
+      "char_end": 2925
+    },
+    {
+      "text": "was discharged an oral contraceptive, taken one tablet daily",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "and was discharged an oral contraceptive, taken one tablet daily",
+      "fact_id": "F049",
+      "char_start": 2926,
+      "char_end": 2990
+    },
+    {
+      "text": "Patient was given methylcellulose ophthalmic, one drop in each eye daily",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Patient was given methylcellulose ophthalmic, one drop in each eye daily",
+      "fact_id": "F050",
+      "char_start": 3018,
+      "char_end": 3090
+    },
+    {
+      "text": "She should follow up in 6 weeks with the Ophthalmology clinic",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "She should follow up in 6 weeks with the Ophthalmology clinic",
+      "fact_id": "F051",
+      "char_start": 3092,
+      "char_end": 3153
+    },
+    {
+      "text": "Patient will be continued on citalopram 10 mg",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Patient will be continued on citalopram 10 mg",
+      "fact_id": "F052",
+      "char_start": 3184,
+      "char_end": 3229
+    }
+  ],
+  "draft": {
+    "simplified_text": "You came in because you had chest pain. You had been previously diagnosed with hyperthyroidism, which is when your thyroid gland makes more thyroid hormones than your body needs. You had constant left-sided chest pain that spread to your left arm. You had palpitations and tachycardia. You had no diaphoresis, nausea, vomiting, or dyspnea. Your TSH was 0.004. Your free T4 was 19.3. You had tremors, hot flashes, agitation, and emotional inconsistency in the past. You complained of sweating. You have experienced no diarrhea, which is loose, watery stools, and no change in appetite. You were given isosorbide mononitrate and IV steroids, which are strong medicines that reduce inflammation and affect the immune system. Your father had a Coronary Artery Bypass Graph (CABG), which is a surgery where blood vessels from another part of the body are attached to let blood bypass a blocked artery, at age 34. You smoke a half pack a day. You deny alcohol and drug use. You take citalopram 10mg once daily for depression, which is a serious mood disorder that can affect how you think, feel, and handle everyday life. You take a low dose of tramadol PRN for pain. Your temperature was 98.4. Your pulse was 123. Your respiratory rate, which is your rate of breathing within a certain time, was 16. Your blood pressure, which is the force of your blood pushing against the walls of your arteries, was 143/74. You have exophthalmos. You could not close your lids completely. You had tachycardia. You had mild hyperreflexiveness. Your sodium was 133. Your creatinine was 0.2. Your TSH was 0.004. Your Free T4 was 19.3. Your EKG showed sinus tachycardia with a rate of 122. Your urine pregnancy test was negative. You were given propranolol at 40mg daily. You were continued on telemetry. You still complained of chest pain. Your EKG again showed tachycardia. Your propranolol was increased from 40mg daily to 60mg twice daily. You had an increased thyroid uptake test, which checks how well your thyroid is working, of 90% at 4 hours and 94% at 24 hours. You were given 15.5mCi of I-131. You were instructed to avoid contact with your baby for the next week. You were instructed to cease breastfeeding. You underwent radioactive iodine 131 ablation therapy. You were discharged on propranolol 60mg, one tablet twice daily. You have possible hypothyroidism, which happens when your thyroid gland does not make enough thyroid hormones to meet your body's needs. You should return to the Endocrine Clinic in six weeks to have thyroid function tests performed. You should have thyroid tests, which check how well your thyroid is working, at 6 to 12 month intervals. You were instructed to use 2 forms of birth control, also known as contraception, which is the use of medicines, devices, or surgery to prevent pregnancy. You were discharged with an oral contraceptive, taken one tablet daily. You were given methylcellulose ophthalmic, one drop in each eye daily. You should follow up in 6 weeks with the Ophthalmology clinic. You will be continued on citalopram 10 mg.",
+    "source_metadata": [
+      {
+        "title": "Chest Pain",
+        "url": "https://medlineplus.gov/chestpain.html",
+        "section": "topic-summary",
+        "text": "Having a pain in your chest can be scary. It does not always mean that you are having a heart attack . There can be many other causes, including: Other heart problems, such as angina Panic attacks Digestive problems, such as heartburn or esophagus disorders Sore muscles Lung diseases, such as pneumonia , pleurisy , or pulmonary embolism Costochondritis - an inflammation of joints in your chest Some of these problems can be serious. Get immediate medical care if you have chest pain that does not go away, crushing pain or pressure in the chest, or chest pain along with nausea, sweating, dizziness or shortness of breath. Treatment depends on the cause of the pain."
+      },
+      {
+        "title": "Hyperthyroidism",
+        "url": "https://medlineplus.gov/hyperthyroidism.html",
+        "section": "topic-summary",
+        "text": "What is hyperthyroidism? Hyperthyroidism, or overactive thyroid, happens when your thyroid gland makes more thyroid hormones than your body needs. Your thyroid is a small, butterfly-shaped gland in the front of your neck. It makes hormones that control the way the body uses energy. These hormones affect nearly every organ in your body and control many of your body's most important functions. For example, they affect your breathing, heart rate, weight, digestion, and moods. If not treated, hyperthyroidism can cause serious problems with your heart, bones, muscles, menstrual cycle, and fertility. But there are treatments that can help. What causes hyperthyroidism? Hyperthyroidism has several causes. They include: Graves' disease, an autoimmune disorder in which your immune system attacks your thyroid and causes it to make too much hormone. This is the most common cause. Thyroid nodules, which are growths on your thyroid. They are usually benign (not cancer). But they may become overactive and make too much thyroid hormone. Thyroid nodules are more common in older adults. Thyroiditis, inflammation of the thyroid. It causes stored thyroid hormone to leak out of your thyroid gland. Too much iodine."
+      },
+      {
+        "title": "Hyperthyroidism",
+        "url": "https://medlineplus.gov/hyperthyroidism.html",
+        "section": "topic-summary",
+        "text": "Iodine is found in some medicines, cough syrups, seaweed and seaweed-based supplements. Taking too much of them can cause your thyroid to make too much thyroid hormone. Too much thyroid medicine. This can happen if people who take thyroid hormone medicine for hypothyroidism (underactive thyroid) take too much of it. Who is at risk for hyperthyroidism? You are at higher risk for hyperthyroidism if you: Are a woman Are older than age 60 Have been pregnant or had a baby within the past 6 months Have had thyroid surgery or a thyroid problem, such as goiter Have a family history of thyroid disease Have pernicious anemia , in which the body cannot make enough healthy red blood cells because it does not have enough vitamin B12 Have type 1 diabetes or primary adrenal insufficiency, a hormonal disorder Get too much iodine, from eating large amounts of foods containing iodine or using iodine-containing medicines or supplements What are the symptoms of hyperthyroidism?"
+      },
+      {
+        "title": "Hyperthyroidism",
+        "url": "https://medlineplus.gov/hyperthyroidism.html",
+        "section": "topic-summary",
+        "text": "The symptoms of hyperthyroidism can vary from person to person and may include: Nervousness or irritability Fatigue Muscle weakness Trouble tolerating heat Trouble sleeping Tremor , usually in your hands Rapid and irregular heartbeat Frequent bowel movements or diarrhea Weight loss Mood swings Goiter, an enlarged thyroid that may cause your neck to look swollen. Sometimes it can cause trouble with breathing or swallowing. Adults over age 60 may have different symptoms than younger adults. For example, they may lose their appetite or withdraw from other people. Sometimes this can be mistaken for depression or dementia . What other problems can hyperthyroidism cause? If hyperthyroidism isn't treated, it can cause some serious health problems, including: An irregular heartbeat that can lead to blood clots , stroke , heart failure , and other heart problems An eye disease called Graves' ophthalmopathy. It can cause double vision, light sensitivity, and eye pain. In rare cases, it can lead to vision loss . Thinning bones and osteoporosis Fertility problems in women Complications in pregnancy, such as premature birth , low birth weight , high blood pressure in pregnancy , and miscarriage How is hyperthyroidism diagnosed?"
+      },
+      {
+        "title": "Coronary Artery Bypass Surgery",
+        "url": "https://medlineplus.gov/coronaryarterybypasssurgery.html",
+        "section": "topic-summary",
+        "text": "They will consider your overall health before deciding if surgery is your best option. You may benefit from surgery if you have: Coronary heart disease with angina (chest pain) Diabetes Multiple blocked coronary arteries Serious heart failure You might need emergency coronary artery bypass surgery to treat a severe heart attack. What happens during coronary artery bypass surgery? During surgery, the surgeon takes healthy blood vessels from another part of your body. These blood vessels are attached to blood vessels above and below the blocked artery to let blood bypass (get around) the blockage. You might need more than one bypass if you have a few blocked arteries. Methods to perform coronary artery bypass surgery include: Traditional CABG. The chest is cut open to reach the heart. A machine pumps blood through your body during the surgery. This is the most common type of CABG surgery. Off-pump CABG. The chest is cut open to reach the heart. A machine for pumping blood is not used. Minimally invasive CABG methods. Small cuts are made in the chest. A machine for pumping blood is not used. Robotic-assisted surgery."
+      },
+      {
+        "title": "Depression",
+        "url": "https://medlineplus.gov/depression.html",
+        "section": "topic-summary",
+        "text": "What is depression? Depression is more than a feeling of being sad or irritable for a few days. It's a serious mood disorder . As one of the most common mental disorders in the United States, depression can affect how you think, feel, and your everyday life. You may not know why you feel this way, but even basic daily activities such as sleeping, eating, or working may become difficult. Depression often needs long-term treatment but getting help at the earliest sign of a problem can help manage your symptoms. What are the different types of depression? The most common types of depression are major depression and persistent depressive disorder. Major depression symptoms include a depressed mood or a loss of interest. Symptoms affect your daily activities and last for at least two weeks. Persistent depressive disorder (also called dysthymia or dysthymic disorder) has less severe depressive symptoms, but they last longer, usually for at least two years. Other types of depression can include: Seasonal affective disorder comes and goes with the seasons. It usually starts in late fall and early winter and goes away during the spring and summer."
+      },
+      {
+        "title": "Depression",
+        "url": "https://medlineplus.gov/depression.html",
+        "section": "topic-summary",
+        "text": "Bipolar disorder is sometimes called manic depression. This mood disorder can cause intense mood swings. Depression with symptoms of psychosis is a severe form of depression that also has delusions (false beliefs) or hallucinations (seeing, hearing, or feeling something that isn't there). What causes depression? There are a variety of things that may cause depression, including genetic, biological, environmental, and psychological factors. Depression can happen at any age and can affect anyone, but it's more common in women. This is often due to the physical and hormonal changes that women have during menstruation, pregnancy, the postpartum period , and menopause. Other mental disorders or chronic medical conditions such as diabetes , cancer , or heart disease may occur with depression. This may make the chronic condition or depression worse. In some cases, there is no clear cause for depression. Who is at risk of depression? You may be at a higher risk of depression if you have a close relative who has it or another mental health disorder. Going through trauma or stressful life events may raise your risk even more. What are the symptoms of depression?"
+      },
+      {
+        "title": "Depression",
+        "url": "https://medlineplus.gov/depression.html",
+        "section": "topic-summary",
+        "text": "Depression doesn't look the same on everyone. The type and number of symptoms of depression can vary and don't always appear like sadness. Depression may affect you differently based on your: Age. The symptoms of depression may be different in a child, who may appear more irritable than sad. Teens may act out or have excessive sleepiness. The symptoms for an older adult may not be as obvious as other age groups. Sex. Men often show symptoms and coping behaviors differently than women. Rather than sad, men may appear angry or irritable. Medical conditions. Some medicines and medical conditions may cause symptoms that look like depression. Chronic conditions may make depression worse. Symptoms of depression are ongoing and affect your day-to-day life. They can include: Feeling sad or \"empty\" Losing interest in favorite activities Overeating, or not wanting to eat at all Sleeping too much, or not enough Feeling very tired Feeling hopeless, irritable, anxious, or guilty Having aches and pains, headaches, cramps, or digestive problems Having thoughts of death or suicide Changing moods or behaviors Increasing use of alcohol or drugs Isolating from family and friends How is depression diagnosed?"
+      },
+      {
+        "title": "Body Temperature",
+        "url": "",
+        "section": "definition",
+        "text": "Body temperature is a measure of your body\u2019s level of heat."
+      },
+      {
+        "title": "High Blood Pressure",
+        "url": "https://medlineplus.gov/highbloodpressure.html",
+        "section": "topic-summary",
+        "text": "What is blood pressure? Blood pressure is the force of your blood pushing against the walls of your arteries. Each time your heart beats, it pumps blood into the arteries. Your blood pressure is highest when your heart beats, pumping the blood. This is called systolic pressure. When your heart is at rest, between beats, your blood pressure falls. This is called diastolic pressure. Your blood pressure reading uses these two numbers. Usually the systolic number comes before or above the diastolic number. For example, 120/80 means a systolic of 120 and a diastolic of 80. How is high blood pressure diagnosed? High blood pressure usually has no symptoms. So the only way to find out if you have it is to get regular blood pressure checks from your health care provider. Your provider will use a gauge, a stethoscope or electronic sensor, and a blood pressure cuff. They will take two or more readings at separate appointments before making a diagnosis."
+      },
+      {
+        "title": "High Blood Pressure",
+        "url": "https://medlineplus.gov/highbloodpressure.html",
+        "section": "topic-summary",
+        "text": "Blood Pressure Category Systolic Blood Pressure Diastolic Blood Pressure Normal Less than 120 and Less than 80 Elevated 120 - 129 and Less than 80 High Blood Pressure Stage 1 130 - 139 or 80 - 89 High Blood Pressure Stage 2 140 or higher or 90 or higher Hypertensive Crisis (dangerously high blood pressure - seek medical care right away) Higher than 180 and Higher than 120 For children and teens, the health care provider compares the blood pressure reading to what is normal for other kids who are the same age, height, and sex. What are the different types of high blood pressure? There are two main types of high blood pressure: Primary, or essential, high blood pressure. This is the most common type of high blood pressure. For most people who get this kind of blood pressure, it develops over time as you get older. Secondary high blood pressure. This is caused by another medical condition or use of certain medicines. It usually gets better after you treat that condition or stop taking the medicines that are causing it. Why do I need to worry about high blood pressure?"
+      },
+      {
+        "title": "High Blood Pressure",
+        "url": "https://medlineplus.gov/highbloodpressure.html",
+        "section": "topic-summary",
+        "text": "When your blood pressure stays high over time, it causes the heart to pump harder and work overtime, possibly leading to serious health problems such as heart attack , stroke , heart failure , and kidney failure . What are the treatments for high blood pressure? Treatments for high blood pressure include heart-healthy lifestyle changes and medicines . You will work with your provider to come up with a treatment plan. It may include only the lifestyle changes. These changes, such as heart-healthy eating and exercise, can be very effective. But sometimes the changes do not control or lower your high blood pressure. Then you may need to take medicine. There are different types of blood pressure medicines. Some people need to take more than one type. If your high blood pressure is caused by another medical condition or medicine, treating that condition or stopping the medicine may lower your blood pressure. NIH: National Heart, Lung, and Blood Institute"
+      },
+      {
+        "title": "Hypothyroidism",
+        "url": "https://medlineplus.gov/hypothyroidism.html",
+        "section": "topic-summary",
+        "text": "What is hypothyroidism? Hypothyroidism, or underactive thyroid, happens when your thyroid gland doesn't make enough thyroid hormones to meet your body's needs. Your thyroid is a small, butterfly-shaped gland in the front of your neck. It makes hormones that control the way the body uses energy. These hormones affect nearly every organ in your body and control many of your body's most important functions. For example, they affect your breathing, heart rate, weight, digestion, and moods. Without enough thyroid hormones, many of your body's functions slow down. But there are treatments that can help. What causes hypothyroidism? Hypothyroidism has several causes. They include: Hashimoto's disease, an autoimmune disorder where your immune system attacks your thyroid. This is the most common cause. Thyroiditis, inflammation of the thyroid Congenital hypothyroidism, hypothyroidism that is present at birth Surgical removal of part or all of the thyroid Radiation treatment of the thyroid Certain medicines In rare cases, a pituitary disease or too much or too little iodine in your diet Who is at risk for hypothyroidism?"
+      },
+      {
+        "title": "Hypothyroidism",
+        "url": "https://medlineplus.gov/hypothyroidism.html",
+        "section": "topic-summary",
+        "text": "You are at higher risk for hypothyroidism if you: Are a woman Are older than age 60 Have had a thyroid problem before, such as a goiter Have had surgery to correct a thyroid problem Have received radiation treatment to the thyroid, neck, or chest Have a family history of thyroid disease Were pregnant or had a baby in the past 6 months Have Turner syndrome , a genetic disorder that affects females Have pernicious anemia , in which the body cannot make enough healthy red blood cells because it does not have enough vitamin B12 Have Sjogren's syndrome , a disease that causes dry eyes and mouth Have type 1 diabetes Have rheumatoid arthritis , an autoimmune disease that affects the joints Have lupus , a chronic autoimmune disease What are the symptoms of hypothyroidism?"
+      },
+      {
+        "title": "Hypothyroidism",
+        "url": "https://medlineplus.gov/hypothyroidism.html",
+        "section": "topic-summary",
+        "text": "The symptoms of hypothyroidism can vary from person to person and may include: Fatigue Weight gain A puffy face Trouble tolerating cold Joint and muscle pain Constipation Dry skin Dry, thinning hair Decreased sweating Heavy or irregular menstrual periods Fertility problems in women Depression Slowed heart rate Goiter, an enlarged thyroid that may cause your neck to look swollen. Sometimes it can cause trouble with breathing or swallowing. Because hypothyroidism develops slowly, many people don't notice symptoms of the disease for months or even years. What other problems can hypothyroidism cause? Hypothyroidism can contribute to high cholesterol . In rare cases, untreated hypothyroidism can cause myxedema coma. This is a condition in which your body's functions slow down to the point that it becomes life-threatening. During pregnancy, hypothyroidism can cause complications , such as premature birth , high blood pressure in pregnancy , and miscarriage . It can also slow the baby's growth and development . How is hypothyroidism diagnosed?"
+      },
+      {
+        "title": "Thyroid Tests",
+        "url": "https://medlineplus.gov/thyroidtests.html",
+        "section": "topic-summary",
+        "text": "T3 and T4 . They measure the level of the different thyroid hormones in your blood. Thyroid antibodies test . It measures certain thyroid antibodies (markers in the blood). This test may help diagnose autoimmune thyroid disorders. Imaging tests include: CT scans Ultrasound Nuclear medicine tests , including: Thyroid scan. It uses small amounts of radioactive material to create a picture of the thyroid, showing its size, shape, and position. It can help find the cause of hyperthyroidism and check for thyroid nodules (lumps in the thyroid). Radioactive iodine uptake test, or thyroid uptake test. It checks how well your thyroid is working and can help find the cause of hyperthyroidism. NIH: National Institute of Diabetes and Digestive and Kidney Diseases"
+      },
+      {
+        "title": "Thyroid Tests",
+        "url": "https://medlineplus.gov/thyroidtests.html",
+        "section": "topic-summary",
+        "text": "Your thyroid is a small, butterfly-shaped gland in the front of your neck. It makes hormones that control the way the body uses energy. These hormones affect nearly every organ in your body and control many of your body's most important functions. For example, they affect your breathing, heart rate, weight, digestion, and moods. Thyroid tests check how well your thyroid is working. They are also used to diagnose and help find the cause of thyroid diseases such as hyperthyroidism and hypothyroidism . Thyroid tests include blood tests and imaging tests. Blood tests for your thyroid include: TSH . It measures thyroid-stimulating hormone. This is usually the first test your healthcare provider will order."
+      },
+      {
+        "title": "Thyroid Diseases",
+        "url": "https://medlineplus.gov/thyroiddiseases.html",
+        "section": "topic-summary",
+        "text": "Your thyroid is a small, butterfly-shaped gland in the front of your neck. It makes hormones that control the way the body uses energy. These hormones affect nearly every organ in your body and control many of your body's most important functions. For example, they affect your breathing, heart rate, weight, digestion, and moods. Thyroid diseases cause your thyroid to make either too much or too little of the hormones. Some of the different thyroid diseases include: Goiter, an enlargement of the thyroid gland Hyperthyroidism , which happens when your thyroid gland makes more thyroid hormones than your body needs Hypothyroidism , which happens when your thyroid gland does not make enough thyroid hormones Thyroid cancer Thyroid nodules, lumps in the thyroid gland Thyroiditis, swelling of the thyroid To diagnose thyroid diseases, your health care provider may use a medical history, physical exam, and thyroid tests . In some cases, your provider may also do a biopsy . Treatment depends on the problem, how severe it is, and what your symptoms are. Possible treatments may include medicines, radioiodine therapy, or thyroid surgery. Dept. of Health and Human Services Office on Women's Health"
+      },
+      {
+        "title": "Birth Control",
+        "url": "https://medlineplus.gov/birthcontrol.html",
+        "section": "topic-summary",
+        "text": "What is birth control? Birth control, also known as contraception, is the use of medicines, devices, or surgery to prevent pregnancy. There are many different types. Some are reversible, while others are permanent. Some types can also help prevent sexually transmitted infections (STIs). What are the different types of birth control? There are several different types of birth control, and they work in different ways: Barrier methods Male condom A thin sheath that covers the penis to collect sperm and prevent it from entering the woman's body. Condoms that are made of latex and polyurethane can help prevent STIs. Female condom A thin, flexible plastic pouch. Part of the condom is inserted into the vagina before intercourse to prevent sperm from entering the uterus. The uterus, or womb, is the place where the baby grows during pregnancy. Female condoms can also help prevent STIs. Contraceptive sponge A small sponge that you put into the vagina to cover the cervix (the opening of the uterus). The sponge also contains a spermicide to kill sperm. Spermicide A substance that can kill sperm cells. It comes in a foam, jelly, cream, suppository, or film."
+      },
+      {
+        "title": "Birth Control",
+        "url": "https://medlineplus.gov/birthcontrol.html",
+        "section": "topic-summary",
+        "text": "You put it into the vagina near the uterus. Spermicide can be used alone or with a diaphragm or cervical cap. Diaphragm and cervical cap Cups that are placed inside the vagina to cover the cervix. They may be used with spermicide. They come in different sizes, so it's important to see your health care provider to figure out which size works best for you. Hormonal methods Oral contraceptives (\"the pill\") Pills that a woman takes every day. They may contain only progestin or both progestin and estrogen. Contraceptive patch A patch that a woman puts on her skin each week. The patch releases hormones into the bloodstream. Vaginal ring A thin, flexible ring. The woman inserts the ring into the vagina, where it continually releases hormones for three weeks. She takes it out for the fourth week. After that week, she puts in a new ring. Injectable birth control An injection of a hormone that a woman gets once every three months. This is done in your provider's office. Implant A single, thin rod that a provider inserts under the skin of a women's upper arm."
+      },
+      {
+        "title": "Birth Control",
+        "url": "https://medlineplus.gov/birthcontrol.html",
+        "section": "topic-summary",
+        "text": "It is done in your provider's office. The implant can last for four years. Long-acting reversible contraceptives (LARCs) Intrauterine device (IUD) A small, T-shaped device that a provider inserts into the uterus. This is done in the provider's office. IUDs can last from 3 to 10 years. There are two types: hormonal IUDs and copper IUDs. Sterilization Tubal ligation A surgery that prevents a woman from getting pregnant. It is permanent. Vasectomy A surgery that prevents a man from getting someone pregnant. It is permanent. What are some other forms of pregnancy prevention? There are some types of pregnancy prevention that do not involve medicines, devices, or surgery: Other forms of pregnancy prevention Fertility awareness-based methods They are also called natural rhythm methods. They involve tracking the woman's fertility cycle and avoiding sex or using barrier methods on the days when she is most likely to get pregnant. This method may have higher pregnancy rates than other types. Lactational amenorrhea method (LAM) A form of natural birth control for breastfeeding mothers."
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F013",
+      "F014",
+      "F015",
+      "F016",
+      "F017",
+      "F018",
+      "F019",
+      "F020",
+      "F021",
+      "F022",
+      "F023",
+      "F024",
+      "F025",
+      "F026",
+      "F027",
+      "F028",
+      "F029",
+      "F030",
+      "F031",
+      "F032",
+      "F033",
+      "F034",
+      "F035",
+      "F036",
+      "F037",
+      "F040",
+      "F041",
+      "F042",
+      "F043",
+      "F044",
+      "F045",
+      "F046",
+      "F047",
+      "F048",
+      "F049",
+      "F050",
+      "F051",
+      "F052"
+    ],
+    "review_warnings": [
+      "F003: 'spread' had no reference block and was paraphrased.",
+      "F004: 'palpitations' had no reference block and was paraphrased.",
+      "F004: 'tachycardia' had no reference block and was paraphrased.",
+      "F005: 'diaphoresis' had no reference block and was paraphrased.",
+      "F005: 'nausea' had no reference block and was paraphrased.",
+      "F005: 'vomiting' had no reference block and was paraphrased.",
+      "F005: 'dyspnea' had no reference block and was paraphrased.",
+      "F006: 'TSH' had no reference block and was paraphrased.",
+      "F007: 'free T4' had no reference block and was paraphrased.",
+      "F008: 'tremors' had no reference block and was paraphrased.",
+      "F008: 'hot flashes' had no reference block and was paraphrased.",
+      "F008: 'agitation' had no reference block and was paraphrased.",
+      "F008: 'emotional inconsistency' had no reference block and was paraphrased.",
+      "F010: 'appetite' had no reference block and was paraphrased.",
+      "F011: 'isosorbide mononitrate' had no reference block and was paraphrased.",
+      "F011: 'IV' had no reference block and was paraphrased.",
+      "F014: 'smoke' had no reference block and was paraphrased.",
+      "F014: 'half pack a day' had no reference block and was paraphrased.",
+      "F015: 'alcohol' had no reference block and was paraphrased.",
+      "F015: 'drug use' had no reference block and was paraphrased.",
+      "F016: 'citalopram' had no reference block and was paraphrased.",
+      "F016: '10mg once daily' had no reference block and was paraphrased.",
+      "F017: 'tramadol' had no reference block and was paraphrased.",
+      "F017: 'PRN' had no reference block and was paraphrased.",
+      "F019: 'pulse' had no reference block and was paraphrased.",
+      "F022: 'exophthalmos' had no reference block and was paraphrased.",
+      "F023: 'lids' had no reference block and was paraphrased.",
+      "F024: 'tachycardia' had no reference block and was paraphrased.",
+      "F025: 'hyperreflexiveness' had no reference block and was paraphrased.",
+      "F026: 'sodium' had no reference block and was paraphrased.",
+      "F027: 'creatinine' had no reference block and was paraphrased.",
+      "F028: 'TSH' had no reference block and was paraphrased.",
+      "F029: 'Free T4' had no reference block and was paraphrased.",
+      "F030: 'EKG' had no reference block and was paraphrased.",
+      "F030: 'sinus tachycardia' had no reference block and was paraphrased.",
+      "F030: 'rate' had no reference block and was paraphrased.",
+      "F031: 'Urine pregnancy test' had no reference block and was paraphrased.",
+      "F032: 'propranolol' had no reference block and was paraphrased.",
+      "F032: '40mg daily' had no reference block and was paraphrased.",
+      "F033: 'telemetry' had no reference block and was paraphrased.",
+      "F035: 'EKG' had no reference block and was paraphrased.",
+      "F035: 'tachycardia' had no reference block and was paraphrased.",
+      "F036: 'Propranolol' had no reference block and was paraphrased.",
+      "F036: '40mg daily' had no reference block and was paraphrased.",
+      "F036: '60mg twice daily' had no reference block and was paraphrased.",
+      "F040: '15.5mCi' had no reference block and was paraphrased.",
+      "F040: 'I-131' had no reference block and was paraphrased.",
+      "F041: 'baby' had no reference block and was paraphrased.",
+      "F042: 'breastfeeding' had no reference block and was paraphrased.",
+      "F043: 'radioactive iodine 131 ablation therapy' had no reference block and was paraphrased.",
+      "F044: 'propranolol 60mg' had no reference block and was paraphrased.",
+      "F044: 'one tablet twice daily' had no reference block and was paraphrased.",
+      "F046: 'Endocrine Clinic' had no reference block and was paraphrased.",
+      "F046: 'six weeks' had no reference block and was paraphrased.",
+      "F046: 'thyroid function tests' had no reference block and was paraphrased.",
+      "F047: '6-12 month intervals' had no reference block and was paraphrased.",
+      "F048: '2 forms' had no reference block and was paraphrased.",
+      "F049: 'oral contraceptive' had no reference block and was paraphrased.",
+      "F049: 'one tablet daily' had no reference block and was paraphrased.",
+      "F050: 'methylcellulose ophthalmic' had no reference block and was paraphrased.",
+      "F050: 'one drop in each eye daily' had no reference block and was paraphrased.",
+      "F051: '6 weeks' had no reference block and was paraphrased.",
+      "F051: 'Ophthalmology clinic' had no reference block and was paraphrased.",
+      "F052: 'citalopram' had no reference block and was paraphrased.",
+      "F052: '10 mg' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You came in because you had chest pain. You had a past diagnosis of hyperthyroidism. This is when your thyroid gland makes more thyroid hormones than your body needs. You had constant left-sided chest pain. It spread to your left arm. You had palpitations and tachycardia. You had no diaphoresis, nausea, vomiting, or dyspnea. Your TSH was 0.004. Your free T4 was 19.3. You had tremors, hot flashes, agitation, and emotional inconsistency in the past. You complained of sweating. You have experienced no diarrhea, which is loose, watery stools, and no change in appetite. \n\nYou were given isosorbide mononitrate and IV steroids. These are strong medicines that reduce inflammation and affect the immune system. Your father had a Coronary Artery Bypass Graft (CABG) at age 34. This is a surgery where blood vessels from another part of the body are attached to let blood bypass a blocked artery. You smoke a half pack a day. You deny alcohol and drug use. You take citalopram 10mg once daily for depression. Depression is a serious mood disorder that can affect how you think, feel, and handle everyday life. You take a low dose of tramadol PRN for pain. \n\nYour temperature was 98.4. Your pulse was 123. Your respiratory rate, which is your rate of breathing within a certain time, was 16. Your blood pressure, which is the force of your blood pushing against the walls of your arteries, was 143/74. You have exophthalmos. You could not close your lids completely. You had tachycardia. You had mild hyperreflexiveness. Your sodium was 133. Your creatinine was 0.2. Your TSH was 0.004. Your Free T4 was 19.3. Your EKG showed sinus tachycardia with a rate of 122. Your urine pregnancy test was negative. \n\nYou were given propranolol at 40mg daily. You were continued on telemetry. You still complained of chest pain. Your EKG again showed tachycardia. Your propranolol was increased from 40mg daily to 60mg twice daily. You had an increased thyroid uptake test, which checks how well your thyroid is working, of 90% at 4 hours and 94% at 24 hours. You were given 15.5mCi of I-131. You were instructed to avoid contact with your baby for the next week. You were instructed to cease breastfeeding. You underwent radioactive iodine 131 ablation therapy. \n\nYou were discharged on propranolol 60mg, one tablet twice daily. You have possible hypothyroidism. This happens when your thyroid gland does not make enough thyroid hormones to meet your body's needs. You should return to the Endocrine Clinic in six weeks to have thyroid function tests performed. You should have thyroid tests, which check how well your thyroid is working, at 6 to 12 month intervals. You were instructed to use 2 forms of birth control, also known as contraception. Contraception is the use of medicines, devices, or surgery to prevent pregnancy. You were discharged with an oral contraceptive, taken one tablet daily. You were given methylcellulose ophthalmic, one drop in each eye daily. You should follow up in 6 weeks with the Ophthalmology clinic. You will be continued on citalopram 10 mg.",
+  "refiner": [
+    {
+      "changes": [
+        {
+          "problem_id": "C14",
+          "old_text": "These are strong medicines that reduce inflammation and affect the immune system.",
+          "new_text": ""
+        },
+        {
+          "problem_id": "C20",
+          "old_text": "Depression is a serious mood disorder that can affect how you think, feel, and handle everyday life.",
+          "new_text": ""
+        },
+        {
+          "problem_id": "F12",
+          "old_text": "",
+          "new_text": "Father had a Coronary Artery Bypass Graph (CABG) at age 34."
+        },
+        {
+          "problem_id": "F13",
+          "old_text": "",
+          "new_text": "She smokes a half pack a day."
+        },
+        {
+          "problem_id": "F18",
+          "old_text": "",
+          "new_text": "Pulse 123."
+        },
+        {
+          "problem_id": "F37",
+          "old_text": "",
+          "new_text": "15.5mCi of I-131."
+        },
+        {
+          "problem_id": "F38",
+          "old_text": "",
+          "new_text": "She was instructed to avoid contact with her baby for the next week."
+        },
+        {
+          "problem_id": "F39",
+          "old_text": "",
+          "new_text": "to cease breast feeding."
+        },
+        {
+          "problem_id": "F40",
+          "old_text": "",
+          "new_text": "Patient underwent radioactive iodine 131 ablation therapy."
+        },
+        {
+          "problem_id": "F48",
+          "old_text": "",
+          "new_text": "She should follow up in 6 weeks with the Ophthalmology clinic."
+        }
+      ],
+      "unresolved": [],
+      "text": "You came in because you had chest pain. You had a past diagnosis of hyperthyroidism. This is when your thyroid gland makes more thyroid hormones than your body needs. You had constant left-sided chest pain. It spread to your left arm. You had palpitations and tachycardia. You had no diaphoresis, nausea, vomiting, or dyspnea. Your TSH was 0.004. Your free T4 was 19.3. You had tremors, hot flashes, agitation, and emotional inconsistency in the past. You complained of sweating. You have experienced no diarrhea, which is loose, watery stools, and no change in appetite.\n\nYou were given isosorbide mononitrate and IV steroids. Your father had a Coronary Artery Bypass Graft (CABG) at age 34. This is a surgery where blood vessels from another part of the body are attached to let blood bypass a blocked artery. You smoke a half pack a day. You deny alcohol and drug use. You take citalopram 10mg once daily for depression. You take a low dose of tramadol PRN for pain.\n\nYour temperature was 98.4. Your pulse was 123. Your respiratory rate, which is your rate of breathing within a certain time, was 16. Your blood pressure, which is the force of your blood pushing against the walls of your arteries, was 143/74. You have exophthalmos. You could not close your lids completely. You had tachycardia. You had mild hyperreflexiveness. Your sodium was 133. Your creatinine was 0.2. Your TSH was 0.004. Your Free T4 was 19.3. Your EKG showed sinus tachycardia with a rate of 122. Your urine pregnancy test was negative.\n\nYou were given propranolol at 40mg daily. You were continued on telemetry. You still complained of chest pain. Your EKG again showed tachycardia. Your propranolol was increased from 40mg daily to 60mg twice daily. You had an increased thyroid uptake test, which checks how well your thyroid is working, of 90% at 4 hours and 94% at 24 hours. You were given 15.5mCi of I-131. You were instructed to avoid contact with your baby for the next week. You were instructed to cease breastfeeding. You underwent radioactive iodine 131 ablation therapy.\n\nYou were discharged on propranolol 60mg, one tablet twice daily. You have possible hypothyroidism. This happens when your thyroid gland does not make enough thyroid hormones to meet your body's needs. You should return to the Endocrine Clinic in six weeks to have thyroid function tests performed. You should have thyroid tests, which check how well your thyroid is working, at 6 to 12 month intervals. You were instructed to use 2 forms of birth control, also known as contraception. Contraception is the use of medicines, devices, or surgery to prevent pregnancy. You were discharged with an oral contraceptive, taken one tablet daily. You were given methylcellulose ophthalmic, one drop in each eye daily. You should follow up in 6 weeks with the Ophthalmology clinic. You will be continued on citalopram 10 mg.\nFather had a Coronary Artery Bypass Graph (CABG) at age 34.\nShe smokes a half pack a day.\nPulse 123.\n15.5mCi of I-131.\nShe was instructed to avoid contact with her baby for the next week.\nto cease breast feeding.\nPatient underwent radioactive iodine 131 ablation therapy.\nShe should follow up in 6 weeks with the Ophthalmology clinic."
+    }
+  ],
+  "done": true
+}

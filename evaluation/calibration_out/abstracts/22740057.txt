@@ -1,0 +1,25 @@
+1. Cardiovasc Toxicol. 2012 Dec;12(4):359-62. doi: 10.1007/s12012-012-9176-9.
+
+Cardiac rhythm disturbances associated with amlodipine acute intoxication.
+
+Miranda CH(1), Xavier L, Fiorante F, Misiara GP, Guimarães EG, Galli AM, 
+Pazin-Filho A, de Carvalho Borges M.
+
+Author information:
+(1)Division of Emergency Medicine, Department of Internal Medicine, São Paulo 
+University Medical School at Ribeirão Preto, Rua Bernardino de Campos, 1000, 
+Ribeirão Preto, SP 14015-130, Brazil. chmirand@yahoo.com.br
+
+Amlodipine is a dihydropyridine calcium channel antagonist extensively used for 
+the treatment of arterial hypertension, with predominant effect on the 
+peripheral vascular territory. In most cases of severe intoxication, important 
+hypotension and reflex tachycardia are usually observed. We report a case of 
+young man with severe amlodipine intoxication that developed important 
+bradyarrhythmias, such as low atrial rhythm, prolonged PR interval, 
+atrioventricular block, and left bundle branch block. These rhythm disturbances 
+suggest that, during acute intoxication, dihydropyridine loses its selective 
+action on the vascular territory and can depress automatism and conduction of 
+cardiac electrical stimulus.
+
+DOI: 10.1007/s12012-012-9176-9
+PMID: 22740057 [Indexed for MEDLINE]

@@ -1,0 +1,32 @@
+1. BMC Psychol. 2013 Aug 15;1(1):13. doi: 10.1186/2050-7283-1-13. eCollection
+2013.
+
+Frequency of positive states of mind as a moderator of the effects of stress on 
+psychological functioning and perceived health.
+
+Bränström R(1).
+
+Author information:
+(1)Department of Clinical Neuroscience and Department of Public Health Sciences, 
+Karolinska Institute, Stockholm, 171 77 Sweden.
+
+BACKGROUND: Emerging evidence indicates that individuals reporting more positive 
+affect are healthier and live longer. The aim of this study was to examine if 
+positive states of mind moderates the effect of perceived stress on 
+psychological functioning and perceived health.
+METHODS: A cross-sectional sample, n = 382, responded to questions regarding 
+perceived stress, depression, anxiety, perceived health, and frequency of 
+positive states of mind.
+RESULTS: Using a series of regression analyses, the results confirmed a 
+moderating role of positive states of mind on the association between perceived 
+stress and psychological outcomes.
+CONCLUSIONS: Among people experiencing a high frequency of positive states of 
+mind, perceived stress seems to have a low correspondence with depression, 
+anxiety, and perceived health. But among those reporting a low frequency of 
+positive states of mind, perceived stress was more strongly related and 
+depression, anxiety, and perceived health suggesting a buffering effect of 
+positive states of mind against the negative influence of stress.
+
+DOI: 10.1186/2050-7283-1-13
+PMCID: PMC4270031
+PMID: 25566365

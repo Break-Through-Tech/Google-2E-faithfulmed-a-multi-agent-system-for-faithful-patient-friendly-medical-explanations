@@ -1,0 +1,55 @@
+1. Br J Clin Pharmacol. 2010 Jul;70(1):88-101. doi: 
+10.1111/j.1365-2125.2010.03662.x.
+
+Population pharmacokinetics of tamsulosin hydrochloride in paediatric patients 
+with neuropathic and non-neuropathic bladder.
+
+Tsuda Y(1), Tatami S, Yamamura N, Tadayasu Y, Sarashina A, Liesenfeld KH, Staab 
+A, Schäfer HG, Ieiri I, Higuchi S.
+
+Author information:
+(1)Pharmacokinetics and Non-Clinical Safety Department, Nippon Boehringer 
+Ingelheim Co., Ltd, Hyogo, Japan.
+
+WHAT IS ALREADY KNOWN ABOUT THIS SUBJECT: Tamsulosin is available on 
+prescription as a modified release capsule in the US (Flomax), and in most 
+European countries for the treatment of the signs and symptoms of benign 
+prostatic hyperplasia (BPH). The pharmacokinetics of tamsulosin hydrochloride 
+(HCl) have been extensively studied in adults, but no pharmacokinetic data for 
+paediatrics have been published to date.
+WHAT THIS STUDY ADDS: A population pharmacokinetic model of tamsulosin HCl was 
+developed in paediatric patients. Covariate analysis revealed that body weight 
+and alpha(1)-acid glycoprotein influenced both the apparent clearance and the 
+apparent volume of distribution. This study confirms that there is no major 
+difference in the pharmacokinetics of tamsulosin HCl between paediatrics (age 
+range 2-16 years) and adults when the effect of body weight is taken into 
+consideration.
+AIMS: The main objective of this study was to characterize the population 
+pharmacokinetics of tamsulosin hydrochloride (HCl) in paediatric patients with 
+neuropathic and non-neuropathic bladder. A secondary objective was to compare 
+the pharmacokinetics in paediatric patients and adults.
+METHODS: Tamsulosin HCl plasma concentrations in 1082 plasma samples from 189 
+paediatric patients (age range 2-16 years) were analyzed with NONMEM, applying a 
+one compartment model with first-order absorption. Based on the principles of 
+allometry, body weight was incorporated in the base model, along with fixed 
+allometric exponents. Covariate analysis was performed by means of a stepwise 
+forward inclusion and backward elimination procedure. Simulations based on the 
+final model were used to compare the pharmacokinetics with those in adults.
+RESULTS: Beside the priori-implemented body weight, only alpha(1)-acid 
+glycoprotein had an effect on both apparent clearance and apparent volume of 
+distribution. No other investigated covariates, including gender, age, race, 
+patient population and concomitant therapy with anti-cholinergics, significantly 
+affected the pharmacokinetics of tamsulosin HCl (P < 0.001). The results of 
+simulations indicated that the exposure in 12.5 kg paediatric patients was 
+3.5-4.3 fold higher than that in 70.0 kg adults. After a weight-based dose 
+administration, the exposure in paediatric patients was comparable with that in 
+healthy adults.
+CONCLUSIONS: A population pharmacokinetic model of tamsulosin HCl in paediatric 
+patients was established and it described the data well. There was no major 
+difference in the pharmacokinetics of tamsulosin HCl between paediatric patients 
+(age range 2-16 years) and adults when the effect of body weight was taken into 
+consideration.
+
+DOI: 10.1111/j.1365-2125.2010.03662.x
+PMCID: PMC2909811
+PMID: 20642551 [Indexed for MEDLINE]

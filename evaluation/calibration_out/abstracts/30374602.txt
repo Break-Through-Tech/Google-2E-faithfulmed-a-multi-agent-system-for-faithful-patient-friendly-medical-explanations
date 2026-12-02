@@ -1,0 +1,38 @@
+1. Neurochem Res. 2018 Dec;43(12):2423-2434. doi: 10.1007/s11064-018-2670-0. Epub
+ 2018 Oct 29.
+
+Runx2 was Correlated with Neurite Outgrowth and Schwann Cell Differentiation, 
+Migration After Sciatic Nerve Crush.
+
+Ding D(1), Zhang P(2), Liu Y(1), Wang Y(3), Sun W(1), Yu Z(1), Cheng Z(1), Wang 
+Y(4).
+
+Author information:
+(1)Department of Orthopaedics, Affiliated Hospital of Nantong University, 
+Nantong, 226001, Jiangsu, China.
+(2)Department of Immunity, Medical College, Nantong University, Nantong, 226001, 
+Jiangsu, China.
+(3)Department of Medical Imaging, Medical School, Nantong University, Nantong, 
+226001, Jiangsu, China.
+(4)Department of Orthopaedics, Affiliated Hospital of Nantong University, 
+Nantong, 226001, Jiangsu, China. wangyouhua99@163.com.
+
+Runx2, also known as Cbfa1, is a multifunctional transcription factor essential 
+for osteoblast differentiation. It also plays major roles in chondrocyte 
+maturation, mesenchymal stem cell differentiation, cleidocranial dysplasia, and 
+the growth and metastasis of tumors. The present study was performed to 
+investigate the functions of Runx2 in the differentiation and migration of 
+Schwann cells and outgrowth of neurites after peripheral nervous system injury. 
+In a model of sciatic nerve crush (SNC) injury, we found a gradual increase in 
+the expression of Runx2, which reached a peak after 1 week. Immunofluorescence 
+revealed increased expression of Runx2 in Schwann cells and axons after SNC 
+injury. Runx2 and Oct-6 expression trends were consistent with each other in 
+western blotting, and colocalization of Runx2 and Oct-6 was observed in 
+immunofluorescence. In vitro, Runx2 promoted Schwann cell differentiation by 
+activation of the Akt-GSK3β signaling pathway. In addition, Runx2 promoted the 
+migration of Schwann cells and outgrowth of neurites. These findings suggest 
+that Runx2 may be involved in neurite outgrowth and Schwann cell differentiation 
+and migration after sciatic nerve injury.
+
+DOI: 10.1007/s11064-018-2670-0
+PMID: 30374602 [Indexed for MEDLINE]

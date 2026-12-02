@@ -1,0 +1,53 @@
+1. Br J Sports Med. 2016 Aug;50(16):965-71. doi: 10.1136/bjsports-2015-095741.
+Epub  2016 Mar 25.
+
+Physiotherapy for pain: a meta-epidemiological study of randomised trials.
+
+Ginnerup-Nielsen E(1), Christensen R(1), Thorborg K(2), Tarp S(1), Henriksen 
+M(3).
+
+Author information:
+(1)The Parker Institute, Copenhagen University Hospital Bispebjerg & 
+Frederiksberg, Copenhagen, Denmark.
+(2)Sports Orthopedic Research Center Copenhagen (SORC-C), Arthroscopic Centre 
+Amager, Copenhagen University Hospital, Copenhagen, Denmark.
+(3)The Parker Institute, Copenhagen University Hospital Bispebjerg & 
+Frederiksberg, Copenhagen, Denmark Department of Physio- & Occupational Therapy, 
+Copenhagen University Hospital Bispebjerg & Frederiksberg, Copenhagen, Denmark.
+
+OBJECTIVES: To empirically assess the clinical effects of physiotherapy on pain 
+in adults.
+DESIGN: Using meta-epidemiology, we report on the effects of a 'physiotherapy' 
+intervention on self-reported pain in adults. For each trial, the group 
+difference in the outcome 'pain intensity' was assessed as standardised mean 
+differences (SMD) with 95% CIs. Stratified analyses were conducted according to 
+patient population (International Classification of Diseases-10 classes), type 
+of physiotherapy intervention, their interaction, as well as type of comparator 
+group and risks of bias. The quality of the body of evidence was assessed based 
+on GRADE methodology.
+DATA SOURCES: Systematic searches were carried out in MEDLINE and PEDro from 1 
+January 2004-31 December 2013. 174 trials (224 comparisons) met the inclusion 
+criteria for the meta-analysis.
+ELIGIBILITY CRITERIA FOR SELECTING STUDIES: Randomised trials using 'no 
+intervention' or of a sham-controlled design were selected. Only articles 
+written in English were eligible.
+RESULTS: An overall moderate effect of physiotherapy on pain corresponding to 
+0.65 SD-units (95% CI 0.57 to 0.73) was found based on a moderate inconsistency 
+(I(2)=51%). Stratified exploration showed that therapeutic exercise for 
+musculoskeletal diseases tended to be more beneficial than multimodal 
+interventions (difference 0.30 95% CI 0.03 to 0.57; p=0.03). Trials with a 'no 
+intervention' comparator tended to have a higher overall effect size than trials 
+with a sham comparator (difference 0.25; 95% CI 0.09 to 0.41; p=0.004). In 
+general, our confidence in the estimates was low, mainly due to high risk of 
+performance biases and between-study heterogeneity.
+CONCLUSIONS: Physiotherapy reduces pain in adults, but standardisation of 
+interventions and focus on trial research with low risks of bias and 
+reproducible treatment modalities are needed.
+TRIAL REGISTRATION NUMBER: CRD42014008754.
+
+Published by the BMJ Publishing Group Limited. For permission to use (where not 
+already granted under a licence) please go to 
+http://www.bmj.com/company/products-services/rights-and-licensing/
+
+DOI: 10.1136/bjsports-2015-095741
+PMID: 27015855 [Indexed for MEDLINE]

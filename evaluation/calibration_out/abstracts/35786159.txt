@@ -1,0 +1,55 @@
+1. Expert Rev Cardiovasc Ther. 2022 Jul;20(7):515-527. doi: 
+10.1080/14779072.2022.2094771. Epub 2022 Jul 8.
+
+Current and emerging drugs for the treatment of atherosclerosis: the evidence to 
+date.
+
+Rizvi AA(1)(2), Popovic DS(3), Papanas N(4), Pantea Stoian A(5), Al Mahmeed 
+W(6), Sahebkar A(7), Janez A(8), Rizzo M(2)(5)(9).
+
+Author information:
+(1)Department of Medicine, University of Central Florida College of Medicine, 
+Orlando, FL, USA.
+(2)Division of Endocrinology, Diabetes, and Metabolism, School of Medicine, 
+University of South Carolina, Columbia, SC, USA.
+(3)Clinic for Endocrinology, Diabetes and Metabolic Disorders, Clinical Centre 
+of Vojvodina, and Medical Faculty, University of Novi Sad, Novi Sad, Serbia.
+(4)Diabetes Centre, Second Department of Internal Medicine, Democritus 
+University of Thrace, University Hospital of Alexandroupolis, Alexandroupolis, 
+Greece.
+(5)Faculty of Medicine, Department of Diabetes, Nutrition and Metabolic 
+Diseases, Carol Davila University of Medicine and Pharmacy, Bucharest, Romania.
+(6)Cleveland Clinic, Heart and Vascular Institute, Abu Dhabi, United Arab 
+Emirates.
+(7)Department of Biotechnology, School of Pharmacy, Mashhad University of 
+Medical Sciences, Mashhad, Iran.
+(8)Department of Endocrinology, Diabetes and Metabolic Diseases, University 
+Medical Centre Ljubljana, Faculty of Medicine, University of Ljubljana, 
+Ljubljana, Slovenia.
+(9)Department of Health Promotion Sciences Maternal and Infantile Care, Internal 
+Medicine and 9 Medical Specialties (Promise), University of Palermo, Palermo, 
+Italy.
+
+INTRODUCTION: Atherosclerosis can be considered a chronic inflammatory process 
+that stands out as a dominant cause of cardiovascular disease (CVD). Since blood 
+lipids are the leading risk factor for atherosclerosis development, lowering 
+low-density lipoprotein cholesterol (LDL-C) and other apolipoprotein 
+B-containing lipoproteins reduces the risk of future cardiovascular events. 
+However, there has been significant progress in developing lipid-lowering drugs 
+for aggressive management of dyslipidemia, the rates of CVD events remain 
+unacceptably high, so there is great need to identify novel therapeutic pathways 
+targeting the atherosclerosis process.
+AREAS COVERED: We discussed the current guidelines on CVD prevention, the role 
+of novel lipid-lowering drugs, as well as emerging drugs for atherosclerosis, 
+emphasizing the current data on compounds targeting inflammatory and oxidant 
+pathways.
+EXPERT OPINION: Although novel lipid-lowering drugs all showed their therapeutic 
+efficacy in LDL-C lowering, data regarding their impact on cardiovascular 
+outcomes is still inconclusive. On the other hand, some of the agents targeting 
+inflammatory pathways, especially colchicine, showed promising results in terms 
+of reducing CVD events. In contrast, those pointed at oxidant pathways failed to 
+do so. Finally, exploring ways of targeting new therapeutic venues, such as 
+adaptive immunity and clonal hematopoiesis, is a goal in the future.
+
+DOI: 10.1080/14779072.2022.2094771
+PMID: 35786159 [Indexed for MEDLINE]

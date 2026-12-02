@@ -1,0 +1,42 @@
+1. Cureus. 2023 Aug 10;15(8):e43311. doi: 10.7759/cureus.43311. eCollection 2023 
+Aug.
+
+Unilateral Posterior Uveitis in a Patient Receiving Nivolumab for Malignant 
+Melanoma.
+
+Giannakis P(1), Malik M(2), Rashid S(3), Vrizidou E(4).
+
+Author information:
+(1)Barts and the London School of Medicine and Dentistry, Queen Mary University 
+of London, London, GBR.
+(2)Adnexal Service, Moorfields Eye Hospital NHS Foundation Trust, London, GBR.
+(3)Medical Oncology, St. Bartholomew's Hospital, London, GBR.
+(4)Ophthalmology, Queen's Hospital, London, GBR.
+
+Patients using immunotherapies like immune checkpoint inhibitors (ICIs) can 
+develop ocular immune-related adverse effects (irAEs). Nivolumab 
+(Opdivo®;Bristol-Myers Squibb, New York, NY, USA) is a commonly used ICI used to 
+treat malignancies. A 75-year-old woman presented to our eye clinic with sudden 
+loss in vision in the right eye. She had started nivolumab monotherapy 10 days 
+before the onset of symptoms for the treatment of melanoma. Examination showed 
+low visual acuity (20/170) in the right eye with few reactive cells and macular 
+oedema and swelling in the anterior and posterior segments, respectively. 
+Optical coherence tomography (OCT) of the right eye showed intra-retinal and 
+sub-retinal fluid and multiple hyperreflective inner retinal round foci in the 
+areas of inflammation. The differential diagnoses were infectious uveitis, 
+Vogt-Koyanagi-Harada-like syndrome or masquerade retinopathy. After a full 
+work-up, the patient was diagnosed with unilateral posterior uveitis. The 
+patient responded to topical steroid therapy with improved vision (20/30). 
+Uveitis is listed as an adverse effect on the prescribing list of the drug 
+Opdivo®. Although not reported before, our case demonstrated unilateral 
+involvement. We thus recommend clinicians to be wary after complaints of side 
+effects from their patients; ocular toxicities should be considered.
+
+Copyright © 2023, Giannakis et al.
+
+DOI: 10.7759/cureus.43311
+PMCID: PMC10492902
+PMID: 37700996
+
+Conflict of interest statement: The authors have declared that no competing 
+interests exist.

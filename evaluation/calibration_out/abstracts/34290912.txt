@@ -1,0 +1,38 @@
+1. Cureus. 2021 Jun 16;13(6):e15703. doi: 10.7759/cureus.15703. eCollection 2021 
+Jun.
+
+A Case of De Novo Psoriasis Secondary to Nivolumab in a Patient With Metastatic 
+Renal Cell Carcinoma.
+
+Mullangi S(1), Ponnam S(2), Lekkala MR(3), Koya S(4).
+
+Author information:
+(1)Internal Medicine, Hillcrest Medical Center, Tulsa, USA.
+(2)Neurosurgery, Oklahoma Surgical Hospital, Tulsa, USA.
+(3)Hematology and Oncology, University of Rochester Medical Center, Rochester, 
+USA.
+(4)Hematology and Oncology, Hillcrest Medical Center, Tulsa, USA.
+
+Immune-mediated adverse events are commonly seen with immune checkpoint 
+inhibitors like nivolumab. Oncology specialists usually have to screen patients 
+for risk factors for autoimmune diseases, since immune checkpoint inhibitors can 
+potentially exacerbate these events. Some of the immune-mediated side effects 
+include polyneuropathies, colitis, and cutaneous adverse effects. Non-specific 
+maculopapular rash, pruritus, lichenoid reactions, eczema, and vitiligo are the 
+most common dermatologic side effects. It is thought that these adverse events 
+are due to the blocking of the programmed cell death protein-1 (PD-1) pathway 
+and are mediated by the cytotoxic T cells. Psoriasis has been previously 
+reported as a side effect in a few case reports and most commonly presented as 
+an exacerbation of preexisting psoriasis. However, de novo psoriasis occurrence 
+as a result of nivolumab is a rare entity, especially in a non-melanoma patient. 
+Here, we present a case of renal cell carcinoma treated with immunotherapy with 
+nivolumab, who developed de novo psoriasis with palmoplantar involvement.
+
+Copyright © 2021, Mullangi et al.
+
+DOI: 10.7759/cureus.15703
+PMCID: PMC8288591
+PMID: 34290912
+
+Conflict of interest statement: The authors have declared that no competing 
+interests exist.

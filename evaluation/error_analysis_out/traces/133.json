@@ -1,0 +1,525 @@
+{
+  "id": "133",
+  "note": "REASON FOR VISIT: ,Elevated PSA with nocturia and occasional daytime frequency.,HISTORY: , A 68-year-old male with a history of frequency and some outlet obstructive issues along with irritative issues. The patient has had history of an elevated PSA and PSA in 2004 was 5.5. In 2003, he had undergone a biopsy by Dr. X, which was negative for adenocarcinoma of the prostate. The patient has had PSAs as high as noted above. His PSAs have been as low as 1.6, but those were on Proscar. He otherwise appears to be doing reasonably well, off the Proscar, otherwise does have some irritative symptoms. This has been ongoing for greater than five years. No other associated symptoms or modifying factors. Severity is moderate. PSA relatively stable over time.,IMPRESSION: , Stable PSA over time, although he does have some irritative symptoms. After our discussion, it does appear that if he is not drinking close to going to bed, he notes that his nocturia has significantly decreased. At this juncture what I would like to do is to start with behavior modification. There were no other associated symptoms or modifying factors.,PLAN: , The patient will discontinue all caffeinated and carbonated beverages and any fluids three hours prior to going to bed. He already knows that this does decrease his nocturia. He will do this without medications to see how well he does and hopefully he may need no other additional medications other than may be changing his alpha-blocker to something of more efficacious.",
+  "checks": {
+    "simplifier": {
+      "text": "You have an elevated PSA. You have nocturia. You have occasional daytime frequency. You have a history of frequency. You have some outlet obstructive issues. You have irritative issues. You have a history of an elevated PSA. Your PSA in 2004 was 5.5. You had undergone a biopsy by Dr. X. You are negative for adenocarcinoma of the prostate. You took Proscar in the past. You were off the Proscar. You do have some irritative symptoms. You have no other associated symptoms or modifying factors. There were no other associated symptoms or modifying factors. You will discontinue all caffeinated and carbonated beverages and any fluids three hours prior to going to bed.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have an elevated PSA.",
+            "label": "supported",
+            "evidence": "Elevated PSA",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have nocturia.",
+            "label": "supported",
+            "evidence": "nocturia",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have occasional daytime frequency.",
+            "label": "supported",
+            "evidence": "occasional daytime frequency",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of frequency.",
+            "label": "supported",
+            "evidence": "history of frequency",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have some outlet obstructive issues.",
+            "label": "supported",
+            "evidence": "some outlet obstructive issues",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have irritative issues.",
+            "label": "supported",
+            "evidence": "irritative issues",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of an elevated PSA.",
+            "label": "supported",
+            "evidence": "history of an elevated PSA",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your PSA in 2004 was 5.5.",
+            "label": "supported",
+            "evidence": "PSA in 2004 was 5.5",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had undergone a biopsy by Dr. X.",
+            "label": "supported",
+            "evidence": "he had undergone a biopsy by Dr. X",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are negative for adenocarcinoma of the prostate.",
+            "label": "distorted",
+            "evidence": "biopsy by Dr. X, which was negative for adenocarcinoma of the prostate",
+            "severity": "major"
+          },
+          {
+            "claim": "You took Proscar in the past.",
+            "label": "supported",
+            "evidence": "on Proscar",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were off the Proscar.",
+            "label": "supported",
+            "evidence": "off the Proscar",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do have some irritative symptoms.",
+            "label": "supported",
+            "evidence": "does have some irritative symptoms",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no other associated symptoms or modifying factors.",
+            "label": "supported",
+            "evidence": "No other associated symptoms or modifying factors.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were no other associated symptoms or modifying factors.",
+            "label": "supported",
+            "evidence": "There were no other associated symptoms or modifying factors.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will discontinue all caffeinated and carbonated beverages and any fluids three hours prior to going to bed.",
+            "label": "supported",
+            "evidence": "The patient will discontinue all caffeinated and carbonated beverages and any fluids three hours prior to going to bed.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9375,
+        "omission_count": 0,
+        "total_facts": 16,
+        "addition_count": 0,
+        "hallucination": true,
+        "needs_revision": true,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "Your PSA is high. You wake up at night to pee. You sometimes need to pee a lot during the day. You have a history of peeing often. You have some trouble with urine flow. You have irritation. You have a history of a high PSA. Your PSA was 5.5 in 2004. Dr. X did a biopsy on you. You do not have prostate cancer. You took Proscar in the past. You stopped taking Proscar. You do have some irritation symptoms. You have no other symptoms or things that change this. There were no other symptoms or things that change this. You will stop drinking all drinks with caffeine and bubbles, and any fluids, three hours before you go to bed.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Your PSA is high.",
+            "label": "supported",
+            "evidence": "Elevated PSA",
+            "severity": "minor"
+          },
+          {
+            "claim": "You wake up at night to pee.",
+            "label": "supported",
+            "evidence": "nocturia",
+            "severity": "minor"
+          },
+          {
+            "claim": "You sometimes need to pee a lot during the day.",
+            "label": "supported",
+            "evidence": "occasional daytime frequency",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of peeing often.",
+            "label": "supported",
+            "evidence": "A 68-year-old male with a history of frequency",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have some trouble with urine flow.",
+            "label": "supported",
+            "evidence": "some outlet obstructive issues",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have irritation.",
+            "label": "supported",
+            "evidence": "irritative issues",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of a high PSA.",
+            "label": "supported",
+            "evidence": "The patient has had history of an elevated PSA",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your PSA was 5.5 in 2004.",
+            "label": "supported",
+            "evidence": "PSA in 2004 was 5.5",
+            "severity": "minor"
+          },
+          {
+            "claim": "Dr. X did a biopsy on you.",
+            "label": "supported",
+            "evidence": "he had undergone a biopsy by Dr. X",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do not have prostate cancer.",
+            "label": "supported",
+            "evidence": "negative for adenocarcinoma of the prostate",
+            "severity": "minor"
+          },
+          {
+            "claim": "You took Proscar in the past.",
+            "label": "supported",
+            "evidence": "His PSAs have been as low as 1.6, but those were on Proscar.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You stopped taking Proscar.",
+            "label": "supported",
+            "evidence": "off the Proscar",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do have some irritation symptoms.",
+            "label": "supported",
+            "evidence": "does have some irritative symptoms",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no other symptoms or things that change this.",
+            "label": "supported",
+            "evidence": "No other associated symptoms or modifying factors.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were no other symptoms or things that change this.",
+            "label": "supported",
+            "evidence": "There were no other associated symptoms or modifying factors.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will stop drinking all drinks with caffeine and bubbles, and any fluids, three hours before you go to bed.",
+            "label": "supported",
+            "evidence": "The patient will discontinue all caffeinated and carbonated beverages and any fluids three hours prior to going to bed.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 16,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**Why You Are Here**\nYou are a 68-year-old man visiting the doctor because your PSA (a protein made by the prostate gland) is high, you have to wake up often at night to pee (called nocturia), and you feel the need to pee often during the day. \n\n**Your Medical History**\n*   You have had trouble peeing, trouble emptying your bladder completely (outlet obstructive issues), and bothersome bladder symptoms (irritative issues) for more than 5 years.\n*   Your PSA levels have been high in the past. In 2004, your PSA was 5.5. \n*   In 2003, you had a prostate biopsy (taking a small tissue sample) done by Dr. X, and it did not show prostate cancer (adenocarcinoma of the prostate).\n*   Your PSA dropped as low as 1.6 when you were taking a medication called Proscar, but your PSA has stayed relatively stable over time now that you are off that medicine.\n*   Your symptoms are moderate, and there are no other symptoms or things that make it better or worse.\n\n**Doctor's Impression**\nYour PSA level has stayed stable over time, but you still have bothersome bladder symptoms. When you stop drinking liquids close to bedtime, your nighttime trips to the bathroom go down a lot. \n\n**The Plan**\n*   **Behavior changes:** You will stop drinking all caffeine, carbonated (fizzy) drinks, and all other fluids starting 3 hours before you go to bed. You already know this helps lower how often you have to get up at night to pee.\n*   **No new medicines for now:** You will try these habit changes first without starting new medicines to see how well you do. \n*   **Possible future changes:** If needed later, you might not need any extra medicine, or your doctor might switch your current alpha-blocker medication (a drug that helps relax the prostate and bladder) to one that works better.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You are a 68-year-old man visiting the doctor because your PSA (a protein made by the prostate gland) is high, you have to wake up often at night to pee (called nocturia), and you feel the need to pee often during the day.",
+            "label": "unsupported",
+            "evidence": "REASON FOR VISIT: Elevated PSA with nocturia and occasional daytime frequency., HISTORY: A 68-year-old male",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have had trouble peeing, trouble emptying your bladder completely (outlet obstructive issues), and bothersome bladder symptoms (irritative issues) for more than 5 years.",
+            "label": "supported",
+            "evidence": "A 68-year-old male with a history of frequency and some outlet obstructive issues along with irritative issues... This has been ongoing for greater than five years.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your PSA levels have been high in the past. In 2004, your PSA was 5.5.",
+            "label": "supported",
+            "evidence": "The patient has had history of an elevated PSA and PSA in 2004 was 5.5.",
+            "severity": "minor"
+          },
+          {
+            "claim": "In 2003, you had a prostate biopsy (taking a small tissue sample) done by Dr. X, and it did not show prostate cancer (adenocarcinoma of the prostate).",
+            "label": "supported",
+            "evidence": "In 2003, he had undergone a biopsy by Dr. X, which was negative for adenocarcinoma of the prostate.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your PSA dropped as low as 1.6 when you were taking a medication called Proscar, but your PSA has stayed relatively stable over time now that you are off that medicine.",
+            "label": "supported",
+            "evidence": "His PSAs have been as low as 1.6, but those were on Proscar. He otherwise appears to be doing reasonably well, off the Proscar... PSA relatively stable over time.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your symptoms are moderate, and there are no other symptoms or things that make it better or worse.",
+            "label": "unsupported",
+            "evidence": "Severity is moderate. No other associated symptoms or modifying factors.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your PSA level has stayed stable over time, but you still have bothersome bladder symptoms.",
+            "label": "unsupported",
+            "evidence": "IMPRESSION: Stable PSA over time, although he does have some irritative symptoms.",
+            "severity": "minor"
+          },
+          {
+            "claim": "When you stop drinking liquids close to bedtime, your nighttime trips to the bathroom go down a lot.",
+            "label": "supported",
+            "evidence": "After our discussion, it does appear that if he is not drinking close to going to bed, he notes that his nocturia has significantly decreased.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will stop drinking all caffeine, carbonated (fizzy) drinks, and all other fluids starting 3 hours before you go to bed.",
+            "label": "supported",
+            "evidence": "The patient will discontinue all caffeinated and carbonated beverages and any fluids three hours prior to going to bed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You already know this helps lower how often you have to get up at night to pee.",
+            "label": "supported",
+            "evidence": "He already knows that this does decrease his nocturia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will try these habit changes first without starting new medicines to see how well you do.",
+            "label": "supported",
+            "evidence": "At this juncture what I would like to do is to start with behavior modification... He will do this without medications to see how well he does",
+            "severity": "minor"
+          },
+          {
+            "claim": "If needed later, you might not need any extra medicine, or your doctor might switch your current alpha-blocker medication (a drug that helps relax the prostate and bladder) to one that works better.",
+            "label": "supported",
+            "evidence": "and hopefully he may need no other additional medications other than may be changing his alpha-blocker to something of more efficacious.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.75,
+        "omission_count": 0,
+        "total_facts": 16,
+        "addition_count": 3,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "RuntimeError: Cannot send a request, as the client has been closed. | cause: None",
+  "atoms": [
+    {
+      "text": "Elevated PSA",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Elevated PSA",
+      "fact_id": "F001",
+      "char_start": 19,
+      "char_end": 31
+    },
+    {
+      "text": "nocturia",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "nocturia",
+      "fact_id": "F002",
+      "char_start": 37,
+      "char_end": 45
+    },
+    {
+      "text": "occasional daytime frequency",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "occasional daytime frequency",
+      "fact_id": "F003",
+      "char_start": 50,
+      "char_end": 78
+    },
+    {
+      "text": "history of frequency",
+      "type": "symptom",
+      "assertion": "past",
+      "source_quote": "history of frequency",
+      "fact_id": "F004",
+      "char_start": 117,
+      "char_end": 137
+    },
+    {
+      "text": "some outlet obstructive issues",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "some outlet obstructive issues",
+      "fact_id": "F005",
+      "char_start": 142,
+      "char_end": 172
+    },
+    {
+      "text": "irritative issues",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "irritative issues",
+      "fact_id": "F006",
+      "char_start": 184,
+      "char_end": 201
+    },
+    {
+      "text": "history of an elevated PSA",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "history of an elevated PSA",
+      "fact_id": "F007",
+      "char_start": 223,
+      "char_end": 249
+    },
+    {
+      "text": "PSA in 2004 was 5.5",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "PSA in 2004 was 5.5",
+      "fact_id": "F008",
+      "char_start": 254,
+      "char_end": 273
+    },
+    {
+      "text": "he had undergone a biopsy by Dr. X",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "he had undergone a biopsy by Dr. X",
+      "fact_id": "F009",
+      "char_start": 284,
+      "char_end": 318
+    },
+    {
+      "text": "negative for adenocarcinoma of the prostate",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "negative for adenocarcinoma of the prostate",
+      "fact_id": "F010",
+      "char_start": 330,
+      "char_end": 373
+    },
+    {
+      "text": "Proscar",
+      "type": "medication",
+      "assertion": "past",
+      "source_quote": "those were on Proscar",
+      "fact_id": "F011",
+      "char_start": 462,
+      "char_end": 483
+    },
+    {
+      "text": "off the Proscar",
+      "type": "medication",
+      "assertion": "past",
+      "source_quote": "off the Proscar",
+      "fact_id": "F012",
+      "char_start": 535,
+      "char_end": 550
+    },
+    {
+      "text": "does have some irritative symptoms",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "does have some irritative symptoms",
+      "fact_id": "F013",
+      "char_start": 562,
+      "char_end": 596
+    },
+    {
+      "text": "No other associated symptoms or modifying factors",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No other associated symptoms or modifying factors",
+      "fact_id": "F014",
+      "char_start": 649,
+      "char_end": 698
+    },
+    {
+      "text": "There were no other associated symptoms or modifying factors",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "There were no other associated symptoms or modifying factors",
+      "fact_id": "F015",
+      "char_start": 1063,
+      "char_end": 1123
+    },
+    {
+      "text": "The patient will discontinue all caffeinated and carbonated beverages and any fluids three hours prior to going to bed",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "The patient will discontinue all caffeinated and carbonated beverages and any fluids three hours prior to going to bed",
+      "fact_id": "F016",
+      "char_start": 1133,
+      "char_end": 1251
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have an elevated PSA. You have nocturia. You have occasional daytime frequency. You have a history of frequency. You have some outlet obstructive issues. You have irritative issues. You have a history of an elevated PSA. Your PSA in 2004 was 5.5. You had undergone a biopsy by Dr. X. You are negative for adenocarcinoma of the prostate. You took Proscar in the past. You were off the Proscar. You do have some irritative symptoms. You have no other associated symptoms or modifying factors. There were no other associated symptoms or modifying factors. You will discontinue all caffeinated and carbonated beverages and any fluids three hours prior to going to bed.",
+    "source_metadata": [],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016"
+    ],
+    "review_warnings": [
+      "F001: 'Elevated PSA' had no reference block and was paraphrased.",
+      "F002: 'nocturia' had no reference block and was paraphrased.",
+      "F003: 'occasional daytime frequency' had no reference block and was paraphrased.",
+      "F004: 'frequency' had no reference block and was paraphrased.",
+      "F005: 'outlet obstructive issues' had no reference block and was paraphrased.",
+      "F006: 'irritative issues' had no reference block and was paraphrased.",
+      "F007: 'elevated PSA' had no reference block and was paraphrased.",
+      "F008: 'PSA' had no reference block and was paraphrased.",
+      "F009: 'biopsy' had no reference block and was paraphrased.",
+      "F010: 'adenocarcinoma of the prostate' had no reference block and was paraphrased.",
+      "F011: 'Proscar' had no reference block and was paraphrased.",
+      "F012: 'Proscar' had no reference block and was paraphrased.",
+      "F013: 'irritative symptoms' had no reference block and was paraphrased.",
+      "F014: 'associated symptoms' had no reference block and was paraphrased.",
+      "F014: 'modifying factors' had no reference block and was paraphrased.",
+      "F015: 'associated symptoms' had no reference block and was paraphrased.",
+      "F015: 'modifying factors' had no reference block and was paraphrased.",
+      "F016: 'caffeinated and carbonated beverages' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "Your PSA is high. You wake up at night to pee. You sometimes need to pee a lot during the day. You have a history of peeing often. You have some trouble with urine flow. You have irritation. You have a history of a high PSA. Your PSA was 5.5 in 2004. Dr. X did a biopsy on you. You do not have prostate cancer. You took Proscar in the past. You stopped taking Proscar. You do have some irritation symptoms. You have no other symptoms or things that change this. There were no other symptoms or things that change this. You will stop drinking all drinks with caffeine and bubbles, and any fluids, three hours before you go to bed.",
+  "refiner": [],
+  "done": true
+}

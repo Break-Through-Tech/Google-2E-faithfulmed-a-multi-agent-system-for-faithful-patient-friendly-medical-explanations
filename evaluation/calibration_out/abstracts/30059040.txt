@@ -1,0 +1,33 @@
+1. J Vis Exp. 2018 Jul 10;(137):58071. doi: 10.3791/58071.
+
+Corneal Epithelial Abrasion with Ocular Burr As a Model for Cornea Wound 
+Healing.
+
+Kalha S(1), Kuony A(1), Michon F(2).
+
+Author information:
+(1)Helsinki Institute of Life Science, Institute of Biotechnology, University of 
+Helsinki.
+(2)Helsinki Institute of Life Science, Institute of Biotechnology, University of 
+Helsinki; School of Medicine and Institute for Science and Technology in 
+Medicine, Keele University; frederic.michon@helsinki.fi.
+
+The murine cornea provides an excellent model to study wound healing. The cornea 
+is the outermost layer of the eye, and thus is the first defense to injury. In 
+fact, the most common type of eye injury found in clinic is a corneal abrasion. 
+Here, we utilize an ocular burr to induce an abrasion resulting in removal of 
+the corneal epithelium in vivo on anesthetized mice. This method allows for 
+targeted and reproducible epithelial disruption, leaving other areas intact. In 
+addition, we describe the visualization of the abraded epithelium with 
+fluorescein staining and provide concrete advice on how to visualize the abraded 
+cornea. Then, we follow the timeline of wound healing 0, 18, and 72 h after 
+abrasion, until the wound is re-epithelialized. The epithelial abrasion model of 
+corneal injury is ideal for studies on epithelial cell proliferation, migration 
+and re-epithelialization of the corneal layers. However, this method is not 
+optimal to study stromal activation during wound healing, because the ocular 
+burr does not penetrate to the stromal cell layers. This method is also suitable 
+for clinical applications, for example, pre-clinical test of drug effectiveness.
+
+DOI: 10.3791/58071
+PMCID: PMC6126453
+PMID: 30059040 [Indexed for MEDLINE]

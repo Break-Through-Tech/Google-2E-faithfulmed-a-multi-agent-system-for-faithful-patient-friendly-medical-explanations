@@ -1,0 +1,614 @@
+{
+  "id": "34",
+  "note": "HISTORY OF PRESENT ILLNESS: ,This is a 55-year-old female with a history of stroke, who presents today for followup of frequency and urgency with urge incontinence. This has been progressively worsening, and previously on VESIcare with no improvement. She continues to take Enablex 50 mg and has not noted any improvement of her symptoms. The nursing home did not do a voiding diary. She is accompanied by her power of attorney. No dysuria, gross hematuria, fever or chills. No bowel issues and does use several Depends a day.,Recent urodynamics in April 2008, here in the office, revealed significant detrusor instability with involuntary urinary incontinence and low bladder volumes, and cystoscopy was unremarkable.,IMPRESSION: ,Persistent frequency and urgency, in a patient with a history of neurogenic bladder and history of stroke. This has not improved on VESIcare as well as Enablex. Options are discussed.,We discussed other options of pelvic floor rehabilitation, InterStim by Dr. X, as well as more invasive procedure. The patient and the power of attorney would like him to proceed with meeting Dr. X to discuss InterStim, which was briefly reviewed here today and brochure for this is provided today. Prior to discussion, the nursing home will do an extensive voiding diary for one week, while she is on Enablex, and if this reveals no improvement, the patient will be started on Ventura twice daily and prescription is provided. They will see Dr. X with a prior voiding diary, which is again discussed. All questions answered.,PLAN:, As above, the patient will be scheduled to meet with Dr. X to discuss option of InterStim, and will be accompanied by her power of attorney. In the meantime, Sanctura prescription is provided, and voiding diaries are provided. All questions answered.",
+  "checks": {
+    "simplifier": {
+      "text": "You have a history of stroke, which is damage to the brain cells. You have frequency and urgency with urge incontinence, which is a strong need to urinate and leaking urine before you can make it to the toilet. You were previously on VESIcare with no improvement. You continue to take Enablex 50 mg. You have not noted any improvement of your symptoms. You have no dysuria, gross hematuria, fever, or chills. You have no bowel issues. You do use several Depends a day. Recent urodynamics in April 2008, here in the office, revealed significant detrusor instability with involuntary urinary incontinence and low bladder volumes Cystoscopy was unremarkable. You have a history of neurogenic bladder, where the bladder is a hollow organ in your lower abdomen that stores urine. You have a history of stroke, which is damage to the brain cells. The nursing home will do an extensive voiding diary for one week, while she is on Enablex. The patient will possibly be started on Ventura twice daily and prescription is provided. Sanctura prescription is provided. Voiding diaries are provided.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have a history of stroke, which is damage to the brain cells.",
+            "label": "background",
+            "evidence": "The damage to the brain cells isn't permanent, but having a TIA puts you at much higher risk of having a stroke.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have frequency and urgency with urge incontinence, which is a strong need to urinate and leaking urine before you can make it to the toilet.",
+            "label": "background",
+            "evidence": "Urge, or urgency, incontinence happens when you have a strong urge (need) to urinate, and some urine leaks out before you can make it to the toilet.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were previously on VESIcare with no improvement.",
+            "label": "supported",
+            "evidence": "previously on VESIcare with no improvement",
+            "severity": "minor"
+          },
+          {
+            "claim": "You continue to take Enablex 50 mg.",
+            "label": "supported",
+            "evidence": "She continues to take Enablex 50 mg",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have not noted any improvement of your symptoms.",
+            "label": "supported",
+            "evidence": "has not noted any improvement of her symptoms",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no dysuria, gross hematuria, fever, or chills.",
+            "label": "supported",
+            "evidence": "No dysuria, gross hematuria, fever or chills.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no bowel issues.",
+            "label": "supported",
+            "evidence": "No bowel issues",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do use several Depends a day.",
+            "label": "supported",
+            "evidence": "does use several Depends a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "Recent urodynamics in April 2008, here in the office, revealed significant detrusor instability with involuntary urinary incontinence and low bladder volumes",
+            "label": "supported",
+            "evidence": "Recent urodynamics in April 2008, here in the office, revealed significant detrusor instability with involuntary urinary incontinence and low bladder volumes",
+            "severity": "minor"
+          },
+          {
+            "claim": "Cystoscopy was unremarkable.",
+            "label": "supported",
+            "evidence": "cystoscopy was unremarkable",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of neurogenic bladder, where the bladder is a hollow organ in your lower abdomen that stores urine.",
+            "label": "background",
+            "evidence": "The bladder is a hollow organ in your lower abdomen that stores urine.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of stroke, which is damage to the brain cells.",
+            "label": "background",
+            "evidence": "The damage to the brain cells isn't permanent, but having a TIA puts you at much higher risk of having a stroke.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The nursing home will do an extensive voiding diary for one week, while she is on Enablex.",
+            "label": "supported",
+            "evidence": "the nursing home will do an extensive voiding diary for one week, while she is on Enablex",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient will possibly be started on Ventura twice daily and prescription is provided.",
+            "label": "supported",
+            "evidence": "if this reveals no improvement, the patient will be started on Ventura twice daily and prescription is provided.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Sanctura prescription is provided.",
+            "label": "supported",
+            "evidence": "Sanctura prescription is provided",
+            "severity": "minor"
+          },
+          {
+            "claim": "Voiding diaries are provided.",
+            "label": "supported",
+            "evidence": "voiding diaries are provided",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 16,
+        "addition_count": 4,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You had a stroke, which is damage to the brain cells. You have frequency and urgency with urge incontinence. This is a strong need to urinate and leaking urine before you can make it to the toilet. You were previously on VESIcare with no improvement. You still take Enablex 50 mg. You have not noted any improvement of your symptoms. You have no dysuria, gross hematuria, fever, or chills. You have no bowel issues. You do use several Depends a day. Recent urodynamics in April 2008, here in the office, showed significant detrusor instability with involuntary urinary incontinence and low bladder volumes. Cystoscopy was normal. You have a history of neurogenic bladder. The bladder is a hollow organ in your lower abdomen that stores urine. You have a history of stroke, which is damage to the brain cells. The nursing home will do an extensive voiding diary for one week, while she is on Enablex. The patient will possibly be started on Ventura twice daily and prescription is provided. Sanctura prescription is provided. Voiding diaries are provided.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had a stroke, which is damage to the brain cells.",
+            "label": "supported",
+            "evidence": "HISTORY OF PRESENT ILLNESS: ,This is a 55-year-old female with a history of stroke",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have frequency and urgency with urge incontinence.",
+            "label": "unsupported",
+            "evidence": "history of frequency and urgency with urge incontinence",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a strong need to urinate and leaking urine before you can make it to the toilet.",
+            "label": "background",
+            "evidence": "Urge, or urgency, incontinence happens when you have a strong urge (need) to urinate, and some urine leaks out before you can make it to the toilet.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were previously on VESIcare with no improvement.",
+            "label": "supported",
+            "evidence": "previously on VESIcare with no improvement",
+            "severity": "minor"
+          },
+          {
+            "claim": "You still take Enablex 50 mg.",
+            "label": "supported",
+            "evidence": "She continues to take Enablex 50 mg",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have not noted any improvement of your symptoms.",
+            "label": "supported",
+            "evidence": "and has not noted any improvement of her symptoms",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no dysuria, gross hematuria, fever, or chills.",
+            "label": "supported",
+            "evidence": "No dysuria, gross hematuria, fever or chills.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no bowel issues.",
+            "label": "supported",
+            "evidence": "No bowel issues",
+            "severity": "minor"
+          },
+          {
+            "claim": "You do use several Depends a day.",
+            "label": "supported",
+            "evidence": "does use several Depends a day",
+            "severity": "minor"
+          },
+          {
+            "claim": "Recent urodynamics in April 2008, here in the office, showed significant detrusor instability with involuntary urinary incontinence and low bladder volumes.",
+            "label": "supported",
+            "evidence": "Recent urodynamics in April 2008, here in the office, revealed significant detrusor instability with involuntary urinary incontinence and low bladder volumes",
+            "severity": "minor"
+          },
+          {
+            "claim": "Cystoscopy was normal.",
+            "label": "supported",
+            "evidence": "and cystoscopy was unremarkable",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of neurogenic bladder.",
+            "label": "supported",
+            "evidence": "history of neurogenic bladder",
+            "severity": "minor"
+          },
+          {
+            "claim": "The bladder is a hollow organ in your lower abdomen that stores urine.",
+            "label": "background",
+            "evidence": "The bladder is a hollow organ in your lower abdomen that stores urine.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of stroke, which is damage to the brain cells.",
+            "label": "supported",
+            "evidence": "history of stroke",
+            "severity": "minor"
+          },
+          {
+            "claim": "The nursing home will do an extensive voiding diary for one week, while she is on Enablex.",
+            "label": "supported",
+            "evidence": "the nursing home will do an extensive voiding diary for one week, while she is on Enablex",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient will possibly be started on Ventura twice daily and prescription is provided.",
+            "label": "supported",
+            "evidence": "if this reveals no improvement, the patient will be started on Ventura twice daily and prescription is provided",
+            "severity": "minor"
+          },
+          {
+            "claim": "Sanctura prescription is provided.",
+            "label": "supported",
+            "evidence": "Sanctura prescription is provided",
+            "severity": "minor"
+          },
+          {
+            "claim": "Voiding diaries are provided.",
+            "label": "supported",
+            "evidence": "voiding diaries are provided",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9444444444444444,
+        "omission_count": 0,
+        "total_facts": 16,
+        "addition_count": 3,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "A 55-year-old woman with a history of a stroke and neurogenic bladder (bladder control problems related to the nervous system) came to the office for a follow-up. She is having ongoing issues with needing to urinate frequently, feeling a strong and sudden urge to go, and leaking urine when she feels that urge. These symptoms have been getting steadily worse. \n\nShe previously tried the medication VESIcare, but it did not help. She is currently taking Enablex (50 mg), but this has not improved her symptoms either. She does not have painful urination, blood in her urine, fever, chills, or bowel problems. She currently uses several Depends absorbent products each day. \n\nTesting done in April 2008 showed significant detrusor instability (meaning the bladder muscle squeezes too soon or without warning, causing involuntary leaking) and low bladder volumes. A camera test of the bladder (cystoscopy) was normal. \n\nThe doctor discussed other treatment options with the patient and her power of attorney (the person legally chosen to make decisions for her). These options include pelvic floor physical therapy, a treatment called InterStim (performed by Dr. X), and more invasive procedures. \n\nThe patient and her power of attorney decided they want to meet with Dr. X to discuss the InterStim treatment. They were given a brochure about it today. \n\nBefore meeting with Dr. X, the nursing home needs to complete a detailed voiding diary (a written record of when she urinates) for one week while she continues taking Enablex. If this diary shows no improvement, she will start taking a new medication called Sanctura twice a day, and a prescription was provided today. \n\nThe patient will meet with Dr. X while bringing the completed one-week voiding diary, accompanied by her power of attorney. All questions were answered.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "A 55-year-old woman with a history of a stroke and neurogenic bladder (bladder control problems related to the nervous system) came to the office for a follow-up.",
+            "label": "supported",
+            "evidence": "This is a 55-year-old female with a history of stroke, who presents today for followup of frequency and urgency with urge incontinence. IMPRESSION: Persistent frequency and urgency, in a patient with a history of neurogenic bladder and history of stroke.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She is having ongoing issues with needing to urinate frequently, feeling a strong and sudden urge to go, and leaking urine when she feels that urge.",
+            "label": "supported",
+            "evidence": "presents today for followup of frequency and urgency with urge incontinence.",
+            "severity": "minor"
+          },
+          {
+            "claim": "These symptoms have been getting steadily worse.",
+            "label": "supported",
+            "evidence": "This has been progressively worsening",
+            "severity": "minor"
+          },
+          {
+            "claim": "She previously tried the medication VESIcare, but it did not help.",
+            "label": "supported",
+            "evidence": "previously on VESIcare with no improvement.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She is currently taking Enablex (50 mg), but this has not improved her symptoms either.",
+            "label": "supported",
+            "evidence": "She continues to take Enablex 50 mg and has not noted any improvement of her symptoms.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She does not have painful urination, blood in her urine, fever, chills, or bowel problems.",
+            "label": "supported",
+            "evidence": "No dysuria, gross hematuria, fever or chills. No bowel issues",
+            "severity": "minor"
+          },
+          {
+            "claim": "She currently uses several Depends absorbent products each day.",
+            "label": "supported",
+            "evidence": "does use several Depends a day.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Testing done in April 2008 showed significant detrusor instability (meaning the bladder muscle squeezes too soon or without warning, causing involuntary leaking) and low bladder volumes.",
+            "label": "supported",
+            "evidence": "Recent urodynamics in April 2008, here in the office, revealed significant detrusor instability with involuntary urinary incontinence and low bladder volumes",
+            "severity": "minor"
+          },
+          {
+            "claim": "A camera test of the bladder (cystoscopy) was normal.",
+            "label": "supported",
+            "evidence": "cystoscopy was unremarkable.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The doctor discussed other treatment options with the patient and her power of attorney (the person legally chosen to make decisions for her).",
+            "label": "supported",
+            "evidence": "We discussed other options of pelvic floor rehabilitation, InterStim by Dr. X, as well as more invasive procedure. The patient is accompanied by her power of attorney.",
+            "severity": "minor"
+          },
+          {
+            "claim": "These options include pelvic floor physical therapy, a treatment called InterStim (performed by Dr. X), and more invasive procedures.",
+            "label": "supported",
+            "evidence": "We discussed other options of pelvic floor rehabilitation, InterStim by Dr. X, as well as more invasive procedure.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient and her power of attorney decided they want to meet with Dr. X to discuss the InterStim treatment.",
+            "label": "supported",
+            "evidence": "The patient and the power of attorney would like him to proceed with meeting Dr. X to discuss InterStim",
+            "severity": "minor"
+          },
+          {
+            "claim": "They were given a brochure about it today.",
+            "label": "supported",
+            "evidence": "brochure for this is provided today.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Before meeting with Dr. X, the nursing home needs to complete a detailed voiding diary (a written record of when she urinates) for one week while she continues taking Enablex.",
+            "label": "supported",
+            "evidence": "Prior to discussion, the nursing home will do an extensive voiding diary for one week, while she is on Enablex",
+            "severity": "minor"
+          },
+          {
+            "claim": "If this diary shows no improvement, she will start taking a new medication called Sanctura twice a day, and a prescription was provided today.",
+            "label": "distorted",
+            "evidence": "if this reveals no improvement, the patient will be started on Ventura twice daily and prescription is provided. In the meantime, Sanctura prescription is provided",
+            "severity": "major"
+          },
+          {
+            "claim": "The patient will meet with Dr. X while bringing the completed one-week voiding diary, accompanied by her power of attorney. All questions were answered.",
+            "label": "supported",
+            "evidence": "They will see Dr. X with a prior voiding diary... As above, the patient will be scheduled to meet with Dr. X to discuss option of InterStim, and will be accompanied by her power of attorney. All questions answered.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 14,
+            "fact": "the patient will be started on Ventura twice daily and prescription is provided",
+            "severity": "major"
+          }
+        ],
+        "faithfulness_score": 0.9375,
+        "omission_count": 1,
+        "total_facts": 16,
+        "addition_count": 0,
+        "hallucination": true,
+        "needs_revision": true,
+        "false_coverage": [
+          14
+        ]
+      }
+    }
+  },
+  "failed": "ConnectError: [Errno 8] nodename nor servname provided, or not known | cause: ConnectError(gaierror(8, 'nodename nor servname provided, or not known'))",
+  "atoms": [
+    {
+      "text": "history of stroke",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "history of stroke",
+      "fact_id": "F001",
+      "char_start": 65,
+      "char_end": 82
+    },
+    {
+      "text": "frequency and urgency with urge incontinence",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "frequency and urgency with urge incontinence",
+      "fact_id": "F002",
+      "char_start": 119,
+      "char_end": 163
+    },
+    {
+      "text": "previously on VESIcare with no improvement",
+      "type": "medication",
+      "assertion": "past",
+      "source_quote": "previously on VESIcare with no improvement",
+      "fact_id": "F003",
+      "char_start": 208,
+      "char_end": 250
+    },
+    {
+      "text": "She continues to take Enablex 50 mg",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "She continues to take Enablex 50 mg",
+      "fact_id": "F004",
+      "char_start": 252,
+      "char_end": 287
+    },
+    {
+      "text": "has not noted any improvement of her symptoms",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "has not noted any improvement of her symptoms",
+      "fact_id": "F005",
+      "char_start": 292,
+      "char_end": 337
+    },
+    {
+      "text": "No dysuria, gross hematuria, fever or chills",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No dysuria, gross hematuria, fever or chills",
+      "fact_id": "F006",
+      "char_start": 429,
+      "char_end": 473
+    },
+    {
+      "text": "No bowel issues",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No bowel issues",
+      "fact_id": "F007",
+      "char_start": 475,
+      "char_end": 490
+    },
+    {
+      "text": "does use several Depends a day",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "does use several Depends a day",
+      "fact_id": "F008",
+      "char_start": 495,
+      "char_end": 525
+    },
+    {
+      "text": "Recent urodynamics in April 2008, here in the office, revealed significant detrusor instability with involuntary urinary incontinence and low bladder volumes",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "Recent urodynamics in April 2008, here in the office, revealed significant detrusor instability with involuntary urinary incontinence and low bladder volumes",
+      "fact_id": "F009",
+      "char_start": 527,
+      "char_end": 684
+    },
+    {
+      "text": "cystoscopy was unremarkable",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "cystoscopy was unremarkable",
+      "fact_id": "F010",
+      "char_start": 690,
+      "char_end": 717
+    },
+    {
+      "text": "history of neurogenic bladder",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "history of neurogenic bladder",
+      "fact_id": "F011",
+      "char_start": 786,
+      "char_end": 815
+    },
+    {
+      "text": "history of stroke",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "history of stroke",
+      "fact_id": "F012",
+      "char_start": 820,
+      "char_end": 837
+    },
+    {
+      "text": "the nursing home will do an extensive voiding diary for one week, while she is on Enablex",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "the nursing home will do an extensive voiding diary for one week, while she is on Enablex",
+      "fact_id": "F013",
+      "char_start": 1236,
+      "char_end": 1325
+    },
+    {
+      "text": "the patient will be started on Ventura twice daily and prescription is provided",
+      "type": "medication",
+      "assertion": "possible",
+      "source_quote": "the patient will be started on Ventura twice daily and prescription is provided",
+      "fact_id": "F014",
+      "char_start": 1363,
+      "char_end": 1442
+    },
+    {
+      "text": "Sanctura prescription is provided",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Sanctura prescription is provided",
+      "fact_id": "F015",
+      "char_start": 1707,
+      "char_end": 1740
+    },
+    {
+      "text": "voiding diaries are provided",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "voiding diaries are provided",
+      "fact_id": "F016",
+      "char_start": 1746,
+      "char_end": 1774
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have a history of stroke, which is damage to the brain cells. You have frequency and urgency with urge incontinence, which is a strong need to urinate and leaking urine before you can make it to the toilet. You were previously on VESIcare with no improvement. You continue to take Enablex 50 mg. You have not noted any improvement of your symptoms. You have no dysuria, gross hematuria, fever, or chills. You have no bowel issues. You do use several Depends a day. Recent urodynamics in April 2008, here in the office, revealed significant detrusor instability with involuntary urinary incontinence and low bladder volumes Cystoscopy was unremarkable. You have a history of neurogenic bladder, where the bladder is a hollow organ in your lower abdomen that stores urine. You have a history of stroke, which is damage to the brain cells. The nursing home will do an extensive voiding diary for one week, while she is on Enablex. The patient will possibly be started on Ventura twice daily and prescription is provided. Sanctura prescription is provided. Voiding diaries are provided.",
+    "source_metadata": [
+      {
+        "title": "Stroke",
+        "url": "https://medlineplus.gov/stroke.html",
+        "section": "topic-summary",
+        "text": "The damage to the brain cells isn't permanent, but having a TIA puts you at much higher risk of having a stroke. Who is at risk for a stroke? Certain factors can raise your risk of a stroke. The major risk factors include: High blood pressure . This is the primary risk factor for a stroke. Diabetes . Heart diseases . Atrial fibrillation and other heart diseases can cause blood clots that lead to stroke. Smoking . When you smoke, you damage your blood vessels and raise your blood pressure. A personal or family history of stroke or TIA Age. Your risk of stroke increases as you get older. Race and ethnicity. People who are African American or Hispanic have a higher risk of stroke. There are also other factors that are linked to a higher risk of stroke, such as: Alcohol and illegal drug use Not getting enough physical activity High cholesterol Unhealthy diet Having obesity What are the symptoms of a stroke? The symptoms of a stroke often happen quickly."
+      },
+      {
+        "title": "Stroke",
+        "url": "https://medlineplus.gov/stroke.html",
+        "section": "topic-summary",
+        "text": "To make a diagnosis, your health care provider will: Ask about your symptoms and medical history Do a physical exam, including a check of: Your mental alertness Your coordination and balance Any numbness or weakness in your face, arms, and legs Any trouble speaking and seeing clearly Run some tests, which may include: Diagnostic imaging of the brain, such as a CT scan or MRI . Heart tests , which can help detect heart problems or blood clots that may have led to a stroke. Possible tests include an electrocardiogram (EKG) and an echocardiography. What are the treatments for stroke? Treatments for stroke include medicines, surgery, and rehabilitation. Which treatments you get depend on the type of stroke and the stage of treatment. The different stages are: Acute treatment , to try to stop a stroke while it is happening Post-stroke rehabilitation , to overcome the disabilities caused by the stroke Prevention , to prevent a first stroke or, if you have already had one, prevent another stroke Acute treatments for ischemic stroke are usually medicines: You may get tPA, (tissue plasminogen activator), a medicine to dissolve the blood clot."
+      },
+      {
+        "title": "Urinary Incontinence",
+        "url": "https://medlineplus.gov/urinaryincontinence.html",
+        "section": "topic-summary",
+        "text": "What is urinary incontinence (UI)? Urinary incontinence (UI) is the loss of bladder control, or being unable to control urination. It is a common condition. It can range from being a minor problem to something that greatly affects your daily life. In any case, it can get better with proper treatment. What are the types of urinary incontinence (UI)? There are several different types of UI. Each type has different symptoms and causes: Stress incontinence happens when stress or pressure on your bladder causes you to leak urine. This could be due to coughing, sneezing, laughing, lifting something heavy, or physical activity. Causes include weak pelvic floor muscles and the bladder being out of its normal position. Urge, or urgency, incontinence happens when you have a strong urge (need) to urinate, and some urine leaks out before you can make it to the toilet. It is often related to an overactive bladder . Urge incontinence is most common in older people. It can sometimes be a sign of a urinary tract infection (UTI) . It can also happen in some neurological conditions , such as multiple sclerosis and spinal cord injuries ."
+      },
+      {
+        "title": "Urinary Incontinence",
+        "url": "https://medlineplus.gov/urinaryincontinence.html",
+        "section": "topic-summary",
+        "text": "Overflow incontinence happens when your bladder doesn't empty all the way. This causes too much urine to stay in your bladder. Your bladder gets too full, and you leak urine. This form of UI is most common in men. Some of the causes include tumors, kidney stones , diabetes , and certain medicines. Functional incontinence happens when a physical or mental disability , trouble speaking , or some other problem keeps you from getting to the toilet in time. For example, someone with arthritis may have trouble unbuttoning his or her pants, or a person with Alzheimer's disease may not realize they need to plan to use the toilet. Mixed incontinence means that you have more than one type of incontinence. It's usually a combination of stress and urge incontinence. Transient incontinence is urine leakage that is caused by a temporary (transient) situation such as an infection or new medicine. Once the cause is removed, the incontinence goes away. Bedwetting refers to urine leakage during sleep. This is most common in children, but adults can also have it. Bedwetting is normal for many children. It is more common in boys."
+      },
+      {
+        "title": "Urinary Incontinence",
+        "url": "https://medlineplus.gov/urinaryincontinence.html",
+        "section": "topic-summary",
+        "text": "Your provider may first suggest self-care treatments, including: Lifestyle changes to reduce leaks: Drinking the right amount of liquid at the right time Being physically active Staying at a healthy weigh Avoiding constipation Not smoking Bladder training. This involves urinating according to a schedule. Your provider makes a schedule from you, based on information from your bladder diary. After you adjust to the schedule, you gradually wait a little longer between trips to the bathroom. This can help stretch your bladder so it can hold more urine. Doing exercises to strengthen your pelvic floor muscles . Strong pelvic floor muscles hold in urine better than weak muscles. The strengthening exercises are called Kegel exercises. They involve tightening and relaxing the muscles that control urine flow. If these treatments do not work, your provider may suggest other options such as: Medicines , which can be used to Relax the bladder muscles, to help prevent bladder spasms Block nerve signals that cause urinary frequency and urgency In men, shrink the prostate and improve urine flow Medical devices , including A catheter, which is a tube to carry urine out of the body."
+      },
+      {
+        "title": "Urinary Incontinence",
+        "url": "https://medlineplus.gov/urinaryincontinence.html",
+        "section": "topic-summary",
+        "text": "Bedwetting is often not considered a health problem, especially when it runs in the family. But if it still happens often at age 5 and older, it may be because of a bladder control problem. This problem could be caused by slow physical development, an illness, making too much urine at night, or another problem. Sometimes there is more than one cause. In adults, the causes include some medicines, caffeine , and alcohol . It can also be caused by certain health problems, such as diabetes insipidus , a urinary tract infection (UTI), kidney stones, enlarged prostate (BPH), and sleep apnea . Who is at risk for urinary incontinence (UI)? In adults, you are at higher risk of developing UI if you: Are female, especially after going through pregnancy, childbirth, and/or menopause Are older. As you age, your urinary tract muscles weaken, making it harder to hold in urine."
+      },
+      {
+        "title": "Bladder Cancer",
+        "url": "https://medlineplus.gov/bladdercancer.html",
+        "section": "topic-summary",
+        "text": "The bladder is a hollow organ in your lower abdomen that stores urine. Bladder cancer occurs in the lining of the bladder. It is the sixth most common type of cancer in the United States. Symptoms include: Blood in your urine A frequent urge to urinate Pain when you urinate Low back pain Risk factors for developing bladder cancer include smoking and exposure to certain chemicals in the workplace. People with a family history of bladder cancer or who are older, White, or male have a higher risk. Treatments for bladder cancer include surgery, radiation therapy, chemotherapy, and biologic therapy. Biologic therapy boosts your body's own ability to fight cancer. NIH: National Cancer Institute"
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015",
+      "F016"
+    ],
+    "review_warnings": [
+      "F003: 'VESIcare' had no reference block and was paraphrased.",
+      "F004: 'Enablex' had no reference block and was paraphrased.",
+      "F006: 'dysuria' had no reference block and was paraphrased.",
+      "F006: 'gross hematuria' had no reference block and was paraphrased.",
+      "F008: 'Depends' had no reference block and was paraphrased.",
+      "F009: 'urodynamics' had no reference block and was paraphrased.",
+      "F009: 'detrusor instability' had no reference block and was paraphrased.",
+      "F009: 'involuntary' had no reference block and was paraphrased.",
+      "F009: 'low bladder volumes' had no reference block and was paraphrased.",
+      "F009: lost the timing: a past fact reads as current. Source wording used.",
+      "F010: 'cystoscopy' had no reference block and was paraphrased.",
+      "F010: 'unremarkable' had no reference block and was paraphrased.",
+      "F011: 'neurogenic bladder' had no reference block and was paraphrased.",
+      "F013: 'voiding diary' had no reference block and was paraphrased.",
+      "F013: 'Enablex' had no reference block and was paraphrased.",
+      "F014: 'Ventura' had no reference block and was paraphrased.",
+      "F014: 'twice daily' had no reference block and was paraphrased.",
+      "F014: 'prescription' had no reference block and was paraphrased.",
+      "F015: 'Sanctura' had no reference block and was paraphrased.",
+      "F016: 'voiding diaries' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You had a stroke, which is damage to the brain cells. You have frequency and urgency with urge incontinence. This is a strong need to urinate and leaking urine before you can make it to the toilet. You were previously on VESIcare with no improvement. You still take Enablex 50 mg. You have not noted any improvement of your symptoms. You have no dysuria, gross hematuria, fever, or chills. You have no bowel issues. You do use several Depends a day. Recent urodynamics in April 2008, here in the office, showed significant detrusor instability with involuntary urinary incontinence and low bladder volumes. Cystoscopy was normal. You have a history of neurogenic bladder. The bladder is a hollow organ in your lower abdomen that stores urine. You have a history of stroke, which is damage to the brain cells. The nursing home will do an extensive voiding diary for one week, while she is on Enablex. The patient will possibly be started on Ventura twice daily and prescription is provided. Sanctura prescription is provided. Voiding diaries are provided.",
+  "refiner": [],
+  "done": true
+}

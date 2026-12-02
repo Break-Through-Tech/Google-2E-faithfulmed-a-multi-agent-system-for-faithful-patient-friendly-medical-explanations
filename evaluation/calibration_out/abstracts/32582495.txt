@@ -1,0 +1,34 @@
+1. Cureus. 2020 May 22;12(5):e8236. doi: 10.7759/cureus.8236.
+
+Metoprolol-Associated Central Nervous System Complications.
+
+Shah R(1), Babar A(2), Patel A(2), Dortonne R(2), Jordan J(1).
+
+Author information:
+(1)Internal Medicine, HCA Citrus Memorial Hospital, Inverness, USA.
+(2)Internal Medicine, Citrus Memorial Hospital, Inverness, USA.
+
+Metoprolol is a common medication used by the elderly because it is affordable 
+and has proven to decrease mortality in cardiovascular disease. Multiple studies 
+have reported central nervous system (CNS) side effects associated with use of 
+beta-blockers. The risk of beta-blocker CNS side effects is directly associated 
+with the lipophilic property of the drug. We present the case of an 84-year-old 
+male presented to the clinic complaining of increased confusion, fatigue, 
+lightheadedness, nightmares, sleep disturbance, and gait problems for four 
+weeks. The patient was evaluated for neurogenic and cardiogenic causes of his 
+symptoms and both were ruled out. We believe that further review of his medical 
+chart and medication reconciliation will lead us to the underlying cause of his 
+symptoms. Despite being an effective treatment option, there are risks 
+associated with beta-blocker therapy. The most common symptoms are psychiatric 
+conditions, bizarre and vivid dreams, sleep disturbances, delirium, psychosis, 
+and visual hallucinations. Elderly patients who are started on beta-blockers 
+require close monitoring for any adverse neurological symptoms.
+
+Copyright © 2020, Shah et al.
+
+DOI: 10.7759/cureus.8236
+PMCID: PMC7306637
+PMID: 32582495
+
+Conflict of interest statement: The authors have declared that no competing 
+interests exist.

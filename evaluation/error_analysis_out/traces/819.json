@@ -1,0 +1,337 @@
+{
+  "id": "819",
+  "note": "PREOPERATIVE DIAGNOSIS: , Right flank subcutaneous mass.,POSTOPERATIVE DIAGNOSIS: , Right flank subcutaneous mass.,PROCEDURE PERFORMED: , Excision of soft tissue mass on the right flank.,ANESTHESIA: , Sedation with local.,INDICATIONS FOR PROCEDURE:, This 54-year-old male was evaluated in the office with a large right flank mass. He would like to have this removed.,DESCRIPTION OF PROCEDURE:, Consent was obtained after all risks and benefits were described. The patient was brought back into the operating room. The aforementioned anesthesia was given. Once the patient was properly anesthetized, the area was prepped and draped in the sterile fashion. With the area properly prepped and draped, a needle was used to localize the area directly above the mass on the patient's right flank. Then a #10 blade scalpel was used to make the incision approximately 4 cm to 5 cm in length just above the mass. The incision was extended down using electrocautery. The excision then had a Allis clamp placed on it and was retracted using sharp dissection and electrocautery was used to dissect the mass off the muscle. The mass was sent off to Pathology for investigation. Hemostasis maintained with electrocautery and then the subcutaneous fascia was closed using a #3-0 Vicryl suture in interrupted fashion and the skin was reapproximated using a #4-0 undyed Vicryl suture in a running subcuticular fashion. The patient's wound was cleaned. Steri-Strips were placed and sterile dressings were placed on top of this. The patient tolerated the procedure well and will reevaluate in the office in one week's time.",
+  "checks": {
+    "simplifier": {
+      "text": "You have a mass, which is an abnormal lump, located under the skin on the right side of your lower back, known as the right flank. You have a right flank subcutaneous mass, which is an abnormal lump under the skin on the right side of your lower back. You had a surgery called an excision, which is the surgical removal of tissue, to take out the soft tissue mass on your right flank. You received sedation, which is medicine to help you relax, along with a local numbing medication. The mass was sent to pathology, which is the department that studies body tissues to find out what they are, for investigation. You will be reevaluated, which means you will be checked again, in the office in one week's time.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have a mass, which is an abnormal lump, located under the skin on the right side of your lower back, known as the right flank.",
+            "label": "supported",
+            "evidence": "Right flank subcutaneous mass.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a right flank subcutaneous mass, which is an abnormal lump under the skin on the right side of your lower back.",
+            "label": "supported",
+            "evidence": "Right flank subcutaneous mass.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a surgery called an excision, which is the surgical removal of tissue, to take out the soft tissue mass on your right flank.",
+            "label": "supported",
+            "evidence": "Excision of soft tissue mass on the right flank.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You received sedation, which is medicine to help you relax, along with a local numbing medication.",
+            "label": "supported",
+            "evidence": "Sedation with local.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The mass was sent to pathology, which is the department that studies body tissues to find out what they are, for investigation.",
+            "label": "supported",
+            "evidence": "The mass was sent off to Pathology for investigation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will be reevaluated, which means you will be checked again, in the office in one week's time.",
+            "label": "supported",
+            "evidence": "will reevaluate in the office in one week's time.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 6,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You have a mass. This is an abnormal lump. It is located under the skin on the right side of your lower back, known as the right flank. You have a right flank subcutaneous mass. This is an abnormal lump under the skin on the right side of your lower back. \n\nYou had a surgery called an excision to take out the soft tissue mass on your right flank. Excision is the surgical removal of tissue. You received sedation along with a local numbing medication. Sedation is medicine to help you relax. \n\nThe mass was sent to pathology for investigation. Pathology is the department that studies body tissues to find out what they are. \n\nYou will be reevaluated in the office in one week's time. Reevaluated means you will be checked again.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have a mass.",
+            "label": "supported",
+            "evidence": "Right flank subcutaneous mass.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is an abnormal lump.",
+            "label": "unsupported",
+            "evidence": "",
+            "severity": "minor"
+          },
+          {
+            "claim": "It is located under the skin on the right side of your lower back, known as the right flank.",
+            "label": "supported",
+            "evidence": "Right flank subcutaneous mass.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a right flank subcutaneous mass.",
+            "label": "supported",
+            "evidence": "Right flank subcutaneous mass.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is an abnormal lump under the skin on the right side of your lower back.",
+            "label": "unsupported",
+            "evidence": "",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a surgery called an excision to take out the soft tissue mass on your right flank.",
+            "label": "supported",
+            "evidence": "Excision of soft tissue mass on the right flank.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Excision is the surgical removal of tissue.",
+            "label": "unsupported",
+            "evidence": "",
+            "severity": "minor"
+          },
+          {
+            "claim": "You received sedation along with a local numbing medication.",
+            "label": "supported",
+            "evidence": "Sedation with local.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Sedation is medicine to help you relax.",
+            "label": "unsupported",
+            "evidence": "",
+            "severity": "minor"
+          },
+          {
+            "claim": "The mass was sent to pathology for investigation.",
+            "label": "supported",
+            "evidence": "The mass was sent off to Pathology for investigation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Pathology is the department that studies body tissues to find out what they are.",
+            "label": "unsupported",
+            "evidence": "",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will be reevaluated in the office in one week's time.",
+            "label": "supported",
+            "evidence": "will reevaluate in the office in one week's time.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Reevaluated means you will be checked again.",
+            "label": "unsupported",
+            "evidence": "",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.5384615384615384,
+        "omission_count": 0,
+        "total_facts": 6,
+        "addition_count": 6,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**What was wrong:**\nYou had a lump (mass) sitting just under the skin (subcutaneous) on your right side (flank). \n\n**What was done:**\nBefore the surgery, you and the doctor talked about the risks and benefits, and you agreed to go ahead with it. \n\nYou were brought into the operating room and given medicine to help you relax and stay comfortable (sedation), along with local numbing medicine. The area on your right side was cleaned and covered with sterile sheets. \n\nThe doctor used a needle to find the exact spot right above the lump. Then, a surgical knife (scalpel) was used to make a cut (incision) that was about 4 to 5 centimeters long right over the lump. The doctor used a special heated tool (electrocautery) to gently open the deeper layers down to the lump. \n\nUsing a clamp to hold the lump, the doctor carefully cut the lump away from the muscle underneath. The removed lump was sent to a lab (pathology) to be looked at closely. \n\nThe heated tool was used to control any bleeding. Then, the deeper layer of tissue was closed using stitches (Vicryl suture), and the skin was closed using a continuous hidden stitch under the skin. \n\nFinally, the wound was cleaned, special paper tape (Steri-Strips) was put on, and a sterile bandage was placed over the area. You tolerated the procedure well.\n\n**Next steps:**\nYou will return to the office in one week to have the wound checked.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You had a lump (mass) sitting just under the skin (subcutaneous) on your right side (flank).",
+            "label": "supported",
+            "evidence": "Right flank subcutaneous mass.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Before the surgery, you and the doctor talked about the risks and benefits, and you agreed to go ahead with it.",
+            "label": "supported",
+            "evidence": "Consent was obtained after all risks and benefits were described.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were brought into the operating room and given medicine to help you relax and stay comfortable (sedation), along with local numbing medicine.",
+            "label": "supported",
+            "evidence": "The patient was brought back into the operating room. The aforementioned anesthesia was given. ... Sedation with local.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The area on your right side was cleaned and covered with sterile sheets.",
+            "label": "supported",
+            "evidence": "the area was prepped and draped in the sterile fashion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The doctor used a needle to find the exact spot right above the lump.",
+            "label": "supported",
+            "evidence": "a needle was used to localize the area directly above the mass on the patient's right flank.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Then, a surgical knife (scalpel) was used to make a cut (incision) that was about 4 to 5 centimeters long right over the lump.",
+            "label": "supported",
+            "evidence": "a #10 blade scalpel was used to make the incision approximately 4 cm to 5 cm in length just above the mass.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The doctor used a special heated tool (electrocautery) to gently open the deeper layers down to the lump.",
+            "label": "supported",
+            "evidence": "The incision was extended down using electrocautery.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Using a clamp to hold the lump, the doctor carefully cut the lump away from the muscle underneath.",
+            "label": "supported",
+            "evidence": "The excision then had a Allis clamp placed on it and was retracted using sharp dissection and electrocautery was used to dissect the mass off the muscle.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The removed lump was sent to a lab (pathology) to be looked at closely.",
+            "label": "supported",
+            "evidence": "The mass was sent off to Pathology for investigation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The heated tool was used to control any bleeding.",
+            "label": "supported",
+            "evidence": "Hemostasis maintained with electrocautery",
+            "severity": "minor"
+          },
+          {
+            "claim": "Then, the deeper layer of tissue was closed using stitches (Vicryl suture), and the skin was closed using a continuous hidden stitch under the skin.",
+            "label": "supported",
+            "evidence": "the subcutaneous fascia was closed using a #3-0 Vicryl suture in interrupted fashion and the skin was reapproximated using a #4-0 undyed Vicryl suture in a running subcuticular fashion.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Finally, the wound was cleaned, special paper tape (Steri-Strips) was put on, and a sterile bandage was placed over the area.",
+            "label": "supported",
+            "evidence": "The patient's wound was cleaned. Steri-Strips were placed and sterile dressings were placed on top of this.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You tolerated the procedure well.",
+            "label": "supported",
+            "evidence": "The patient tolerated the procedure well",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will return to the office in one week to have the wound checked.",
+            "label": "supported",
+            "evidence": "will reevaluate in the office in one week's time.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 6,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "ConnectError: [Errno 8] nodename nor servname provided, or not known | cause: ConnectError(gaierror(8, 'nodename nor servname provided, or not known'))",
+  "atoms": [
+    {
+      "text": "Right flank subcutaneous mass.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Right flank subcutaneous mass.",
+      "fact_id": "F001",
+      "char_start": 26,
+      "char_end": 56
+    },
+    {
+      "text": "Right flank subcutaneous mass.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Right flank subcutaneous mass.",
+      "fact_id": "F002",
+      "char_start": 84,
+      "char_end": 114
+    },
+    {
+      "text": "Excision of soft tissue mass on the right flank.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Excision of soft tissue mass on the right flank.",
+      "fact_id": "F003",
+      "char_start": 138,
+      "char_end": 186
+    },
+    {
+      "text": "Sedation with local.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Sedation with local.",
+      "fact_id": "F004",
+      "char_start": 201,
+      "char_end": 221
+    },
+    {
+      "text": "The mass was sent off to Pathology for investigation.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The mass was sent off to Pathology for investigation.",
+      "fact_id": "F005",
+      "char_start": 1111,
+      "char_end": 1164
+    },
+    {
+      "text": "will reevaluate in the office in one week's time.",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "will reevaluate in the office in one week's time.",
+      "fact_id": "F006",
+      "char_start": 1555,
+      "char_end": 1604
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have a mass, which is an abnormal lump, located under the skin on the right side of your lower back, known as the right flank. You have a right flank subcutaneous mass, which is an abnormal lump under the skin on the right side of your lower back. You had a surgery called an excision, which is the surgical removal of tissue, to take out the soft tissue mass on your right flank. You received sedation, which is medicine to help you relax, along with a local numbing medication. The mass was sent to pathology, which is the department that studies body tissues to find out what they are, for investigation. You will be reevaluated, which means you will be checked again, in the office in one week's time.",
+    "source_metadata": [],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006"
+    ],
+    "review_warnings": [
+      "F001: 'Right flank subcutaneous mass' had no reference block and was paraphrased.",
+      "F002: 'Right flank subcutaneous mass' had no reference block and was paraphrased.",
+      "F003: 'Excision of soft tissue mass on the right flank' had no reference block and was paraphrased.",
+      "F004: 'Sedation with local' had no reference block and was paraphrased.",
+      "F005: 'The mass was sent off to Pathology for investigation' had no reference block and was paraphrased.",
+      "F006: 'will reevaluate in the office in one week's time' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You have a mass. This is an abnormal lump. It is located under the skin on the right side of your lower back, known as the right flank. You have a right flank subcutaneous mass. This is an abnormal lump under the skin on the right side of your lower back. \n\nYou had a surgery called an excision to take out the soft tissue mass on your right flank. Excision is the surgical removal of tissue. You received sedation along with a local numbing medication. Sedation is medicine to help you relax. \n\nThe mass was sent to pathology for investigation. Pathology is the department that studies body tissues to find out what they are. \n\nYou will be reevaluated in the office in one week's time. Reevaluated means you will be checked again.",
+  "refiner": [],
+  "done": true
+}

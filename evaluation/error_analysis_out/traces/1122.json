@@ -1,0 +1,435 @@
+{
+  "id": "1122",
+  "note": "S -, A 60-year-old female presents today for care of painful calluses and benign lesions.,O -, On examination, the patient has bilateral bunions at the first metatarsophalangeal joint. She states that they do not hurt. No pain appears to be produced by active or passive range of motion or palpation and direct pressure of the first metatarsophalangeal joint bilaterally. The patient has a bilateral pinch callus on the medial aspect of both great toes and there are calluses along the medial aspect of the right foot. She has a small intractable plantar keratoma, plantar to her left second metatarsal head, which measures 0.5 cm in diameter. This is a central plug. She also has a very, very painful lesion plantar to her right fourth metatarsal head which measures 3.1 x 1.8 cm in diameter. This is a hyperkeratotic lesion that extends deep into the tissue with interrupted skin lines.,A - ,1. Bilateral bunions.,",
+  "checks": {
+    "simplifier": {
+      "text": "You have painful calluses, which are thickened areas of skin. You have benign lesions, which are non-cancerous growths. You have bilateral bunions, which are bony bumps, at the first metatarsophalangeal joint, which is the joint at the base of the big toe, on both sides. They do not hurt. No pain appears to be produced by active or passive range of motion, which is movement of the joint, or palpation, which is touching, and direct pressure of the first metatarsophalangeal joint, which is the joint at the base of the big toe, bilaterally on both sides. You have a bilateral pinch callus, which is a thickened area of skin caused by pinching, on the medial aspect, which is the inner side, of both great toes. You have calluses, which are thickened areas of skin, along the medial aspect, which is the inner side, of the right foot. You have a small intractable plantar keratoma, which is a stubborn thickened area of skin on the sole of the foot, plantar to, which means on the sole side of, your left second metatarsal head, which is the bone at the base of the second toe, which measures 0.5 cm in diameter. You have a very, very painful lesion, which is an abnormal area of tissue, plantar to, which means on the sole side of, your right fourth metatarsal head, which is the bone at the base of the fourth toe, which measures 3.1 x 1.8 cm in diameter. This is a hyperkeratotic lesion, which is an area of thickened skin, that extends deep into the tissue with interrupted skin lines. You have bilateral bunions, which are bony bumps on both sides.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have painful calluses",
+            "label": "supported",
+            "evidence": "painful calluses",
+            "severity": "minor"
+          },
+          {
+            "claim": "you have benign lesions",
+            "label": "supported",
+            "evidence": "benign lesions",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have bilateral bunions at the first metatarsophalangeal joint on both sides",
+            "label": "supported",
+            "evidence": "bilateral bunions at the first metatarsophalangeal joint",
+            "severity": "minor"
+          },
+          {
+            "claim": "They do not hurt",
+            "label": "supported",
+            "evidence": "She states that they do not hurt.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No pain appears to be produced by active or passive range of motion or palpation and direct pressure of the first metatarsophalangeal joint bilaterally",
+            "label": "supported",
+            "evidence": "No pain appears to be produced by active or passive range of motion or palpation and direct pressure of the first metatarsophalangeal joint bilaterally.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a bilateral pinch callus on the medial aspect of both great toes",
+            "label": "supported",
+            "evidence": "The patient has a bilateral pinch callus on the medial aspect of both great toes",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have calluses along the medial aspect of the right foot",
+            "label": "supported",
+            "evidence": "there are calluses along the medial aspect of the right foot.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a small intractable plantar keratoma, plantar to your left second metatarsal head, which measures 0.5 cm in diameter",
+            "label": "supported",
+            "evidence": "She has a small intractable plantar keratoma, plantar to her left second metatarsal head, which measures 0.5 cm in diameter.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a very, very painful lesion plantar to your right fourth metatarsal head which measures 3.1 x 1.8 cm in diameter",
+            "label": "supported",
+            "evidence": "She also has a very, very painful lesion plantar to her right fourth metatarsal head which measures 3.1 x 1.8 cm in diameter.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a hyperkeratotic lesion that extends deep into the tissue with interrupted skin lines",
+            "label": "supported",
+            "evidence": "This is a hyperkeratotic lesion that extends deep into the tissue with interrupted skin lines.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have bilateral bunions",
+            "label": "supported",
+            "evidence": "Bilateral bunions.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 11,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You have painful calluses, which are thickened skin. You have benign lesions, which are non-cancerous growths. You have bilateral bunions, which are bony bumps, at the first metatarsophalangeal joint, which is the joint at the base of the big toe, on both sides. They do not hurt. No pain comes from active or passive range of motion, which is movement of the joint. No pain comes from palpation, which is touching, and direct pressure of the first metatarsophalangeal joint, which is the joint at the base of the big toe, bilaterally on both sides. \n\nYou have a bilateral pinch callus, which is thickened skin caused by pinching, on the medial aspect, which is the inner side, of both great toes. You have calluses, which are thickened skin, along the medial aspect, which is the inner side, of the right foot. You have a small intractable plantar keratoma, which is a stubborn thickened spot on the sole of the foot, plantar to, meaning on the sole side of, your left second metatarsal head, which is the bone at the base of the second toe. It measures 0.5 cm wide. \n\nYou have a very, very painful lesion, which is an abnormal tissue area, plantar to, meaning on the sole side of, your right fourth metatarsal head, which is the bone at the base of the fourth toe. It measures 3.1 x 1.8 cm wide. This is a hyperkeratotic lesion, which is an area of thickened skin, that goes deep into the tissue with broken skin lines. You have bilateral bunions, which are bony bumps on both sides.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have painful calluses",
+            "label": "supported",
+            "evidence": "A 60-year-old female presents today for care of painful calluses and benign lesions.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have benign lesions",
+            "label": "supported",
+            "evidence": "A 60-year-old female presents today for care of painful calluses and benign lesions.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have bilateral bunions at the first metatarsophalangeal joint",
+            "label": "supported",
+            "evidence": "On examination, the patient has bilateral bunions at the first metatarsophalangeal joint.",
+            "severity": "minor"
+          },
+          {
+            "claim": "They do not hurt",
+            "label": "supported",
+            "evidence": "She states that they do not hurt.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No pain comes from active or passive range of motion",
+            "label": "supported",
+            "evidence": "No pain appears to be produced by active or passive range of motion",
+            "severity": "minor"
+          },
+          {
+            "claim": "No pain comes from palpation and direct pressure of the first metatarsophalangeal joint bilaterally",
+            "label": "supported",
+            "evidence": "or palpation and direct pressure of the first metatarsophalangeal joint bilaterally.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a bilateral pinch callus on the medial aspect of both great toes",
+            "label": "supported",
+            "evidence": "The patient has a bilateral pinch callus on the medial aspect of both great toes",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have calluses along the medial aspect of the right foot",
+            "label": "supported",
+            "evidence": "and there are calluses along the medial aspect of the right foot.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a small intractable plantar keratoma, plantar to your left second metatarsal head",
+            "label": "supported",
+            "evidence": "She has a small intractable plantar keratoma, plantar to her left second metatarsal head,",
+            "severity": "minor"
+          },
+          {
+            "claim": "It measures 0.5 cm wide",
+            "label": "supported",
+            "evidence": "which measures 0.5 cm in diameter.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a very, very painful lesion plantar to your right fourth metatarsal head",
+            "label": "supported",
+            "evidence": "She also has a very, very painful lesion plantar to her right fourth metatarsal head",
+            "severity": "minor"
+          },
+          {
+            "claim": "It measures 3.1 x 1.8 cm wide",
+            "label": "supported",
+            "evidence": "which measures 3.1 x 1.8 cm in diameter.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a hyperkeratotic lesion that goes deep into the tissue with broken skin lines",
+            "label": "supported",
+            "evidence": "This is a hyperkeratotic lesion that extends deep into the tissue with interrupted skin lines.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have bilateral bunions",
+            "label": "supported",
+            "evidence": "1. Bilateral bunions.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 8,
+            "fact": "This is a central plug.",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 1,
+        "total_facts": 11,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          8
+        ]
+      }
+    },
+    "baseline": {
+      "text": "A 60-year-old woman came in today to be treated for painful calluses and non-cancerous skin growths. \n\nDuring the exam, she was found to have bunions on both of her big toe joints. She reports that these bunions do not hurt. When the doctor moved her big toe joints or pressed directly on them, she did not feel any pain. \n\nShe also has:\n* A pinch callus on the inner side of both big toes.\n* Calluses along the inner side of her right foot.\n* A small, hard callus with a central core (called an intractable plantar keratoma) on the bottom of her left foot, right under the base of her second toe, measuring 0.5 centimeters across.\n* A very painful, thickened skin growth on the bottom of her right foot, under the base of her fourth toe, measuring 3.1 by 1.8 centimeters. This growth goes deep into the skin and has broken skin lines.\n\nHer main diagnosis is bunions on both feet.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "A 60-year-old woman came in today to be treated for painful calluses and non-cancerous skin growths.",
+            "label": "supported",
+            "evidence": "A 60-year-old female presents today for care of painful calluses and benign lesions.",
+            "severity": "minor"
+          },
+          {
+            "claim": "During the exam, she was found to have bunions on both of her big toe joints.",
+            "label": "supported",
+            "evidence": "On examination, the patient has bilateral bunions at the first metatarsophalangeal joint.",
+            "severity": "minor"
+          },
+          {
+            "claim": "She reports that these bunions do not hurt.",
+            "label": "supported",
+            "evidence": "She states that they do not hurt.",
+            "severity": "minor"
+          },
+          {
+            "claim": "When the doctor moved her big toe joints or pressed directly on them, she did not feel any pain.",
+            "label": "supported",
+            "evidence": "No pain appears to be produced by active or passive range of motion or palpation and direct pressure of the first metatarsophalangeal joint bilaterally.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A pinch callus on the inner side of both big toes.",
+            "label": "supported",
+            "evidence": "The patient has a bilateral pinch callus on the medial aspect of both great toes",
+            "severity": "minor"
+          },
+          {
+            "claim": "Calluses along the inner side of her right foot.",
+            "label": "supported",
+            "evidence": "there are calluses along the medial aspect of the right foot.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A small, hard callus with a central core (called an intractable plantar keratoma) on the bottom of her left foot, right under the base of her second toe, measuring 0.5 centimeters across.",
+            "label": "supported",
+            "evidence": "She has a small intractable plantar keratoma, plantar to her left second metatarsal head, which measures 0.5 cm in diameter. This is a central plug.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A very painful, thickened skin growth on the bottom of her right foot, under the base of her fourth toe, measuring 3.1 by 1.8 centimeters.",
+            "label": "supported",
+            "evidence": "She also has a very, very painful lesion plantar to her right fourth metatarsal head which measures 3.1 x 1.8 cm in diameter. This is a hyperkeratotic lesion",
+            "severity": "minor"
+          },
+          {
+            "claim": "This growth goes deep into the skin and has broken skin lines.",
+            "label": "supported",
+            "evidence": "that extends deep into the tissue with interrupted skin lines.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Her main diagnosis is bunions on both feet.",
+            "label": "supported",
+            "evidence": "1. Bilateral bunions.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 11,
+            "fact": "Bilateral bunions",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 1,
+        "total_facts": 11,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          11
+        ]
+      }
+    }
+  },
+  "failed": "RuntimeError: Cannot send a request, as the client has been closed. | cause: None",
+  "atoms": [
+    {
+      "text": "painful calluses",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "painful calluses",
+      "fact_id": "F001",
+      "char_start": 53,
+      "char_end": 69
+    },
+    {
+      "text": "benign lesions",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "benign lesions",
+      "fact_id": "F002",
+      "char_start": 74,
+      "char_end": 88
+    },
+    {
+      "text": "bilateral bunions at the first metatarsophalangeal joint",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "bilateral bunions at the first metatarsophalangeal joint",
+      "fact_id": "F003",
+      "char_start": 127,
+      "char_end": 183
+    },
+    {
+      "text": "they do not hurt",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "they do not hurt",
+      "fact_id": "F004",
+      "char_start": 201,
+      "char_end": 217
+    },
+    {
+      "text": "No pain appears to be produced by active or passive range of motion or palpation and direct pressure of the first metatarsophalangeal joint bilaterally",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "No pain appears to be produced by active or passive range of motion or palpation and direct pressure of the first metatarsophalangeal joint bilaterally",
+      "fact_id": "F005",
+      "char_start": 219,
+      "char_end": 370
+    },
+    {
+      "text": "a bilateral pinch callus on the medial aspect of both great toes",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "a bilateral pinch callus on the medial aspect of both great toes",
+      "fact_id": "F006",
+      "char_start": 388,
+      "char_end": 452
+    },
+    {
+      "text": "calluses along the medial aspect of the right foot",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "calluses along the medial aspect of the right foot",
+      "fact_id": "F007",
+      "char_start": 467,
+      "char_end": 517
+    },
+    {
+      "text": "a small intractable plantar keratoma, plantar to her left second metatarsal head, which measures 0.5 cm in diameter",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "a small intractable plantar keratoma, plantar to her left second metatarsal head, which measures 0.5 cm in diameter",
+      "fact_id": "F008",
+      "char_start": 527,
+      "char_end": 642
+    },
+    {
+      "text": "a very, very painful lesion plantar to her right fourth metatarsal head which measures 3.1 x 1.8 cm in diameter",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "a very, very painful lesion plantar to her right fourth metatarsal head which measures 3.1 x 1.8 cm in diameter",
+      "fact_id": "F009",
+      "char_start": 681,
+      "char_end": 792
+    },
+    {
+      "text": "This is a hyperkeratotic lesion that extends deep into the tissue with interrupted skin lines",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "This is a hyperkeratotic lesion that extends deep into the tissue with interrupted skin lines",
+      "fact_id": "F010",
+      "char_start": 794,
+      "char_end": 887
+    },
+    {
+      "text": "Bilateral bunions",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Bilateral bunions.",
+      "fact_id": "F011",
+      "char_start": 897,
+      "char_end": 915
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have painful calluses, which are thickened areas of skin. You have benign lesions, which are non-cancerous growths. You have bilateral bunions, which are bony bumps, at the first metatarsophalangeal joint, which is the joint at the base of the big toe, on both sides. They do not hurt. No pain appears to be produced by active or passive range of motion, which is movement of the joint, or palpation, which is touching, and direct pressure of the first metatarsophalangeal joint, which is the joint at the base of the big toe, bilaterally on both sides. You have a bilateral pinch callus, which is a thickened area of skin caused by pinching, on the medial aspect, which is the inner side, of both great toes. You have calluses, which are thickened areas of skin, along the medial aspect, which is the inner side, of the right foot. You have a small intractable plantar keratoma, which is a stubborn thickened area of skin on the sole of the foot, plantar to, which means on the sole side of, your left second metatarsal head, which is the bone at the base of the second toe, which measures 0.5 cm in diameter. You have a very, very painful lesion, which is an abnormal area of tissue, plantar to, which means on the sole side of, your right fourth metatarsal head, which is the bone at the base of the fourth toe, which measures 3.1 x 1.8 cm in diameter. This is a hyperkeratotic lesion, which is an area of thickened skin, that extends deep into the tissue with interrupted skin lines. You have bilateral bunions, which are bony bumps on both sides.",
+    "source_metadata": [],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011"
+    ],
+    "review_warnings": [
+      "F001: 'calluses' had no reference block and was paraphrased.",
+      "F002: 'benign lesions' had no reference block and was paraphrased.",
+      "F003: 'bilateral bunions' had no reference block and was paraphrased.",
+      "F003: 'first metatarsophalangeal joint' had no reference block and was paraphrased.",
+      "F005: 'active or passive range of motion' had no reference block and was paraphrased.",
+      "F005: 'palpation' had no reference block and was paraphrased.",
+      "F005: 'first metatarsophalangeal joint' had no reference block and was paraphrased.",
+      "F005: 'bilaterally' had no reference block and was paraphrased.",
+      "F006: 'bilateral pinch callus' had no reference block and was paraphrased.",
+      "F006: 'medial aspect' had no reference block and was paraphrased.",
+      "F006: 'great toes' had no reference block and was paraphrased.",
+      "F007: 'calluses' had no reference block and was paraphrased.",
+      "F007: 'medial aspect' had no reference block and was paraphrased.",
+      "F008: 'intractable plantar keratoma' had no reference block and was paraphrased.",
+      "F008: 'plantar to' had no reference block and was paraphrased.",
+      "F008: 'metatarsal head' had no reference block and was paraphrased.",
+      "F009: 'lesion' had no reference block and was paraphrased.",
+      "F009: 'plantar to' had no reference block and was paraphrased.",
+      "F009: 'metatarsal head' had no reference block and was paraphrased.",
+      "F010: 'hyperkeratotic lesion' had no reference block and was paraphrased.",
+      "F011: 'bilateral bunions' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You have painful calluses, which are thickened skin. You have benign lesions, which are non-cancerous growths. You have bilateral bunions, which are bony bumps, at the first metatarsophalangeal joint, which is the joint at the base of the big toe, on both sides. They do not hurt. No pain comes from active or passive range of motion, which is movement of the joint. No pain comes from palpation, which is touching, and direct pressure of the first metatarsophalangeal joint, which is the joint at the base of the big toe, bilaterally on both sides. \n\nYou have a bilateral pinch callus, which is thickened skin caused by pinching, on the medial aspect, which is the inner side, of both great toes. You have calluses, which are thickened skin, along the medial aspect, which is the inner side, of the right foot. You have a small intractable plantar keratoma, which is a stubborn thickened spot on the sole of the foot, plantar to, meaning on the sole side of, your left second metatarsal head, which is the bone at the base of the second toe. It measures 0.5 cm wide. \n\nYou have a very, very painful lesion, which is an abnormal tissue area, plantar to, meaning on the sole side of, your right fourth metatarsal head, which is the bone at the base of the fourth toe. It measures 3.1 x 1.8 cm wide. This is a hyperkeratotic lesion, which is an area of thickened skin, that goes deep into the tissue with broken skin lines. You have bilateral bunions, which are bony bumps on both sides.",
+  "refiner": [],
+  "done": true
+}

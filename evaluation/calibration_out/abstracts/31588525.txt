@@ -1,0 +1,37 @@
+1. Exp Suppl. 2019;111:21-27. doi: 10.1007/978-3-030-25905-1_2.
+
+Brief Description of Inheritance Patterns.
+
+Kövesdi A(1)(2), Patócs A(3)(4)(5).
+
+Author information:
+(1)Department of Laboratory Medicine, Faculty of Medicine, Semmelweis 
+University, Budapest, Hungary.
+(2)"Lendület" Hereditary Endocrine Tumors Research Group, Hungarian Academy of 
+Sciences and Semmelweis University, Budapest, Hungary.
+(3)Department of Laboratory Medicine, Faculty of Medicine, Semmelweis 
+University, Budapest, Hungary. patocs.attila@med.semmelweis-univ.hu.
+(4)"Lendület" Hereditary Endocrine Tumors Research Group, Hungarian Academy of 
+Sciences and Semmelweis University, Budapest, Hungary. 
+patocs.attila@med.semmelweis-univ.hu.
+(5)Department of Molecular Genetics, National Institute of Oncology, Budapest, 
+Hungary. patocs.attila@med.semmelweis-univ.hu.
+
+Increasing data about the human genome and associations between certain genetic 
+regions with various conditions and diseases positioned human genetics at the 
+top of the most emerging fields in medicine. Many diagnostics algorithms and 
+therapeutical approaches used in everyday practice are based on genetic data. 
+Molecular genetic diagnostics covered by this book uses genetic data obtained 
+using germline DNA. In this book, the role of somatic mutation testing will be 
+not covered; however, in many chapters, i.e., on hereditary tumor syndromes, the 
+role of somatic mutations as the second hit for tumorigenesis will be mentioned. 
+Genetic variants (genotypes) identified in germline DNA are responsible for 
+transmission of diseases (phenotypes). This chapter will briefly summarize 
+classical inheritance patterns. Most of the heritable human diseases are 
+transmitted in an autosomal recessive way, but others, i.e., inherited tumor 
+syndromes, follow the autosomal dominant pattern. Nomenclature used for pedigree 
+analysis as well as the main features of inheritance patterns are also briefly 
+reviewed.
+
+DOI: 10.1007/978-3-030-25905-1_2
+PMID: 31588525 [Indexed for MEDLINE]

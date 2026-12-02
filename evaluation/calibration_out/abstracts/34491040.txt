@@ -1,0 +1,30 @@
+1. Biochemistry. 2021 Sep 21;60(37):2749-2760. doi: 10.1021/acs.biochem.1c00158. 
+Epub 2021 Sep 7.
+
+Differential Interactions of Selected Phytocannabinoids with Human CYP2D6 
+Polymorphisms.
+
+Huff HC, Vasan A, Roy P, Kaul A, Tajkhorshid E, Das A.
+
+Cytochrome P450 2D6 (CYP2D6) is primarily expressed in the liver and in the 
+central nervous system. It is known to be highly polymorphic in nature. It 
+metabolizes several endogenous substrates such as anandamide (AEA). 
+Concomitantly, it is involved in phase 1 metabolism of several antidepressants, 
+antipsychotics, and other drugs. Research in the field of phytocannabinoids 
+(pCBs) has recently accelerated owing to their legalization and increasing 
+medicinal use for pain and inflammation. The primary component of cannabis is 
+THC, which is well-known for its psychotropic effects. Since CYP2D6 is an 
+important brain and liver P450 and is known to be inhibited by CBD, we 
+investigated the interactions of four important highly prevalent CYP2D6 
+polymorphisms with selected phytocannabinoids (CBD, THC, CBDV, THCV, CBN, CBG, 
+CBC, β-carophyllene) that are rapidly gaining popularity. We show that there is 
+differential binding of CYP2D6*17 to pCBs as compared to WT CYP2D6. We also 
+perform a more detailed comparison of WT and *17 CYP2D6, which reveals the 
+possible regulation of AEA metabolism by CBD. Furthermore, we use molecular 
+dynamics to delineate the mechanism of this binding, inhibition, and regulation. 
+Taken together, we have found that the interactions of CYP2D6 with pCBs vary by 
+polymorphism and by specific pCB class.
+
+DOI: 10.1021/acs.biochem.1c00158
+PMCID: PMC8455456
+PMID: 34491040 [Indexed for MEDLINE]

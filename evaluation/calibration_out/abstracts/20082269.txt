@@ -1,0 +1,26 @@
+1. Genet Mol Res. 2010 Jan 12;9(1):41-7. doi: 10.4238/vol9-1gmr685.
+
+A novel RUNX2 mutation (T420I) in Chinese patients with cleidocranial dysplasia.
+
+Wang GX(1), Sun RP, Song FL.
+
+Author information:
+(1)Department of Paediatrics, Qilu Hospital of Shandong University, Jinan, P.R. 
+China.
+
+Cleidocranial dysplasia (CCD) is an autosomal-dominant heritable skeletal 
+disease caused by heterozygous mutations in the RUNX2 gene. We studied a Chinese 
+family that included three affected individuals with CCD phenotypes; the 
+clinical features of patients with CCD include delayed closure of fontanelles, 
+frontal bossing, dysplasia of clavicles, late tooth eruption, and other skeletal 
+anomalies. X-ray analysis showed aplasia of the clavicles. The RUNX2 gene was 
+studied by PCR and direct sequencing of the entire coding region and the 
+exon-intron boundaries of the gene. A novel missense mutation 
+(c.1259C-->T[p.T420I]) in RUNX2 gene exon 7 was identified; it was found in the 
+affected individuals in this Chinese family, but was not present in an 
+unaffected family member or in 100 unrelated normal controls. This is the first 
+report that gives evidence that the T420I mutation of RUNX2 is associated with 
+CCD, expanding the spectrum of RUNX2 mutations causing CCD.
+
+DOI: 10.4238/vol9-1gmr685
+PMID: 20082269 [Indexed for MEDLINE]

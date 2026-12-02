@@ -1,0 +1,26 @@
+1. Nucleus. 2013 May-Jun;4(3):160-5. doi: 10.4161/nucl.24676. Epub 2013 Apr 15.
+
+The cell biology of open and closed mitosis.
+
+Boettcher B(1), Barral Y.
+
+Author information:
+(1)Institute of Biochemistry, Department of Biology, Swiss Federal Institute of 
+Technology Zürich, Zürich, Switzerland.
+
+Comment on
+    Boettcher B, Marquez-Lago TT, Bayer M, Weiss EL, Barral Y. Nuclear envelope 
+morphology constrains diffusion and promotes asymmetric protein segregation in 
+closed mitosis. J Cell Biol. 2012;197:921–37. doi: 10.1083/jcb.201112117.
+
+Mitosis is the process of one cell dividing into two daughters, such that each 
+inherits a single and complete copy of the genome of their mother. This is 
+achieved through the equal segregation of the sister chromatids between the 
+daughter cells. However, beyond this simple principle, the partitioning of other 
+cellular components between daughter cells appears to follow a large variety of 
+patterns. We discuss here how the organization of the nuclear envelope during 
+mitosis influences cell division and, subsequently, cellular identity.
+
+DOI: 10.4161/nucl.24676
+PMCID: PMC3720745
+PMID: 23644379 [Indexed for MEDLINE]

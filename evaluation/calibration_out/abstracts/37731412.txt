@@ -1,0 +1,36 @@
+1. Cureus. 2023 Aug 20;15(8):e43786. doi: 10.7759/cureus.43786. eCollection 2023 
+Aug.
+
+Fahr's Disease: Case Presentation With Facial Numbness.
+
+Shahid N(1), Dosu A(2), Nasser F(1).
+
+Author information:
+(1)Medicine, University Hospital of North Tees, Stockton-on-Tees, GBR.
+(2)Internal Medicine, Wrexham Maelor Hospital, Wrexham, GBR.
+
+Fahr's disease is a rare hereditary neurological disorder characterized by 
+idiopathic basal ganglia and cerebral cortex calcifications. It presents a wide 
+range of neurological manifestations, including motor dysfunction, sensory 
+deficits, seizures, headaches, visual disturbances, and movement disorders. We 
+present a case report of a 42-year-old female who presented to the accident and 
+emergency department with a stroke alert. Her main symptom was left facial 
+numbness. Otherwise, she was fit and well. A CT scan of her head revealed 
+significant bilateral basal ganglia calcifications rather than ischaemic or 
+haemorrhagic changes. Blood tests showed normal serum calcium, normal phosphate, 
+and normal parathyroid hormone levels. Upon further inquiry, she mentioned that 
+her sister had been diagnosed with similar findings on a brain scan. 
+Subsequently, an MRI scan of her brain was performed, which suggested Fahr's 
+disease. Currently, there is no definitive management available, so a 
+conservative management approach is usually employed based on symptomatology. 
+This case is particularly interesting due to its rarity, strong genetic 
+inheritance, and the development of a management plan.
+
+Copyright © 2023, Shahid et al.
+
+DOI: 10.7759/cureus.43786
+PMCID: PMC10507657
+PMID: 37731412
+
+Conflict of interest statement: The authors have declared that no competing 
+interests exist.

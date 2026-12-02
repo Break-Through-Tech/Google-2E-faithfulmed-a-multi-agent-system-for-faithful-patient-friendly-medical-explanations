@@ -1,0 +1,37 @@
+1. J Sports Sci. 2017 Mar;35(6):531-538. doi: 10.1080/02640414.2016.1175655. Epub
+ 2016 May 7.
+
+Are gait characteristics and ground reaction forces related to energy cost of 
+running in elite Kenyan runners?
+
+Santos-Concejero J(1)(2), Tam N(2), Coetzee DR(2), Oliván J(3), Noakes TD(2), 
+Tucker R(2)(4).
+
+Author information:
+(1)a Department of Physical Education and Sport , University of the Basque 
+Country UPV/EHU , Vitoria-Gasteiz , Spain.
+(2)b Division for Exercise Science and Sports Medicine, Department of Human 
+Biology , University of Cape Town , Cape Town , South Africa.
+(3)c Department of Physiology , European University of Madrid , Madrid , Spain.
+(4)d School of Medicine , University of the Free State , Bloemfontein , South 
+Africa.
+
+The aim of this study was to determine whether gait cycle characteristics are 
+associated with running economy in elite Kenyan runners. Fifteen elite Kenyan 
+male runners completed two constant-speed running sets on a treadmill (12 km 
+·h-1 and 20 km ·h-1). VO2 and respiratory exchange ratio values were measured to 
+calculate steady-state oxygen and energy cost of running. Gait cycle 
+characteristics and ground contact forces were measured at each speed. Oxygen 
+cost of running at different velocities was 192.2 ± 14.7 ml· kg-1· km-1 at 
+12 km· h-1 and 184.8 ± 9.9 ml· kg-1· km-1 at 20 km· h-1, which corresponded to a 
+caloric cost of running of 0.94 ± 0.07 kcal ·kg-1·km-1 and 0.93 ± 0.07 kcal· 
+kg-1· km-1. We found no significant correlations between oxygen and energy cost 
+of running and biomechanical variables and ground reaction forces at either 12 
+or 20 km· h-1. However, ground contact times were ~10.0% shorter (very large 
+effect) than in previously published literature in elite runners at similar 
+speeds, alongside an 8.9% lower oxygen cost (very large effect). These results 
+provide evidence to hypothesise that the short ground contact times may 
+contribute to the exceptional running economy of Kenyan runners.
+
+DOI: 10.1080/02640414.2016.1175655
+PMID: 27157507 [Indexed for MEDLINE]

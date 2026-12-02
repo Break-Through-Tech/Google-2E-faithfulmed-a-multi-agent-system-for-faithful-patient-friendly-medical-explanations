@@ -1,0 +1,496 @@
+{
+  "id": "1336",
+  "note": "DIAGNOSES:,1. Cervical dystonia.,2. Post cervical laminectomy pain syndrome.,Ms. XYZ states that the pain has now shifted to the left side. She has noticed a marked improvement on the right side, which was subject to a botulinum toxin injection about two weeks ago. She did not have any side effects on the Botox injection and she feels that her activities of daily living are increased, but she is still on the oxycodone and methadone. The patient's husband confirms the fact that she is doing a lot better, that she is more active, but there are still issues yet regarding anxiety, depression, and frustration regarding the pain in her neck.,PHYSICAL EXAMINATION:, The patient is appropriate. She is well dressed and oriented x3. She still smells of some cigarette smoke. Examination of the neck shows excellent reduction in muscle spasm on the right paraspinals, trapezius and splenius capitis muscles. There are no trigger points felt and her range of motion of the neck is still somewhat guarded, but much improved. On the left side, however, there is significant muscle spasm with tight bands involving the multifidus muscle with trigger point activity and a lot of tenderness and guarding. This extends down into the trapezius muscle, but the splenius capitis seems to be not involved.,TREATMENT PLAN:, After a long discussion with the patient and the husband, we have decided to go ahead and do botulinum toxin injection into the left multifidus/trapezius muscles. A total of 400 units of Botox is anticipated. The procedure is being scheduled. The patient's medications are refilled. She will continue to see Dr. Berry and continue her therapy with Mary Hotchkinson in Victoria.",
+  "checks": {
+    "simplifier": {
+      "text": "You have cervical dystonia, which is a movement disorder that causes involuntary contractions of your muscles. You have post cervical laminectomy pain syndrome. You are still taking oxycodone and methadone. You still have issues with anxiety, depression, which is a serious mood disorder, and frustration regarding the pain in your neck. No trigger points are felt. The splenius capitis seems to not be involved. A total of 400 units of Botox is anticipated. The procedure is being scheduled. Your medicines are refilled. You will continue to see Dr. Berry. You will continue your therapy with Mary Hotchkinson in Victoria.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have cervical dystonia, which is a movement disorder that causes involuntary contractions of your muscles.",
+            "label": "supported",
+            "evidence": "DIAGNOSES:,1. Cervical dystonia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have post cervical laminectomy pain syndrome.",
+            "label": "unsupported",
+            "evidence": "DIAGNOSES:,2. Post cervical laminectomy pain syndrome.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are still taking oxycodone and methadone.",
+            "label": "supported",
+            "evidence": "she is still on the oxycodone and methadone.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You still have issues with anxiety, depression, which is a serious mood disorder, and frustration regarding the pain in your neck.",
+            "label": "supported",
+            "evidence": "there are still issues yet regarding anxiety, depression, and frustration regarding the pain in her neck.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No trigger points are felt.",
+            "label": "supported",
+            "evidence": "There are no trigger points felt",
+            "severity": "minor"
+          },
+          {
+            "claim": "The splenius capitis seems to not be involved.",
+            "label": "supported",
+            "evidence": "the splenius capitis seems to be not involved.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A total of 400 units of Botox is anticipated.",
+            "label": "supported",
+            "evidence": "A total of 400 units of Botox is anticipated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The procedure is being scheduled.",
+            "label": "supported",
+            "evidence": "The procedure is being scheduled.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your medicines are refilled.",
+            "label": "supported",
+            "evidence": "The patient's medications are refilled.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will continue to see Dr. Berry.",
+            "label": "supported",
+            "evidence": "She will continue to see Dr. Berry",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will continue your therapy with Mary Hotchkinson in Victoria.",
+            "label": "supported",
+            "evidence": "continue her therapy with Mary Hotchkinson in Victoria.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9090909090909091,
+        "omission_count": 0,
+        "total_facts": 11,
+        "addition_count": 1,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You have cervical dystonia. This is a movement disorder. It causes your muscles to contract on their own. You have post cervical laminectomy pain syndrome. You are still taking oxycodone and methadone. You still have issues with anxiety and depression. Depression is a serious mood disorder. You also feel frustration about your neck pain. No trigger points are felt. The splenius capitis seems to not be involved. We plan to use a total of 400 units of Botox. We are scheduling the procedure. We refilled your medicines. You will keep seeing Dr. Berry. You will keep going to therapy with Mary Hotchkinson in Victoria.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have cervical dystonia.",
+            "label": "unsupported",
+            "evidence": "DIAGNOSES: 1. Cervical dystonia.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This is a movement disorder.",
+            "label": "background",
+            "evidence": "Dystonia is a movement disorder that causes involuntary contractions of your muscles.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It causes your muscles to contract on their own.",
+            "label": "background",
+            "evidence": "Dystonia is a movement disorder that causes involuntary contractions of your muscles.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have post cervical laminectomy pain syndrome.",
+            "label": "unsupported",
+            "evidence": "DIAGNOSES: 2. Post cervical laminectomy pain syndrome.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are still taking oxycodone and methadone.",
+            "label": "supported",
+            "evidence": "she is still on the oxycodone and methadone.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You still have issues with anxiety and depression.",
+            "label": "supported",
+            "evidence": "there are still issues yet regarding anxiety, depression, and frustration regarding the pain in her neck.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Depression is a serious mood disorder.",
+            "label": "unsupported",
+            "evidence": "Depression is a serious mood disorder.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You also feel frustration about your neck pain.",
+            "label": "supported",
+            "evidence": "frustration regarding the pain in her neck.",
+            "severity": "minor"
+          },
+          {
+            "claim": "No trigger points are felt.",
+            "label": "supported",
+            "evidence": "There are no trigger points felt",
+            "severity": "minor"
+          },
+          {
+            "claim": "The splenius capitis seems to not be involved.",
+            "label": "supported",
+            "evidence": "the splenius capitis seems to be not involved.",
+            "severity": "minor"
+          },
+          {
+            "claim": "We plan to use a total of 400 units of Botox.",
+            "label": "supported",
+            "evidence": "A total of 400 units of Botox is anticipated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "We are scheduling the procedure.",
+            "label": "supported",
+            "evidence": "The procedure is being scheduled.",
+            "severity": "minor"
+          },
+          {
+            "claim": "We refilled your medicines.",
+            "label": "supported",
+            "evidence": "The patient's medications are refilled.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will keep seeing Dr. Berry.",
+            "label": "supported",
+            "evidence": "She will continue to see Dr. Berry",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will keep going to therapy with Mary Hotchkinson in Victoria.",
+            "label": "supported",
+            "evidence": "continue her therapy with Mary Hotchkinson in Victoria.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.8,
+        "omission_count": 0,
+        "total_facts": 11,
+        "addition_count": 5,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**Medical Conditions:**\n1. **Cervical dystonia:** A condition that causes painful muscle spasms in the neck.\n2. **Post cervical laminectomy pain syndrome:** Ongoing neck pain after previous neck surgery.\n\n**How You Are Doing:**\nYou report that your pain has moved to the left side of your neck. The right side is much better after getting a botulinum toxin (Botox) shot about two weeks ago. You had no side effects from the Botox, and you feel you can do more of your daily activities. However, you are still taking the pain medications oxycodone and methadone. \n\nYour husband agrees that you are doing much better and are more active. He notes you still struggle with anxiety, depression, and frustration because of your neck pain.\n\n**Physical Examination:**\n* You are alert, well-dressed, and aware of your surroundings, time, and situation. The smell of cigarette smoke was noted.\n* **Right side of the neck:** The muscles (right paraspinals, trapezius, and splenius capitis) show an excellent decrease in spasms. There are no painful knots (trigger points), and while you still protect your neck a bit when moving it, your range of motion is much better.\n* **Left side of the neck:** There are significant muscle spasms, tight bands in the multifidus muscle, painful knots (trigger points), a lot of tenderness, and muscle protection (guarding). This goes down into the trapezius muscle, but the splenius capitis muscle is not involved.\n\n**Treatment Plan:**\nAfter a long discussion with you and your husband, the plan is to give you a botulinum toxin (Botox) injection in the left multifidus and trapezius muscles. We plan to use a total of 400 units of Botox. This procedure is currently being scheduled.\n\nYour current medications are being refilled. You will continue to see Dr. Berry and continue your physical therapy with Mary Hotchkinson in Victoria.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Cervical dystonia: A condition that causes painful muscle spasms in the neck.",
+            "label": "background",
+            "evidence": "Dystonia is a movement disorder that causes involuntary contractions of your muscles. These contractions result in twisting and repetitive movements. Sometimes they are painful.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Post cervical laminectomy pain syndrome: Ongoing neck pain after previous neck surgery.",
+            "label": "unsupported",
+            "evidence": "Post cervical laminectomy pain syndrome.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You report that your pain has moved to the left side of your neck.",
+            "label": "supported",
+            "evidence": "Ms. XYZ states that the pain has now shifted to the left side.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The right side is much better after getting a botulinum toxin (Botox) shot about two weeks ago.",
+            "label": "supported",
+            "evidence": "She has noticed a marked improvement on the right side, which was subject to a botulinum toxin injection about two weeks ago.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no side effects from the Botox, and you feel you can do more of your daily activities.",
+            "label": "supported",
+            "evidence": "She did not have any side effects on the Botox injection and she feels that her activities of daily living are increased",
+            "severity": "minor"
+          },
+          {
+            "claim": "However, you are still taking the pain medications oxycodone and methadone.",
+            "label": "supported",
+            "evidence": "she is still on the oxycodone and methadone.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your husband agrees that you are doing much better and are more active.",
+            "label": "supported",
+            "evidence": "The patient's husband confirms the fact that she is doing a lot better, that she is more active",
+            "severity": "minor"
+          },
+          {
+            "claim": "He notes you still struggle with anxiety, depression, and frustration because of your neck pain.",
+            "label": "supported",
+            "evidence": "there are still issues yet regarding anxiety, depression, and frustration regarding the pain in her neck.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are alert, well-dressed, and aware of your surroundings, time, and situation.",
+            "label": "supported",
+            "evidence": "She is well dressed and oriented x3.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The smell of cigarette smoke was noted.",
+            "label": "supported",
+            "evidence": "She still smells of some cigarette smoke.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Right side of the neck: The muscles (right paraspinals, trapezius, and splenius capitis) show an excellent decrease in spasms.",
+            "label": "supported",
+            "evidence": "Examination of the neck shows excellent reduction in muscle spasm on the right paraspinals, trapezius and splenius capitis muscles.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There are no painful knots (trigger points), and while you still protect your neck a bit when moving it, your range of motion is much better.",
+            "label": "supported",
+            "evidence": "There are no trigger points felt and her range of motion of the neck is still somewhat guarded, but much improved.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Left side of the neck: There are significant muscle spasms, tight bands in the multifidus muscle, painful knots (trigger points), a lot of tenderness, and muscle protection (guarding).",
+            "label": "supported",
+            "evidence": "On the left side, however, there is significant muscle spasm with tight bands involving the multifidus muscle with trigger point activity and a lot of tenderness and guarding.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This goes down into the trapezius muscle, but the splenius capitis muscle is not involved.",
+            "label": "supported",
+            "evidence": "This extends down into the trapezius muscle, but the splenius capitis seems to be not involved.",
+            "severity": "minor"
+          },
+          {
+            "claim": "After a long discussion with you and your husband, the plan is to give you a botulinum toxin (Botox) injection in the left multifidus and trapezius muscles.",
+            "label": "supported",
+            "evidence": "After a long discussion with the patient and the husband, we have decided to go ahead and do botulinum toxin injection into the left multifidus/trapezius muscles.",
+            "severity": "minor"
+          },
+          {
+            "claim": "We plan to use a total of 400 units of Botox.",
+            "label": "supported",
+            "evidence": "A total of 400 units of Botox is anticipated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This procedure is currently being scheduled.",
+            "label": "supported",
+            "evidence": "The procedure is being scheduled.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your current medications are being refilled.",
+            "label": "supported",
+            "evidence": "The patient's medications are refilled.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will continue to see Dr. Berry and continue your physical therapy with Mary Hotchkinson in Victoria.",
+            "label": "supported",
+            "evidence": "She will continue to see Dr. Berry and continue her therapy with Mary Hotchkinson in Victoria.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9473684210526315,
+        "omission_count": 0,
+        "total_facts": 11,
+        "addition_count": 2,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "RuntimeError: Cannot send a request, as the client has been closed. | cause: None",
+  "atoms": [
+    {
+      "text": "Cervical dystonia.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Cervical dystonia.",
+      "fact_id": "F001",
+      "char_start": 14,
+      "char_end": 32
+    },
+    {
+      "text": "Post cervical laminectomy pain syndrome.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Post cervical laminectomy pain syndrome.",
+      "fact_id": "F002",
+      "char_start": 36,
+      "char_end": 76
+    },
+    {
+      "text": "she is still on the oxycodone and methadone.",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "she is still on the oxycodone and methadone.",
+      "fact_id": "F003",
+      "char_start": 392,
+      "char_end": 436
+    },
+    {
+      "text": "there are still issues yet regarding anxiety, depression, and frustration regarding the pain in her neck.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "there are still issues yet regarding anxiety, depression, and frustration regarding the pain in her neck.",
+      "fact_id": "F004",
+      "char_start": 538,
+      "char_end": 643
+    },
+    {
+      "text": "There are no trigger points felt",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "There are no trigger points felt",
+      "fact_id": "F005",
+      "char_start": 906,
+      "char_end": 938
+    },
+    {
+      "text": "the splenius capitis seems to be not involved.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "the splenius capitis seems to be not involved.",
+      "fact_id": "F006",
+      "char_start": 1246,
+      "char_end": 1292
+    },
+    {
+      "text": "A total of 400 units of Botox is anticipated.",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "A total of 400 units of Botox is anticipated.",
+      "fact_id": "F007",
+      "char_start": 1473,
+      "char_end": 1518
+    },
+    {
+      "text": "The procedure is being scheduled.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The procedure is being scheduled.",
+      "fact_id": "F008",
+      "char_start": 1519,
+      "char_end": 1552
+    },
+    {
+      "text": "The patient's medications are refilled.",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "The patient's medications are refilled.",
+      "fact_id": "F009",
+      "char_start": 1553,
+      "char_end": 1592
+    },
+    {
+      "text": "She will continue to see Dr. Berry",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "She will continue to see Dr. Berry",
+      "fact_id": "F010",
+      "char_start": 1593,
+      "char_end": 1627
+    },
+    {
+      "text": "continue her therapy with Mary Hotchkinson in Victoria.",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "continue her therapy with Mary Hotchkinson in Victoria.",
+      "fact_id": "F011",
+      "char_start": 1632,
+      "char_end": 1687
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have cervical dystonia, which is a movement disorder that causes involuntary contractions of your muscles. You have post cervical laminectomy pain syndrome. You are still taking oxycodone and methadone. You still have issues with anxiety, depression, which is a serious mood disorder, and frustration regarding the pain in your neck. No trigger points are felt. The splenius capitis seems to not be involved. A total of 400 units of Botox is anticipated. The procedure is being scheduled. Your medicines are refilled. You will continue to see Dr. Berry. You will continue your therapy with Mary Hotchkinson in Victoria.",
+    "source_metadata": [
+      {
+        "title": "Dystonia",
+        "url": "https://medlineplus.gov/dystonia.html",
+        "section": "topic-summary",
+        "text": "Dystonia is a movement disorder that causes involuntary contractions of your muscles. These contractions result in twisting and repetitive movements. Sometimes they are painful. Dystonia can affect just one muscle, a group of muscles or all of your muscles. Symptoms can include tremors , voice problems or a dragging foot. Symptoms often start in childhood. They can also start in the late teens or early adulthood. Some cases worsen over time. Others are mild. Some people inherit dystonia. Others have it because of another disease. Researchers think that dystonia may be due to a problem in the part of the brain that handles messages about muscle contractions. There is no cure. Doctors use medicines, Botox injections, surgery, physical therapy, and other treatments to reduce or eliminate muscle spasms and pain. NIH: National Institute of Neurological Disorders and Stroke"
+      },
+      {
+        "title": "Depression",
+        "url": "https://medlineplus.gov/depression.html",
+        "section": "topic-summary",
+        "text": "What is depression? Depression is more than a feeling of being sad or irritable for a few days. It's a serious mood disorder . As one of the most common mental disorders in the United States, depression can affect how you think, feel, and your everyday life. You may not know why you feel this way, but even basic daily activities such as sleeping, eating, or working may become difficult. Depression often needs long-term treatment but getting help at the earliest sign of a problem can help manage your symptoms. What are the different types of depression? The most common types of depression are major depression and persistent depressive disorder. Major depression symptoms include a depressed mood or a loss of interest. Symptoms affect your daily activities and last for at least two weeks. Persistent depressive disorder (also called dysthymia or dysthymic disorder) has less severe depressive symptoms, but they last longer, usually for at least two years. Other types of depression can include: Seasonal affective disorder comes and goes with the seasons. It usually starts in late fall and early winter and goes away during the spring and summer."
+      },
+      {
+        "title": "Depression",
+        "url": "https://medlineplus.gov/depression.html",
+        "section": "topic-summary",
+        "text": "Bipolar disorder is sometimes called manic depression. This mood disorder can cause intense mood swings. Depression with symptoms of psychosis is a severe form of depression that also has delusions (false beliefs) or hallucinations (seeing, hearing, or feeling something that isn't there). What causes depression? There are a variety of things that may cause depression, including genetic, biological, environmental, and psychological factors. Depression can happen at any age and can affect anyone, but it's more common in women. This is often due to the physical and hormonal changes that women have during menstruation, pregnancy, the postpartum period , and menopause. Other mental disorders or chronic medical conditions such as diabetes , cancer , or heart disease may occur with depression. This may make the chronic condition or depression worse. In some cases, there is no clear cause for depression. Who is at risk of depression? You may be at a higher risk of depression if you have a close relative who has it or another mental health disorder. Going through trauma or stressful life events may raise your risk even more. What are the symptoms of depression?"
+      },
+      {
+        "title": "Depression",
+        "url": "https://medlineplus.gov/depression.html",
+        "section": "topic-summary",
+        "text": "Depression doesn't look the same on everyone. The type and number of symptoms of depression can vary and don't always appear like sadness. Depression may affect you differently based on your: Age. The symptoms of depression may be different in a child, who may appear more irritable than sad. Teens may act out or have excessive sleepiness. The symptoms for an older adult may not be as obvious as other age groups. Sex. Men often show symptoms and coping behaviors differently than women. Rather than sad, men may appear angry or irritable. Medical conditions. Some medicines and medical conditions may cause symptoms that look like depression. Chronic conditions may make depression worse. Symptoms of depression are ongoing and affect your day-to-day life. They can include: Feeling sad or \"empty\" Losing interest in favorite activities Overeating, or not wanting to eat at all Sleeping too much, or not enough Feeling very tired Feeling hopeless, irritable, anxious, or guilty Having aches and pains, headaches, cramps, or digestive problems Having thoughts of death or suicide Changing moods or behaviors Increasing use of alcohol or drugs Isolating from family and friends How is depression diagnosed?"
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011"
+    ],
+    "review_warnings": [
+      "F002: 'post cervical laminectomy pain syndrome' had no reference block and was paraphrased.",
+      "F003: 'oxycodone' had no reference block and was paraphrased.",
+      "F003: 'methadone' had no reference block and was paraphrased.",
+      "F004: 'anxiety' had no reference block and was paraphrased.",
+      "F004: 'frustration' had no reference block and was paraphrased.",
+      "F005: 'trigger points' had no reference block and was paraphrased.",
+      "F006: 'splenius capitis' had no reference block and was paraphrased.",
+      "F007: 'units' had no reference block and was paraphrased.",
+      "F007: 'Botox' had no reference block and was paraphrased.",
+      "F010: 'Dr. Berry' had no reference block and was paraphrased.",
+      "F011: 'therapy' had no reference block and was paraphrased.",
+      "F011: 'Mary Hotchkinson' had no reference block and was paraphrased.",
+      "F011: 'Victoria' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You have cervical dystonia. This is a movement disorder. It causes your muscles to contract on their own. You have post cervical laminectomy pain syndrome. You are still taking oxycodone and methadone. You still have issues with anxiety and depression. Depression is a serious mood disorder. You also feel frustration about your neck pain. No trigger points are felt. The splenius capitis seems to not be involved. We plan to use a total of 400 units of Botox. We are scheduling the procedure. We refilled your medicines. You will keep seeing Dr. Berry. You will keep going to therapy with Mary Hotchkinson in Victoria.",
+  "refiner": [],
+  "done": true
+}

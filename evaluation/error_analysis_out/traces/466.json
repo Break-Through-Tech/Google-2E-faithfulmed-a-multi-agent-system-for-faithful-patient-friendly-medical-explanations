@@ -1,0 +1,1004 @@
+{
+  "id": "466",
+  "note": "HISTORY: , The patient is a 5-1/2-year-old, who recently presented with a cardiac murmur diagnosed due to a patent ductus arteriosus. An echocardiogram from 09/13/2007 demonstrated a 3.8-mm patent ductus arteriosus with restrictive left-to-right shunt. There is mild left atrial chamber enlargement with an LA/AO ratio of 1.821. An electrocardiogram demonstrated normal sinus rhythm with possible left atrial enlargement and left ventricular hypertrophy. The patient underwent cardiac catheterization for device closure of a ductus arteriosus.,PROCEDURE: ,After sedation and local Xylocaine anesthesia, the patient was prepped and draped. Cardiac catheterization was performed as outlined in the attached continuation sheets. Vascular entry was by percutaneous technique, and the patient was heparinized. Monitoring during the procedure included continuous surface ECG, continuous pulse oximetry, and cycled cuff blood pressures, in addition to intravascular pressures.,Using a 5-French sheath, a 5-French wedge catheter was inserted into the right femoral vein and advanced through the right heart structures up to the branch pulmonary arteries. The atrial septum was not probe patent.,Using a 4-French sheath, a 4-French marker pigtail catheter was inserted into the right femoral artery advanced retrograde to the descending aorta, ascending aorta, and left ventricle. A descending aortogram demonstrated a small, type A patent ductus arteriosus with a small left-to-right angiographic shunt. Minimal diameter was approximately 1.6 mm with ampulla diameter of 5.8 mm and length of 6.2 mm. The wedge catheter could be directed from the main pulmonary artery across the ductus arteriosus to the descending aorta. This catheter exchanged over wire for a 5-French nit-occlude delivery catheter through which a nit-occlude 6/5 flex coil that was advanced and allowed to reconfigure the descending aorta. Entire system was then brought into the ductal ampulla or one loop of coil was delivered in the main pulmonary artery. Once the stable device configuration was confirmed by fluoroscopy, device was released from the delivery catheter. Hemodynamic measurements and angiogram in the descending aorta were then repeated approximately 10 minutes following device implantation.,Flows were calculated by the Fick technique using a measured assumed oxygen consumption and contents derived from Radiometer Hemoximeter saturations and hemoglobin capacity.,Cineangiograms were obtained with injection in the descending aorta.,After angiography, two normal-appearing renal collecting systems were visualized. The catheters and sheaths were removed and topical pressure applied for hemostasis. The patient was returned to the recovery room in satisfactory condition. There were no complications.,DISCUSSION: , Oxygen consumption was assumed to be normal. Mixed venous saturation was normal with a slight increased saturation of the branch pulmonary arteries due to left-to-right shunt through the ductus arteriosus. The left-sided heart was fully saturated. The phasic right-sided and left-sided pressures were normal. The calculated systemic flow was normal and pulmonary flow was slightly increased with a QP:QS ratio of 1:1. Vascular resistances were normal. A cineangiogram with contrast injection in the descending aorta showed a small conical shaped ductus arteriosus with a small left-to-right angiographic shunt. The branch pulmonary arteries appeared normal. There is otherwise a normal left aortic arch.,Following coil embolization of the ductus arteriosus, there is no change in mixed venous saturation. No evidence of residual left-to-right shunt. There is no change in right-sided pressures. There is a slight increase in the left-sided phasic pressures. Calculated systemic flow was unchanged from the resting state and pulmonary flow was similar with a QP:QS ratio of 1:1. Final angiogram with injection in the descending aorta showed a majority of coil mass to be within the ductal ampulla with minimal protrusion in the descending aorta as well as the coil in the main pulmonary artery. There is a trace residual shunt through the center of coil mass.,INITIAL DIAGNOSES:, Patent ductus arteriosus.,SURGERIES (INTERVENTIONS): ,Coil embolization of patent ductus arteriosus.,MANAGEMENT: ,The case to be discussed at Combined Cardiology/Cardiothoracic Surgery case conference. The patient will require a cardiologic followup in 6 months and 1 year's time including clinical evaluation and echocardiogram. Further patient care be directed by Dr. X.,",
+  "checks": {
+    "simplifier": {
+      "text": "You are 5-1/2 years old and recently came in with a cardiac murmur, which is an extra sound in the heartbeat, diagnosed because of a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. An echocardiogram, which is a heart ultrasound, from 09/13/2007 showed a 3.8-mm patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth, with a restrictive left-to-right shunt, which is blood flowing the wrong way between heart chambers. You have mild left atrial chamber enlargement, which is a slightly larger upper left heart chamber, with an LA/AO ratio of 1.821. An electrocardiogram, which is a heart tracing test, showed normal sinus rhythm, which is a normal heartbeat pattern, with possible left atrial enlargement, which is a possible larger upper left heart chamber, and left ventricular hypertrophy, which is a thicker lower left heart muscle. You had a cardiac catheterization, which is a heart tube test, for device closure of a ductus arteriosus, which is putting in a device to close an open blood vessel near the heart. The atrial septum, which is the wall between the upper heart chambers, was not probe patent, which means it did not have an open flap. There were no complications, meaning no unexpected problems happened. Following coil embolization of the ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil, there is no change in mixed venous saturation, which is the amount of oxygen in your mixed blood. There is no evidence of a residual left-to-right shunt, which means no sign of blood still flowing the wrong way between heart chambers. There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil. You have a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. You had coil embolization of patent ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil. You will need a cardiologic followup, which is a heart doctor checkup, in 6 months and 1 year's time including a clinical evaluation, which is a doctor's physical check, and an echocardiogram, which is a heart ultrasound.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You are 5-1/2 years old and recently came in with a cardiac murmur, which is an extra sound in the heartbeat, diagnosed because of a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth.",
+            "label": "supported",
+            "evidence": "The patient is a 5-1/2-year-old, who recently presented with a cardiac murmur diagnosed due to a patent ductus arteriosus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An echocardiogram, which is a heart ultrasound, from 09/13/2007 showed a 3.8-mm patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth, with a restrictive left-to-right shunt, which is blood flowing the wrong way between heart chambers.",
+            "label": "supported",
+            "evidence": "An echocardiogram from 09/13/2007 demonstrated a 3.8-mm patent ductus arteriosus with restrictive left-to-right shunt.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have mild left atrial chamber enlargement, which is a slightly larger upper left heart chamber, with an LA/AO ratio of 1.821.",
+            "label": "supported",
+            "evidence": "There is mild left atrial chamber enlargement with an LA/AO ratio of 1.821.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An electrocardiogram, which is a heart tracing test, showed normal sinus rhythm, which is a normal heartbeat pattern, with possible left atrial enlargement, which is a possible larger upper left heart chamber, and left ventricular hypertrophy, which is a thicker lower left heart muscle.",
+            "label": "supported",
+            "evidence": "An electrocardiogram demonstrated normal sinus rhythm with possible left atrial enlargement and left ventricular hypertrophy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a cardiac catheterization, which is a heart tube test, for device closure of a ductus arteriosus, which is putting in a device to close an open blood vessel near the heart.",
+            "label": "supported",
+            "evidence": "The patient underwent cardiac catheterization for device closure of a ductus arteriosus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The atrial septum, which is the wall between the upper heart chambers, was not probe patent, which means it did not have an open flap.",
+            "label": "supported",
+            "evidence": "The atrial septum was not probe patent.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were no complications, meaning no unexpected problems happened.",
+            "label": "supported",
+            "evidence": "There were no complications.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Following coil embolization of the ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil, there is no change in mixed venous saturation, which is the amount of oxygen in your mixed blood.",
+            "label": "supported",
+            "evidence": "Following coil embolization of the ductus arteriosus, there is no change in mixed venous saturation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no evidence of a residual left-to-right shunt, which means no sign of blood still flowing the wrong way between heart chambers.",
+            "label": "supported",
+            "evidence": "No evidence of residual left-to-right shunt.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil.",
+            "label": "supported",
+            "evidence": "There is a trace residual shunt through the center of coil mass.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth.",
+            "label": "supported",
+            "evidence": "Patent ductus arteriosus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had coil embolization of patent ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil.",
+            "label": "supported",
+            "evidence": "Coil embolization of patent ductus arteriosus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will need a cardiologic followup, which is a heart doctor checkup, in 6 months and 1 year's time including a clinical evaluation, which is a doctor's physical check, and an echocardiogram, which is a heart ultrasound.",
+            "label": "supported",
+            "evidence": "The patient will require a cardiologic followup in 6 months and 1 year's time including clinical evaluation and echocardiogram.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 13,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You are 5-1/2 years old. You recently came in with a cardiac murmur, which is an extra sound in the heartbeat. Doctors found this because of a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. \n\nAn echocardiogram, which is a heart ultrasound, from 09/13/2007 showed a 3.8-mm patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. It had a restrictive left-to-right shunt, which is blood flowing the wrong way between heart chambers. You have mild left atrial chamber enlargement, which is a slightly larger upper left heart chamber. You have an LA/AO ratio of 1.821. \n\nAn electrocardiogram, which is a heart tracing test, showed normal sinus rhythm, which is a normal heartbeat pattern. It also showed possible left atrial enlargement, which is a possible larger upper left heart chamber, and left ventricular hypertrophy, which is a thicker lower left heart muscle. \n\nYou had a cardiac catheterization, which is a heart tube test. You had it for device closure of a ductus arteriosus, which is putting in a device to close an open blood vessel near the heart. The atrial septum, which is the wall between the upper heart chambers, was not probe patent, which means it did not have an open flap. There were no complications, meaning no unexpected problems happened. \n\nFollowing coil embolization of the ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil, there is no change in mixed venous saturation, which is the amount of oxygen in your mixed blood. There is no evidence of a residual left-to-right shunt, which means no sign of blood still flowing the wrong way between heart chambers. There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil. \n\nYou have a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. You had coil embolization of patent ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil. \n\nYou will need a cardiologic followup, which is a heart doctor checkup, in 6 months and 1 year's time. This will include a clinical evaluation, which is a doctor's physical check, and an echocardiogram, which is a heart ultrasound.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You are 5-1/2 years old.",
+            "label": "supported",
+            "evidence": "The patient is a 5-1/2-year-old",
+            "severity": "minor"
+          },
+          {
+            "claim": "You recently came in with a cardiac murmur",
+            "label": "supported",
+            "evidence": "who recently presented with a cardiac murmur",
+            "severity": "minor"
+          },
+          {
+            "claim": "Doctors found this because of a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth.",
+            "label": "supported",
+            "evidence": "diagnosed due to a patent ductus arteriosus",
+            "severity": "minor"
+          },
+          {
+            "claim": "An echocardiogram... from 09/13/2007 showed a 3.8-mm patent ductus arteriosus",
+            "label": "supported",
+            "evidence": "An echocardiogram from 09/13/2007 demonstrated a 3.8-mm patent ductus arteriosus",
+            "severity": "minor"
+          },
+          {
+            "claim": "It had a restrictive left-to-right shunt",
+            "label": "supported",
+            "evidence": "with restrictive left-to-right shunt",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have mild left atrial chamber enlargement",
+            "label": "supported",
+            "evidence": "There is mild left atrial chamber enlargement",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have an LA/AO ratio of 1.821.",
+            "label": "supported",
+            "evidence": "with an LA/AO ratio of 1.821",
+            "severity": "minor"
+          },
+          {
+            "claim": "An electrocardiogram... showed normal sinus rhythm",
+            "label": "supported",
+            "evidence": "An electrocardiogram demonstrated normal sinus rhythm",
+            "severity": "minor"
+          },
+          {
+            "claim": "It also showed possible left atrial enlargement... and left ventricular hypertrophy",
+            "label": "supported",
+            "evidence": "with possible left atrial enlargement and left ventricular hypertrophy",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a cardiac catheterization... for device closure of a ductus arteriosus",
+            "label": "supported",
+            "evidence": "The patient underwent cardiac catheterization for device closure of a ductus arteriosus",
+            "severity": "minor"
+          },
+          {
+            "claim": "The atrial septum... was not probe patent",
+            "label": "supported",
+            "evidence": "The atrial septum was not probe patent",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were no complications, meaning no unexpected problems happened.",
+            "label": "supported",
+            "evidence": "There were no complications.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Following coil embolization of the ductus arteriosus... there is no change in mixed venous saturation",
+            "label": "supported",
+            "evidence": "Following coil embolization of the ductus arteriosus, there is no change in mixed venous saturation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no evidence of a residual left-to-right shunt",
+            "label": "distorted",
+            "evidence": "There is a trace residual shunt through the center of coil mass.",
+            "severity": "major"
+          },
+          {
+            "claim": "There is a trace residual shunt through the center of coil mass",
+            "label": "supported",
+            "evidence": "There is a trace residual shunt through the center of coil mass.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a patent ductus arteriosus",
+            "label": "supported",
+            "evidence": "Patent ductus arteriosus",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had coil embolization of patent ductus arteriosus",
+            "label": "supported",
+            "evidence": "Coil embolization of patent ductus arteriosus",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will need a cardiologic followup... in 6 months and 1 year's time",
+            "label": "supported",
+            "evidence": "The patient will require a cardiologic followup in 6 months and 1 year's time",
+            "severity": "minor"
+          },
+          {
+            "claim": "This will include a clinical evaluation... and an echocardiogram",
+            "label": "supported",
+            "evidence": "including clinical evaluation and echocardiogram",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 9,
+            "fact": "No evidence of residual left-to-right shunt.",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 0.9473684210526315,
+        "omission_count": 1,
+        "total_facts": 13,
+        "addition_count": 0,
+        "hallucination": true,
+        "needs_revision": true,
+        "false_coverage": [
+          9
+        ]
+      }
+    },
+    "refiner_1": {
+      "text": "You are 5-1/2 years old. You recently came in with a cardiac murmur, which is an extra sound in the heartbeat. Doctors found this because of a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth.\n\nAn echocardiogram, which is a heart ultrasound, from 09/13/2007 showed a 3.8-mm patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. It had a restrictive left-to-right shunt, which is blood flowing the wrong way between heart chambers. You have mild left atrial chamber enlargement, which is a slightly larger upper left heart chamber. You have an LA/AO ratio of 1.821.\n\nAn electrocardiogram, which is a heart tracing test, showed normal sinus rhythm, which is a normal heartbeat pattern. It also showed possible left atrial enlargement, which is a possible larger upper left heart chamber, and left ventricular hypertrophy, which is a thicker lower left heart muscle.\n\nYou had a cardiac catheterization, which is a heart tube test. You had it for device closure of a ductus arteriosus, which is putting in a device to close an open blood vessel near the heart. The atrial septum, which is the wall between the upper heart chambers, was not probe patent, which means it did not have an open flap. There were no complications, meaning no unexpected problems happened.\n\nFollowing coil embolization of the ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil, there is no change in mixed venous saturation, which is the amount of oxygen in your mixed blood. There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil. There is no evidence of residual left-to-right shunt. There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil.\n\nYou have a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. You had coil embolization of patent ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil.\n\nYou will need a cardiologic followup, which is a heart doctor checkup, in 6 months and 1 year's time. This will include a clinical evaluation, which is a doctor's physical check, and an echocardiogram, which is a heart ultrasound.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You are 5-1/2 years old.",
+            "label": "supported",
+            "evidence": "The patient is a 5-1/2-year-old",
+            "severity": "minor"
+          },
+          {
+            "claim": "You recently came in with a cardiac murmur, which is an extra sound in the heartbeat.",
+            "label": "supported",
+            "evidence": "recently presented with a cardiac murmur",
+            "severity": "minor"
+          },
+          {
+            "claim": "Doctors found this because of a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth.",
+            "label": "supported",
+            "evidence": "diagnosed due to a patent ductus arteriosus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An echocardiogram, which is a heart ultrasound, from 09/13/2007 showed a 3.8-mm patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth.",
+            "label": "supported",
+            "evidence": "An echocardiogram from 09/13/2007 demonstrated a 3.8-mm patent ductus arteriosus",
+            "severity": "minor"
+          },
+          {
+            "claim": "It had a restrictive left-to-right shunt, which is blood flowing the wrong way between heart chambers.",
+            "label": "supported",
+            "evidence": "with restrictive left-to-right shunt.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have mild left atrial chamber enlargement, which is a slightly larger upper left heart chamber.",
+            "label": "supported",
+            "evidence": "There is mild left atrial chamber enlargement",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have an LA/AO ratio of 1.821.",
+            "label": "supported",
+            "evidence": "with an LA/AO ratio of 1.821.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An electrocardiogram, which is a heart tracing test, showed normal sinus rhythm, which is a normal heartbeat pattern.",
+            "label": "supported",
+            "evidence": "An electrocardiogram demonstrated normal sinus rhythm",
+            "severity": "minor"
+          },
+          {
+            "claim": "It also showed possible left atrial enlargement, which is a possible larger upper left heart chamber, and left ventricular hypertrophy, which is a thicker lower left heart muscle.",
+            "label": "supported",
+            "evidence": "with possible left atrial enlargement and left ventricular hypertrophy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a cardiac catheterization, which is a heart tube test.",
+            "label": "supported",
+            "evidence": "The patient underwent cardiac catheterization",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had it for device closure of a ductus arteriosus, which is putting in a device to close an open blood vessel near the heart.",
+            "label": "supported",
+            "evidence": "for device closure of a ductus arteriosus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The atrial septum, which is the wall between the upper heart chambers, was not probe patent, which means it did not have an open flap.",
+            "label": "supported",
+            "evidence": "The atrial septum was not probe patent.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were no complications, meaning no unexpected problems happened.",
+            "label": "supported",
+            "evidence": "There were no complications.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Following coil embolization of the ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil, there is no change in mixed venous saturation, which is the amount of oxygen in your mixed blood.",
+            "label": "supported",
+            "evidence": "Following coil embolization of the ductus arteriosus, there is no change in mixed venous saturation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil.",
+            "label": "supported",
+            "evidence": "There is a trace residual shunt through the center of coil mass",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is no evidence of residual left-to-right shunt.",
+            "label": "distorted",
+            "evidence": "There is a trace residual shunt through the center of coil mass.",
+            "severity": "major"
+          },
+          {
+            "claim": "There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil.",
+            "label": "supported",
+            "evidence": "There is a trace residual shunt through the center of coil mass",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth.",
+            "label": "supported",
+            "evidence": "INITIAL DIAGNOSES:, Patent ductus arteriosus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had coil embolization of patent ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil.",
+            "label": "supported",
+            "evidence": "SURGERIES (INTERVENTIONS): ,Coil embolization of patent ductus arteriosus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will need a cardiologic followup, which is a heart doctor checkup, in 6 months and 1 year's time.",
+            "label": "supported",
+            "evidence": "The patient will require a cardiologic followup in 6 months and 1 year's time",
+            "severity": "minor"
+          },
+          {
+            "claim": "This will include a clinical evaluation, which is a doctor's physical check, and an echocardiogram, which is a heart ultrasound.",
+            "label": "supported",
+            "evidence": "including clinical evaluation and echocardiogram.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9523809523809523,
+        "omission_count": 0,
+        "total_facts": 13,
+        "addition_count": 0,
+        "hallucination": true,
+        "needs_revision": true,
+        "false_coverage": []
+      }
+    },
+    "refiner_2": {
+      "text": "You are 5-1/2 years old. You recently came in with a cardiac murmur, which is an extra sound in the heartbeat. Doctors found this because of a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth.\n\nAn echocardiogram, which is a heart ultrasound, from 09/13/2007 showed a 3.8-mm patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. It had a restrictive left-to-right shunt, which is blood flowing the wrong way between heart chambers. You have mild left atrial chamber enlargement, which is a slightly larger upper left heart chamber. You have an LA/AO ratio of 1.821.\n\nAn electrocardiogram, which is a heart tracing test, showed normal sinus rhythm, which is a normal heartbeat pattern. It also showed possible left atrial enlargement, which is a possible larger upper left heart chamber, and left ventricular hypertrophy, which is a thicker lower left heart muscle.\n\nYou had a cardiac catheterization, which is a heart tube test. You had it for device closure of a ductus arteriosus, which is putting in a device to close an open blood vessel near the heart. The atrial septum, which is the wall between the upper heart chambers, was not probe patent, which means it did not have an open flap. There were no complications, meaning no unexpected problems happened.\n\nFollowing coil embolization of the ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil, there is no change in mixed venous saturation, which is the amount of oxygen in your mixed blood. There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil. There is a trace residual shunt through the center of coil mass. There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil.\n\nYou have a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. You had coil embolization of patent ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil.\n\nYou will need a cardiologic followup, which is a heart doctor checkup, in 6 months and 1 year's time. This will include a clinical evaluation, which is a doctor's physical check, and an echocardiogram, which is a heart ultrasound.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You are 5-1/2 years old.",
+            "label": "supported",
+            "evidence": "The patient is a 5-1/2-year-old",
+            "severity": "minor"
+          },
+          {
+            "claim": "You recently came in with a cardiac murmur, which is an extra sound in the heartbeat.",
+            "label": "supported",
+            "evidence": "The patient is a 5-1/2-year-old, who recently presented with a cardiac murmur",
+            "severity": "minor"
+          },
+          {
+            "claim": "Doctors found this because of a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth.",
+            "label": "supported",
+            "evidence": "diagnosed due to a patent ductus arteriosus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An echocardiogram, which is a heart ultrasound, from 09/13/2007 showed a 3.8-mm patent ductus arteriosus",
+            "label": "supported",
+            "evidence": "An echocardiogram from 09/13/2007 demonstrated a 3.8-mm patent ductus arteriosus",
+            "severity": "minor"
+          },
+          {
+            "claim": "It had a restrictive left-to-right shunt, which is blood flowing the wrong way between heart chambers.",
+            "label": "supported",
+            "evidence": "with restrictive left-to-right shunt.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have mild left atrial chamber enlargement, which is a slightly larger upper left heart chamber.",
+            "label": "supported",
+            "evidence": "There is mild left atrial chamber enlargement",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have an LA/AO ratio of 1.821.",
+            "label": "supported",
+            "evidence": "with an LA/AO ratio of 1.821.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An electrocardiogram, which is a heart tracing test, showed normal sinus rhythm, which is a normal heartbeat pattern.",
+            "label": "supported",
+            "evidence": "An electrocardiogram demonstrated normal sinus rhythm",
+            "severity": "minor"
+          },
+          {
+            "claim": "It also showed possible left atrial enlargement, which is a possible larger upper left heart chamber, and left ventricular hypertrophy, which is a thicker lower left heart muscle.",
+            "label": "supported",
+            "evidence": "with possible left atrial enlargement and left ventricular hypertrophy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a cardiac catheterization, which is a heart tube test.",
+            "label": "supported",
+            "evidence": "The patient underwent cardiac catheterization",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had it for device closure of a ductus arteriosus, which is putting in a device to close an open blood vessel near the heart.",
+            "label": "supported",
+            "evidence": "for device closure of a ductus arteriosus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The atrial septum, which is the wall between the upper heart chambers, was not probe patent, which means it did not have an open flap.",
+            "label": "supported",
+            "evidence": "The atrial septum was not probe patent.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were no complications, meaning no unexpected problems happened.",
+            "label": "supported",
+            "evidence": "There were no complications.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Following coil embolization of the ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil, there is no change in mixed venous saturation, which is the amount of oxygen in your mixed blood.",
+            "label": "supported",
+            "evidence": "Following coil embolization of the ductus arteriosus, there is no change in mixed venous saturation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil.",
+            "label": "supported",
+            "evidence": "There is a trace residual shunt through the center of coil mass",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a trace residual shunt through the center of coil mass.",
+            "label": "supported",
+            "evidence": "There is a trace residual shunt through the center of coil mass",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil.",
+            "label": "supported",
+            "evidence": "There is a trace residual shunt through the center of coil mass",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a patent ductus arteriosus",
+            "label": "supported",
+            "evidence": "Patent ductus arteriosus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had coil embolization of patent ductus arteriosus",
+            "label": "supported",
+            "evidence": "Coil embolization of patent ductus arteriosus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You will need a cardiologic followup, which is a heart doctor checkup, in 6 months and 1 year's time.",
+            "label": "supported",
+            "evidence": "The patient will require a cardiologic followup in 6 months and 1 year's time",
+            "severity": "minor"
+          },
+          {
+            "claim": "This will include a clinical evaluation, which is a doctor's physical check, and an echocardiogram, which is a heart ultrasound.",
+            "label": "supported",
+            "evidence": "including clinical evaluation and echocardiogram.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 9,
+            "fact": "No evidence of residual left-to-right shunt.",
+            "severity": "major"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 1,
+        "total_facts": 13,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": true,
+        "false_coverage": [
+          9
+        ]
+      }
+    },
+    "baseline": {
+      "text": "BACKGROUND: The patient is a 5-and-a-half-year-old child who was found to have a heart murmur caused by a condition called a patent ductus arteriosus (an open blood vessel near the heart that should normally close after birth). An ultrasound of the heart (echocardiogram) on September 13, 2007, showed this open vessel was 3.8 millimeters wide with a restricted blood flow from left to right. It also showed mild enlargement of the left upper heart chamber (left atrium). An electrical heart tracing (electrocardiogram) showed a normal heart rhythm, with possible enlargement of the left atrium and thickening of the main pumping muscle (left ventricle). The patient had a heart catheterization procedure to place a small closure device in the open vessel.\n\nPROCEDURE: After receiving medicine to sleep (sedation) and a local numbing medication (Xylocaine), the patient was cleaned and covered for surgery. The heart catheterization was done as detailed in the medical notes. Thin tubes were placed into blood vessels through the skin, and the patient was given a blood-thinning medicine called heparin. Throughout the procedure, the medical team continuously monitored the heart's electrical activity, oxygen levels in the blood, and blood pressure.\n\nA small tube (5-French sheath and wedge catheter) was inserted into a vein in the right upper leg (femoral vein) and moved through the right side of the heart into the branch arteries of the lungs. Testing showed the wall between the upper heart chambers (atrial septum) was not open.\n\nAnother small tube (4-French sheath and marker pigtail catheter) was inserted into an artery in the right upper leg (femoral artery) and moved backward up to the main lower body artery (descending aorta), the main upper body artery (ascending aorta), and the left lower heart chamber (left ventricle). An X-ray movie of the aorta (descending aortogram) showed a small, type A patent ductus arteriosus with a small left-to-right blood leak (shunt). The narrowest part was about 1.6 millimeters wide, the wider end (ampulla) was 5.8 millimeters wide, and the length was 6.2 millimeters. \n\nThe wedge catheter was able to pass from the main lung artery, through the open vessel, and into the descending aorta. This catheter was exchanged over a wire for a delivery catheter, which was used to place a \"nit-occlude 6/5 flex coil\" (a tiny metal coil used to plug the opening) into the descending aorta. The delivery system was then pulled back into the widened area of the ductus, and one loop of the coil was placed in the main lung artery. \n\nOnce X-ray imaging (fluoroscopy) confirmed the device was stable and in the right place, it was released from the delivery tube. Blood pressure measurements and an X-ray movie of the aorta were repeated about 10 minutes after the device was put in. \n\nBlood flows were calculated using the Fick technique, which uses an assumed normal oxygen consumption combined with blood oxygen and hemoglobin measurements. X-ray movies with contrast dye showed two normal-looking kidneys and their collecting systems. The tubes were then removed, and direct pressure was applied to stop any bleeding. The patient was sent to the recovery room in satisfactory condition with no complications.\n\nDISCUSSION: Oxygen consumption was assumed to be normal. The mixed oxygen levels in the veins were normal, with a slight increase in the branch lung arteries because of the left-to-right blood leak through the open vessel. Blood oxygen levels on the left side of the heart were fully saturated. The pressures on both the right and left sides of the heart were normal. The calculated blood flow to the body was normal, and blood flow to the lungs was slightly increased, with a lung-to-body flow ratio (QP:QS) of 1:1. Blood vessel resistances were normal. An X-ray movie with contrast dye in the descending aorta showed a small, cone-shaped ductus arteriosus with a small left-to-right blood leak. The branch lung arteries looked normal, and the left aortic arch was normal.\n\nAfter placing the coil to block the ductus arteriosus, there was no change in the mixed venous oxygen levels. There was no sign of a large remaining left-to-right blood leak. Pressures on the right side of the heart did not change, but pressures on the left side showed a slight increase. The calculated blood flow to the body stayed the same, and lung blood flow remained similar, with a 1:1 ratio. A final X-ray movie with dye in the aorta showed that most of the metal coil mass was inside the widened part of the ductus, with a very small amount sticking out into the descending aorta and another part in the main lung artery. There was a tiny remaining trace leak through the center of the coil mass.\n\nINITIAL DIAGNOSES: Patent ductus arteriosus (an open blood vessel near the heart).\n\nSURGERIES (INTERVENTIONS): Placement of a metal coil (coil embolization) to close the patent ductus arteriosus.\n\nMANAGEMENT: This case will be discussed at a combined Cardiology and Cardiothoracic Surgery conference. The patient needs follow-up visits with a heart specialist (cardiologist) in 6 months and 1 year, which will include a physical checkup and an echocardiogram (heart ultrasound). Further patient care will be directed by Dr. X.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "The patient is a 5-and-a-half-year-old child who was found to have a heart murmur caused by a condition called a patent ductus arteriosus (an open blood vessel near the heart that should normally close after birth).",
+            "label": "supported",
+            "evidence": "The patient is a 5-1/2-year-old, who recently presented with a cardiac murmur diagnosed due to a patent ductus arteriosus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An ultrasound of the heart (echocardiogram) on September 13, 2007, showed this open vessel was 3.8 millimeters wide with a restricted blood flow from left to right.",
+            "label": "supported",
+            "evidence": "An echocardiogram from 09/13/2007 demonstrated a 3.8-mm patent ductus arteriosus with restrictive left-to-right shunt.",
+            "severity": "minor"
+          },
+          {
+            "claim": "It also showed mild enlargement of the left upper heart chamber (left atrium).",
+            "label": "supported",
+            "evidence": "There is mild left atrial chamber enlargement",
+            "severity": "minor"
+          },
+          {
+            "claim": "An electrical heart tracing (electrocardiogram) showed a normal heart rhythm, with possible enlargement of the left atrium and thickening of the main pumping muscle (left ventricle).",
+            "label": "supported",
+            "evidence": "An electrocardiogram demonstrated normal sinus rhythm with possible left atrial enlargement and left ventricular hypertrophy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient had a heart catheterization procedure to place a small closure device in the open vessel.",
+            "label": "supported",
+            "evidence": "The patient underwent cardiac catheterization for device closure of a ductus arteriosus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "After receiving medicine to sleep (sedation) and a local numbing medication (Xylocaine), the patient was cleaned and covered for surgery.",
+            "label": "supported",
+            "evidence": "After sedation and local Xylocaine anesthesia, the patient was prepped and draped.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The heart catheterization was done as detailed in the medical notes.",
+            "label": "supported",
+            "evidence": "Cardiac catheterization was performed as outlined in the attached continuation sheets.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Thin tubes were placed into blood vessels through the skin, and the patient was given a blood-thinning medicine called heparin.",
+            "label": "supported",
+            "evidence": "Vascular entry was by percutaneous technique, and the patient was heparinized.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Throughout the procedure, the medical team continuously monitored the heart's electrical activity, oxygen levels in the blood, and blood pressure.",
+            "label": "supported",
+            "evidence": "Monitoring during the procedure included continuous surface ECG, continuous pulse oximetry, and cycled cuff blood pressures, in addition to intravascular pressures.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A small tube (5-French sheath and wedge catheter) was inserted into a vein in the right upper leg (femoral vein) and moved through the right side of the heart into the branch arteries of the lungs.",
+            "label": "supported",
+            "evidence": "Using a 5-French sheath, a 5-French wedge catheter was inserted into the right femoral vein and advanced through the right heart structures up to the branch pulmonary arteries.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Testing showed the wall between the upper heart chambers (atrial septum) was not open.",
+            "label": "supported",
+            "evidence": "The atrial septum was not probe patent.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Another small tube (4-French sheath and marker pigtail catheter) was inserted into an artery in the right upper leg (femoral artery) and moved backward up to the main lower body artery (descending aorta), the main upper body artery (ascending aorta), and the left lower heart chamber (left ventricle).",
+            "label": "supported",
+            "evidence": "Using a 4-French sheath, a 4-French marker pigtail catheter was inserted into the right femoral artery advanced retrograde to the descending aorta, ascending aorta, and left ventricle.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An X-ray movie of the aorta (descending aortogram) showed a small, type A patent ductus arteriosus with a small left-to-right blood leak (shunt).",
+            "label": "supported",
+            "evidence": "A descending aortogram demonstrated a small, type A patent ductus arteriosus with a small left-to-right angiographic shunt.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The narrowest part was about 1.6 millimeters wide, the wider end (ampulla) was 5.8 millimeters wide, and the length was 6.2 millimeters.",
+            "label": "supported",
+            "evidence": "Minimal diameter was approximately 1.6 mm with ampulla diameter of 5.8 mm and length of 6.2 mm.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The wedge catheter was able to pass from the main lung artery, through the open vessel, and into the descending aorta.",
+            "label": "supported",
+            "evidence": "The wedge catheter could be directed from the main pulmonary artery across the ductus arteriosus to the descending aorta.",
+            "severity": "minor"
+          },
+          {
+            "claim": "This catheter was exchanged over a wire for a delivery catheter, which was used to place a \"nit-occlude 6/5 flex coil\" (a tiny metal coil used to plug the opening) into the descending aorta.",
+            "label": "supported",
+            "evidence": "This catheter exchanged over wire for a 5-French nit-occlude delivery catheter through which a nit-occlude 6/5 flex coil that was advanced and allowed to reconfigure the descending aorta.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The delivery system was then pulled back into the widened area of the ductus, and one loop of the coil was placed in the main lung artery.",
+            "label": "supported",
+            "evidence": "Entire system was then brought into the ductal ampulla or one loop of coil was delivered in the main pulmonary artery.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Once X-ray imaging (fluoroscopy) confirmed the device was stable and in the right place, it was released from the delivery tube.",
+            "label": "supported",
+            "evidence": "Once the stable device configuration was confirmed by fluoroscopy, device was released from the delivery catheter.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Blood pressure measurements and an X-ray movie of the aorta were repeated about 10 minutes after the device was put in.",
+            "label": "supported",
+            "evidence": "Hemodynamic measurements and angiogram in the descending aorta were then repeated approximately 10 minutes following device implantation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Blood flows were calculated using the Fick technique, which uses an assumed normal oxygen consumption combined with blood oxygen and hemoglobin measurements.",
+            "label": "supported",
+            "evidence": "Flows were calculated by the Fick technique using a measured assumed oxygen consumption and contents derived from Radiometer Hemoximeter saturations and hemoglobin capacity.",
+            "severity": "minor"
+          },
+          {
+            "claim": "X-ray movies with contrast dye showed two normal-looking kidneys and their collecting systems.",
+            "label": "supported",
+            "evidence": "After angiography, two normal-appearing renal collecting systems were visualized.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The tubes were then removed, and direct pressure was applied to stop any bleeding.",
+            "label": "supported",
+            "evidence": "The catheters and sheaths were removed and topical pressure applied for hemostasis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient was sent to the recovery room in satisfactory condition with no complications.",
+            "label": "supported",
+            "evidence": "The patient was returned to the recovery room in satisfactory condition. There were no complications.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Oxygen consumption was assumed to be normal.",
+            "label": "supported",
+            "evidence": "Oxygen consumption was assumed to be normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The mixed oxygen levels in the veins were normal, with a slight increase in the branch lung arteries because of the left-to-right blood leak through the open vessel.",
+            "label": "supported",
+            "evidence": "Mixed venous saturation was normal with a slight increased saturation of the branch pulmonary arteries due to left-to-right shunt through the ductus arteriosus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Blood oxygen levels on the left side of the heart were fully saturated.",
+            "label": "supported",
+            "evidence": "The left-sided heart was fully saturated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The pressures on both the right and left sides of the heart were normal.",
+            "label": "supported",
+            "evidence": "The phasic right-sided and left-sided pressures were normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The calculated blood flow to the body was normal, and blood flow to the lungs was slightly increased, with a lung-to-body flow ratio (QP:QS) of 1:1.",
+            "label": "supported",
+            "evidence": "The calculated systemic flow was normal and pulmonary flow was slightly increased with a QP:QS ratio of 1:1.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Blood vessel resistances were normal.",
+            "label": "supported",
+            "evidence": "Vascular resistances were normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An X-ray movie with contrast dye in the descending aorta showed a small, cone-shaped ductus arteriosus with a small left-to-right blood leak.",
+            "label": "supported",
+            "evidence": "A cineangiogram with contrast injection in the descending aorta showed a small conical shaped ductus arteriosus with a small left-to-right angiographic shunt.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The branch lung arteries looked normal, and the left aortic arch was normal.",
+            "label": "supported",
+            "evidence": "The branch pulmonary arteries appeared normal. There is otherwise a normal left aortic arch.",
+            "severity": "minor"
+          },
+          {
+            "claim": "After placing the coil to block the ductus arteriosus, there was no change in the mixed venous oxygen levels.",
+            "label": "supported",
+            "evidence": "Following coil embolization of the ductus arteriosus, there is no change in mixed venous saturation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no sign of a large remaining left-to-right blood leak.",
+            "label": "distorted",
+            "evidence": "No evidence of residual left-to-right shunt.",
+            "severity": "major"
+          },
+          {
+            "claim": "Pressures on the right side of the heart did not change, but pressures on the left side showed a slight increase.",
+            "label": "supported",
+            "evidence": "There is no change in right-sided pressures. There is a slight increase in the left-sided phasic pressures.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The calculated blood flow to the body stayed the same, and lung blood flow remained similar, with a 1:1 ratio.",
+            "label": "supported",
+            "evidence": "Calculated systemic flow was unchanged from the resting state and pulmonary flow was similar with a QP:QS ratio of 1:1.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A final X-ray movie with dye in the aorta showed that most of the metal coil mass was inside the widened part of the ductus, with a very small amount sticking out into the descending aorta and another part in the main lung artery.",
+            "label": "supported",
+            "evidence": "Final angiogram with injection in the descending aorta showed a majority of coil mass to be within the ductal ampulla with minimal protrusion in the descending aorta as well as the coil in the main pulmonary artery.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a tiny remaining trace leak through the center of the coil mass.",
+            "label": "supported",
+            "evidence": "There is a trace residual shunt through the center of coil mass.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Initial diagnoses: patent ductus arteriosus (an open blood vessel near the heart).",
+            "label": "unsupported",
+            "evidence": "INITIAL DIAGNOSES: Patent ductus arteriosus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Surgeries (interventions): placement of a metal coil (coil embolization) to close the patent ductus arteriosus.",
+            "label": "unsupported",
+            "evidence": "SURGERIES (INTERVENTIONS): Coil embolization of patent ductus arteriosus.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Management: this case will be discussed at a combined Cardiology and Cardiothoracic Surgery conference.",
+            "label": "unsupported",
+            "evidence": "MANAGEMENT: The case to be discussed at Combined Cardiology/Cardiothoracic Surgery case conference.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient needs follow-up visits with a heart specialist (cardiologist) in 6 months and 1 year, which will include a physical checkup and an echocardiogram (heart ultrasound).",
+            "label": "supported",
+            "evidence": "The patient will require a cardiologic followup in 6 months and 1 year's time including clinical evaluation and echocardiogram.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Further patient care will be directed by Dr. X.",
+            "label": "supported",
+            "evidence": "Further patient care be directed by Dr. X.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.9047619047619048,
+        "omission_count": 0,
+        "total_facts": 13,
+        "addition_count": 3,
+        "hallucination": true,
+        "needs_revision": true,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "ConnectError: [Errno 8] nodename nor servname provided, or not known | cause: ConnectError(gaierror(8, 'nodename nor servname provided, or not known'))",
+  "atoms": [
+    {
+      "text": "The patient is a 5-1/2-year-old, who recently presented with a cardiac murmur diagnosed due to a patent ductus arteriosus.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "The patient is a 5-1/2-year-old, who recently presented with a cardiac murmur diagnosed due to a patent ductus arteriosus.",
+      "fact_id": "F001",
+      "char_start": 11,
+      "char_end": 133
+    },
+    {
+      "text": "An echocardiogram from 09/13/2007 demonstrated a 3.8-mm patent ductus arteriosus with restrictive left-to-right shunt.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "An echocardiogram from 09/13/2007 demonstrated a 3.8-mm patent ductus arteriosus with restrictive left-to-right shunt.",
+      "fact_id": "F002",
+      "char_start": 134,
+      "char_end": 252
+    },
+    {
+      "text": "There is mild left atrial chamber enlargement with an LA/AO ratio of 1.821.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "There is mild left atrial chamber enlargement with an LA/AO ratio of 1.821.",
+      "fact_id": "F003",
+      "char_start": 253,
+      "char_end": 328
+    },
+    {
+      "text": "An electrocardiogram demonstrated normal sinus rhythm with possible left atrial enlargement and left ventricular hypertrophy.",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "An electrocardiogram demonstrated normal sinus rhythm with possible left atrial enlargement and left ventricular hypertrophy.",
+      "fact_id": "F004",
+      "char_start": 329,
+      "char_end": 454
+    },
+    {
+      "text": "The patient underwent cardiac catheterization for device closure of a ductus arteriosus.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The patient underwent cardiac catheterization for device closure of a ductus arteriosus.",
+      "fact_id": "F005",
+      "char_start": 455,
+      "char_end": 543
+    },
+    {
+      "text": "The atrial septum was not probe patent.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "The atrial septum was not probe patent.",
+      "fact_id": "F006",
+      "char_start": 1147,
+      "char_end": 1186
+    },
+    {
+      "text": "There were no complications.",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "There were no complications.",
+      "fact_id": "F007",
+      "char_start": 2756,
+      "char_end": 2784
+    },
+    {
+      "text": "Following coil embolization of the ductus arteriosus, there is no change in mixed venous saturation.",
+      "type": "lab_value",
+      "assertion": "absent",
+      "source_quote": "Following coil embolization of the ductus arteriosus, there is no change in mixed venous saturation.",
+      "fact_id": "F008",
+      "char_start": 3503,
+      "char_end": 3603
+    },
+    {
+      "text": "No evidence of residual left-to-right shunt.",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "No evidence of residual left-to-right shunt.",
+      "fact_id": "F009",
+      "char_start": 3604,
+      "char_end": 3648
+    },
+    {
+      "text": "There is a trace residual shunt through the center of coil mass.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "There is a trace residual shunt through the center of coil mass.",
+      "fact_id": "F010",
+      "char_start": 4093,
+      "char_end": 4157
+    },
+    {
+      "text": "Patent ductus arteriosus.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Patent ductus arteriosus.",
+      "fact_id": "F011",
+      "char_start": 4178,
+      "char_end": 4203
+    },
+    {
+      "text": "Coil embolization of patent ductus arteriosus.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Coil embolization of patent ductus arteriosus.",
+      "fact_id": "F012",
+      "char_start": 4232,
+      "char_end": 4278
+    },
+    {
+      "text": "The patient will require a cardiologic followup in 6 months and 1 year's time including clinical evaluation and echocardiogram.",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "The patient will require a cardiologic followup in 6 months and 1 year's time including clinical evaluation and echocardiogram.",
+      "fact_id": "F013",
+      "char_start": 4380,
+      "char_end": 4507
+    }
+  ],
+  "draft": {
+    "simplified_text": "You are 5-1/2 years old and recently came in with a cardiac murmur, which is an extra sound in the heartbeat, diagnosed because of a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. An echocardiogram, which is a heart ultrasound, from 09/13/2007 showed a 3.8-mm patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth, with a restrictive left-to-right shunt, which is blood flowing the wrong way between heart chambers. You have mild left atrial chamber enlargement, which is a slightly larger upper left heart chamber, with an LA/AO ratio of 1.821. An electrocardiogram, which is a heart tracing test, showed normal sinus rhythm, which is a normal heartbeat pattern, with possible left atrial enlargement, which is a possible larger upper left heart chamber, and left ventricular hypertrophy, which is a thicker lower left heart muscle. You had a cardiac catheterization, which is a heart tube test, for device closure of a ductus arteriosus, which is putting in a device to close an open blood vessel near the heart. The atrial septum, which is the wall between the upper heart chambers, was not probe patent, which means it did not have an open flap. There were no complications, meaning no unexpected problems happened. Following coil embolization of the ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil, there is no change in mixed venous saturation, which is the amount of oxygen in your mixed blood. There is no evidence of a residual left-to-right shunt, which means no sign of blood still flowing the wrong way between heart chambers. There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil. You have a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. You had coil embolization of patent ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil. You will need a cardiologic followup, which is a heart doctor checkup, in 6 months and 1 year's time including a clinical evaluation, which is a doctor's physical check, and an echocardiogram, which is a heart ultrasound.",
+    "source_metadata": [],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F013"
+    ],
+    "review_warnings": [
+      "F001: 'cardiac murmur' had no reference block and was paraphrased.",
+      "F001: 'patent ductus arteriosus' had no reference block and was paraphrased.",
+      "F002: 'echocardiogram' had no reference block and was paraphrased.",
+      "F002: 'patent ductus arteriosus' had no reference block and was paraphrased.",
+      "F002: 'restrictive left-to-right shunt' had no reference block and was paraphrased.",
+      "F003: 'left atrial chamber enlargement' had no reference block and was paraphrased.",
+      "F004: 'electrocardiogram' had no reference block and was paraphrased.",
+      "F004: 'normal sinus rhythm' had no reference block and was paraphrased.",
+      "F004: 'left atrial enlargement' had no reference block and was paraphrased.",
+      "F004: 'left ventricular hypertrophy' had no reference block and was paraphrased.",
+      "F005: 'cardiac catheterization' had no reference block and was paraphrased.",
+      "F005: 'device closure of a ductus arteriosus' had no reference block and was paraphrased.",
+      "F006: 'atrial septum' had no reference block and was paraphrased.",
+      "F006: 'probe patent' had no reference block and was paraphrased.",
+      "F007: 'complications' had no reference block and was paraphrased.",
+      "F008: 'coil embolization of the ductus arteriosus' had no reference block and was paraphrased.",
+      "F008: 'mixed venous saturation' had no reference block and was paraphrased.",
+      "F009: 'residual left-to-right shunt' had no reference block and was paraphrased.",
+      "F010: 'trace residual shunt through the center of coil mass' had no reference block and was paraphrased.",
+      "F011: 'patent ductus arteriosus' had no reference block and was paraphrased.",
+      "F012: 'coil embolization of patent ductus arteriosus' had no reference block and was paraphrased.",
+      "F013: 'cardiologic followup' had no reference block and was paraphrased.",
+      "F013: 'clinical evaluation' had no reference block and was paraphrased.",
+      "F013: 'echocardiogram' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You are 5-1/2 years old. You recently came in with a cardiac murmur, which is an extra sound in the heartbeat. Doctors found this because of a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. \n\nAn echocardiogram, which is a heart ultrasound, from 09/13/2007 showed a 3.8-mm patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. It had a restrictive left-to-right shunt, which is blood flowing the wrong way between heart chambers. You have mild left atrial chamber enlargement, which is a slightly larger upper left heart chamber. You have an LA/AO ratio of 1.821. \n\nAn electrocardiogram, which is a heart tracing test, showed normal sinus rhythm, which is a normal heartbeat pattern. It also showed possible left atrial enlargement, which is a possible larger upper left heart chamber, and left ventricular hypertrophy, which is a thicker lower left heart muscle. \n\nYou had a cardiac catheterization, which is a heart tube test. You had it for device closure of a ductus arteriosus, which is putting in a device to close an open blood vessel near the heart. The atrial septum, which is the wall between the upper heart chambers, was not probe patent, which means it did not have an open flap. There were no complications, meaning no unexpected problems happened. \n\nFollowing coil embolization of the ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil, there is no change in mixed venous saturation, which is the amount of oxygen in your mixed blood. There is no evidence of a residual left-to-right shunt, which means no sign of blood still flowing the wrong way between heart chambers. There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil. \n\nYou have a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. You had coil embolization of patent ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil. \n\nYou will need a cardiologic followup, which is a heart doctor checkup, in 6 months and 1 year's time. This will include a clinical evaluation, which is a doctor's physical check, and an echocardiogram, which is a heart ultrasound.",
+  "refiner": [
+    {
+      "changes": [
+        {
+          "problem_id": "C14",
+          "old_text": "There is no evidence of a residual left-to-right shunt, which means no sign of blood still flowing the wrong way between heart chambers.",
+          "new_text": "There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil."
+        },
+        {
+          "problem_id": "F9",
+          "old_text": "There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil.",
+          "new_text": "There is no evidence of residual left-to-right shunt. There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil."
+        }
+      ],
+      "unresolved": [],
+      "text": "You are 5-1/2 years old. You recently came in with a cardiac murmur, which is an extra sound in the heartbeat. Doctors found this because of a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth.\n\nAn echocardiogram, which is a heart ultrasound, from 09/13/2007 showed a 3.8-mm patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. It had a restrictive left-to-right shunt, which is blood flowing the wrong way between heart chambers. You have mild left atrial chamber enlargement, which is a slightly larger upper left heart chamber. You have an LA/AO ratio of 1.821.\n\nAn electrocardiogram, which is a heart tracing test, showed normal sinus rhythm, which is a normal heartbeat pattern. It also showed possible left atrial enlargement, which is a possible larger upper left heart chamber, and left ventricular hypertrophy, which is a thicker lower left heart muscle.\n\nYou had a cardiac catheterization, which is a heart tube test. You had it for device closure of a ductus arteriosus, which is putting in a device to close an open blood vessel near the heart. The atrial septum, which is the wall between the upper heart chambers, was not probe patent, which means it did not have an open flap. There were no complications, meaning no unexpected problems happened.\n\nFollowing coil embolization of the ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil, there is no change in mixed venous saturation, which is the amount of oxygen in your mixed blood. There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil. There is no evidence of residual left-to-right shunt. There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil.\n\nYou have a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. You had coil embolization of patent ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil.\n\nYou will need a cardiologic followup, which is a heart doctor checkup, in 6 months and 1 year's time. This will include a clinical evaluation, which is a doctor's physical check, and an echocardiogram, which is a heart ultrasound."
+    },
+    {
+      "changes": [
+        {
+          "problem_id": "C16",
+          "old_text": "There is no evidence of residual left-to-right shunt.",
+          "new_text": "There is a trace residual shunt through the center of coil mass."
+        }
+      ],
+      "unresolved": [],
+      "text": "You are 5-1/2 years old. You recently came in with a cardiac murmur, which is an extra sound in the heartbeat. Doctors found this because of a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth.\n\nAn echocardiogram, which is a heart ultrasound, from 09/13/2007 showed a 3.8-mm patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. It had a restrictive left-to-right shunt, which is blood flowing the wrong way between heart chambers. You have mild left atrial chamber enlargement, which is a slightly larger upper left heart chamber. You have an LA/AO ratio of 1.821.\n\nAn electrocardiogram, which is a heart tracing test, showed normal sinus rhythm, which is a normal heartbeat pattern. It also showed possible left atrial enlargement, which is a possible larger upper left heart chamber, and left ventricular hypertrophy, which is a thicker lower left heart muscle.\n\nYou had a cardiac catheterization, which is a heart tube test. You had it for device closure of a ductus arteriosus, which is putting in a device to close an open blood vessel near the heart. The atrial septum, which is the wall between the upper heart chambers, was not probe patent, which means it did not have an open flap. There were no complications, meaning no unexpected problems happened.\n\nFollowing coil embolization of the ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil, there is no change in mixed venous saturation, which is the amount of oxygen in your mixed blood. There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil. There is a trace residual shunt through the center of coil mass. There is a trace residual shunt through the center of coil mass, which means a tiny remaining blood leak through the middle of the blocking coil.\n\nYou have a patent ductus arteriosus, which is an open blood vessel near the heart that should close after birth. You had coil embolization of patent ductus arteriosus, which is blocking an open blood vessel near the heart with a tiny coil.\n\nYou will need a cardiologic followup, which is a heart doctor checkup, in 6 months and 1 year's time. This will include a clinical evaluation, which is a doctor's physical check, and an echocardiogram, which is a heart ultrasound."
+    }
+  ],
+  "done": true
+}

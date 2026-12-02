@@ -1,0 +1,1341 @@
+{
+  "id": "132",
+  "note": "ADMITTING DIAGNOSES:, Solitary left kidney with obstruction, and hypertension, and chronic renal insufficiency.,DISCHARGE DIAGNOSES: , Solitary left kidney with obstruction and hypertension and chronic renal insufficiency, plus a Pseudomonas urinary tract infection.,PROCEDURES: , Cystoscopy under anesthesia, ureteroscopy, an attempted tube placement, stent removal with retrograde pyelography, percutaneous tube placement, and nephrostomy by Radiology.,PERTINENT LABORATORIES: , Creatinine of 1.4. During the hospitalization it was decreased to 0.8 and Pseudomonas urinary tract infection, positive culture sensitive to ceftazidime and ciprofloxacin.,HISTORY OF PRESENT ILLNESS: ,The patient is a 3-1/2-year-old boy with a solitary kidney, had a ureteropelvic junction repair performed by Dr. Y, in the past, unfortunately, it was thought still be obstructed. A stent was placed approximately 6 weeks ago after urethroscopic placement with some difficulty. Plan was to remove the stent. At the time of removal, we were unable to place another tube within the collecting system, and the patient was admitted for percutaneous nephrostomy placement. He has had no recent cold or flu. He has problems with hypertension for which he is on enalapril at home in addition to his Macrodantin prophylaxis.,PAST MEDICAL HISTORY: , The patient has no known allergies. Multiple urinary tract infection, solitary kidney, and previous surgeries as mentioned above.,REVIEW OF SYSTEMS:, A 14-organ system review of systems is negative except for the history of present illness. He also has history of being a 34-week preemie twin.,ALLERGIES: , No known allergies.,FAMILY HISTORY: , Unremarkable without any bleeding or anesthetic problems.,SOCIAL HISTORY: , The patient lives at home with his parents, 2 brothers, and a sister.,IMMUNIZATIONS:, Up-to-date.,MEDICATIONS: , On admission was Macrodantin, hydralazine, and enalapril.,PHYSICAL EXAMINATION:,GENERAL: The patient is an active little boy.,HEENT: The head and neck exam was grossly normal. He had no oral, ocular, or nasal discharge.,LUNGS: Exam was normal without wheezing.,HEART: Without murmur or gallops.,ABDOMEN: Soft, without mass or tenderness with a well-healed flank incision.,GU: Uncircumcised male with bilaterally descended testes.,EXTREMITIES: He has full range of motion in all 4 extremities.,SKIN: Warm, pink, and dry.,NEUROLOGIC: Grossly intact.,BACK: He has normal back. Normal gait.,HOSPITAL COURSE: , The patient was admitted to the hospital after inability to place a ureteral stent via ureteroscopy and cystoscopy. He was made NPO. He had a fever at first time with elevated creatinine. He was also evaluated and treated by Dr. X, for fluid management, hypertensive management, and gave him some hydralazine and Lasix to improve his urine output, in addition to manage his blood pressure. Once the percutaneous tube was placed, we found that his urine culture grew Pseudomonas, so he was kept on Fortaz, and was switched over to ciprofloxacin without difficulty. He, otherwise, did well with continuing decrease his creatinine at the time of discharge to home.,The patient was discharged home in stable condition with ciprofloxacin, enalapril, and recommendation for followup in Urology in 1 to 2 weeks for the surgical correction in 2 to 3 weeks of repeat pyeloplasty or possible ureterocalicostomy. The patient had draining nephrostomy tube without difficulty.,",
+  "checks": {
+    "simplifier": {
+      "text": "You have a solitary left kidney with obstruction. You have hypertension. You have chronic renal insufficiency. You have a Pseudomonas urinary tract infection. You had a cystoscopy under anesthesia. You had a ureteroscopy. You had an attempted tube placement. You had a stent removal with retrograde pyelography. You had a percutaneous tube placement. You had a nephrostomy by Radiology. Your creatinine is 1.4. You have a Pseudomonas urinary tract infection with a positive culture sensitive to ceftazidime and ciprofloxacin. You had a ureteropelvic junction repair performed by Dr. Y in the past. It is thought you might still be obstructed. A stent was placed approximately 6 weeks ago after urethroscopic placement with some difficulty. You have had no recent cold or flu. You have problems with hypertension. You take Macrodantin prophylaxis. You have no known allergies. You have multiple urinary tract infections. You have a solitary kidney. You had previous surgeries as mentioned above. You have a history of being a 34-week preemie twin. You have no known allergies. You were unremarkable without any bleeding or anesthetic problems. You are up-to-date. On admission you were on Macrodantin. You take hydralazine. You take enalapril. You had no oral, ocular, or nasal discharge. Your exam was normal without wheezing. You are without murmur or gallops. Your abdomen is soft, without mass or tenderness with a well-healed flank incision. You had a fever at first time with elevated creatinine. You take hydralazine. You take Lasix. You take Fortaz. You take ciprofloxacin. You take ciprofloxacin. You take enalapril. There is a recommendation for followup in Urology in 1 to 2 weeks. You have a possible surgical correction in 2 to 3 weeks of repeat pyeloplasty or possible ureterocalicostomy. You have a draining nephrostomy tube without difficulty.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have a solitary left kidney with obstruction.",
+            "label": "supported",
+            "evidence": "Solitary left kidney with obstruction",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have hypertension.",
+            "label": "supported",
+            "evidence": "and hypertension",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have chronic renal insufficiency.",
+            "label": "supported",
+            "evidence": "and chronic renal insufficiency.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a Pseudomonas urinary tract infection.",
+            "label": "supported",
+            "evidence": "plus a Pseudomonas urinary tract infection.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a cystoscopy under anesthesia.",
+            "label": "supported",
+            "evidence": "Cystoscopy under anesthesia",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a ureteroscopy.",
+            "label": "supported",
+            "evidence": "ureteroscopy",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had an attempted tube placement.",
+            "label": "supported",
+            "evidence": "an attempted tube placement",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a stent removal with retrograde pyelography.",
+            "label": "supported",
+            "evidence": "stent removal with retrograde pyelography",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a percutaneous tube placement.",
+            "label": "supported",
+            "evidence": "percutaneous tube placement",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a nephrostomy by Radiology.",
+            "label": "supported",
+            "evidence": "nephrostomy by Radiology.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your creatinine is 1.4.",
+            "label": "supported",
+            "evidence": "Creatinine of 1.4.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a Pseudomonas urinary tract infection with a positive culture sensitive to ceftazidime and ciprofloxacin.",
+            "label": "supported",
+            "evidence": "Pseudomonas urinary tract infection, positive culture sensitive to ceftazidime and ciprofloxacin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a ureteropelvic junction repair performed by Dr. Y in the past.",
+            "label": "supported",
+            "evidence": "had a ureteropelvic junction repair performed by Dr. Y, in the past",
+            "severity": "minor"
+          },
+          {
+            "claim": "It is thought you might still be obstructed.",
+            "label": "supported",
+            "evidence": "unfortunately, it was thought still be obstructed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A stent was placed approximately 6 weeks ago after urethroscopic placement with some difficulty.",
+            "label": "supported",
+            "evidence": "A stent was placed approximately 6 weeks ago after urethroscopic placement with some difficulty.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have had no recent cold or flu.",
+            "label": "supported",
+            "evidence": "He has had no recent cold or flu.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have problems with hypertension.",
+            "label": "supported",
+            "evidence": "He has problems with hypertension",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Macrodantin prophylaxis.",
+            "label": "supported",
+            "evidence": "in addition to his Macrodantin prophylaxis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no known allergies.",
+            "label": "supported",
+            "evidence": "The patient has no known allergies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have multiple urinary tract infections.",
+            "label": "supported",
+            "evidence": "Multiple urinary tract infection",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a solitary kidney.",
+            "label": "supported",
+            "evidence": "solitary kidney",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had previous surgeries as mentioned above.",
+            "label": "supported",
+            "evidence": "previous surgeries as mentioned above.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of being a 34-week preemie twin.",
+            "label": "supported",
+            "evidence": "He also has history of being a 34-week preemie twin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no known allergies.",
+            "label": "supported",
+            "evidence": "No known allergies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were unremarkable without any bleeding or anesthetic problems.",
+            "label": "supported",
+            "evidence": "Unremarkable without any bleeding or anesthetic problems.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are up-to-date.",
+            "label": "supported",
+            "evidence": "Up-to-date.",
+            "severity": "minor"
+          },
+          {
+            "claim": "On admission you were on Macrodantin.",
+            "label": "supported",
+            "evidence": "On admission was Macrodantin, hydralazine, and enalapril.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take hydralazine.",
+            "label": "supported",
+            "evidence": "On admission was Macrodantin, hydralazine, and enalapril.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take enalapril.",
+            "label": "supported",
+            "evidence": "On admission was Macrodantin, hydralazine, and enalapril.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no oral, ocular, or nasal discharge.",
+            "label": "supported",
+            "evidence": "He had no oral, ocular, or nasal discharge.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your exam was normal without wheezing.",
+            "label": "supported",
+            "evidence": "Exam was normal without wheezing.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are without murmur or gallops.",
+            "label": "supported",
+            "evidence": "Without murmur or gallops.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your abdomen is soft, without mass or tenderness with a well-healed flank incision.",
+            "label": "supported",
+            "evidence": "ABDOMEN: Soft, without mass or tenderness with a well-healed flank incision.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a fever at first time with elevated creatinine.",
+            "label": "supported",
+            "evidence": "He had a fever at first time with elevated creatinine.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take hydralazine.",
+            "label": "supported",
+            "evidence": "gave him some hydralazine",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Lasix.",
+            "label": "supported",
+            "evidence": "and Lasix to improve his urine output",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Fortaz.",
+            "label": "supported",
+            "evidence": "so he was kept on Fortaz",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take ciprofloxacin.",
+            "label": "supported",
+            "evidence": "and was switched over to ciprofloxacin without difficulty.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take ciprofloxacin.",
+            "label": "supported",
+            "evidence": "discharged home in stable condition with ciprofloxacin",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take enalapril.",
+            "label": "supported",
+            "evidence": "enalapril",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a recommendation for followup in Urology in 1 to 2 weeks.",
+            "label": "supported",
+            "evidence": "recommendation for followup in Urology in 1 to 2 weeks",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a possible surgical correction in 2 to 3 weeks of repeat pyeloplasty or possible ureterocalicostomy.",
+            "label": "supported",
+            "evidence": "for the surgical correction in 2 to 3 weeks of repeat pyeloplasty or possible ureterocalicostomy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a draining nephrostomy tube without difficulty.",
+            "label": "supported",
+            "evidence": "The patient had draining nephrostomy tube without difficulty.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 43,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You have only one left kidney that is blocked. You have high blood pressure and chronic kidney disease. You have a Pseudomonas urine infection. You had a cystoscopy under anesthesia and a ureteroscopy. A tube placement was tried. You had a stent removed with a retrograde pyelogram. You had a percutaneous tube placed. Radiology put in a nephrostomy tube. Your creatinine is 1.4. You have a Pseudomonas urine infection with a positive culture that can be treated with ceftazidime and ciprofloxacin. Dr. Y did a ureteropelvic junction repair on you in the past. Doctors think you might still be blocked. A stent was put in about 6 weeks ago after a difficult urethroscopic placement. You have had no recent cold or flu. You have problems with high blood pressure. You take Macrodantin to prevent infections. You have no known allergies. You have had many urine infections. You have only one kidney. You had the past surgeries listed above. You were born as a twin at 34 weeks. You have no known allergies. You had no bleeding or anesthesia problems. Your shots are up to date. When you came in, you were on Macrodantin. You take hydralazine and enalapril. You had no discharge from your mouth, eyes, or nose. Your exam was normal with no wheezing. Your heart had no murmurs or gallops. Your belly is soft, with no lumps or pain. You have a well-healed flank scar. You had a fever at first with a high creatinine. You take hydralazine, Lasix, Fortaz, ciprofloxacin, ciprofloxacin, and enalapril. Urology wants to see you back in 1 to 2 weeks. You might need surgery in 2 to 3 weeks for a repeat pyeloplasty or a ureterocalicostomy. Your nephrostomy tube drains with no trouble.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have only one left kidney that is blocked.",
+            "label": "supported",
+            "evidence": "Solitary left kidney with obstruction",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have high blood pressure and chronic kidney disease.",
+            "label": "supported",
+            "evidence": "hypertension, and chronic renal insufficiency.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a Pseudomonas urine infection.",
+            "label": "supported",
+            "evidence": "Pseudomonas urinary tract infection.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a cystoscopy under anesthesia and a ureteroscopy.",
+            "label": "supported",
+            "evidence": "Cystoscopy under anesthesia, ureteroscopy",
+            "severity": "minor"
+          },
+          {
+            "claim": "A tube placement was tried.",
+            "label": "supported",
+            "evidence": "an attempted tube placement",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a stent removed with a retrograde pyelogram.",
+            "label": "supported",
+            "evidence": "stent removal with retrograde pyelography",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a percutaneous tube placed.",
+            "label": "supported",
+            "evidence": "percutaneous tube placement",
+            "severity": "minor"
+          },
+          {
+            "claim": "Radiology put in a nephrostomy tube.",
+            "label": "supported",
+            "evidence": "nephrostomy by Radiology.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your creatinine is 1.4.",
+            "label": "supported",
+            "evidence": "Creatinine of 1.4.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a Pseudomonas urine infection with a positive culture that can be treated with ceftazidime and ciprofloxacin.",
+            "label": "supported",
+            "evidence": "Pseudomonas urinary tract infection, positive culture sensitive to ceftazidime and ciprofloxacin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Dr. Y did a ureteropelvic junction repair on you in the past.",
+            "label": "supported",
+            "evidence": "had a ureteropelvic junction repair performed by Dr. Y, in the past",
+            "severity": "minor"
+          },
+          {
+            "claim": "Doctors think you might still be blocked.",
+            "label": "supported",
+            "evidence": "it was thought still be obstructed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A stent was put in about 6 weeks ago after a difficult urethroscopic placement.",
+            "label": "supported",
+            "evidence": "A stent was placed approximately 6 weeks ago after urethroscopic placement with some difficulty.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have had no recent cold or flu.",
+            "label": "supported",
+            "evidence": "He has had no recent cold or flu.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have problems with high blood pressure.",
+            "label": "supported",
+            "evidence": "He has problems with hypertension",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Macrodantin to prevent infections.",
+            "label": "supported",
+            "evidence": "in addition to his Macrodantin prophylaxis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no known allergies.",
+            "label": "supported",
+            "evidence": "The patient has no known allergies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have had many urine infections.",
+            "label": "supported",
+            "evidence": "Multiple urinary tract infection",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have only one kidney.",
+            "label": "supported",
+            "evidence": "solitary kidney",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had the past surgeries listed above.",
+            "label": "supported",
+            "evidence": "previous surgeries as mentioned above.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were born as a twin at 34 weeks.",
+            "label": "supported",
+            "evidence": "history of being a 34-week preemie twin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have no known allergies.",
+            "label": "supported",
+            "evidence": "No known allergies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no bleeding or anesthesia problems.",
+            "label": "supported",
+            "evidence": "Unremarkable without any bleeding or anesthetic problems.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your shots are up to date.",
+            "label": "supported",
+            "evidence": "Up-to-date.",
+            "severity": "minor"
+          },
+          {
+            "claim": "When you came in, you were on Macrodantin.",
+            "label": "supported",
+            "evidence": "On admission was Macrodantin",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take hydralazine and enalapril.",
+            "label": "supported",
+            "evidence": "hydralazine, and enalapril.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had no discharge from your mouth, eyes, or nose.",
+            "label": "supported",
+            "evidence": "He had no oral, ocular, or nasal discharge.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your exam was normal with no wheezing.",
+            "label": "supported",
+            "evidence": "Exam was normal without wheezing.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your heart had no murmurs or gallops.",
+            "label": "supported",
+            "evidence": "Without murmur or gallops.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your belly is soft, with no lumps or pain.",
+            "label": "supported",
+            "evidence": "ABDOMEN: Soft, without mass or tenderness",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a well-healed flank scar.",
+            "label": "supported",
+            "evidence": "with a well-healed flank incision.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a fever at first with a high creatinine.",
+            "label": "supported",
+            "evidence": "He had a fever at first time with elevated creatinine.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take hydralazine, Lasix, Fortaz, ciprofloxacin, ciprofloxacin, and enalapril.",
+            "label": "supported",
+            "evidence": "hydralazine and Lasix... Fortaz, and was switched over to ciprofloxacin... enalapril",
+            "severity": "minor"
+          },
+          {
+            "claim": "Urology wants to see you back in 1 to 2 weeks.",
+            "label": "supported",
+            "evidence": "recommendation for followup in Urology in 1 to 2 weeks",
+            "severity": "minor"
+          },
+          {
+            "claim": "You might need surgery in 2 to 3 weeks for a repeat pyeloplasty or a ureterocalicostomy.",
+            "label": "supported",
+            "evidence": "surgical correction in 2 to 3 weeks of repeat pyeloplasty or possible ureterocalicostomy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your nephrostomy tube drains with no trouble.",
+            "label": "supported",
+            "evidence": "draining nephrostomy tube without difficulty.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 25,
+            "fact": "history of being a 34-week preemie twin.",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 1,
+        "total_facts": 43,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          25
+        ]
+      }
+    },
+    "baseline": {
+      "text": "**Why the Patient Came to the Hospital**\nThe patient is an active 3.5-year-old boy born prematurely at 34 weeks as a twin. He has only one kidney (on the left side) and has high blood pressure and chronic kidney insufficiency (meaning his kidneys do not work as well as they should). In the past, he had surgery to fix a blockage where his kidney connects to his ureter (the tube that carries urine from the kidney to the bladder), but doctors believed the blockage was still there. \n\nAbout 6 weeks ago, a small tube called a stent was put in with some trouble to help drain urine. He came to the hospital to have this stent removed. When doctors tried to put a new tube in through his bladder, they were not able to do it. Because of this, he was admitted to the hospital. He had no recent cold or flu. \n\n**Medical and Family History**\n* **Allergies:** No known allergies.\n* **Past Medical History:** He has only one kidney, has had past surgeries (including the previous kidney repair), and has a history of multiple urinary tract infections (UTIs).\n* **Family History:** Normal, with no history of bleeding problems or bad reactions to anesthesia (sleep medicine used during surgery).\n* **Social History:** He lives at home with his parents, two brothers, and a sister.\n* **Immunizations (Vaccshots):** Up-to-date.\n* **Medicines at Admission:** Macrodantin (used to prevent UTIs), hydralazine, and enalapril (both used for high blood pressure).\n* **Review of Systems:** A check of 14 body systems was completely normal, other than his kidney and blood pressure issues.\n\n**Physical Examination**\n* **General:** Active little boy.\n* **Head, Eyes, Ears, Nose, Throat:** Normal, with no unusual discharge.\n* **Lungs:** Normal, no wheezing.\n* **Heart:** Normal heartbeat, no abnormal sounds (murmurs or gallops).\n* **Belly (Abdomen):** Soft, no lumps or tenderness, and a well-healed scar on his side (flank).\n* **Genitals (GU):** Uncircumcised male with both testicles properly descended.\n* **Arms and Legs (Extremities):** Full movement in all four limbs; skin is warm, pink, and dry.\n* **Nervous System (Neurologic):** Looks normal.\n* **Back and Walking:** Normal back and normal way of walking (gait).\n\n**Tests and Lab Work**\n* **Creatinine (a waste product used to check kidney function):** His level was 1.4 when he came in (which is high) and improved down to 0.8 during his hospital stay.\n* **Urine Culture:** Tested positive for a bacterial infection called *Pseudomonas* UTI. The bacteria responded well to specific antibiotics (ceftazidime and ciprofloxacin).\n\n**Procedures Done in the Hospital**\n* Cystoscopy under anesthesia (using a tiny camera to look inside the bladder while he was asleep).\n* Ureteroscopy (looking inside the ureter tubes).\n* An attempted tube placement.\n* Stent removal with retrograde pyelography (using X-ray dye to look at the urinary tract).\n* Percutaneous tube placement and nephrostomy (placing a drainage tube directly through the skin into the kidney), performed by the Radiology department.\n\n**Hospital Course (What Happened During the Stay)**\nWhen doctors could not replace the stent through standard methods, the patient was admitted and told not to eat or drink anything (made NPO). At first, he had a fever and a high creatinine level. A specialist evaluated and treated him for fluid and high blood pressure management, giving him hydralazine, Lasix (to help him make more urine), and his usual enalapril. \n\nAfter Radiology placed the drainage tube directly into his kidney (nephrostomy tube), lab tests showed a *Pseudomonas* bacterial infection in his urine. He was treated with Fortaz (ceftazidime) and then successfully switched to ciprofloxacin. His kidney function improved, and his creatinine levels went down. He tolerated the draining nephrostomy tube without any problems.\n\n**Plan and Discharge**\nThe patient was sent home in stable condition. \n\n* **Medicines to take at home:** Ciprofloxacin and enalapril.\n* **Follow-up:** He needs to see Urology in 1 to 2 weeks. \n* **Future treatment:** He will need another surgery in 2 to 3 weeks, which will either be a repeat pyeloplasty or a procedure called a ureterocalicostomy.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "The patient is an active 3.5-year-old boy born prematurely at 34 weeks as a twin.",
+            "label": "supported",
+            "evidence": "The patient is a 3-1/2-year-old boy with a solitary kidney... history of being a 34-week preemie twin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He has only one kidney (on the left side) and has high blood pressure and chronic kidney insufficiency (meaning his kidneys do not work as well as they should).",
+            "label": "supported",
+            "evidence": "Solitary left kidney with obstruction, and hypertension, and chronic renal insufficiency.",
+            "severity": "minor"
+          },
+          {
+            "claim": "In the past, he had surgery to fix a blockage where his kidney connects to his ureter (the tube that carries urine from the kidney to the bladder), but doctors believed the blockage was still there.",
+            "label": "supported",
+            "evidence": "had a ureteropelvic junction repair performed by Dr. Y, in the past, unfortunately, it was thought still be obstructed.",
+            "severity": "minor"
+          },
+          {
+            "claim": "About 6 weeks ago, a small tube called a stent was put in with some trouble to help drain urine.",
+            "label": "supported",
+            "evidence": "A stent was placed approximately 6 weeks ago after urethroscopic placement with some difficulty.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He came to the hospital to have this stent removed.",
+            "label": "supported",
+            "evidence": "Plan was to remove the stent.",
+            "severity": "minor"
+          },
+          {
+            "claim": "When doctors tried to put a new tube in through his bladder, they were not able to do it.",
+            "label": "supported",
+            "evidence": "At the time of removal, we were unable to place another tube within the collecting system",
+            "severity": "minor"
+          },
+          {
+            "claim": "Because of this, he was admitted to the hospital.",
+            "label": "supported",
+            "evidence": "the patient was admitted for percutaneous nephrostomy placement.",
+            "severity": "minor"
+          },
+          {
+            "claim": "He had no recent cold or flu.",
+            "label": "supported",
+            "evidence": "He has had no recent cold or flu.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Allergies: No known allergies.",
+            "label": "supported",
+            "evidence": "The patient has no known allergies.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Past Medical History: He has only one kidney, has had past surgeries (including the previous kidney repair), and has a history of multiple urinary tract infections (UTIs).",
+            "label": "supported",
+            "evidence": "Multiple urinary tract infection, solitary kidney, and previous surgeries as mentioned above.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Family History: Normal, with no history of bleeding problems or bad reactions to anesthesia (sleep medicine used during surgery).",
+            "label": "supported",
+            "evidence": "Unremarkable without any bleeding or anesthetic problems.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Social History: He lives at home with his parents, two brothers, and a sister.",
+            "label": "supported",
+            "evidence": "The patient lives at home with his parents, 2 brothers, and a sister.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Immunizations (Vaccshots): Up-to-date.",
+            "label": "supported",
+            "evidence": "Up-to-date.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Medicines at Admission: Macrodantin (used to prevent UTIs), hydralazine, and enalapril (both used for high blood pressure).",
+            "label": "supported",
+            "evidence": "On admission was Macrodantin, hydralazine, and enalapril.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Review of Systems: A check of 14 body systems was completely normal, other than his kidney and blood pressure issues.",
+            "label": "supported",
+            "evidence": "A 14-organ system review of systems is negative except for the history of present illness.",
+            "severity": "minor"
+          },
+          {
+            "claim": "General: Active little boy.",
+            "label": "supported",
+            "evidence": "The patient is an active little boy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Head, Eyes, Ears, Nose, Throat: Normal, with no unusual discharge.",
+            "label": "supported",
+            "evidence": "The head and neck exam was grossly normal. He had no oral, ocular, or nasal discharge.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Lungs: Normal, no wheezing.",
+            "label": "supported",
+            "evidence": "Exam was normal without wheezing.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Heart: Normal heartbeat, no abnormal sounds (murmurs or gallops).",
+            "label": "supported",
+            "evidence": "Without murmur or gallops.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Belly (Abdomen): Soft, no lumps or tenderness, and a well-healed scar on his side (flank).",
+            "label": "supported",
+            "evidence": "Soft, without mass or tenderness with a well-healed flank incision.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Genitals (GU): Uncircumcised male with both testicles properly descended.",
+            "label": "supported",
+            "evidence": "Uncircumcised male with bilaterally descended testes.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Arms and Legs (Extremities): Full movement in all four limbs; skin is warm, pink, and dry.",
+            "label": "supported",
+            "evidence": "He has full range of motion in all 4 extremities.,SKIN: Warm, pink, and dry.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Nervous System (Neurologic): Looks normal.",
+            "label": "supported",
+            "evidence": "NEUROLOGIC: Grossly intact.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Back and Walking: Normal back and normal way of walking (gait).",
+            "label": "supported",
+            "evidence": "He has normal back. Normal gait.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Creatinine (a waste product used to check kidney function): His level was 1.4 when he came in (which is high) and improved down to 0.8 during his hospital stay.",
+            "label": "supported",
+            "evidence": "Creatinine of 1.4. During the hospitalization it was decreased to 0.8",
+            "severity": "minor"
+          },
+          {
+            "claim": "Urine Culture: Tested positive for a bacterial infection called Pseudomonas UTI. The bacteria responded well to specific antibiotics (ceftazidime and ciprofloxacin).",
+            "label": "supported",
+            "evidence": "Pseudomonas urinary tract infection, positive culture sensitive to ceftazidime and ciprofloxacin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Cystoscopy under anesthesia (using a tiny camera to look inside the bladder while he was asleep).",
+            "label": "supported",
+            "evidence": "Cystoscopy under anesthesia",
+            "severity": "minor"
+          },
+          {
+            "claim": "Ureteroscopy (looking inside the ureter tubes).",
+            "label": "supported",
+            "evidence": "ureteroscopy",
+            "severity": "minor"
+          },
+          {
+            "claim": "An attempted tube placement.",
+            "label": "supported",
+            "evidence": "an attempted tube placement",
+            "severity": "minor"
+          },
+          {
+            "claim": "Stent removal with retrograde pyelography (using X-ray dye to look at the urinary tract).",
+            "label": "supported",
+            "evidence": "stent removal with retrograde pyelography",
+            "severity": "minor"
+          },
+          {
+            "claim": "Percutaneous tube placement and nephrostomy (placing a drainage tube directly through the skin into the kidney), performed by the Radiology department.",
+            "label": "supported",
+            "evidence": "percutaneous tube placement, and nephrostomy by Radiology.",
+            "severity": "minor"
+          },
+          {
+            "claim": "When doctors could not replace the stent through standard methods, the patient was admitted and told not to eat or drink anything (made NPO).",
+            "label": "supported",
+            "evidence": "The patient was admitted to the hospital after inability to place a ureteral stent via ureteroscopy and cystoscopy. He was made NPO.",
+            "severity": "minor"
+          },
+          {
+            "claim": "At first, he had a fever and a high creatinine level.",
+            "label": "supported",
+            "evidence": "He had a fever at first time with elevated creatinine.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A specialist evaluated and treated him for fluid and high blood pressure management, giving him hydralazine, Lasix (to help him make more urine), and his usual enalapril.",
+            "label": "supported",
+            "evidence": "He was also evaluated and treated by Dr. X, for fluid management, hypertensive management, and gave him some hydralazine and Lasix to improve his urine output, in addition to manage his blood pressure.",
+            "severity": "minor"
+          },
+          {
+            "claim": "After Radiology placed the drainage tube directly into his kidney (nephrostomy tube), lab tests showed a Pseudomonas bacterial infection in his urine.",
+            "label": "supported",
+            "evidence": "Once the percutaneous tube was placed, we found that his urine culture grew Pseudomonas",
+            "severity": "minor"
+          },
+          {
+            "claim": "He was treated with Fortaz (ceftazidime) and then successfully switched to ciprofloxacin.",
+            "label": "supported",
+            "evidence": "so he was kept on Fortaz, and was switched over to ciprofloxacin without difficulty.",
+            "severity": "minor"
+          },
+          {
+            "claim": "His kidney function improved, and his creatinine levels went down.",
+            "label": "supported",
+            "evidence": "He, otherwise, did well with continuing decrease his creatinine",
+            "severity": "minor"
+          },
+          {
+            "claim": "He tolerated the draining nephrostomy tube without any problems.",
+            "label": "supported",
+            "evidence": "The patient had draining nephrostomy tube without difficulty.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The patient was sent home in stable condition.",
+            "label": "supported",
+            "evidence": "The patient was discharged home in stable condition",
+            "severity": "minor"
+          },
+          {
+            "claim": "Medicines to take at home: Ciprofloxacin and enalapril.",
+            "label": "supported",
+            "evidence": "discharged home in stable condition with ciprofloxacin, enalapril",
+            "severity": "minor"
+          },
+          {
+            "claim": "He needs to see Urology in 1 to 2 weeks.",
+            "label": "supported",
+            "evidence": "recommendation for followup in Urology in 1 to 2 weeks",
+            "severity": "minor"
+          },
+          {
+            "claim": "He will need another surgery in 2 to 3 weeks, which will either be a repeat pyeloplasty or a procedure called a ureterocalicostomy.",
+            "label": "supported",
+            "evidence": "for the surgical correction in 2 to 3 weeks of repeat pyeloplasty or possible ureterocalicostomy.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 43,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "RuntimeError: Cannot send a request, as the client has been closed. | cause: None",
+  "atoms": [
+    {
+      "text": "Solitary left kidney with obstruction",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Solitary left kidney with obstruction",
+      "fact_id": "F001",
+      "char_start": 22,
+      "char_end": 59
+    },
+    {
+      "text": "hypertension",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "and hypertension",
+      "fact_id": "F002",
+      "char_start": 61,
+      "char_end": 77
+    },
+    {
+      "text": "chronic renal insufficiency",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "and chronic renal insufficiency.",
+      "fact_id": "F003",
+      "char_start": 79,
+      "char_end": 111
+    },
+    {
+      "text": "Pseudomonas urinary tract infection",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "plus a Pseudomonas urinary tract infection.",
+      "fact_id": "F004",
+      "char_start": 223,
+      "char_end": 266
+    },
+    {
+      "text": "Cystoscopy under anesthesia",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Cystoscopy under anesthesia",
+      "fact_id": "F005",
+      "char_start": 281,
+      "char_end": 308
+    },
+    {
+      "text": "ureteroscopy",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "ureteroscopy",
+      "fact_id": "F006",
+      "char_start": 310,
+      "char_end": 322
+    },
+    {
+      "text": "an attempted tube placement",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "an attempted tube placement",
+      "fact_id": "F007",
+      "char_start": 324,
+      "char_end": 351
+    },
+    {
+      "text": "stent removal with retrograde pyelography",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "stent removal with retrograde pyelography",
+      "fact_id": "F008",
+      "char_start": 353,
+      "char_end": 394
+    },
+    {
+      "text": "percutaneous tube placement",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "percutaneous tube placement",
+      "fact_id": "F009",
+      "char_start": 396,
+      "char_end": 423
+    },
+    {
+      "text": "nephrostomy by Radiology",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "nephrostomy by Radiology.",
+      "fact_id": "F010",
+      "char_start": 429,
+      "char_end": 454
+    },
+    {
+      "text": "Creatinine of 1.4",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Creatinine of 1.4.",
+      "fact_id": "F011",
+      "char_start": 481,
+      "char_end": 499
+    },
+    {
+      "text": "Pseudomonas urinary tract infection, positive culture sensitive to ceftazidime and ciprofloxacin",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Pseudomonas urinary tract infection, positive culture sensitive to ceftazidime and ciprofloxacin.",
+      "fact_id": "F012",
+      "char_start": 555,
+      "char_end": 652
+    },
+    {
+      "text": "had a ureteropelvic junction repair performed by Dr. Y, in the past",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "had a ureteropelvic junction repair performed by Dr. Y, in the past",
+      "fact_id": "F014",
+      "char_start": 742,
+      "char_end": 809
+    },
+    {
+      "text": "thought still be obstructed",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "unfortunately, it was thought still be obstructed.",
+      "fact_id": "F015",
+      "char_start": 811,
+      "char_end": 861
+    },
+    {
+      "text": "A stent was placed approximately 6 weeks ago after urethroscopic placement with some difficulty",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "A stent was placed approximately 6 weeks ago after urethroscopic placement with some difficulty.",
+      "fact_id": "F016",
+      "char_start": 862,
+      "char_end": 958
+    },
+    {
+      "text": "He has had no recent cold or flu",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "He has had no recent cold or flu.",
+      "fact_id": "F017",
+      "char_start": 1149,
+      "char_end": 1182
+    },
+    {
+      "text": "He has problems with hypertension",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "He has problems with hypertension",
+      "fact_id": "F018",
+      "char_start": 1183,
+      "char_end": 1216
+    },
+    {
+      "text": "Macrodantin prophylaxis",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "in addition to his Macrodantin prophylaxis.",
+      "fact_id": "F020",
+      "char_start": 1254,
+      "char_end": 1297
+    },
+    {
+      "text": "no known allergies",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "The patient has no known allergies.",
+      "fact_id": "F021",
+      "char_start": 1322,
+      "char_end": 1357
+    },
+    {
+      "text": "Multiple urinary tract infection",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Multiple urinary tract infection",
+      "fact_id": "F022",
+      "char_start": 1358,
+      "char_end": 1390
+    },
+    {
+      "text": "solitary kidney",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "solitary kidney",
+      "fact_id": "F023",
+      "char_start": 725,
+      "char_end": 740
+    },
+    {
+      "text": "previous surgeries as mentioned above",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "and previous surgeries as mentioned above.",
+      "fact_id": "F024",
+      "char_start": 1409,
+      "char_end": 1451
+    },
+    {
+      "text": "history of being a 34-week preemie twin",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "He also has history of being a 34-week preemie twin.",
+      "fact_id": "F025",
+      "char_start": 1563,
+      "char_end": 1615
+    },
+    {
+      "text": "No known allergies",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "No known allergies.",
+      "fact_id": "F026",
+      "char_start": 1629,
+      "char_end": 1648
+    },
+    {
+      "text": "Unremarkable without any bleeding or anesthetic problems",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "Unremarkable without any bleeding or anesthetic problems.",
+      "fact_id": "F027",
+      "char_start": 1667,
+      "char_end": 1724
+    },
+    {
+      "text": "Up-to-date",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Up-to-date.",
+      "fact_id": "F028",
+      "char_start": 1829,
+      "char_end": 1840
+    },
+    {
+      "text": "On admission was Macrodantin",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "On admission was Macrodantin",
+      "fact_id": "F029",
+      "char_start": 1856,
+      "char_end": 1884
+    },
+    {
+      "text": "hydralazine",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "hydralazine",
+      "fact_id": "F030",
+      "char_start": 1886,
+      "char_end": 1897
+    },
+    {
+      "text": "enalapril",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "and enalapril.",
+      "fact_id": "F031",
+      "char_start": 1899,
+      "char_end": 1913
+    },
+    {
+      "text": "He had no oral, ocular, or nasal discharge",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "He had no oral, ocular, or nasal discharge.",
+      "fact_id": "F032",
+      "char_start": 2032,
+      "char_end": 2075
+    },
+    {
+      "text": "Exam was normal without wheezing",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "Exam was normal without wheezing.",
+      "fact_id": "F033",
+      "char_start": 2083,
+      "char_end": 2116
+    },
+    {
+      "text": "Without murmur or gallops",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "Without murmur or gallops.",
+      "fact_id": "F034",
+      "char_start": 2124,
+      "char_end": 2150
+    },
+    {
+      "text": "Soft, without mass or tenderness with a well-healed flank incision",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Soft, without mass or tenderness with a well-healed flank incision.",
+      "fact_id": "F035",
+      "char_start": 2160,
+      "char_end": 2227
+    },
+    {
+      "text": "He had a fever at first time with elevated creatinine",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "He had a fever at first time with elevated creatinine.",
+      "fact_id": "F036",
+      "char_start": 2595,
+      "char_end": 2649
+    },
+    {
+      "text": "hydralazine",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "gave him some hydralazine",
+      "fact_id": "F037",
+      "char_start": 2745,
+      "char_end": 2770
+    },
+    {
+      "text": "Lasix",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "and Lasix",
+      "fact_id": "F038",
+      "char_start": 2771,
+      "char_end": 2780
+    },
+    {
+      "text": "Fortaz",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "so he was kept on Fortaz",
+      "fact_id": "F039",
+      "char_start": 2941,
+      "char_end": 2965
+    },
+    {
+      "text": "ciprofloxacin",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "and was switched over to ciprofloxacin without difficulty.",
+      "fact_id": "F040",
+      "char_start": 2967,
+      "char_end": 3025
+    },
+    {
+      "text": "ciprofloxacin",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "with ciprofloxacin",
+      "fact_id": "F041",
+      "char_start": 3176,
+      "char_end": 3194
+    },
+    {
+      "text": "enalapril",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "enalapril",
+      "fact_id": "F042",
+      "char_start": 1236,
+      "char_end": 1245
+    },
+    {
+      "text": "recommendation for followup in Urology in 1 to 2 weeks",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "recommendation for followup in Urology in 1 to 2 weeks",
+      "fact_id": "F043",
+      "char_start": 3211,
+      "char_end": 3265
+    },
+    {
+      "text": "surgical correction in 2 to 3 weeks of repeat pyeloplasty or possible ureterocalicostomy",
+      "type": "procedure",
+      "assertion": "possible",
+      "source_quote": "for the surgical correction in 2 to 3 weeks of repeat pyeloplasty or possible ureterocalicostomy.",
+      "fact_id": "F044",
+      "char_start": 3266,
+      "char_end": 3363
+    },
+    {
+      "text": "draining nephrostomy tube without difficulty",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The patient had draining nephrostomy tube without difficulty.",
+      "fact_id": "F045",
+      "char_start": 3364,
+      "char_end": 3425
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have a solitary left kidney with obstruction. You have hypertension. You have chronic renal insufficiency. You have a Pseudomonas urinary tract infection. You had a cystoscopy under anesthesia. You had a ureteroscopy. You had an attempted tube placement. You had a stent removal with retrograde pyelography. You had a percutaneous tube placement. You had a nephrostomy by Radiology. Your creatinine is 1.4. You have a Pseudomonas urinary tract infection with a positive culture sensitive to ceftazidime and ciprofloxacin. You had a ureteropelvic junction repair performed by Dr. Y in the past. It is thought you might still be obstructed. A stent was placed approximately 6 weeks ago after urethroscopic placement with some difficulty. You have had no recent cold or flu. You have problems with hypertension. You take Macrodantin prophylaxis. You have no known allergies. You have multiple urinary tract infections. You have a solitary kidney. You had previous surgeries as mentioned above. You have a history of being a 34-week preemie twin. You have no known allergies. You were unremarkable without any bleeding or anesthetic problems. You are up-to-date. On admission you were on Macrodantin. You take hydralazine. You take enalapril. You had no oral, ocular, or nasal discharge. Your exam was normal without wheezing. You are without murmur or gallops. Your abdomen is soft, without mass or tenderness with a well-healed flank incision. You had a fever at first time with elevated creatinine. You take hydralazine. You take Lasix. You take Fortaz. You take ciprofloxacin. You take ciprofloxacin. You take enalapril. There is a recommendation for followup in Urology in 1 to 2 weeks. You have a possible surgical correction in 2 to 3 weeks of repeat pyeloplasty or possible ureterocalicostomy. You have a draining nephrostomy tube without difficulty.",
+    "source_metadata": [],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F014",
+      "F015",
+      "F016",
+      "F017",
+      "F018",
+      "F020",
+      "F021",
+      "F022",
+      "F023",
+      "F024",
+      "F025",
+      "F026",
+      "F027",
+      "F028",
+      "F029",
+      "F030",
+      "F031",
+      "F032",
+      "F033",
+      "F034",
+      "F035",
+      "F036",
+      "F037",
+      "F038",
+      "F039",
+      "F040",
+      "F041",
+      "F042",
+      "F043",
+      "F044",
+      "F045"
+    ],
+    "review_warnings": [
+      "F001: 'solitary left kidney' had no reference block and was paraphrased.",
+      "F001: 'obstruction' had no reference block and was paraphrased.",
+      "F002: 'hypertension' had no reference block and was paraphrased.",
+      "F003: 'chronic renal insufficiency' had no reference block and was paraphrased.",
+      "F004: 'Pseudomonas urinary tract infection' had no reference block and was paraphrased.",
+      "F005: 'cystoscopy' had no reference block and was paraphrased.",
+      "F005: 'anesthesia' had no reference block and was paraphrased.",
+      "F006: 'ureteroscopy' had no reference block and was paraphrased.",
+      "F007: 'tube placement' had no reference block and was paraphrased.",
+      "F008: 'stent removal' had no reference block and was paraphrased.",
+      "F008: 'retrograde pyelography' had no reference block and was paraphrased.",
+      "F009: 'percutaneous tube placement' had no reference block and was paraphrased.",
+      "F010: 'nephrostomy' had no reference block and was paraphrased.",
+      "F010: 'Radiology' had no reference block and was paraphrased.",
+      "F011: 'creatinine' had no reference block and was paraphrased.",
+      "F012: 'Pseudomonas urinary tract infection' had no reference block and was paraphrased.",
+      "F012: 'positive culture' had no reference block and was paraphrased.",
+      "F012: 'ceftazidime' had no reference block and was paraphrased.",
+      "F012: 'ciprofloxacin' had no reference block and was paraphrased.",
+      "F014: 'ureteropelvic junction repair' had no reference block and was paraphrased.",
+      "F014: 'Dr. Y' had no reference block and was paraphrased.",
+      "F015: 'obstructed' had no reference block and was paraphrased.",
+      "F016: 'stent' had no reference block and was paraphrased.",
+      "F016: 'urethroscopic placement' had no reference block and was paraphrased.",
+      "F017: 'cold' had no reference block and was paraphrased.",
+      "F017: 'flu' had no reference block and was paraphrased.",
+      "F018: 'hypertension' had no reference block and was paraphrased.",
+      "F020: 'Macrodantin prophylaxis' had no reference block and was paraphrased.",
+      "F021: 'known allergies' had no reference block and was paraphrased.",
+      "F022: 'Multiple urinary tract infection' had no reference block and was paraphrased.",
+      "F023: 'solitary kidney' had no reference block and was paraphrased.",
+      "F024: 'previous surgeries' had no reference block and was paraphrased.",
+      "F025: '34-week preemie twin' had no reference block and was paraphrased.",
+      "F026: 'known allergies' had no reference block and was paraphrased.",
+      "F027: 'unremarkable' had no reference block and was paraphrased.",
+      "F027: 'bleeding' had no reference block and was paraphrased.",
+      "F027: 'anesthetic problems' had no reference block and was paraphrased.",
+      "F028: 'Up-to-date' had no reference block and was paraphrased.",
+      "F029: 'Macrodantin' had no reference block and was paraphrased.",
+      "F030: 'hydralazine' had no reference block and was paraphrased.",
+      "F031: 'enalapril' had no reference block and was paraphrased.",
+      "F032: 'oral' had no reference block and was paraphrased.",
+      "F032: 'ocular' had no reference block and was paraphrased.",
+      "F032: 'nasal discharge' had no reference block and was paraphrased.",
+      "F033: 'exam' had no reference block and was paraphrased.",
+      "F033: 'wheezing' had no reference block and was paraphrased.",
+      "F034: 'murmur' had no reference block and was paraphrased.",
+      "F034: 'gallops' had no reference block and was paraphrased.",
+      "F035: 'Soft' had no reference block and was paraphrased.",
+      "F035: 'mass' had no reference block and was paraphrased.",
+      "F035: 'tenderness' had no reference block and was paraphrased.",
+      "F035: 'well-healed flank incision' had no reference block and was paraphrased.",
+      "F036: 'fever' had no reference block and was paraphrased.",
+      "F036: 'elevated creatinine' had no reference block and was paraphrased.",
+      "F037: 'hydralazine' had no reference block and was paraphrased.",
+      "F038: 'Lasix' had no reference block and was paraphrased.",
+      "F039: 'Fortaz' had no reference block and was paraphrased.",
+      "F040: 'ciprofloxacin' had no reference block and was paraphrased.",
+      "F041: 'ciprofloxacin' had no reference block and was paraphrased.",
+      "F042: 'enalapril' had no reference block and was paraphrased.",
+      "F043: 'recommendation' had no reference block and was paraphrased.",
+      "F043: 'followup' had no reference block and was paraphrased.",
+      "F043: 'Urology' had no reference block and was paraphrased.",
+      "F044: 'surgical correction' had no reference block and was paraphrased.",
+      "F044: 'repeat pyeloplasty' had no reference block and was paraphrased.",
+      "F044: 'ureterocalicostomy' had no reference block and was paraphrased.",
+      "F045: 'draining nephrostomy tube' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You have only one left kidney that is blocked. You have high blood pressure and chronic kidney disease. You have a Pseudomonas urine infection. You had a cystoscopy under anesthesia and a ureteroscopy. A tube placement was tried. You had a stent removed with a retrograde pyelogram. You had a percutaneous tube placed. Radiology put in a nephrostomy tube. Your creatinine is 1.4. You have a Pseudomonas urine infection with a positive culture that can be treated with ceftazidime and ciprofloxacin. Dr. Y did a ureteropelvic junction repair on you in the past. Doctors think you might still be blocked. A stent was put in about 6 weeks ago after a difficult urethroscopic placement. You have had no recent cold or flu. You have problems with high blood pressure. You take Macrodantin to prevent infections. You have no known allergies. You have had many urine infections. You have only one kidney. You had the past surgeries listed above. You were born as a twin at 34 weeks. You have no known allergies. You had no bleeding or anesthesia problems. Your shots are up to date. When you came in, you were on Macrodantin. You take hydralazine and enalapril. You had no discharge from your mouth, eyes, or nose. Your exam was normal with no wheezing. Your heart had no murmurs or gallops. Your belly is soft, with no lumps or pain. You have a well-healed flank scar. You had a fever at first with a high creatinine. You take hydralazine, Lasix, Fortaz, ciprofloxacin, ciprofloxacin, and enalapril. Urology wants to see you back in 1 to 2 weeks. You might need surgery in 2 to 3 weeks for a repeat pyeloplasty or a ureterocalicostomy. Your nephrostomy tube drains with no trouble.",
+  "refiner": [],
+  "done": true
+}

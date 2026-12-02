@@ -1,0 +1,58 @@
+1. Adv Exp Med Biol. 2020;1247:33-64. doi: 10.1007/5584_2019_463.
+
+The Horizon of Gene Therapy in Modern Medicine: Advances and Challenges.
+
+Arjmand B(1)(2), Larijani B(3), Sheikh Hosseini M(4), Payab M(5), Gilany 
+K(6)(7), Goodarzi P(8), Parhizkar Roudsari P(4), Amanollahi Baharvand M(9), 
+Hoseini Mohammadi NS(9).
+
+Author information:
+(1)Cell Therapy and Regenerative Medicine Research Center, Endocrinology and 
+Metabolism Molecular-Cellular Sciences Institute, Tehran University of Medical 
+Sciences, Tehran, Iran. barjmand@sina.tums.ac.ir.
+(2)Metabolomics and Genomics Research Center, Endocrinology and Metabolism 
+Molecular-Cellular Sciences Institute, Tehran University of Medical Sciences, 
+Tehran, Iran. barjmand@sina.tums.ac.ir.
+(3)Endocrinology and Metabolism Research Center, Endocrinology and Metabolism 
+Clinical Sciences Institute, Tehran University of Medical sciences, Tehran, 
+Iran.
+(4)Metabolomics and Genomics Research Center, Endocrinology and Metabolism 
+Molecular-Cellular Sciences Institute, Tehran University of Medical Sciences, 
+Tehran, Iran.
+(5)Obesity and Eating Habits Research Center, Endocrinology and Metabolism 
+Molecular-Cellular Sciences Institute, Tehran University of Medical Sciences, 
+Tehran, Iran.
+(6)Reproductive Immunology Research Center, Avicenna Research Institute, ACECR, 
+Tehran, Iran.
+(7)Integrative Oncology Department, Breast Cancer Research Center, Motamed 
+Cancer Institute, ACECR, Tehran, Iran.
+(8)Brain and Spinal Cord Injury Research Center, Neuroscience Institute, Tehran 
+University of Medical Sciences, Tehran, Iran.
+(9)Cell Therapy and Regenerative Medicine Research Center, Endocrinology and 
+Metabolism Molecular-Cellular Sciences Institute, Tehran University of Medical 
+Sciences, Tehran, Iran.
+
+Gene therapy as a novel study in molecular medicine will have a significant 
+impact on human health in the near future. In recent years, the scope of gene 
+therapy has been developed and is now beginning to revolutionize therapeutic 
+approaches. Accordingly, many types of diseases are now being studied and 
+treated in clinical trials through various gene delivery vectors. The emergence 
+of recombinant DNA technology which provides the possibility of fetal genetic 
+screening and genetic counseling is a good case in point. Therefore, gene 
+therapy advances are being applied to correct inherited genetic disorders such 
+as hemophilia, cystic fibrosis, and familial hypercholesterolemia as well as 
+acquired diseases like cancer, AIDS, Alzheimer's disease, Parkinson's disease, 
+and infectious diseases like HIV. As a result, gene therapy approaches have the 
+ability to help the vast majority of newborns with different diseases. Since 
+these ongoing treatments and clinical trials are being developed, many more 
+barriers and challenges have been created. In order to continue this positive 
+growth, these challenges need to be recognized and addressed. Accordingly, 
+safety, efficiency and also risks and benefits of gene therapy trials for each 
+disease should be considered. As a result, sustained manufacturing of the 
+therapeutic gene product without any harmful side effects is the least 
+requirement for gene therapy. Herein, different aspects of gene therapy, an 
+overview of the progress, and also the prospects for the future have been 
+discussed for the successful practice of gene therapy.
+
+DOI: 10.1007/5584_2019_463
+PMID: 31845133 [Indexed for MEDLINE]

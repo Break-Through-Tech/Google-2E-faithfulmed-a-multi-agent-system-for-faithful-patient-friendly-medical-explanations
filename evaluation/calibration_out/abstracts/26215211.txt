@@ -1,0 +1,27 @@
+1. J Clin Hypertens (Greenwich). 2016 Jan;18(1):10-8. doi: 10.1111/jch.12624.
+Epub  2015 Jul 27.
+
+Polypharmacy in Older Adults With Hypertension: A Comprehensive Review.
+
+Mukete BN(1), Ferdinand KC(1).
+
+Author information:
+(1)Tulane Heart and Vascular Institute/Section of Cardiology at Tulane 
+University School of Medicine, New Orleans, LA, USA.
+
+Older adults are more likely to take more than two medications for medical 
+conditions, and polypharmacy is associated with increased risk of adverse events 
+(fall injury, hyperkalemia and hypokalemia, heart failure, and blood pressure 
+exacerbation), polypharmacy mismanagement, drug-drug interaction, and increased 
+costs. Knowledge of drugs that interact with known antihypertensive agents is 
+paramount to avoiding or reducing adverse events, hospitalizations, and health 
+care dollars. Innovative approaches such as use of a fixed-dose combination 
+pill, ingestible sensor system, electronic reminder system, medical audits, and 
+the integration of a pharmacist in the care of patients should be implemented to 
+avoid polypharmacy mismanagement.
+
+© 2015 Wiley Periodicals, Inc.
+
+DOI: 10.1111/jch.12624
+PMCID: PMC8031793
+PMID: 26215211 [Indexed for MEDLINE]

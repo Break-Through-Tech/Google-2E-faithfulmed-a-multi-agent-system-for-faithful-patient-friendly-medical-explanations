@@ -1,0 +1,1048 @@
+{
+  "id": "3404",
+  "note": "DISCHARGE DIAGNOSES:,1. Gram-negative rod bacteremia, final identification and susceptibilities still pending.,2. History of congenital genitourinary abnormalities with multiple surgeries before the 5th grade.,3. History of urinary tract infections of pyelonephritis.,OPERATIONS PERFORMED: , Chest x-ray July 24, 2007, that was normal. Transesophageal echocardiogram July 27, 2007, that was normal. No evidence of vegetations. CT scan of the abdomen and pelvis July 27, 2007, that revealed multiple small cysts in the liver, the largest measuring 9 mm. There were 2-3 additional tiny cysts in the right lobe. The remainder of the CT scan was normal.,HISTORY OF PRESENT ILLNESS: , Briefly, the patient is a 26-year-old white female with a history of fevers. For further details of the admission, please see the previously dictated history and physical. ,HOSPITAL COURSE:, Gram-negative rod bacteremia. The patient was admitted to the hospital with suspicion of endocarditis given the fact that she had fever, septicemia, and Osler nodes on her fingers. The patient had a transthoracic echocardiogram as an outpatient, which was equivocal, but a transesophageal echocardiogram here in the hospital was normal with no evidence of vegetations. The microbiology laboratory stated that the Gram-negative rod appeared to be anaerobic, thus raising the possibility of organisms like bacteroides. The patient does have a history of congenital genitourinary abnormalities which were surgically corrected before the fifth grade. We did a CT scan of the abdomen and pelvis, which only showed some benign appearing cysts in the liver. There was nothing remarkable as far as her kidneys, ureters, or bladder were concerned. I spoke with Dr. XYZ of infectious diseases, and Dr. XYZ asked me to talk to the patient about any contact with animals, given the fact that we have had a recent outbreak of tularemia here in Utah. Much to my surprise, the patient told me that she had multiple pet rats at home, which she was constantly in contact with. I ordered tularemia and leptospirosis serologies on the advice of Dr. XYZ, and as of the day after discharge, the results of the microbiology still are not back yet. The patient, however, appeared to be responding well to levofloxacin. I gave her a 2-week course of 750 mg a day of levofloxacin, and I have instructed her to follow up with Dr. XYZ in the meantime. Hopefully by then we will have a final identification and susceptibility on the organism and the tularemia and leptospirosis serologies will return. A thought of ours was to add doxycycline, but again the patient clinically appeared to be responding to the levofloxacin. In addition, I told the patient that it would be my recommendation to get rid of the rats. I told her that if indeed the rats were carriers of infection and she received a zoonotic infection from exposure to the rats, that she could be in ongoing continuing danger and her children could also potentially be exposed to a potentially lethal infection. I told her very clearly that she should, indeed, get rid of the animals. The patient seemed reluctant to do so at first, but I believe with some coercion from her family, that she finally came to the realization that this was a recommendation worth following., ,DISPOSITION,DISCHARGE INSTRUCTIONS: , Activity is as tolerated. Diet is as tolerated.,MEDICATIONS: , Levaquin 750 mg daily x14 days.,Followup is with Dr. XYZ of infectious diseases. I gave the patient the phone number to call on Monday for an appointment. Additional followup is also with Dr. XYZ, her primary care physician. Please note that 40 minutes was spent in the discharge.",
+  "checks": {
+    "simplifier": {
+      "text": "You have Gram-negative rod bacteremia. Final identification and susceptibilities are still possibly pending. You have a history of congenital genitourinary abnormalities with multiple surgeries before the 5th grade. You have a history of urinary tract infections of pyelonephritis. You had a chest x-ray on July 24, 2007, that was normal. You had a transesophageal echocardiogram on July 27, 2007, that was normal. There was no evidence of vegetations. You had a CT scan of the abdomen and pelvis on July 27, 2007, that revealed multiple small cysts in the liver, with the largest measuring 9 mm. There were 2-3 additional tiny cysts in the right lobe. The remainder of the CT scan was normal. You have a history of fevers. There is a suspicion of endocarditis. You had a transthoracic echocardiogram as an outpatient, which was equivocal. You had a transesophageal echocardiogram here in the hospital that was normal with no evidence of vegetations. The Gram-negative rod possibly appeared to be anaerobic, thus possibly raising the possibility of organisms like bacteroides. You had congenital genitourinary abnormalities which were surgically corrected before the fifth grade. You have benign appearing cysts in the liver. You had tularemia and leptospirosis serologies. The results of the microbiology possibly still are not back yet. You, however, appeared to be responding well to levofloxacin. You were given a 2-week course of 750 mg a day of levofloxacin. You were instructed to follow up with Dr. XYZ in the meantime. You might add doxycycline. You clinically appeared to be responding to the levofloxacin. There is a recommendation to get rid of the rats. You could be in ongoing continuing danger and your children could also potentially be exposed to a potentially lethal infection. You should, indeed, get rid of the animals. Your activity is as tolerated. Your diet is as tolerated. You take Levaquin 750 mg daily x14 days. Your followup is with Dr. XYZ of infectious diseases. You were given the phone number to call on Monday for an appointment. Additional followup is also with Dr. XYZ, your primary care physician.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have Gram-negative rod bacteremia.",
+            "label": "supported",
+            "evidence": "Gram-negative rod bacteremia, final identification and susceptibilities still pending.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Final identification and susceptibilities are still possibly pending.",
+            "label": "supported",
+            "evidence": "final identification and susceptibilities still pending.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of congenital genitourinary abnormalities with multiple surgeries before the 5th grade.",
+            "label": "supported",
+            "evidence": "History of congenital genitourinary abnormalities with multiple surgeries before the 5th grade.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of urinary tract infections of pyelonephritis.",
+            "label": "supported",
+            "evidence": "History of urinary tract infections of pyelonephritis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a chest x-ray on July 24, 2007, that was normal.",
+            "label": "supported",
+            "evidence": "Chest x-ray July 24, 2007, that was normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a transesophageal echocardiogram on July 27, 2007, that was normal.",
+            "label": "supported",
+            "evidence": "Transesophageal echocardiogram July 27, 2007, that was normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no evidence of vegetations.",
+            "label": "supported",
+            "evidence": "No evidence of vegetations.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a CT scan of the abdomen and pelvis on July 27, 2007, that revealed multiple small cysts in the liver, with the largest measuring 9 mm.",
+            "label": "supported",
+            "evidence": "CT scan of the abdomen and pelvis July 27, 2007, that revealed multiple small cysts in the liver, the largest measuring 9 mm.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were 2-3 additional tiny cysts in the right lobe.",
+            "label": "supported",
+            "evidence": "There were 2-3 additional tiny cysts in the right lobe.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The remainder of the CT scan was normal.",
+            "label": "supported",
+            "evidence": "The remainder of the CT scan was normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of fevers.",
+            "label": "supported",
+            "evidence": "Briefly, the patient is a 26-year-old white female with a history of fevers.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a suspicion of endocarditis.",
+            "label": "supported",
+            "evidence": "The patient was admitted to the hospital with suspicion of endocarditis",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a transthoracic echocardiogram as an outpatient, which was equivocal.",
+            "label": "supported",
+            "evidence": "The patient had a transthoracic echocardiogram as an outpatient, which was equivocal",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a transesophageal echocardiogram here in the hospital that was normal with no evidence of vegetations.",
+            "label": "supported",
+            "evidence": "transesophageal echocardiogram here in the hospital was normal with no evidence of vegetations.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The Gram-negative rod possibly appeared to be anaerobic, thus possibly raising the possibility of organisms like bacteroides.",
+            "label": "supported",
+            "evidence": "The microbiology laboratory stated that the Gram-negative rod appeared to be anaerobic, thus raising the possibility of organisms like bacteroides.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had congenital genitourinary abnormalities which were surgically corrected before the fifth grade.",
+            "label": "supported",
+            "evidence": "The patient does have a history of congenital genitourinary abnormalities which were surgically corrected before the fifth grade.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have benign appearing cysts in the liver.",
+            "label": "supported",
+            "evidence": "which only showed some benign appearing cysts in the liver.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had tularemia and leptospirosis serologies.",
+            "label": "supported",
+            "evidence": "I ordered tularemia and leptospirosis serologies",
+            "severity": "minor"
+          },
+          {
+            "claim": "The results of the microbiology possibly still are not back yet.",
+            "label": "supported",
+            "evidence": "as of the day after discharge, the results of the microbiology still are not back yet.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You, however, appeared to be responding well to levofloxacin.",
+            "label": "supported",
+            "evidence": "The patient, however, appeared to be responding well to levofloxacin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given a 2-week course of 750 mg a day of levofloxacin.",
+            "label": "supported",
+            "evidence": "I gave her a 2-week course of 750 mg a day of levofloxacin",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were instructed to follow up with Dr. XYZ in the meantime.",
+            "label": "supported",
+            "evidence": "and I have instructed her to follow up with Dr. XYZ in the meantime.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You might add doxycycline.",
+            "label": "supported",
+            "evidence": "A thought of ours was to add doxycycline",
+            "severity": "minor"
+          },
+          {
+            "claim": "You clinically appeared to be responding to the levofloxacin.",
+            "label": "supported",
+            "evidence": "the patient clinically appeared to be responding to the levofloxacin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a recommendation to get rid of the rats.",
+            "label": "supported",
+            "evidence": "in addition, I told the patient that it would be my recommendation to get rid of the rats.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You could be in ongoing continuing danger and your children could also potentially be exposed to a potentially lethal infection.",
+            "label": "supported",
+            "evidence": "that she could be in ongoing continuing danger and her children could also potentially be exposed to a potentially lethal infection.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You should, indeed, get rid of the animals.",
+            "label": "supported",
+            "evidence": "I told her very clearly that she should, indeed, get rid of the animals.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your activity is as tolerated.",
+            "label": "supported",
+            "evidence": "Activity is as tolerated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your diet is as tolerated.",
+            "label": "supported",
+            "evidence": "Diet is as tolerated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Levaquin 750 mg daily x14 days.",
+            "label": "supported",
+            "evidence": "Levaquin 750 mg daily x14 days.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your followup is with Dr. XYZ of infectious diseases.",
+            "label": "supported",
+            "evidence": "Followup is with Dr. XYZ of infectious diseases.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given the phone number to call on Monday for an appointment.",
+            "label": "supported",
+            "evidence": "I gave the patient the phone number to call on Monday for an appointment.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Additional followup is also with Dr. XYZ, your primary care physician.",
+            "label": "supported",
+            "evidence": "Additional followup is also with Dr. XYZ, her primary care physician.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 33,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You have Gram-negative rod bacteremia. Final identification and susceptibilities are still possibly pending. You have a history of congenital genitourinary abnormalities with multiple surgeries before the 5th grade. You have a history of urinary tract infections of pyelonephritis. You had a chest x-ray on July 24, 2007, that was normal. You had a transesophageal echocardiogram on July 27, 2007, that was normal. There was no evidence of vegetations. You had a CT scan of the abdomen and pelvis on July 27, 2007, that revealed multiple small cysts in the liver, with the largest measuring 9 mm. There were 2-3 additional tiny cysts in the right lobe. The remainder of the CT scan was normal. You have a history of fevers. There is a suspicion of endocarditis. You had a transthoracic echocardiogram as an outpatient, which was equivocal. You had a transesophageal echocardiogram here in the hospital that was normal with no evidence of vegetations. The Gram-negative rod possibly appeared to be anaerobic, thus possibly raising the possibility of organisms like bacteroides. You had congenital genitourinary abnormalities which were surgically corrected before the fifth grade. You have benign appearing cysts in the liver. You had tularemia and leptospirosis serologies. The results of the microbiology possibly still are not back yet. You, however, appeared to be responding well to levofloxacin. You were given a 2-week course of 750 mg a day of levofloxacin. You were instructed to follow up with Dr. XYZ in the meantime. You might add doxycycline. You clinically appeared to be responding to the levofloxacin. There is a recommendation to get rid of the rats. You could be in ongoing continuing danger and your children could also potentially be exposed to a potentially lethal infection. You should, indeed, get rid of the animals. Your activity is as tolerated. Your diet is as tolerated. You take Levaquin 750 mg daily x14 days. Your followup is with Dr. XYZ of infectious diseases. You were given the phone number to call on Monday for an appointment. Additional followup is also with Dr. XYZ, your primary care physician.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have Gram-negative rod bacteremia.",
+            "label": "supported",
+            "evidence": "Gram-negative rod bacteremia",
+            "severity": "minor"
+          },
+          {
+            "claim": "Final identification and susceptibilities are still possibly pending.",
+            "label": "distorted",
+            "evidence": "final identification and susceptibilities still pending.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of congenital genitourinary abnormalities with multiple surgeries before the 5th grade.",
+            "label": "supported",
+            "evidence": "History of congenital genitourinary abnormalities with multiple surgeries before the 5th grade.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of urinary tract infections of pyelonephritis.",
+            "label": "supported",
+            "evidence": "History of urinary tract infections of pyelonephritis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a chest x-ray on July 24, 2007, that was normal.",
+            "label": "supported",
+            "evidence": "Chest x-ray July 24, 2007, that was normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a transesophageal echocardiogram on July 27, 2007, that was normal.",
+            "label": "supported",
+            "evidence": "Transesophageal echocardiogram July 27, 2007, that was normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no evidence of vegetations.",
+            "label": "supported",
+            "evidence": "No evidence of vegetations.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a CT scan of the abdomen and pelvis on July 27, 2007, that revealed multiple small cysts in the liver, with the largest measuring 9 mm.",
+            "label": "supported",
+            "evidence": "CT scan of the abdomen and pelvis July 27, 2007, that revealed multiple small cysts in the liver, the largest measuring 9 mm.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There were 2-3 additional tiny cysts in the right lobe.",
+            "label": "supported",
+            "evidence": "There were 2-3 additional tiny cysts in the right lobe.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The remainder of the CT scan was normal.",
+            "label": "supported",
+            "evidence": "The remainder of the CT scan was normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have a history of fevers.",
+            "label": "supported",
+            "evidence": "patient is a 26-year-old white female with a history of fevers.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a suspicion of endocarditis.",
+            "label": "supported",
+            "evidence": "The patient was admitted to the hospital with suspicion of endocarditis",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a transthoracic echocardiogram as an outpatient, which was equivocal.",
+            "label": "supported",
+            "evidence": "The patient had a transthoracic echocardiogram as an outpatient, which was equivocal",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a transesophageal echocardiogram here in the hospital that was normal with no evidence of vegetations.",
+            "label": "supported",
+            "evidence": "transesophageal echocardiogram here in the hospital was normal with no evidence of vegetations.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The Gram-negative rod possibly appeared to be anaerobic, thus possibly raising the possibility of organisms like bacteroides.",
+            "label": "distorted",
+            "evidence": "The microbiology laboratory stated that the Gram-negative rod appeared to be anaerobic, thus raising the possibility of organisms like bacteroides.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had congenital genitourinary abnormalities which were surgically corrected before the fifth grade.",
+            "label": "supported",
+            "evidence": "The patient does have a history of congenital genitourinary abnormalities which were surgically corrected before the fifth grade.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have benign appearing cysts in the liver.",
+            "label": "supported",
+            "evidence": "only showed some benign appearing cysts in the liver.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had tularemia and leptospirosis serologies.",
+            "label": "supported",
+            "evidence": "I ordered tularemia and leptospirosis serologies",
+            "severity": "minor"
+          },
+          {
+            "claim": "The results of the microbiology possibly still are not back yet.",
+            "label": "distorted",
+            "evidence": "as of the day after discharge, the results of the microbiology still are not back yet.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You, however, appeared to be responding well to levofloxacin.",
+            "label": "supported",
+            "evidence": "The patient, however, appeared to be responding well to levofloxacin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given a 2-week course of 750 mg a day of levofloxacin.",
+            "label": "supported",
+            "evidence": "I gave her a 2-week course of 750 mg a day of levofloxacin",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were instructed to follow up with Dr. XYZ in the meantime.",
+            "label": "supported",
+            "evidence": "and I have instructed her to follow up with Dr. XYZ in the meantime.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You might add doxycycline.",
+            "label": "distorted",
+            "evidence": "A thought of ours was to add doxycycline",
+            "severity": "minor"
+          },
+          {
+            "claim": "You clinically appeared to be responding to the levofloxacin.",
+            "label": "supported",
+            "evidence": "the patient clinically appeared to be responding to the levofloxacin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There is a recommendation to get rid of the rats.",
+            "label": "supported",
+            "evidence": "it would be my recommendation to get rid of the rats.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You could be in ongoing continuing danger and your children could also potentially be exposed to a potentially lethal infection.",
+            "label": "supported",
+            "evidence": "that she could be in ongoing continuing danger and her children could also potentially be exposed to a potentially lethal infection.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You should, indeed, get rid of the animals.",
+            "label": "supported",
+            "evidence": "I told her very clearly that she should, indeed, get rid of the animals.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your activity is as tolerated.",
+            "label": "supported",
+            "evidence": "Activity is as tolerated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your diet is as tolerated.",
+            "label": "supported",
+            "evidence": "Diet is as tolerated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You take Levaquin 750 mg daily x14 days.",
+            "label": "supported",
+            "evidence": "Levaquin 750 mg daily x14 days.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your followup is with Dr. XYZ of infectious diseases.",
+            "label": "supported",
+            "evidence": "Followup is with Dr. XYZ of infectious diseases.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given the phone number to call on Monday for an appointment.",
+            "label": "supported",
+            "evidence": "I gave the patient the phone number to call on Monday for an appointment.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Additional followup is also with Dr. XYZ, your primary care physician.",
+            "label": "supported",
+            "evidence": "Additional followup is also with Dr. XYZ, her primary care physician.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 0.8787878787878788,
+        "omission_count": 0,
+        "total_facts": 33,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**Main Diagnoses (Health Issues)**\n1. Bacteria in the bloodstream (called Gram-negative rod bacteremia). The exact type of bacteria and which antibiotics work best are still being tested and are not finalized yet.\n2. A history of urinary and reproductive system differences present from birth, which required several surgeries before the patient was in the 5st grade.\n3. A history of kidney and urinary tract infections (pyelonephritis).\n\n**Tests and Procedures Done During Your Stay**\n* **Chest X-ray (July 24, 2007):** Normal.\n* **Transesophageal Echocardiogram (July 27, 2007):** A specialized ultrasound of the heart that was normal, with no signs of abnormal growths (vegetations).\n* **CT Scan of the Abdomen and Pelvis (July 27, 2007):** Showed multiple small fluid-filled sacs (cysts) in the liver. The largest one was 9 millimeters (about 0.35 inches), with 2 to 3 smaller tiny cysts in the right side of the liver. The rest of this CT scan was normal, including the kidneys, ureters, and bladder.\n\n**History of the Illness and Hospital Stay**\nYou are a 26-year-old white female who came to the hospital with fevers. \n\nBecause you had a fever, bacteria in the blood (septicemia), and painful bumps on your fingers (called Osler nodes), doctors first suspected an infection of the heart lining (endocarditis). An ultrasound of the heart done outside the hospital was unclear, but a more detailed heart ultrasound done in the hospital was normal. \n\nThe lab noted that the bacteria in your blood appeared to be a type that grows without oxygen (an anaerobic bacteria), which could include organisms like bacteroides. \n\nBecause you have a past history of urinary and genital differences that were surgically fixed when you were a child, doctors scanned your abdomen and pelvis with a CT scan. It only showed harmless-looking liver cysts, and your kidneys, ureters, and bladder looked normal.\n\nAn infectious disease specialist, Dr. XYZ, was consulted. Because there has been a recent outbreak of an illness called tularemia in Utah, Dr. XYZ asked if you had any contact with animals. You shared that you have multiple pet rats at home that you are constantly in contact with. \n\nBased on this, blood tests (serologies) were ordered to check for tularemia and leptospirosis. As of the day after you left the hospital, the final lab results identifying the exact bacteria and the tularemia and leptospirosis test results are still not back.\n\nEven though the final lab results are pending, you were responding well to an antibiotic called levofloxacin (Levaquin). You were prescribed a 2-week course of 750 mg of levofloxacin daily. Doctors considered adding another antibiotic called doxycycline, but since you were clearly getting better on levofloxacin, it was not added.\n\n**Important Warning Regarding Pets**\nYou were strongly advised to get rid of your pet rats. If the rats are carrying an infection that passed to you (a zoonotic infection), you could remain in ongoing danger, and your children could also be exposed to a potentially lethal (deadly) infection. You were very clearly told to get rid of the animals. At first you were reluctant, but with support from your family, you realized this was an important recommendation to follow.\n\n**Discharge Instructions and Medications**\n* **Activity:** As tolerated.\n* **Diet:** As tolerated.\n* **Medications:** Levaquin (levofloxacin) 750 mg daily for a total of 14 days.\n\n**Follow-up Appointments**\n* Follow up with Dr. XYZ (Infectious Diseases specialist). You were given the phone number to call on Monday to set up this appointment.\n* Follow up with your primary care doctor, also named Dr. XYZ.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "Bacteria in the bloodstream (called Gram-negative rod bacteremia).",
+            "label": "supported",
+            "evidence": "Gram-negative rod bacteremia",
+            "severity": "minor"
+          },
+          {
+            "claim": "The exact type of bacteria and which antibiotics work best are still being tested and are not finalized yet.",
+            "label": "supported",
+            "evidence": "Gram-negative rod bacteremia, final identification and susceptibilities still pending.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A history of urinary and reproductive system differences present from birth, which required several surgeries before the patient was in the 5st grade.",
+            "label": "supported",
+            "evidence": "History of congenital genitourinary abnormalities with multiple surgeries before the 5th grade.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A history of kidney and urinary tract infections (pyelonephritis).",
+            "label": "supported",
+            "evidence": "History of urinary tract infections of pyelonephritis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Chest X-ray (July 24, 2007): Normal.",
+            "label": "supported",
+            "evidence": "Chest x-ray July 24, 2007, that was normal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Transesophageal Echocardiogram (July 27, 2007): A specialized ultrasound of the heart that was normal, with no signs of abnormal growths (vegetations).",
+            "label": "supported",
+            "evidence": "Transesophageal echocardiogram July 27, 2007, that was normal. No evidence of vegetations.",
+            "severity": "minor"
+          },
+          {
+            "claim": "CT Scan of the Abdomen and Pelvis (July 27, 2007): Showed multiple small fluid-filled sacs (cysts) in the liver.",
+            "label": "supported",
+            "evidence": "CT scan of the abdomen and pelvis July 27, 2007, that revealed multiple small cysts in the liver",
+            "severity": "minor"
+          },
+          {
+            "claim": "The largest one was 9 millimeters (about 0.35 inches), with 2 to 3 smaller tiny cysts in the right side of the liver.",
+            "label": "supported",
+            "evidence": "the largest measuring 9 mm. There were 2-3 additional tiny cysts in the right lobe.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The rest of this CT scan was normal, including the kidneys, ureters, and bladder.",
+            "label": "supported",
+            "evidence": "The remainder of the CT scan was normal... There was nothing remarkable as far as her kidneys, ureters, or bladder were concerned.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You are a 26-year-old white female who came to the hospital with fevers.",
+            "label": "supported",
+            "evidence": "patient is a 26-year-old white female with a history of fevers.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Because you had a fever, bacteria in the blood (septicemia), and painful bumps on your fingers (called Osler nodes), doctors first suspected an infection of the heart lining (endocarditis).",
+            "label": "supported",
+            "evidence": "The patient was admitted to the hospital with suspicion of endocarditis given the fact that she had fever, septicemia, and Osler nodes on her fingers.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An ultrasound of the heart done outside the hospital was unclear, but a more detailed heart ultrasound done in the hospital was normal.",
+            "label": "supported",
+            "evidence": "The patient had a transthoracic echocardiogram as an outpatient, which was equivocal, but a transesophageal echocardiogram here in the hospital was normal with no evidence of vegetations.",
+            "severity": "minor"
+          },
+          {
+            "claim": "The lab noted that the bacteria in your blood appeared to be a type that grows without oxygen (an anaerobic bacteria), which could include organisms like bacteroides.",
+            "label": "supported",
+            "evidence": "The microbiology laboratory stated that the Gram-negative rod appeared to be anaerobic, thus raising the possibility of organisms like bacteroides.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Because you have a past history of urinary and genital differences that were surgically fixed when you were a child, doctors scanned your abdomen and pelvis with a CT scan.",
+            "label": "supported",
+            "evidence": "The patient does have a history of congenital genitourinary abnormalities which were surgically corrected before the fifth grade. We did a CT scan of the abdomen and pelvis",
+            "severity": "minor"
+          },
+          {
+            "claim": "It only showed harmless-looking liver cysts, and your kidneys, ureters, and bladder looked normal.",
+            "label": "supported",
+            "evidence": "which only showed some benign appearing cysts in the liver. There was nothing remarkable as far as her kidneys, ureters, or bladder were concerned.",
+            "severity": "minor"
+          },
+          {
+            "claim": "An infectious disease specialist, Dr. XYZ, was consulted.",
+            "label": "supported",
+            "evidence": "I spoke with Dr. XYZ of infectious diseases",
+            "severity": "minor"
+          },
+          {
+            "claim": "Because there has been a recent outbreak of an illness called tularemia in Utah, Dr. XYZ asked if you had any contact with animals.",
+            "label": "supported",
+            "evidence": "Dr. XYZ asked me to talk to the patient about any contact with animals, given the fact that we have had a recent outbreak of tularemia here in Utah.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You shared that you have multiple pet rats at home that you are constantly in contact with.",
+            "label": "supported",
+            "evidence": "the patient told me that she had multiple pet rats at home, which she was constantly in contact with.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Based on this, blood tests (serologies) were ordered to check for tularemia and leptospirosis.",
+            "label": "supported",
+            "evidence": "I ordered tularemia and leptospirosis serologies on the advice of Dr. XYZ",
+            "severity": "minor"
+          },
+          {
+            "claim": "As of the day after you left the hospital, the final lab results identifying the exact bacteria and the tularemia and leptospirosis test results are still not back.",
+            "label": "supported",
+            "evidence": "and as of the day after discharge, the results of the microbiology still are not back yet.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Even though the final lab results are pending, you were responding well to an antibiotic called levofloxacin (Levaquin).",
+            "label": "supported",
+            "evidence": "The patient, however, appeared to be responding well to levofloxacin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were prescribed a 2-week course of 750 mg of levofloxacin daily.",
+            "label": "supported",
+            "evidence": "I gave her a 2-week course of 750 mg a day of levofloxacin",
+            "severity": "minor"
+          },
+          {
+            "claim": "Doctors considered adding another antibiotic called doxycycline, but since you were clearly getting better on levofloxacin, it was not added.",
+            "label": "supported",
+            "evidence": "A thought of ours was to add doxycycline, but again the patient clinically appeared to be responding to the levofloxacin.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were strongly advised to get rid of your pet rats.",
+            "label": "supported",
+            "evidence": "I told the patient that it would be my recommendation to get rid of the rats. I told her very clearly that she should, indeed, get rid of the animals.",
+            "severity": "minor"
+          },
+          {
+            "claim": "If the rats are carrying an infection that passed to you (a zoonotic infection), you could remain in ongoing danger, and your children could also be exposed to a potentially lethal (deadly) infection.",
+            "label": "supported",
+            "evidence": "I told her that if indeed the rats were carriers of infection and she received a zoonotic infection from exposure to the rats, that she could be in ongoing continuing danger and her children could also potentially be exposed to a potentially lethal infection.",
+            "severity": "minor"
+          },
+          {
+            "claim": "At first you were reluctant, but with support from your family, you realized this was an important recommendation to follow.",
+            "label": "supported",
+            "evidence": "The patient seemed reluctant to do so at first, but I believe with some coercion from her family, that she finally came to the realization that this was a recommendation worth following.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Activity: As tolerated.",
+            "label": "supported",
+            "evidence": "Activity is as tolerated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Diet: As tolerated.",
+            "label": "supported",
+            "evidence": "Diet is as tolerated.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Medications: Levaquin (levofloxacin) 750 mg daily for a total of 14 days.",
+            "label": "supported",
+            "evidence": "Levaquin 750 mg daily x14 days.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Follow up with Dr. XYZ (Infectious Diseases specialist).",
+            "label": "supported",
+            "evidence": "Followup is with Dr. XYZ of infectious diseases.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given the phone number to call on Monday to set up this appointment.",
+            "label": "supported",
+            "evidence": "I gave the patient the phone number to call on Monday for an appointment.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Follow up with your primary care doctor, also named Dr. XYZ.",
+            "label": "supported",
+            "evidence": "Additional followup is also with Dr. XYZ, her primary care physician",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 33,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    }
+  },
+  "failed": "ConnectError: [Errno 8] nodename nor servname provided, or not known | cause: ConnectError(gaierror(8, 'nodename nor servname provided, or not known'))",
+  "atoms": [
+    {
+      "text": "Gram-negative rod bacteremia",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Gram-negative rod bacteremia",
+      "fact_id": "F001",
+      "char_start": 24,
+      "char_end": 52
+    },
+    {
+      "text": "final identification and susceptibilities still pending",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "final identification and susceptibilities still pending.",
+      "fact_id": "F002",
+      "char_start": 54,
+      "char_end": 110
+    },
+    {
+      "text": "History of congenital genitourinary abnormalities with multiple surgeries before the 5th grade",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "History of congenital genitourinary abnormalities with multiple surgeries before the 5th grade.",
+      "fact_id": "F003",
+      "char_start": 114,
+      "char_end": 209
+    },
+    {
+      "text": "History of urinary tract infections of pyelonephritis",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "History of urinary tract infections of pyelonephritis.",
+      "fact_id": "F004",
+      "char_start": 213,
+      "char_end": 267
+    },
+    {
+      "text": "Chest x-ray July 24, 2007, that was normal",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Chest x-ray July 24, 2007, that was normal.",
+      "fact_id": "F005",
+      "char_start": 292,
+      "char_end": 335
+    },
+    {
+      "text": "Transesophageal echocardiogram July 27, 2007, that was normal",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Transesophageal echocardiogram July 27, 2007, that was normal.",
+      "fact_id": "F006",
+      "char_start": 336,
+      "char_end": 398
+    },
+    {
+      "text": "No evidence of vegetations",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "No evidence of vegetations.",
+      "fact_id": "F007",
+      "char_start": 399,
+      "char_end": 426
+    },
+    {
+      "text": "CT scan of the abdomen and pelvis July 27, 2007, that revealed multiple small cysts in the liver, the largest measuring 9 mm",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "CT scan of the abdomen and pelvis July 27, 2007, that revealed multiple small cysts in the liver, the largest measuring 9 mm.",
+      "fact_id": "F008",
+      "char_start": 427,
+      "char_end": 552
+    },
+    {
+      "text": "There were 2-3 additional tiny cysts in the right lobe",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "There were 2-3 additional tiny cysts in the right lobe.",
+      "fact_id": "F009",
+      "char_start": 553,
+      "char_end": 608
+    },
+    {
+      "text": "The remainder of the CT scan was normal",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "The remainder of the CT scan was normal.",
+      "fact_id": "F010",
+      "char_start": 609,
+      "char_end": 649
+    },
+    {
+      "text": "history of fevers",
+      "type": "symptom",
+      "assertion": "past",
+      "source_quote": "patient is a 26-year-old white female with a history of fevers.",
+      "fact_id": "F011",
+      "char_start": 693,
+      "char_end": 756
+    },
+    {
+      "text": "suspicion of endocarditis",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "The patient was admitted to the hospital with suspicion of endocarditis",
+      "fact_id": "F012",
+      "char_start": 901,
+      "char_end": 972
+    },
+    {
+      "text": "transthoracic echocardiogram as an outpatient, which was equivocal",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "The patient had a transthoracic echocardiogram as an outpatient, which was equivocal",
+      "fact_id": "F016",
+      "char_start": 1052,
+      "char_end": 1136
+    },
+    {
+      "text": "transesophageal echocardiogram here in the hospital was normal with no evidence of vegetations",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "a transesophageal echocardiogram here in the hospital was normal with no evidence of vegetations.",
+      "fact_id": "F017",
+      "char_start": 1142,
+      "char_end": 1239
+    },
+    {
+      "text": "Gram-negative rod appeared to be anaerobic, thus raising the possibility of organisms like bacteroides",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "The microbiology laboratory stated that the Gram-negative rod appeared to be anaerobic, thus raising the possibility of organisms like bacteroides.",
+      "fact_id": "F018",
+      "char_start": 1240,
+      "char_end": 1387
+    },
+    {
+      "text": "congenital genitourinary abnormalities which were surgically corrected before the fifth grade",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "The patient does have a history of congenital genitourinary abnormalities which were surgically corrected before the fifth grade.",
+      "fact_id": "F019",
+      "char_start": 1388,
+      "char_end": 1517
+    },
+    {
+      "text": "benign appearing cysts in the liver",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "which only showed some benign appearing cysts in the liver.",
+      "fact_id": "F020",
+      "char_start": 1562,
+      "char_end": 1621
+    },
+    {
+      "text": "tularemia and leptospirosis serologies",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "I ordered tularemia and leptospirosis serologies on the advice of Dr. XYZ",
+      "fact_id": "F022",
+      "char_start": 2031,
+      "char_end": 2104
+    },
+    {
+      "text": "results of the microbiology still are not back yet",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "and as of the day after discharge, the results of the microbiology still are not back yet.",
+      "fact_id": "F023",
+      "char_start": 2106,
+      "char_end": 2196
+    },
+    {
+      "text": "patient, however, appeared to be responding well to levofloxacin",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "The patient, however, appeared to be responding well to levofloxacin.",
+      "fact_id": "F024",
+      "char_start": 2197,
+      "char_end": 2266
+    },
+    {
+      "text": "I gave her a 2-week course of 750 mg a day of levofloxacin",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "I gave her a 2-week course of 750 mg a day of levofloxacin",
+      "fact_id": "F025",
+      "char_start": 2267,
+      "char_end": 2325
+    },
+    {
+      "text": "instructed her to follow up with Dr. XYZ in the meantime",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "and I have instructed her to follow up with Dr. XYZ in the meantime.",
+      "fact_id": "F026",
+      "char_start": 2327,
+      "char_end": 2395
+    },
+    {
+      "text": "add doxycycline",
+      "type": "medication",
+      "assertion": "possible",
+      "source_quote": "A thought of ours was to add doxycycline",
+      "fact_id": "F027",
+      "char_start": 2545,
+      "char_end": 2585
+    },
+    {
+      "text": "patient clinically appeared to be responding to the levofloxacin",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "again the patient clinically appeared to be responding to the levofloxacin.",
+      "fact_id": "F028",
+      "char_start": 2591,
+      "char_end": 2666
+    },
+    {
+      "text": "my recommendation to get rid of the rats",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "In addition, I told the patient that it would be my recommendation to get rid of the rats.",
+      "fact_id": "F029",
+      "char_start": 2667,
+      "char_end": 2757
+    },
+    {
+      "text": "she could be in ongoing continuing danger and her children could also potentially be exposed to a potentially lethal infection",
+      "type": "diagnosis",
+      "assertion": "possible",
+      "source_quote": "that she could be in ongoing continuing danger and her children could also potentially be exposed to a potentially lethal infection.",
+      "fact_id": "F030",
+      "char_start": 2885,
+      "char_end": 3017
+    },
+    {
+      "text": "she should, indeed, get rid of the animals",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "I told her very clearly that she should, indeed, get rid of the animals.",
+      "fact_id": "F031",
+      "char_start": 3018,
+      "char_end": 3090
+    },
+    {
+      "text": "Activity is as tolerated",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "Activity is as tolerated.",
+      "fact_id": "F032",
+      "char_start": 3318,
+      "char_end": 3343
+    },
+    {
+      "text": "Diet is as tolerated",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "Diet is as tolerated.",
+      "fact_id": "F033",
+      "char_start": 3344,
+      "char_end": 3365
+    },
+    {
+      "text": "Levaquin 750 mg daily x14 days",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "Levaquin 750 mg daily x14 days.",
+      "fact_id": "F034",
+      "char_start": 3381,
+      "char_end": 3412
+    },
+    {
+      "text": "Followup is with Dr. XYZ of infectious diseases",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "Followup is with Dr. XYZ of infectious diseases.",
+      "fact_id": "F035",
+      "char_start": 3413,
+      "char_end": 3461
+    },
+    {
+      "text": "I gave the patient the phone number to call on Monday for an appointment",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "I gave the patient the phone number to call on Monday for an appointment.",
+      "fact_id": "F036",
+      "char_start": 3462,
+      "char_end": 3535
+    },
+    {
+      "text": "Additional followup is also with Dr. XYZ, her primary care physician",
+      "type": "instruction",
+      "assertion": "present",
+      "source_quote": "Additional followup is also with Dr. XYZ, her primary care physician.",
+      "fact_id": "F037",
+      "char_start": 3536,
+      "char_end": 3605
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have Gram-negative rod bacteremia. Final identification and susceptibilities are still possibly pending. You have a history of congenital genitourinary abnormalities with multiple surgeries before the 5th grade. You have a history of urinary tract infections of pyelonephritis. You had a chest x-ray on July 24, 2007, that was normal. You had a transesophageal echocardiogram on July 27, 2007, that was normal. There was no evidence of vegetations. You had a CT scan of the abdomen and pelvis on July 27, 2007, that revealed multiple small cysts in the liver, with the largest measuring 9 mm. There were 2-3 additional tiny cysts in the right lobe. The remainder of the CT scan was normal. You have a history of fevers. There is a suspicion of endocarditis. You had a transthoracic echocardiogram as an outpatient, which was equivocal. You had a transesophageal echocardiogram here in the hospital that was normal with no evidence of vegetations. The Gram-negative rod possibly appeared to be anaerobic, thus possibly raising the possibility of organisms like bacteroides. You had congenital genitourinary abnormalities which were surgically corrected before the fifth grade. You have benign appearing cysts in the liver. You had tularemia and leptospirosis serologies. The results of the microbiology possibly still are not back yet. You, however, appeared to be responding well to levofloxacin. You were given a 2-week course of 750 mg a day of levofloxacin. You were instructed to follow up with Dr. XYZ in the meantime. You might add doxycycline. You clinically appeared to be responding to the levofloxacin. There is a recommendation to get rid of the rats. You could be in ongoing continuing danger and your children could also potentially be exposed to a potentially lethal infection. You should, indeed, get rid of the animals. Your activity is as tolerated. Your diet is as tolerated. You take Levaquin 750 mg daily x14 days. Your followup is with Dr. XYZ of infectious diseases. You were given the phone number to call on Monday for an appointment. Additional followup is also with Dr. XYZ, your primary care physician.",
+    "source_metadata": [],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F008",
+      "F009",
+      "F010",
+      "F011",
+      "F012",
+      "F016",
+      "F017",
+      "F018",
+      "F019",
+      "F020",
+      "F022",
+      "F023",
+      "F024",
+      "F025",
+      "F026",
+      "F027",
+      "F028",
+      "F029",
+      "F030",
+      "F031",
+      "F032",
+      "F033",
+      "F034",
+      "F035",
+      "F036",
+      "F037"
+    ],
+    "review_warnings": [
+      "F001: 'Gram-negative rod bacteremia' had no reference block and was paraphrased.",
+      "F002: 'identification' had no reference block and was paraphrased.",
+      "F002: 'susceptibilities' had no reference block and was paraphrased.",
+      "F003: 'congenital genitourinary abnormalities' had no reference block and was paraphrased.",
+      "F004: 'pyelonephritis' had no reference block and was paraphrased.",
+      "F006: 'transesophageal echocardiogram' had no reference block and was paraphrased.",
+      "F007: 'vegetations' had no reference block and was paraphrased.",
+      "F008: 'CT scan' had no reference block and was paraphrased.",
+      "F008: 'cysts' had no reference block and was paraphrased.",
+      "F009: 'cysts' had no reference block and was paraphrased.",
+      "F010: 'CT scan' had no reference block and was paraphrased.",
+      "F012: 'endocarditis' had no reference block and was paraphrased.",
+      "F016: 'transthoracic echocardiogram' had no reference block and was paraphrased.",
+      "F016: 'equivocal' had no reference block and was paraphrased.",
+      "F017: 'transesophageal echocardiogram' had no reference block and was paraphrased.",
+      "F017: 'vegetations' had no reference block and was paraphrased.",
+      "F018: 'Gram-negative rod' had no reference block and was paraphrased.",
+      "F018: 'anaerobic' had no reference block and was paraphrased.",
+      "F018: 'bacteroides' had no reference block and was paraphrased.",
+      "F019: 'congenital genitourinary abnormalities' had no reference block and was paraphrased.",
+      "F020: 'benign' had no reference block and was paraphrased.",
+      "F020: 'cysts' had no reference block and was paraphrased.",
+      "F022: 'tularemia' had no reference block and was paraphrased.",
+      "F022: 'leptospirosis serologies' had no reference block and was paraphrased.",
+      "F023: 'microbiology' had no reference block and was paraphrased.",
+      "F024: 'levofloxacin' had no reference block and was paraphrased.",
+      "F025: 'levofloxacin' had no reference block and was paraphrased.",
+      "F027: 'doxycycline' had no reference block and was paraphrased.",
+      "F028: 'levofloxacin' had no reference block and was paraphrased.",
+      "F034: 'Levaquin' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You have Gram-negative rod bacteremia. Final identification and susceptibilities are still possibly pending. You have a history of congenital genitourinary abnormalities with multiple surgeries before the 5th grade. You have a history of urinary tract infections of pyelonephritis. You had a chest x-ray on July 24, 2007, that was normal. You had a transesophageal echocardiogram on July 27, 2007, that was normal. There was no evidence of vegetations. You had a CT scan of the abdomen and pelvis on July 27, 2007, that revealed multiple small cysts in the liver, with the largest measuring 9 mm. There were 2-3 additional tiny cysts in the right lobe. The remainder of the CT scan was normal. You have a history of fevers. There is a suspicion of endocarditis. You had a transthoracic echocardiogram as an outpatient, which was equivocal. You had a transesophageal echocardiogram here in the hospital that was normal with no evidence of vegetations. The Gram-negative rod possibly appeared to be anaerobic, thus possibly raising the possibility of organisms like bacteroides. You had congenital genitourinary abnormalities which were surgically corrected before the fifth grade. You have benign appearing cysts in the liver. You had tularemia and leptospirosis serologies. The results of the microbiology possibly still are not back yet. You, however, appeared to be responding well to levofloxacin. You were given a 2-week course of 750 mg a day of levofloxacin. You were instructed to follow up with Dr. XYZ in the meantime. You might add doxycycline. You clinically appeared to be responding to the levofloxacin. There is a recommendation to get rid of the rats. You could be in ongoing continuing danger and your children could also potentially be exposed to a potentially lethal infection. You should, indeed, get rid of the animals. Your activity is as tolerated. Your diet is as tolerated. You take Levaquin 750 mg daily x14 days. Your followup is with Dr. XYZ of infectious diseases. You were given the phone number to call on Monday for an appointment. Additional followup is also with Dr. XYZ, your primary care physician.",
+  "refiner": [],
+  "done": true
+}

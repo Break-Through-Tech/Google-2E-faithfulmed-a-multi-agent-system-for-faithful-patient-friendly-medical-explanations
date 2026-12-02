@@ -1,0 +1,609 @@
+{
+  "id": "3662",
+  "note": "REASON FOR ADMISSION: , Cholecystitis with choledocholithiasis.,DISCHARGE DIAGNOSES: , Cholecystitis, choledocholithiasis.,ADDITIONAL DIAGNOSES,1. Status post roux-en-y gastric bypass converted to an open procedure in 01/07.,2. Laparoscopic paraventral hernia in 11/07.,3. History of sleep apnea with reversal after 100-pound weight loss.,4. Morbid obesity with bmi of 39.4.,PRINCIPAL PROCEDURE:, Laparoscopic cholecystectomy with laparoscopy converted to open common bile duct exploration and stone extraction.,HOSPITAL COURSE: , The patient is a 33-year-old female admitted with elevated bilirubin and probable common bile duct stone. She was admitted through the emergency room with abdominal pain, elevated bilirubin, and gallstones on ultrasound with a dilated common bile duct. She subsequently went for a HIDA scan to rule out cholecystitis. Gallbladder was filled but was unable to empty into the small bowel consistent with the common bile duct blockage. She was taken to the operating room that night for laparoscopic cholecystectomy. We proceeded with laparoscopic cholecystectomy and during the cholangiogram there was no contrast. It was able to be extravasated into the duodenum with the filling defect consistent with the distal common bile duct stone. The patient had undergone a Roux-en-Y gastric bypass but could not receive an ERCP and stone extraction, therefore, common bile duct exploration was performed and a stone was extracted. This necessitated conversion to an open operation. She was transferred to the medical surgical unit postoperatively. She had a significant amount of incisional pain following morning, but no nausea. A Jackson-Pratt drain, which was left in place in two places showed serosanguineous fluid. White blood cell count was down to 7500 and bilirubin decreased to 2.1. Next morning she was started on a liquid diet. Foley catheter was discontinued. There was no evidence of bile leak from the drains. She was advanced to a regular diet on postoperative day #3, which was 12/09/07. The following morning she was tolerating regular diet. Her bowels had begun to function, and she was afebrile with her pain control with oral pain medications. Jackson-Pratt drain was discontinued from the wound. The remaining Jackson-Pratt drain was left adjacent to her cystic duct. Following morning, her laboratory studies were better. Her bilirubin was down to normal and white blood cell count was normal with an H&H of 9 and 26.3. Jackson-Pratt drain was discontinued, and she was discharged home. Followup was in 3 days for staple removal. She was given iron 325 mg p.o. t.i.d. and Lortab elixir 15 cc p.o. q.4 h. p.r.n. for pain.",
+  "checks": {
+    "simplifier": {
+      "text": "You have cholecystitis with choledocholithiasis. You have cholecystitis and choledocholithiasis. You had a roux-en-y gastric bypass that was changed to an open procedure in 01/07. You had a laparoscopic paraventral hernia in 11/07. You had a history of sleep apnea, which is a common disorder that causes your breathing to stop or get very shallow, and it went away after you lost 100 pounds. You have morbid obesity with a BMI, which is a measure used to check your risk for certain diseases based on your height and weight, of 39.4. You had a laparoscopic cholecystectomy with laparoscopy that was changed to an open common bile duct exploration and stone extraction. You were admitted through the emergency room with abdominal pain, which is pain in your belly, an elevated bilirubin, and gallstones found on an ultrasound with a dilated common bile duct. You did not have nausea, which is when you feel sick to your stomach as if you are going to throw up. Your white blood cell count was down to 7500 and your bilirubin went down to 2.1. There was no evidence of a bile leak from the drains. Your bilirubin was down to normal and your white blood cell count was normal with an H&H of 9 and 26.3. You were given iron 325 mg p.o. t.i.d. and Lortab elixir 15 cc p.o. q.4 h. p.r.n. for pain.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have cholecystitis with choledocholithiasis.",
+            "label": "supported",
+            "evidence": "Cholecystitis with choledocholithiasis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have cholecystitis and choledocholithiasis.",
+            "label": "supported",
+            "evidence": "Cholecystitis, choledocholithiasis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a roux-en-y gastric bypass that was changed to an open procedure in 01/07.",
+            "label": "supported",
+            "evidence": "Status post roux-en-y gastric bypass converted to an open procedure in 01/07.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a laparoscopic paraventral hernia in 11/07.",
+            "label": "supported",
+            "evidence": "Laparoscopic paraventral hernia in 11/07.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a history of sleep apnea... and it went away after you lost 100 pounds.",
+            "label": "supported",
+            "evidence": "History of sleep apnea with reversal after 100-pound weight loss.",
+            "severity": "minor"
+          },
+          {
+            "claim": "...sleep apnea, which is a common disorder that causes your breathing to stop or get very shallow...",
+            "label": "background",
+            "evidence": "Sleep apnea is a common disorder that causes your breathing to stop or get very shallow.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have morbid obesity with a BMI... of 39.4.",
+            "label": "supported",
+            "evidence": "Morbid obesity with bmi of 39.4.",
+            "severity": "minor"
+          },
+          {
+            "claim": "...BMI, which is a measure used to check your risk for certain diseases based on your height and weight...",
+            "label": "background",
+            "evidence": "Calculate your BMI , to check your risk for certain diseases.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a laparoscopic cholecystectomy with laparoscopy that was changed to an open common bile duct exploration and stone extraction.",
+            "label": "supported",
+            "evidence": "Laparoscopic cholecystectomy with laparoscopy converted to open common bile duct exploration and stone extraction.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were admitted through the emergency room with abdominal pain, an elevated bilirubin, and gallstones found on an ultrasound with a dilated common bile duct.",
+            "label": "supported",
+            "evidence": "She was admitted through the emergency room with abdominal pain, elevated bilirubin, and gallstones on ultrasound with a dilated common bile duct.",
+            "severity": "minor"
+          },
+          {
+            "claim": "...abdominal pain, which is pain in your belly...",
+            "label": "background",
+            "evidence": "Your abdomen extends from below your chest to your groin. Some people call it the stomach, but your abdomen contains many other important organs.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You did not have nausea...",
+            "label": "supported",
+            "evidence": "no nausea",
+            "severity": "minor"
+          },
+          {
+            "claim": "...nausea, which is when you feel sick to your stomach as if you are going to throw up.",
+            "label": "background",
+            "evidence": "Nausea is when you feel sick to your stomach, as if you are going to throw up.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your white blood cell count was down to 7500 and your bilirubin went down to 2.1.",
+            "label": "supported",
+            "evidence": "White blood cell count was down to 7500 and bilirubin decreased to 2.1.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no evidence of a bile leak from the drains.",
+            "label": "supported",
+            "evidence": "There was no evidence of bile leak from the drains.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your bilirubin was down to normal and your white blood cell count was normal with an H&H of 9 and 26.3.",
+            "label": "supported",
+            "evidence": "Her bilirubin was down to normal and white blood cell count was normal with an H&H of 9 and 26.3.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given iron 325 mg p.o. t.i.d. and Lortab elixir 15 cc p.o. q.4 h. p.r.n. for pain.",
+            "label": "supported",
+            "evidence": "She was given iron 325 mg p.o. t.i.d. and Lortab elixir 15 cc p.o. q.4 h. p.r.n. for pain.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 13,
+        "addition_count": 4,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "readability": {
+      "text": "You have cholecystitis with choledocholithiasis. You have cholecystitis and choledocholithiasis. You had a roux-en-y gastric bypass that was changed to an open procedure in 01/07. You had a laparoscopic paraventral hernia in 11/07. You had a history of sleep apnea, which is a common disorder that causes your breathing to stop or get very shallow, and it went away after you lost 100 pounds. You have morbid obesity with a BMI, which is a measure used to check your risk for certain diseases based on your height and weight, of 39.4. You had a laparoscopic cholecystectomy with laparoscopy that was changed to an open common bile duct exploration and stone extraction. You were admitted through the emergency room with abdominal pain, which is pain in your belly, an elevated bilirubin, and gallstones found on an ultrasound with a dilated common bile duct. You did not have nausea, which is when you feel sick to your stomach as if you are going to throw up. Your white blood cell count was down to 7500 and your bilirubin went down to 2.1. There was no evidence of a bile leak from the drains. Your bilirubin was down to normal and your white blood cell count was normal with an H&H of 9 and 26.3. You were given iron 325 mg p.o. t.i.d. and Lortab elixir 15 cc p.o. q.4 h. p.r.n. for pain.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You have cholecystitis with choledocholithiasis.",
+            "label": "supported",
+            "evidence": "Cholecystitis with choledocholithiasis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have cholecystitis and choledocholithiasis.",
+            "label": "supported",
+            "evidence": "Cholecystitis, choledocholithiasis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a roux-en-y gastric bypass that was changed to an open procedure in 01/07.",
+            "label": "supported",
+            "evidence": "Status post roux-en-y gastric bypass converted to an open procedure in 01/07.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a laparoscopic paraventral hernia in 11/07.",
+            "label": "supported",
+            "evidence": "Laparoscopic paraventral hernia in 11/07.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a history of sleep apnea, which is a common disorder that causes your breathing to stop or get very shallow, and it went away after you lost 100 pounds.",
+            "label": "supported",
+            "evidence": "History of sleep apnea with reversal after 100-pound weight loss.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You have morbid obesity with a BMI, which is a measure used to check your risk for certain diseases based on your height and weight, of 39.4.",
+            "label": "supported",
+            "evidence": "Morbid obesity with bmi of 39.4.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a laparoscopic cholecystectomy with laparoscopy that was changed to an open common bile duct exploration and stone extraction.",
+            "label": "supported",
+            "evidence": "Laparoscopic cholecystectomy with laparoscopy converted to open common bile duct exploration and stone extraction.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were admitted through the emergency room with abdominal pain, which is pain in your belly, an elevated bilirubin, and gallstones found on an ultrasound with a dilated common bile duct.",
+            "label": "supported",
+            "evidence": "She was admitted through the emergency room with abdominal pain, elevated bilirubin, and gallstones on ultrasound with a dilated common bile duct.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You did not have nausea, which is when you feel sick to your stomach as if you are going to throw up.",
+            "label": "supported",
+            "evidence": "She had a significant amount of incisional pain following morning, but no nausea.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your white blood cell count was down to 7500 and your bilirubin went down to 2.1.",
+            "label": "supported",
+            "evidence": "White blood cell count was down to 7500 and bilirubin decreased to 2.1.",
+            "severity": "minor"
+          },
+          {
+            "claim": "There was no evidence of a bile leak from the drains.",
+            "label": "supported",
+            "evidence": "There was no evidence of bile leak from the drains.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your bilirubin was down to normal and your white blood cell count was normal with an H&H of 9 and 26.3.",
+            "label": "supported",
+            "evidence": "Her bilirubin was down to normal and white blood cell count was normal with an H&H of 9 and 26.3.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were given iron 325 mg p.o. t.i.d. and Lortab elixir 15 cc p.o. q.4 h. p.r.n. for pain.",
+            "label": "supported",
+            "evidence": "She was given iron 325 mg p.o. t.i.d. and Lortab elixir 15 cc p.o. q.4 h. p.r.n. for pain.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [],
+        "faithfulness_score": 1.0,
+        "omission_count": 0,
+        "total_facts": 13,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": []
+      }
+    },
+    "baseline": {
+      "text": "**Why You Were in the Hospital**\nYou were admitted through the emergency room because you had stomach pain, gallstones, and a blocked bile duct (the tube that carries digestive fluid from your liver). You also had high levels of bilirubin (a substance made in the liver) in your blood. \n\nYour diagnoses included:\n*   **Cholecystitis:** Inflammation (swelling and irritation) of your gallbladder.\n*   **Choledocholithiasis:** A gallstone stuck in your main bile duct.\n*   A history of a Roux-en-Y gastric bypass weight-loss surgery that was changed to an open surgery in January 2007.\n*   A history of a laparoscopic paraventral hernia (a type of hernia in the stomach wall) repaired in November 2007.\n*   A history of sleep apnea (a sleep breathing disorder) that went away after you lost 100 pounds.\n*   Severe obesity, with a Body Mass Index (BMI) of 39.4.\n\n**Tests and Treatments in the Hospital**\n*   **Ultrasound:** Showed gallstones and a widened bile duct.\n*   **HIDA scan:** A special imaging test that showed your gallbladder could not empty into your small intestine because of the blocked bile duct.\n*   **Surgery:** Because you had a prior gastric bypass, doctors could not use a standard procedure called an ERCP to remove the stone. Instead, you had surgery to remove your gallbladder (laparoscopic cholecystectomy). During the procedure, doctors tried to view your bile ducts using a dye test, but dye did not flow through properly, showing a stone trapped further down the main bile duct. Because of your prior bypass anatomy, the surgery had to be changed from a minimally invasive (laparoscopic) procedure to an open surgery so doctors could explore your common bile duct and successfully take the stone out. \n*   **Drains:** You had surgical drains (Jackson-Pratt drains) placed to collect fluid. They drained a pinkish fluid, and tests showed no signs of a bile leak. One drain was removed later during your stay, and the final drain sitting near your cystic duct was removed before you went home.\n*   **Catheter:** You had a Foley catheter (a tube to drain urine) that was removed during your recovery.\n*   **Diet and Digestion:** You started on liquids, advanced to a regular diet by December 9, 2007, and were able to eat normally. Your bowel movements returned to normal, and you had no fever.\n*   **Lab Results:** Your blood tests improved. Your bilirubin levels returned to normal, your white blood cell count (which checks for infection) went down to normal levels, and your hemoglobin and hematocrit (H&H, which measure red blood cells) were 9 and 26.3.\n\n**Going Home and Medications**\nYou were discharged to go home. \n*   **Follow-up:** You need a follow-up appointment in 3 days to have your surgical staples removed.\n*   **Medications to take at home:**\n    *   **Iron (325 mg):** Take by mouth, three times a day.\n    *   **Lortab elixir (15 cc):** Take by mouth every 4 hours as needed for pain.",
+      "verdict": {
+        "claims": [
+          {
+            "claim": "You were admitted through the emergency room because you had stomach pain, gallstones, and a blocked bile duct (the tube that carries digestive fluid from your liver).",
+            "label": "supported",
+            "evidence": "She was admitted through the emergency room with abdominal pain, elevated bilirubin, and gallstones on ultrasound with a dilated common bile duct.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You also had high levels of bilirubin (a substance made in the liver) in your blood.",
+            "label": "supported",
+            "evidence": "admitted through the emergency room with abdominal pain, elevated bilirubin",
+            "severity": "minor"
+          },
+          {
+            "claim": "Cholecystitis: Inflammation (swelling and irritation) of your gallbladder.",
+            "label": "supported",
+            "evidence": "Cholecystitis, choledocholithiasis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Choledocholithiasis: A gallstone stuck in your main bile duct.",
+            "label": "supported",
+            "evidence": "Cholecystitis with choledocholithiasis.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A history of a Roux-en-Y gastric bypass weight-loss surgery that was changed to an open surgery in January 2007.",
+            "label": "supported",
+            "evidence": "Status post roux-en-y gastric bypass converted to an open procedure in 01/07.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A history of a laparoscopic paraventral hernia (a type of hernia in the stomach wall) repaired in November 2007.",
+            "label": "supported",
+            "evidence": "Laparoscopic paraventral hernia in 11/07.",
+            "severity": "minor"
+          },
+          {
+            "claim": "A history of sleep apnea (a sleep breathing disorder) that went away after you lost 100 pounds.",
+            "label": "supported",
+            "evidence": "History of sleep apnea with reversal after 100-pound weight loss.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Severe obesity, with a Body Mass Index (BMI) of 39.4.",
+            "label": "supported",
+            "evidence": "Morbid obesity with bmi of 39.4.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Ultrasound: Showed gallstones and a widened bile duct.",
+            "label": "supported",
+            "evidence": "gallstones on ultrasound with a dilated common bile duct",
+            "severity": "minor"
+          },
+          {
+            "claim": "HIDA scan: A special imaging test that showed your gallbladder could not empty into your small intestine because of the blocked bile duct.",
+            "label": "supported",
+            "evidence": "Gallbladder was filled but was unable to empty into the small bowel consistent with the common bile duct blockage.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Because you had a prior gastric bypass, doctors could not use a standard procedure called an ERCP to remove the stone.",
+            "label": "supported",
+            "evidence": "The patient had undergone a Roux-en-Y gastric bypass but could not receive an ERCP and stone extraction",
+            "severity": "minor"
+          },
+          {
+            "claim": "Instead, you had surgery to remove your gallbladder (laparoscopic cholecystectomy).",
+            "label": "supported",
+            "evidence": "She was taken to the operating room that night for laparoscopic cholecystectomy.",
+            "severity": "minor"
+          },
+          {
+            "claim": "During the procedure, doctors tried to view your bile ducts using a dye test, but dye did not flow through properly, showing a stone trapped further down the main bile duct.",
+            "label": "supported",
+            "evidence": "during the cholangiogram there was no contrast. It was able to be extravasated into the duodenum with the filling defect consistent with the distal common bile duct stone.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Because of your prior bypass anatomy, the surgery had to be changed from a minimally invasive (laparoscopic) procedure to an open surgery so doctors could explore your common bile duct and successfully take the stone out.",
+            "label": "supported",
+            "evidence": "The patient had undergone a Roux-en-Y gastric bypass but could not receive an ERCP and stone extraction, therefore, common bile duct exploration was performed and a stone was extracted. This necessitated conversion to an open operation.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had surgical drains (Jackson-Pratt drains) placed to collect fluid.",
+            "label": "supported",
+            "evidence": "A Jackson-Pratt drain, which was left in place in two places showed serosanguineous fluid.",
+            "severity": "minor"
+          },
+          {
+            "claim": "They drained a pinkish fluid, and tests showed no signs of a bile leak.",
+            "label": "supported",
+            "evidence": "showed serosanguineous fluid... There was no evidence of bile leak from the drains.",
+            "severity": "minor"
+          },
+          {
+            "claim": "One drain was removed later during your stay, and the final drain sitting near your cystic duct was removed before you went home.",
+            "label": "supported",
+            "evidence": "Jackson-Pratt drain was discontinued from the wound. The remaining Jackson-Pratt drain was left adjacent to her cystic duct... Jackson-Pratt drain was discontinued, and she was discharged home.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You had a Foley catheter (a tube to drain urine) that was removed during your recovery.",
+            "label": "supported",
+            "evidence": "Foley catheter was discontinued.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You started on liquids, advanced to a regular diet by December 9, 2007, and were able to eat normally.",
+            "label": "supported",
+            "evidence": "Next morning she was started on a liquid diet... She was advanced to a regular diet on postoperative day #3, which was 12/09/07. The following morning she was tolerating regular diet.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your bowel movements returned to normal, and you had no fever.",
+            "label": "supported",
+            "evidence": "Her bowels had begun to function, and she was afebrile",
+            "severity": "minor"
+          },
+          {
+            "claim": "Your blood tests improved. Your bilirubin levels returned to normal, your white blood cell count (which checks for infection) went down to normal levels, and your hemoglobin and hematocrit (H&H, which measure red blood cells) were 9 and 26.3.",
+            "label": "supported",
+            "evidence": "Her bilirubin was down to normal and white blood cell count was normal with an H&H of 9 and 26.3.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You were discharged to go home.",
+            "label": "supported",
+            "evidence": "she was discharged home.",
+            "severity": "minor"
+          },
+          {
+            "claim": "You need a follow-up appointment in 3 days to have your surgical staples removed.",
+            "label": "supported",
+            "evidence": "Followup was in 3 days for staple removal.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Iron (325 mg): Take by mouth, three times a day.",
+            "label": "supported",
+            "evidence": "iron 325 mg p.o. t.i.d.",
+            "severity": "minor"
+          },
+          {
+            "claim": "Lortab elixir (15 cc): Take by mouth every 4 hours as needed for pain.",
+            "label": "supported",
+            "evidence": "Lortab elixir 15 cc p.o. q.4 h. p.r.n. for pain.",
+            "severity": "minor"
+          }
+        ],
+        "omissions": [
+          {
+            "fact_number": 9,
+            "fact": "no nausea",
+            "severity": "minor"
+          }
+        ],
+        "faithfulness_score": 1.0,
+        "omission_count": 1,
+        "total_facts": 13,
+        "addition_count": 0,
+        "hallucination": false,
+        "needs_revision": false,
+        "false_coverage": [
+          9
+        ]
+      }
+    }
+  },
+  "failed": "ConnectError: [Errno 8] nodename nor servname provided, or not known | cause: ConnectError(gaierror(8, 'nodename nor servname provided, or not known'))",
+  "atoms": [
+    {
+      "text": "Cholecystitis with choledocholithiasis.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Cholecystitis with choledocholithiasis.",
+      "fact_id": "F001",
+      "char_start": 24,
+      "char_end": 63
+    },
+    {
+      "text": "Cholecystitis, choledocholithiasis.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Cholecystitis, choledocholithiasis.",
+      "fact_id": "F002",
+      "char_start": 87,
+      "char_end": 122
+    },
+    {
+      "text": "Status post roux-en-y gastric bypass converted to an open procedure in 01/07.",
+      "type": "procedure",
+      "assertion": "past",
+      "source_quote": "Status post roux-en-y gastric bypass converted to an open procedure in 01/07.",
+      "fact_id": "F003",
+      "char_start": 147,
+      "char_end": 224
+    },
+    {
+      "text": "Laparoscopic paraventral hernia in 11/07.",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "Laparoscopic paraventral hernia in 11/07.",
+      "fact_id": "F004",
+      "char_start": 228,
+      "char_end": 269
+    },
+    {
+      "text": "History of sleep apnea with reversal after 100-pound weight loss.",
+      "type": "diagnosis",
+      "assertion": "past",
+      "source_quote": "History of sleep apnea with reversal after 100-pound weight loss.",
+      "fact_id": "F005",
+      "char_start": 273,
+      "char_end": 338
+    },
+    {
+      "text": "Morbid obesity with bmi of 39.4.",
+      "type": "diagnosis",
+      "assertion": "present",
+      "source_quote": "Morbid obesity with bmi of 39.4.",
+      "fact_id": "F006",
+      "char_start": 342,
+      "char_end": 374
+    },
+    {
+      "text": "Laparoscopic cholecystectomy with laparoscopy converted to open common bile duct exploration and stone extraction.",
+      "type": "procedure",
+      "assertion": "present",
+      "source_quote": "Laparoscopic cholecystectomy with laparoscopy converted to open common bile duct exploration and stone extraction.",
+      "fact_id": "F007",
+      "char_start": 397,
+      "char_end": 511
+    },
+    {
+      "text": "admitted through the emergency room with abdominal pain, elevated bilirubin, and gallstones on ultrasound with a dilated common bile duct",
+      "type": "symptom",
+      "assertion": "present",
+      "source_quote": "admitted through the emergency room with abdominal pain, elevated bilirubin, and gallstones on ultrasound with a dilated common bile duct.",
+      "fact_id": "F010",
+      "char_start": 645,
+      "char_end": 783
+    },
+    {
+      "text": "no nausea",
+      "type": "symptom",
+      "assertion": "absent",
+      "source_quote": "She had a significant amount of incisional pain following morning, but no nausea.",
+      "fact_id": "F011",
+      "char_start": 1571,
+      "char_end": 1652
+    },
+    {
+      "text": "White blood cell count was down to 7500 and bilirubin decreased to 2.1",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "White blood cell count was down to 7500 and bilirubin decreased to 2.1.",
+      "fact_id": "F012",
+      "char_start": 1744,
+      "char_end": 1815
+    },
+    {
+      "text": "There was no evidence of bile leak from the drains",
+      "type": "diagnosis",
+      "assertion": "absent",
+      "source_quote": "There was no evidence of bile leak from the drains.",
+      "fact_id": "F013",
+      "char_start": 1896,
+      "char_end": 1947
+    },
+    {
+      "text": "Her bilirubin was down to normal and white blood cell count was normal with an H&H of 9 and 26.3.",
+      "type": "lab_value",
+      "assertion": "present",
+      "source_quote": "Her bilirubin was down to normal and white blood cell count was normal with an H&H of 9 and 26.3.",
+      "fact_id": "F014",
+      "char_start": 2368,
+      "char_end": 2465
+    },
+    {
+      "text": "She was given iron 325 mg p.o. t.i.d. and Lortab elixir 15 cc p.o. q.4 h. p.r.n. for pain.",
+      "type": "medication",
+      "assertion": "present",
+      "source_quote": "She was given iron 325 mg p.o. t.i.d. and Lortab elixir 15 cc p.o. q.4 h. p.r.n. for pain.",
+      "fact_id": "F015",
+      "char_start": 2576,
+      "char_end": 2666
+    }
+  ],
+  "draft": {
+    "simplified_text": "You have cholecystitis with choledocholithiasis. You have cholecystitis and choledocholithiasis. You had a roux-en-y gastric bypass that was changed to an open procedure in 01/07. You had a laparoscopic paraventral hernia in 11/07. You had a history of sleep apnea, which is a common disorder that causes your breathing to stop or get very shallow, and it went away after you lost 100 pounds. You have morbid obesity with a BMI, which is a measure used to check your risk for certain diseases based on your height and weight, of 39.4. You had a laparoscopic cholecystectomy with laparoscopy that was changed to an open common bile duct exploration and stone extraction. You were admitted through the emergency room with abdominal pain, which is pain in your belly, an elevated bilirubin, and gallstones found on an ultrasound with a dilated common bile duct. You did not have nausea, which is when you feel sick to your stomach as if you are going to throw up. Your white blood cell count was down to 7500 and your bilirubin went down to 2.1. There was no evidence of a bile leak from the drains. Your bilirubin was down to normal and your white blood cell count was normal with an H&H of 9 and 26.3. You were given iron 325 mg p.o. t.i.d. and Lortab elixir 15 cc p.o. q.4 h. p.r.n. for pain.",
+    "source_metadata": [
+      {
+        "title": "Sleep Apnea",
+        "url": "https://medlineplus.gov/sleepapnea.html",
+        "section": "topic-summary",
+        "text": "Sleep apnea is a common disorder that causes your breathing to stop or get very shallow. Breathing pauses can last from a few seconds to minutes. They may occur 30 times or more an hour. The most common type is obstructive sleep apnea. It causes your airway to collapse or become blocked during sleep. Normal breathing starts again with a snort or choking sound. People with sleep apnea often snore loudly. However, not everyone who snores has sleep apnea. You are more at risk for sleep apnea if you are overweight, male, or have a family history or small airways. Children with enlarged tonsils or adenoids may also get it. Doctors diagnose sleep apnea based on medical and family histories, a physical exam, and sleep study results. When your sleep is interrupted throughout the night, you can be drowsy during the day. People with sleep apnea are at higher risk for car crashes, work-related accidents, and other medical problems. If you have it, it is important to get treatment. Lifestyle changes, mouthpieces, surgery, and breathing devices can treat sleep apnea in many people. NIH: National Heart, Lung, and Blood Institute"
+      },
+      {
+        "title": "Obesity",
+        "url": "https://medlineplus.gov/obesity.html",
+        "section": "topic-summary",
+        "text": "To find out if you have obesity, your health care provider may: Ask about your health history , which may include reviewing your weight history, weight-loss efforts, and how physically active you are. Do a physical exam , which may include checking your height, weight, and vital signs , as well as listening to your heart and lungs. Order blood tests or other imaging tests , which may include checking any known health problems, as well as for other weight-related diseases and health conditions. Calculate your BMI , to check your risk for certain diseases. The higher your BMI, the higher your risk. BMI does not distinguish between fat, muscle, and bone mass. It may also overestimate body fat in athletes or those with a muscular build, or underestimate body fat in older persons, or others who have lost muscle. Check your waist size , since a large waistline, with more body fat around your abdomen (belly) rather than your hips, increases your risk for weight-related health problems. What health problems can obesity cause?"
+      },
+      {
+        "title": "Abdominal Pain",
+        "url": "https://medlineplus.gov/abdominalpain.html",
+        "section": "topic-summary",
+        "text": "Your abdomen extends from below your chest to your groin. Some people call it the stomach, but your abdomen contains many other important organs. Pain in the abdomen can come from any one of them. The pain may start somewhere else, such as your chest. Severe pain doesn't always mean a serious problem. Nor does mild pain mean a problem is not serious. Call your health care provider if mild pain lasts a week or more or if you have pain with other symptoms. Get medical help immediately if: You have abdominal pain that is sudden and sharp You also have pain in your chest, neck or shoulder You're vomiting blood or have blood in your stool Your abdomen is stiff, hard and tender to touch You can't move your bowels, especially if you're also vomiting"
+      },
+      {
+        "title": "Nausea and Vomiting",
+        "url": "https://medlineplus.gov/nauseaandvomiting.html",
+        "section": "topic-summary",
+        "text": "What are nausea and vomiting? Nausea is when you feel sick to your stomach, as if you are going to throw up. Vomiting is when you throw up. What causes nausea and vomiting? Nausea and vomiting can be symptoms of many different conditions, including: Morning sickness during pregnancy Gastroenteritis (infection of your intestines) and other infections Migraines Motion sickness Food poisoning Medicines, including those for cancer chemotherapy GERD (reflux) and ulcers Intestinal obstruction When do I need to see a health care provider for nausea and vomiting? Nausea and vomiting are common. They are usually not serious. However, you should contact your health care provider immediately if you have: A reason to think that your vomiting is from poisoning Vomited for longer than 24 hours Blood in the vomit Severe abdominal pain Severe headache and stiff neck Signs of dehydration , such as dry mouth, infrequent urination or dark urine How is the cause of nausea and vomiting diagnosed? Your health care provider will take your medical history, ask about your symptoms and do a physical exam. The provider will look for signs of dehydration."
+      },
+      {
+        "title": "Nausea and Vomiting",
+        "url": "https://medlineplus.gov/nauseaandvomiting.html",
+        "section": "topic-summary",
+        "text": "You may have some tests, including blood and urine tests. Women may also have a pregnancy test. What are the treatments for nausea and vomiting? Treatments for nausea and vomiting depend on the cause. You may get treatment for the underlying problem. There are some medicines that can treatment nausea and vomiting. For severe cases of vomiting, you may need extra fluids through an IV (intravenous). There are things that you can do to feel better: Get enough fluids, to avoid dehydration. If you are having trouble keeping liquids down, drink small amounts of clear liquids often. Eat bland foods; stay away from spicy, fatty, or salty foods Eat smaller meals more often Avoid strong smells, since they can sometimes trigger nausea and vomiting If you are pregnant and have morning sickness, eat crackers before you get out of bed in the morning"
+      }
+    ],
+    "atoms_covered": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "fact_ids_covered": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006",
+      "F007",
+      "F010",
+      "F011",
+      "F012",
+      "F013",
+      "F014",
+      "F015"
+    ],
+    "review_warnings": [
+      "F001: 'Cholecystitis' had no reference block and was paraphrased.",
+      "F001: 'choledocholithiasis' had no reference block and was paraphrased.",
+      "F002: 'cholecystitis' had no reference block and was paraphrased.",
+      "F002: 'choledocholithiasis' had no reference block and was paraphrased.",
+      "F003: 'roux-en-y gastric bypass' had no reference block and was paraphrased.",
+      "F003: 'open procedure' had no reference block and was paraphrased.",
+      "F004: 'laparoscopic paraventral hernia' had no reference block and was paraphrased.",
+      "F005: 'sleep apnea' had no reference block and was paraphrased.",
+      "F006: 'morbid obesity' had no reference block and was paraphrased.",
+      "F006: 'bmi' had no reference block and was paraphrased.",
+      "F007: 'laparoscopic cholecystectomy' had no reference block and was paraphrased.",
+      "F007: 'laparoscopy' had no reference block and was paraphrased.",
+      "F007: 'open common bile duct exploration' had no reference block and was paraphrased.",
+      "F007: 'stone extraction' had no reference block and was paraphrased.",
+      "F010: 'emergency room' had no reference block and was paraphrased.",
+      "F010: 'abdominal pain' had no reference block and was paraphrased.",
+      "F010: 'elevated bilirubin' had no reference block and was paraphrased.",
+      "F010: 'gallstones' had no reference block and was paraphrased.",
+      "F010: 'ultrasound' had no reference block and was paraphrased.",
+      "F010: 'dilated common bile duct' had no reference block and was paraphrased.",
+      "F011: 'nausea' had no reference block and was paraphrased.",
+      "F012: 'White blood cell count' had no reference block and was paraphrased.",
+      "F012: 'bilirubin' had no reference block and was paraphrased.",
+      "F013: 'bile leak' had no reference block and was paraphrased.",
+      "F013: 'drains' had no reference block and was paraphrased.",
+      "F014: 'bilirubin' had no reference block and was paraphrased.",
+      "F014: 'white blood cell count' had no reference block and was paraphrased.",
+      "F014: 'H&H' had no reference block and was paraphrased.",
+      "F015: 'iron 325 mg p.o. t.i.d.' had no reference block and was paraphrased.",
+      "F015: 'Lortab elixir 15 cc p.o. q.4 h. p.r.n.' had no reference block and was paraphrased."
+    ]
+  },
+  "readability_text": "You have cholecystitis with choledocholithiasis. You have cholecystitis and choledocholithiasis. You had a roux-en-y gastric bypass that was changed to an open procedure in 01/07. You had a laparoscopic paraventral hernia in 11/07. You had a history of sleep apnea, which is a common disorder that causes your breathing to stop or get very shallow, and it went away after you lost 100 pounds. You have morbid obesity with a BMI, which is a measure used to check your risk for certain diseases based on your height and weight, of 39.4. You had a laparoscopic cholecystectomy with laparoscopy that was changed to an open common bile duct exploration and stone extraction. You were admitted through the emergency room with abdominal pain, which is pain in your belly, an elevated bilirubin, and gallstones found on an ultrasound with a dilated common bile duct. You did not have nausea, which is when you feel sick to your stomach as if you are going to throw up. Your white blood cell count was down to 7500 and your bilirubin went down to 2.1. There was no evidence of a bile leak from the drains. Your bilirubin was down to normal and your white blood cell count was normal with an H&H of 9 and 26.3. You were given iron 325 mg p.o. t.i.d. and Lortab elixir 15 cc p.o. q.4 h. p.r.n. for pain.",
+  "refiner": [],
+  "done": true
+}

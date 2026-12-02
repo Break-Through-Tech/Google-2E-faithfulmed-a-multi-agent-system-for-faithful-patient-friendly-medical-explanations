@@ -1,0 +1,43 @@
+1. Mol Neuropsychiatry. 2019 Feb;4(4):196-203. doi: 10.1159/000494699. Epub 2018 
+Dec 19.
+
+Exercise Reduces Salivary Morning Cortisol Levels in Patients with Depression.
+
+Rahman MS(1), Zhao X(1), Liu JJ(2)(3), Torres EQ(1), Tibert B(2)(3), Kumar 
+P(2)(3), Kaldo V(4)(5), Lindefors N(4), Forsell Y(1), Lavebratt C(2)(3).
+
+Author information:
+(1)Department of Public Health Sciences, Karolinska Institutet, Stockholm, 
+Sweden.
+(2)Neurogenetics Unit, Department of Molecular Medicine and Surgery, Karolinska 
+Institutet, Stockholm, Sweden.
+(3)Center for Molecular Medicine, Karolinska University Hospital, Stockholm, 
+Sweden.
+(4)Department of Clinical Neuroscience, Centre for Psychiatry Research, 
+Karolinska Institutet, Stockholm, Sweden.
+(5)Department of Psychology, Faculty of Health and Life Sciences, Linnaeus 
+University, Växjö, Sweden.
+
+PURPOSE OF THE STUDY: Cortisol hypersecretion plays a role in depression 
+pathophysiology. Internet-based cognitive behavioural therapy (ICBT) and 
+physical exercise (PE) are new treatment alternatives for depression, and their 
+long-lasting effect on cortisol is unknown. We investigated cortisol level 
+changes after 12 weeks of ICBT, PE or treatment as usual (TAU).
+PROCEDURES: The present pre-post repeated measure study analysed data derived 
+from a randomised controlled trial evaluating the effects of 12 weeks' 
+interventions of ICBT, PE and TAU in depressed primary care patients (Sweden 
+2011-2013) and aimed at prospectively evaluating the within-group effects of 
+ICBT, PE and TAU on diurnal salivary cortisol levels in a small representative 
+subsample (n = 56, 38 and 27, respectively).
+RESULTS: We found a marked flattening of the diurnal cortisol slope (p = 0.004) 
+and a reduced cortisol level at awakening (p = 0.017) after 12 weeks of PE 
+treatment. No apparent effects of ICBT or TAU interventions were seen on diurnal 
+cortisol levels.
+CONCLUSIONS AND MESSAGE: PE reduced the rate of cortisol level decline across 
+the day in depressed adults. ICBT and TAU treatments had no detectable effects 
+on diurnal cortisol levels. Larger samples are required for the detection and 
+comparison of smaller effects of PE, ICBT and TAU on diurnal cortisol levels.
+
+DOI: 10.1159/000494699
+PMCID: PMC6388436
+PMID: 30815455

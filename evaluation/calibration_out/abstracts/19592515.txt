@@ -1,0 +1,35 @@
+1. Psychosom Med. 2009 Sep;71(7):725-32. doi: 10.1097/PSY.0b013e3181ad7978. Epub 
+2009 Jul 10.
+
+Association of enjoyable leisure activities with psychological and physical 
+well-being.
+
+Pressman SD(1), Matthews KA, Cohen S, Martire LM, Scheier M, Baum A, Schulz R.
+
+Author information:
+(1)Department of Psychology, University of Kansas, Lawrence, USA.
+
+OBJECTIVE: To examine whether engaging in multiple enjoyable activities was 
+associated with better psychological and physiological functioning. Few studies 
+have examined the health benefits of the enjoyable activities that individuals 
+participate in voluntarily in their free time.
+METHOD: Participants from four different studies (n = 1399 total, 74% female, 
+age = 19-89 years) completed a self-report measure (Pittsburgh Enjoyable 
+Activities Test (PEAT)) assessing their participation in ten different types of 
+leisure activities as well as measures assessing positive and negative 
+psychosocial states. Resting blood pressure, cortisol (over 2 days), body mass 
+index, waist circumference, and perceived physiological functioning were 
+assessed.
+RESULTS: Higher PEAT scores were associated with lower blood pressure, total 
+cortisol, waist circumference, and body mass index, and perceptions of better 
+physical function. These associations withstood controlling for demographic 
+measures. The PEAT was correlated with higher levels of positive psychosocial 
+states and lower levels of depression and negative affect.
+CONCLUSION: Enjoyable leisure activities, taken in the aggregate, are associated 
+with psychosocial and physical measures relevant for health and well-being. 
+Future studies should determine the extent that these behaviors in the aggregate 
+are useful predictors of disease and other health outcomes.
+
+DOI: 10.1097/PSY.0b013e3181ad7978
+PMCID: PMC2863117
+PMID: 19592515 [Indexed for MEDLINE]
