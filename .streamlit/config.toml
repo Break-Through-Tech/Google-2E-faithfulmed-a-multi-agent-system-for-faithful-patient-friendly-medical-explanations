@@ -3,10 +3,10 @@ enableStaticServing = true
 
 [theme]
 base = "light"
-primaryColor = "#2563eb"
-backgroundColor = "#ffffff"
-secondaryBackgroundColor = "#f6f7f9"
-textColor = "#111318"
+primaryColor = "#1b6870"
+backgroundColor = "#f5f8fa"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#263746"
 font = "Inter, 'Inter Fallback', sans-serif"
 
 [[theme.fontFaces]]

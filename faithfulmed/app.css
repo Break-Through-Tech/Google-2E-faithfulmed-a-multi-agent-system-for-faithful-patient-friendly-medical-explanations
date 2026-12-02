@@ -8,11 +8,11 @@
     --fm-border-subtle: #11131814;
     --fm-border-strong: #11131829;
 
-    --fm-text: #111318;
-    --fm-text-muted: #5b6472;
-    --fm-accent: #2563eb;
-    --fm-accent-strong: #1d4ed8;
-    --fm-danger: #b42318;
+    --fm-text: #263746;
+    --fm-text-muted: #526879;
+    --fm-accent: #1b6870;
+    --fm-accent-strong: #15555b;
+    --fm-danger: #a32d3e;
 
     --fm-success: oklch(0.532 0.145 148);
     --fm-success-tint: oklch(0.967 0.022 156);
@@ -158,12 +158,43 @@ p {
        our clamp reaches 52px, where the full -0.05em starts closing the counters. */
     letter-spacing: -0.04em;
     padding-bottom: var(--fm-space-2);
+    position: relative;
+    z-index: 1;
+    color: #ffffff;
+}
+
+.st-key-page_header {
+    position: relative;
+    overflow: hidden;
+    margin-bottom: var(--fm-space-5);
+    padding: var(--fm-space-6) calc(var(--fm-space-6) + var(--fm-space-1));
+    border: 1px solid rgb(255 255 255 / 12%);
+    border-radius: 1.35rem;
+    background: linear-gradient(120deg, #173650 0%, #1b6870 100%);
+    box-shadow: 0 1rem 2.5rem rgb(23 54 80 / 16%);
+}
+
+.st-key-page_header::after {
+    position: absolute;
+    top: -8rem;
+    right: -5rem;
+    width: 18rem;
+    height: 18rem;
+    border: 1px solid rgb(255 255 255 / 14%);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 2rem rgb(255 255 255 / 4%),
+        0 0 0 4rem rgb(255 255 255 / 3%);
+    content: "";
+    pointer-events: none;
 }
 
 .st-key-page_header [data-testid="stMarkdownContainer"] p {
+    position: relative;
+    z-index: 1;
     font-size: var(--fm-font-size);
     line-height: 1.6;
-    color: var(--fm-text-muted);
+    color: #e8f2f3;
     max-width: 60ch;
 }
 
@@ -302,6 +333,7 @@ p {
 
 [data-testid="stForm"] {
     border: 1px solid var(--fm-border-subtle);
+    border-top: 3px solid var(--fm-danger);
     border-radius: var(--fm-radius-lg);
     padding: var(--fm-space-5);
     background: var(--fm-surface-1);
