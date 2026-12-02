@@ -2,6 +2,7 @@
 
 import asyncio
 import json
+from html import escape
 from pathlib import Path
 import streamlit as st
 from textstat import textstat
@@ -150,51 +151,61 @@ def journey_tone(result: PipelineResult) -> str:
     return ""
 
 
-def build_meter_html(result: PipelineResult) -> str:
-    """The journey as one measure: what is happening, how far, and how many settled.
+def build_journey_html(result: PipelineResult) -> str:
+    """Render the journey cards as one stable HTML block for progress updates."""
 
-    Returned as a single block on purpose. display_progress is rewritten into an
-    st.empty placeholder on every stage event, and a block count that changes
-    between writes is what crashed the page before.
-    """
     states = journey_states(result)
     settled = sum(1 for state in states if state in {"is-done", "is-skipped"})
     total = len(states)
-    if result.phase == "running" and not any(state == "is-live" for state in states):
-        states[0] = "is-live"
-
-    segments = "".join(
-        f'<span class="fm-meter-seg {state}"></span>' for state in states
-    )
-    # The headline only shows a stage for as long as that stage runs, and the
-    # readability stage is over in seconds. These labels sit in the same grid as
-    # the segments, so a finished run can still be read stage by stage.
-    labels = "".join(
-        f'<span class="fm-meter-label">{STAGE_LABELS.get(stage, stage)}</span>'
-        for stage in STAGE_OUTPUTS
-    )
     spoken = ", ".join(
         f"{STAGE_LABELS.get(stage, stage)} {JOURNEY_STATE_WORDS[state]}"
         for stage, state in zip(STAGE_OUTPUTS, states)
     )
     stage_class = f"fm-meter-stage {journey_tone(result)}".strip()
+    cards = []
+    status_labels = {
+        "is-done": "Output received",
+        "is-live": "Running",
+        "is-failed": "Failed",
+        "is-skipped": "Skipped",
+        "is-empty": "No output",
+        "is-waiting": "Waiting",
+    }
+    for index, (stage, state) in enumerate(zip(STAGE_OUTPUTS, states), start=1):
+        label = STAGE_LABELS.get(stage, stage)
+        count = len(result.outputs.get(stage, []))
+        if state == "is-skipped":
+            detail = "No revision requested."
+        elif count:
+            detail = f"{count} output(s) received"
+        else:
+            detail = STAGE_DESCRIPTIONS[stage]
+        cards.append(
+            f'<article class="fm-stage-card stage-{index} {state}" role="listitem">'
+            f'<span class="fm-stage-step">STEP {index:02d}</span>'
+            f'<h4 class="fm-stage-name">{escape(label)}</h4>'
+            f'<span class="fm-stage-status">{status_labels[state]}</span>'
+            f'<p class="fm-stage-detail">{escape(detail)}</p>'
+            "</article>"
+        )
     return (
-        '<div class="fm-meter">'
-        '<div class="fm-meter-head">'
+        '<div class="fm-journey">'
+        '<div class="fm-journey-summary">'
         f'<span class="{stage_class}">{journey_icon(result)}'
-        f'<span>{journey_headline(result)}</span></span>'
+        f'<span>{escape(journey_headline(result))}</span></span>'
         f'<span class="fm-meter-count">{settled} of {total}</span>'
         "</div>"
-        f'<div class="fm-meter-bar" role="img" aria-label="Pipeline stages: {spoken}">'
-        f"{segments}</div>"
-        f'<div class="fm-meter-labels" aria-hidden="true">{labels}</div>'
+        f'<div class="fm-journey-grid" role="list" aria-label="Pipeline stages: {escape(spoken)}">'
+        f'{"".join(cards)}</div>'
+        '<p class="fm-journey-note">Verifier and Refiner may repeat up to twice; '
+        "a green badge means output was received, not that it was approved.</p>"
         "</div>"
     )
 
 
 def display_progress(result: PipelineResult) -> None:
     st.subheader("Pipeline journey")
-    st.markdown(build_meter_html(result), unsafe_allow_html=True)
+    st.markdown(build_journey_html(result), unsafe_allow_html=True)
 
 
 def display_verifier_report(result: PipelineResult) -> None:
