@@ -1,10 +1,15 @@
-# Run FaithfulMed in ADK Web
+# Run FaithfulMed locally
 
-Use this guide to run the agents locally in your browser. ADK Web is for development, not patient use or production.
+Use this guide to run the Streamlit visualizer or ADK Web locally in your
+browser. Both are prototypes for development and not production-ready.
+Use only fictional or approved de-identified notes; submitted text will be sent to
+the configured model provider.
 
 ## Demo
 
 https://github.com/user-attachments/assets/fda67231-eaf5-4f94-ba2d-e0eb15db6356
+
+https://github.com/user-attachments/assets/f2e23de4-1697-4884-84ef-42809a5a5653
 
 ## 1. Open the project
 
@@ -73,24 +78,92 @@ A tiny `chroma.sqlite3` (a few hundred KB) with no collections is an empty datab
 
 Expected layout:
 
-```text
+```
 Google-2E/
-  .env
-  requirements.txt
-  chroma/
-    chroma.sqlite3
-    ...other folders...
-  faithfulmed/
-    __init__.py
-    agent.py
-    adk_pipeline.py
-    retrieval_utils.py
-    medlineplus_aliases.json
-    agents/
+├── README.md                     
+├── DEMO.md                        # This file
+├── Challenge-Project-Overview.md 
+├── SUCCESS_RUBRIC.md             
+├── requirements.txt              
+├── .env
+├── streamlit_app.py
+│
+├── faithfulmed/
+│   ├── agent.py 
+│   ├── adk_pipeline.py
+│   ├── retrieval_utils.py
+│   ├── readability_scores.py
+│   ├── pipeline_ui.py
+│   ├── app.css 
+│   ├── icons.py 
+│   ├── medlineplus_aliases.json 
+│   │
+│   └── agents/
+│       ├── extractor.py
+│       ├── simplifier.py
+│       ├── verifier.py
+│       ├── refiner.py
+│       └── readability.py
+│
+├── notebooks/ 
+│   ├── eval_harness.py  
+│   ├── eda_medaesqa.ipynb
+│   ├── medlineplus_eda.ipynb
+│   ├── mt_samples_eda.ipynb
+│   ├── final-single-gemini-baseline.ipynb
+│   └── ...
+│
+├── data/
+│   ├── README.md
+│   ├── medaesqa_v1.json
+│   └── retrieval_docs_medlineplus_chunked.jsonl
+│
+├── evaluation/
+│   └── ...
+│
+└── chroma/
+    ├── chroma.sqlite3
+    └── ...other folders...
 ```
 
 The default collection is `medical_docs`. Do not create an empty database or rebuild the index just to launch ADK Web.
 For a database stored elsewhere, set `FAITHFULMED_CHROMA_PATH` to its absolute folder path before starting the server.
+
+## Run the Streamlit visualizer
+
+After completing steps 1–4, start the app from the repository root using the
+Python executable in your virtual environment:
+
+### Windows PowerShell
+
+```powershell
+& ".\.venv\Scripts\python.exe" -m streamlit run streamlit_app.py
+```
+
+### Git Bash on Windows
+
+```bash
+./.venv/Scripts/python.exe -m streamlit run streamlit_app.py
+```
+
+### macOS or Linux
+
+```bash
+./.venv/bin/python -m streamlit run streamlit_app.py
+```
+
+If you created your environment at a different location, substitute its Python
+executable. For example, with the short Windows environment above, use
+`C:/fm-venv/Scripts/python.exe -m streamlit run streamlit_app.py` in Git Bash.
+
+Open the local URL printed by Streamlit, usually `http://localhost:8501`. The
+app starts with a fictional sample note. Select **Run pipeline** to see stage
+progress, the explanation, readability estimates, and the latest verifier
+report. Stop the server with **Ctrl+C**. Restart it after changing the theme.
+
+Scores are automated estimates, not proof of clinical accuracy or patient
+understanding. A final refinement at the iteration limit may not be checked
+again by the verifier; the interface warns when the report and final text differ.
 
 ## 5. Start ADK Web
 
