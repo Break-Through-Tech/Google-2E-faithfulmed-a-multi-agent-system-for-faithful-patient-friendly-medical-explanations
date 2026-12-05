@@ -1,6 +1,7 @@
 # OS / editor
 .DS_Store
 .ipynb_checkpoints/
+.vscode
 
 # Python
 __pycache__/
@@ -35,3 +36,4 @@ chroma/
 .adk/
 
 runs/
+
