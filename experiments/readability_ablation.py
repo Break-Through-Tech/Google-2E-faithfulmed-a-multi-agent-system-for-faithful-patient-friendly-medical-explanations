@@ -19,7 +19,7 @@ import uuid
 from pathlib import Path
 
 import pandas as pd
-from textstat import textstat
+from faithfulmed.readability_scores import score_readability
 
 from google.adk.runners import Runner
 from google.adk.sessions import InMemorySessionService
@@ -181,22 +181,14 @@ async def run_with_retries(
 # Safe result and metric helpers
 # --------------------------------------------------
 
-def safe_reading_grade(text):
+def safe_readability_scores(text):
     if not text or not text.strip():
-        return None
+        return None, None
     try:
-        return round(textstat.flesch_kincaid_grade(text), 2)
+        scores = score_readability(text)
+        return round(scores.grade, 2), round(scores.smog, 2)
     except (AttributeError, ValueError, ZeroDivisionError):
-        return None
-
-
-def safe_smog(text):
-    if not text or not text.strip():
-        return None
-    try:
-        return round(textstat.smog_index(text), 2)
-    except (AttributeError, ValueError, ZeroDivisionError):
-        return None
+        return None, None
 
 
 def save_results(results):
@@ -223,6 +215,7 @@ def load_results():
 def evaluate_output(case_id, name, source, result):
     output = result["output"] or ""
     verdict = result["verdict"]
+    reading_grade, smog_score = safe_readability_scores(output)
 
     return {
         "case_id": case_id,
@@ -233,8 +226,8 @@ def evaluate_output(case_id, name, source, result):
             result["latency_seconds"],
             2,
         ),
-        "reading_grade": safe_reading_grade(output),
-        "smog_score": safe_smog(output),
+        "reading_grade": reading_grade,
+        "smog_score": smog_score,
         "output_word_count": (
             len(output.split()) if output else 0
         ),

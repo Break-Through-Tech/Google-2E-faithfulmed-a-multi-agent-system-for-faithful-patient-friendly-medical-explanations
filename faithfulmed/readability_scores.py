@@ -1,8 +1,7 @@
 """Readability estimates for the final explanation.
 
 This module only measures text. The agent that rewrites text lives in
-`faithfulmed/agents/readability.py`; both use these scores so there is one definition
-of what a reading grade is.
+`faithfulmed/agents/readability.py`
 """
 from dataclasses import dataclass
 
@@ -14,11 +13,7 @@ class ReadabilityScores:
     smog: float
 
 def score_readability(text: str) -> ReadabilityScores:
-    """Score a text with the Flesch-Kincaid grade level and the SMOG index.
-
-    These are the definitions the evaluation harness in `notebooks/eval_harness.py`
-    reports, so an exported evaluation grade and an app grade are the same number.
-    """
+    """Score a text with the Flesch-Kincaid grade level and the SMOG index."""
     word_count = textstat.lexicon_count(text, removepunct=True)
     if word_count == 0:
         raise ValueError("The final explanation contains no words to score.")
