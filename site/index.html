@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FaithfulMed</title>
+<meta name="description" content="Five agents turn a clinical note into a faithful, plain-language explanation.">
+<link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Break Through Tech AI Studio &middot; Google</p>
+      <h1>FaithfulMed</h1>
+      <p class="lede">Five agents turn a clinical note into a plain-language explanation that stays true to the note.</p>
+      <div class="actions">
+        {{APP_BUTTON}}
+        <a class="btn {{REPO_CLASS}}" href="{{REPO_URL}}">View code</a>
+      </div>
+    </div>
+    <img class="shot" src="assets/app.png" width="2436" height="1697"
+         alt="The FaithfulMed app: a note, the five-stage journey, the patient explanation, readability and verifier scores.">
+  </div>
+</header>
+
+<main>
+  <section class="wrap">
+    <h2>Pipeline</h2>
+    <ol class="stages">
+      <li><span class="icon">{{ICON_Extractor}}</span><h3>Extractor</h3><p>Pulls each fact from the note with a source quote.</p></li>
+      <li><span class="icon">{{ICON_Simplifier}}</span><h3>Simplifier</h3><p>Drafts plain language, grounded in MedlinePlus passages.</p></li>
+      <li><span class="icon">{{ICON_readability}}</span><h3>Readability</h3><p>Measures grade level and rewrites toward grade 8.</p></li>
+      <li><span class="icon">{{ICON_Verifier}}</span><h3>Verifier</h3><p>Checks every claim against the extracted facts.</p></li>
+      <li><span class="icon">{{ICON_Refiner}}</span><h3>Refiner</h3><p>Repairs flagged claims, up to two passes.</p></li>
+    </ol>
+  </section>
+
+  <section class="wrap">
+    <h2>Results</h2>
+    <p class="note">46 clinical notes, 1,155 facts. Scores are the Verifier's judgments.</p>
+    <div class="stats">
+      <div class="stat">
+        <p class="label">Outputs with a hallucination</p>
+        <p class="value">2%</p>
+        <p class="compare">Single model: 13% &middot; target under 10%</p>
+      </div>
+      <div class="stat">
+        <p class="label">Outputs at grade 8 or below</p>
+        <p class="value">83%</p>
+        <p class="compare">Single model: 30% &middot; target 80%</p>
+      </div>
+      <div class="stat">
+        <p class="label">Faithfulness</p>
+        <p class="value">95%</p>
+        <p class="compare">Single model: 95% &middot; target 85%</p>
+      </div>
+    </div>
+    <table>
+      <thead>
+        <tr><th>Stage</th><th>Notes</th><th>Hallucination</th><th>Faithfulness</th><th>Grade &le; 8</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Simplifier</td><td>46</td><td>7%</td><td>96%</td><td>65%</td></tr>
+        <tr><td>Readability</td><td>46</td><td>17%</td><td>94%</td><td>83%</td></tr>
+        <tr><td>Refiner, pass 1</td><td>10</td><td>20%</td><td>98%</td><td>80%</td></tr>
+        <tr class="em"><td>Final</td><td>46</td><td>2%</td><td>95%</td><td>83%</td></tr>
+        <tr><td>Single model</td><td>46</td><td>13%</td><td>95%</td><td>30%</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Refiner rows count only the notes the Verifier sent back. Source: <a href="{{REPO_URL}}/blob/main/evaluation/error_analysis_out/report.md">error analysis report</a>.</p>
+  </section>
+
+  <section class="wrap">
+    <h2>Team</h2>
+    <ul class="team">
+      <li>Claudia Jimenez</li><li>Hoang Ngo</li><li>Sarada Varshini</li><li>Katelyn Louie</li>
+      <li>Tionge Kabwe</li><li>Milka Zekarias</li><li>Samuel Tuffour</li><li>Jaiden Ha</li>
+    </ul>
+    <p class="note">Coach: Jenna Hunte</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>A research prototype. Not medical advice. Use fictional or de-identified notes.</p>
+</footer>
+</body>
+</html>

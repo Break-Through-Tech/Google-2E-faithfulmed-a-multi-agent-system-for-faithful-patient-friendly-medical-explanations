@@ -1,0 +1,152 @@
+@font-face {
+  font-family: Inter;
+  src: url("assets/inter.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --bg: #f5f8fa;
+  --surface: #ffffff;
+  --text: #263746;
+  --muted: #526879;
+  --accent: #1b6870;
+  --accent-strong: #15555b;
+  --border: #11131814;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 400 1rem/1.55 Inter, system-ui, sans-serif;
+  font-feature-settings: "cv01", "ss03";
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap { width: min(1120px, 100% - 3rem); margin-inline: auto; }
+
+a { color: var(--accent); }
+
+/* Hero */
+.hero { padding: 4rem 0 2rem; overflow: hidden; }
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 2rem;
+  align-items: center;
+}
+.eyebrow { margin: 0 0 .75rem; color: var(--muted); font-size: .8125rem; font-weight: 500; }
+h1 {
+  margin: 0;
+  color: var(--accent);
+  font-size: clamp(2.5rem, 5vw, 3.75rem);
+  font-weight: 700;
+  letter-spacing: -.02em;
+  line-height: 1.05;
+}
+.lede { margin: 1rem 0 2rem; font-size: 1.1875rem; max-width: 30ch; text-wrap: pretty; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 1.25rem;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color .15s ease, color .15s ease;
+}
+.btn.primary { background: var(--accent); color: #fff; }
+.btn.primary:hover { background: var(--accent-strong); }
+.btn:not(.primary):hover { background: #1b68700f; }
+.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.shot { width: 100%; height: auto; display: block; }
+
+/* Sections */
+main section { padding: 3rem 0; }
+h2 { margin: 0 0 1.5rem; font-size: 1.5rem; font-weight: 650; letter-spacing: -.01em; }
+h3 { margin: 0 0 .25rem; font-size: 1rem; font-weight: 600; }
+.note { color: var(--muted); font-size: .875rem; margin: 0 0 1rem; }
+
+.stages {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
+}
+.stages li, .stat, table {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.stages li { padding: 1.25rem; }
+.stages p { margin: 0; color: var(--muted); font-size: .9375rem; }
+.icon {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  margin-bottom: .75rem;
+  border-radius: 10px;
+  background: #1b687014;
+  color: var(--accent);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.stat { padding: 1.25rem; }
+.stat p { margin: 0; }
+.label { color: var(--muted); font-size: .875rem; }
+.value {
+  color: var(--accent);
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -.02em;
+  font-variant-numeric: tabular-nums;
+}
+.compare { color: var(--muted); font-size: .8125rem; }
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  font-variant-numeric: tabular-nums;
+}
+th, td { padding: .75rem 1.25rem; text-align: right; }
+th:first-child, td:first-child { text-align: left; }
+th { color: var(--muted); font-size: .8125rem; font-weight: 500; border-bottom: 1px solid var(--border); }
+tbody tr + tr td { border-top: 1px solid var(--border); }
+tr.em td { font-weight: 600; color: var(--accent); background: #1b68700a; }
+
+.team {
+  list-style: none;
+  margin: 0 0 .75rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .5rem 1rem;
+}
+
+footer { padding: 2rem 0 3rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .875rem; }
+
+@media (max-width: 860px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .stages { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stats { grid-template-columns: 1fr; }
+  .team { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  th, td { padding: .625rem .75rem; }
+}

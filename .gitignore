@@ -12,6 +12,7 @@ env/
 
 # Secrets
 .env
+.streamlit/secrets.toml
 *.key
 
 # Data — download locally per data/README.md
@@ -37,3 +38,6 @@ chroma/
 
 runs/
 
+
+# GitHub Pages build output
+_site/

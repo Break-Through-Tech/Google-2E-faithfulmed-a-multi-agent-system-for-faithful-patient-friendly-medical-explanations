@@ -87,8 +87,12 @@ The full guide, with commands for each platform and a troubleshooting table, is 
 
 - Python 3.11 or newer.
 - A Google AI Studio API key, free tier included: https://aistudio.google.com
-- The prepared Chroma vector database, which you request from the team.
+- The prepared Chroma vector database, which you request from the team, or build it yourself with `python -m faithfulmed.build_index` (about 2,400 embedding calls).
 - The packages in `requirements.txt`: `google-adk`, `google-genai`, `chromadb`, `streamlit`, `pandas`, `textstat`.
+
+### Deployment
+
+The project page deploys to GitHub Pages and the live app to Streamlit Community Cloud. See [DEPLOY.md](DEPLOY.md).
 
 ### Important notes
 

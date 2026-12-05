@@ -2,6 +2,7 @@
 
 import asyncio
 import json
+import os
 from html import escape
 from pathlib import Path
 import streamlit as st
@@ -363,9 +364,32 @@ def display_results(result: PipelineResult) -> None:
                 display_value(value, formatted_text=stage in {"Refiner", "readability"})
 
 
+def load_cloud_secret() -> None:
+    """On Streamlit Community Cloud the key lives in st.secrets, not in .env."""
+    if os.environ.get("GEMINI_API_KEY"):
+        return
+    try:
+        key = st.secrets.get("GEMINI_API_KEY")
+    except Exception:  # no secrets file when running locally
+        key = None
+    if key:
+        os.environ["GEMINI_API_KEY"] = str(key)
+
+
+@st.cache_resource(show_spinner="Building the MedlinePlus index (first start only)…")
+def prepare_index() -> bool:
+    """A fresh deploy has no chroma/ folder; build it once per server process."""
+    from faithfulmed.build_index import ensure_index
+
+    return ensure_index()
+
+
 st.set_page_config(page_title="FaithfulMed", layout="wide")
 styles = Path(__file__).resolve().parent / "faithfulmed" / "app.css"
 st.markdown(f"<style>{styles.read_text(encoding='utf-8')}</style>", unsafe_allow_html=True)
+load_cloud_secret()
+if os.environ.get("GEMINI_API_KEY"):
+    prepare_index()
 with st.container(key="page_header"):
     st.title("FaithfulMed")
     st.write("Explore how a clinical note moves through the multi-agent pipeline.")
