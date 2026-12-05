@@ -182,10 +182,10 @@ class StreamlitAppTests(unittest.TestCase):
             self.assertFalse(app.exception)
             journey = next(
                 item.value for item in app.markdown
-                if '<div class="fm-journey-grid"' in item.value
+                if '<div class="fm-meter"' in item.value
             )
-            self.assertIn("fm-stage-card stage-5 is-skipped", journey)
-            self.assertIn(">Skipped<", journey)
+            self.assertIn("fm-meter-seg is-skipped", journey)
+            self.assertIn("Refiner skipped", journey)
             self.assertIn("No revision requested.", journey)
             # A skipped stage is settled, not outstanding: two done plus the skip.
             self.assertIn("3 of 5", journey)
@@ -201,13 +201,13 @@ class StreamlitAppTests(unittest.TestCase):
             app.button[0].click().run()
             journey = next(
                 item.value for item in app.markdown
-                if '<div class="fm-journey-grid"' in item.value
+                if '<div class="fm-meter"' in item.value
             )
             self.assertIn("Stopped at Verifier", journey)
-            self.assertIn("fm-stage-card stage-4 is-failed", journey)
+            self.assertIn("fm-meter-seg is-failed", journey)
             # Unreached stages stay waiting; only a completed run can skip the refiner.
-            self.assertNotIn("fm-stage-card stage-5 is-skipped", journey)
-            self.assertIn("fm-stage-card stage-5 is-waiting", journey)
+            self.assertNotIn("fm-meter-seg is-skipped", journey)
+            self.assertIn("Refiner waiting", journey)
 
     def test_success_and_failure_show_actual_outputs(self):
         explanation = (
@@ -230,11 +230,11 @@ class StreamlitAppTests(unittest.TestCase):
             # The journey marks completion without adding a separate status banner.
             journey = next(
                 item.value for item in app.markdown
-                if '<div class="fm-journey-grid"' in item.value
+                if '<div class="fm-meter"' in item.value
             )
             self.assertIn("fm-meter-stage is-live", journey)
             self.assertIn(">Complete<", journey)
-            self.assertIn("fm-stage-card stage-1 is-done", journey)
+            self.assertIn("fm-meter-seg is-done", journey)
             self.assertIn(explanation, [item.value for item in app.markdown])
             self.assertEqual(app.metric[0].value, f"{textstat.flesch_kincaid_grade(explanation):.2f}")
             self.assertEqual(app.metric[1].value, f"{textstat.flesch_reading_ease(explanation):.2f}")

@@ -95,15 +95,21 @@ JOURNEY_STATE_WORDS = {
 
 
 def journey_states(result: PipelineResult) -> list[str]:
-    """One CSS state per stage, in pipeline order."""
+    """One CSS state per stage, in pipeline order.
+
+    A stage that has already produced output keeps that settled state even while
+    the Verifier/Refiner loop runs it again. Checking the output before the active
+    stage is what stops the bar emptying a segment it just filled: a run that is
+    nearly complete must never appear to un-complete itself.
+    """
     states = []
     for stage in STAGE_OUTPUTS:
         if result.active_stage == stage and result.phase == "failed":
             states.append("is-failed")
-        elif result.active_stage == stage and result.phase == "running":
-            states.append("is-live")
         elif result.outputs.get(stage):
             states.append("is-done")
+        elif result.active_stage == stage and result.phase == "running":
+            states.append("is-live")
         elif stage == "Refiner" and refiner_was_skipped(result):
             states.append("is-skipped")
         elif result.phase == "completed":
@@ -111,6 +117,15 @@ def journey_states(result: PipelineResult) -> list[str]:
         else:
             states.append("is-waiting")
     return states
+
+
+def stage_is_revisiting(result: PipelineResult, stage: str, state: str) -> bool:
+    """True when a settled stage is working again inside the revision loop."""
+    return (
+        result.phase == "running"
+        and result.active_stage == stage
+        and state == "is-done"
+    )
 
 
 def journey_headline(result: PipelineResult) -> str:
@@ -126,7 +141,13 @@ def journey_headline(result: PipelineResult) -> str:
         if result.active_stage:
             # A stage that has been announced but has no output yet still reads live,
             # so the bar pulses from the first moment of a run rather than stalling.
-            return STAGE_LABELS.get(result.active_stage, result.active_stage)
+            label = STAGE_LABELS.get(result.active_stage, result.active_stage)
+            earlier = len(result.outputs.get(result.active_stage, []))
+            if earlier:
+                # The Verifier/Refiner loop is running this stage again. Naming the
+                # pass explains why a filled bar is still moving.
+                return f"{label}, pass {earlier + 1}"
+            return label
         return "Preparing"
     return "Not started"
 
@@ -151,61 +172,78 @@ def journey_tone(result: PipelineResult) -> str:
     return ""
 
 
-def build_journey_html(result: PipelineResult) -> str:
-    """Render the journey cards as one stable HTML block for progress updates."""
+def stage_detail(
+    result: PipelineResult, stage: str, state: str, revisiting: bool = False
+) -> str:
+    """The line under a stage name: what it does, or what it produced."""
+    count = len(result.outputs.get(stage, []))
+    if revisiting:
+        return "Running again; earlier output kept."
+    if state == "is-skipped":
+        return "No revision requested."
+    if state == "is-live":
+        return "Running now."
+    if state == "is-failed":
+        return "Stopped here."
+    if count:
+        return f"{count} output(s) received"
+    return STAGE_DESCRIPTIONS[stage]
 
+
+def build_meter_html(result: PipelineResult) -> str:
+    """The journey as one measure: what is happening, how far, and what each stage did.
+
+    Returned as a single block on purpose. display_progress is rewritten into an
+    st.empty placeholder on every stage event, and a block count that changes
+    between writes is what crashed the page before.
+    """
     states = journey_states(result)
+    revisits = [
+        stage_is_revisiting(result, stage, state)
+        for stage, state in zip(STAGE_OUTPUTS, states)
+    ]
     settled = sum(1 for state in states if state in {"is-done", "is-skipped"})
     total = len(states)
     spoken = ", ".join(
-        f"{STAGE_LABELS.get(stage, stage)} {JOURNEY_STATE_WORDS[state]}"
-        for stage, state in zip(STAGE_OUTPUTS, states)
+        f"{STAGE_LABELS.get(stage, stage)} "
+        f"{'running again' if revisit else JOURNEY_STATE_WORDS[state]}"
+        for stage, state, revisit in zip(STAGE_OUTPUTS, states, revisits)
+    )
+    segments = "".join(
+        f'<span class="fm-meter-seg {state}{" is-revisiting" if revisit else ""}"></span>'
+        for state, revisit in zip(states, revisits)
+    )
+    # The bar and the labels are hidden from assistive technology because the
+    # spoken label above already states every stage and its outcome. The visible
+    # detail lines keep the same information readable on screen.
+    rows = "".join(
+        f'<li class="fm-meter-label {state}{" is-revisiting" if revisit else ""}">'
+        f'<span class="fm-meter-label-name">{escape(STAGE_LABELS.get(stage, stage))}</span>'
+        f'<span class="fm-meter-label-detail">'
+        f"{escape(stage_detail(result, stage, state, revisit))}</span>"
+        "</li>"
+        for stage, state, revisit in zip(STAGE_OUTPUTS, states, revisits)
     )
     stage_class = f"fm-meter-stage {journey_tone(result)}".strip()
-    cards = []
-    status_labels = {
-        "is-done": "Output received",
-        "is-live": "Running",
-        "is-failed": "Failed",
-        "is-skipped": "Skipped",
-        "is-empty": "No output",
-        "is-waiting": "Waiting",
-    }
-    for index, (stage, state) in enumerate(zip(STAGE_OUTPUTS, states), start=1):
-        label = STAGE_LABELS.get(stage, stage)
-        count = len(result.outputs.get(stage, []))
-        if state == "is-skipped":
-            detail = "No revision requested."
-        elif count:
-            detail = f"{count} output(s) received"
-        else:
-            detail = STAGE_DESCRIPTIONS[stage]
-        cards.append(
-            f'<article class="fm-stage-card stage-{index} {state}" role="listitem">'
-            f'<span class="fm-stage-step">STEP {index:02d}</span>'
-            f'<h4 class="fm-stage-name">{escape(label)}</h4>'
-            f'<span class="fm-stage-status">{status_labels[state]}</span>'
-            f'<p class="fm-stage-detail">{escape(detail)}</p>'
-            "</article>"
-        )
     return (
-        '<div class="fm-journey">'
-        '<div class="fm-journey-summary">'
+        '<div class="fm-meter">'
+        '<div class="fm-meter-head">'
         f'<span class="{stage_class}">{journey_icon(result)}'
         f'<span>{escape(journey_headline(result))}</span></span>'
         f'<span class="fm-meter-count">{settled} of {total}</span>'
         "</div>"
-        f'<div class="fm-journey-grid" role="list" aria-label="Pipeline stages: {escape(spoken)}">'
-        f'{"".join(cards)}</div>'
-        '<p class="fm-journey-note">Verifier and Refiner may repeat up to twice; '
-        "a green badge means output was received, not that it was approved.</p>"
+        f'<div class="fm-meter-bar" role="img" aria-label="Pipeline stages: {escape(spoken)}">'
+        f"{segments}</div>"
+        f'<ol class="fm-meter-labels" aria-hidden="true">{rows}</ol>'
+        '<p class="fm-journey-note">Verifier and Refiner may repeat up to twice. '
+        "Output received means a stage returned a result, not that it was approved.</p>"
         "</div>"
     )
 
 
 def display_progress(result: PipelineResult) -> None:
     st.subheader("Pipeline journey")
-    st.markdown(build_journey_html(result), unsafe_allow_html=True)
+    st.markdown(build_meter_html(result), unsafe_allow_html=True)
 
 
 def display_verifier_report(result: PipelineResult) -> None:
@@ -325,7 +363,7 @@ def display_results(result: PipelineResult) -> None:
                 display_value(value, formatted_text=stage in {"Refiner", "readability"})
 
 
-st.set_page_config(page_title="FaithfulMed", page_icon="🩺", layout="wide")
+st.set_page_config(page_title="FaithfulMed", layout="wide")
 styles = Path(__file__).resolve().parent / "faithfulmed" / "app.css"
 st.markdown(f"<style>{styles.read_text(encoding='utf-8')}</style>", unsafe_allow_html=True)
 with st.container(key="page_header"):
