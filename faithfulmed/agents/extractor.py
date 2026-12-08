@@ -477,6 +477,49 @@ def extract_atoms(
     return ExtractionRecord(atoms=kept, review_warnings=review_warnings)
 
 
+
+def extract_atoms_no_validation(
+    source_text: str,
+    model: str = MODEL,
+    send: Optional[Callable[[str, str], str]] = None,
+) -> ExtractionRecord:
+    """
+    Extract atoms without custom source validation, correction, or atom dropping.
+
+    Uses the same extraction instruction, structured output schema, and source
+    prompt as extract_atoms(), but makes only one extraction attempt.
+    """
+
+    if not source_text.strip():
+        raise ExtractorError("Source note must not be blank.")
+
+    sender = send or live_send
+
+    # Same prompt as the original Extractor
+    prompt = f"SOURCE:\n{source_text}"
+
+    # One model request; no correction attempt
+    reply_text = sender(prompt, model)
+
+    # Retain Pydantic structured-output parsing
+    extraction = parse_reply(reply_text)
+
+    if extraction is None:
+        raise ExtractorError(
+            "The Extractor returned an invalid structured response."
+        )
+
+    # Assign IDs and attempt to locate quotes, but do not check them
+    spans = assign_spans(source_text, extraction.atoms)
+    stored_atoms = build_stored_atoms(extraction.atoms, spans)
+
+    # Keep every returned atom
+    return ExtractionRecord(
+        atoms=stored_atoms,
+        review_warnings=[],
+    )
+
+
 # Hand off the file
 def save_extraction(doc_id: str, record: ExtractionRecord, out_dir: Path) -> Path:
     """Write one document's atoms to <out_dir>/<doc_id>.json and return the path."""
