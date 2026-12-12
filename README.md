@@ -8,7 +8,7 @@
 | Jenna Hunte      | @jehunte       | Break Through Tech Coach                                                 |
 | Hoang Ngo        | @hoangngo-sudo | Break Through Tech Fellow                                                |
 | Katelyn Louie    | @katelynlouie  | MTSamples EDA, RAG Architecture (ChromaDB/Gemini), Simplifier Agent (Schemas & Ablation)                                               |
-| Tionge Kabwe     | @KettyKay      | Break Through Tech Fellow                                                |
+| Tionge Kabwe     | @KettyKay      | MedAESQA ED, Single-Agent Gemini baseline, Verifier agen, Ablation|
 | Claudia Jimenez  | @cjimenez909   | Break Through Tech Fellow                                                |
 | Milka Zekarias   | @MilkaZek      | Break Through Tech Fellow                                                |
 | Samuel Tuffour   | @samueltuffour | Break Through Tech Fellow                                                |
@@ -163,9 +163,9 @@ Gemini was selected as the baseline to provide a relevant comparison within the 
 
 | Metric | Single-Agent Gemini | FaithfulMed |
 |---|---:|---:|
-| Explanations at grade 8 or below | 30% | 83% |
-| Notes containing hallucinations | 13% | 2% |
-| Faithfulness | 95% | 95% |
+| Explanations at grade 8 or below | 24% | 86% |
+| Notes containing hallucinations | 4% | 12% |
+| Faithfulness | 97% | 98% |
 
 The multi-agent pipeline improved readability by 53 percentage points and reduced the proportion of notes containing hallucinations by 11 percentage points. However, both approaches achieved the same measured faithfulness score, indicating that the benefits of the multi-agent architecture were primarily observed in readability and hallucination reduction.
 
