@@ -15,22 +15,22 @@
 | Jaiden Ha        | @jaidenha      | Break Through Tech Fellow                                                |
 
 
-## The problem
+## Project Overview
 
-Medical documentation is written by clinicians for other clinicians, not for the patients. When patients leave an appointment with clinical notes filled with dense jargon, they are left to bridge a wide health-literacy gap on their own. Too often, that gap leads to misunderstood care plans, missed medications, and worse health outcomes
+Medical documentation is written by clinicians for other clinicians, not for the patients. When patients leave an appointment with clinical notes filled with dense jargon, they are left to bridge a wide health literacy gap on their own. Too often, that gap leads to misunderstood diagnoses and care plans, missed medications, and worse health outcomes.
 
-LLMs are naturally good at translating complex text into plain English, which makes them an obvious candidate for helping patients understand their own records. The catch is that standard generative models also have a habit of smoothing over uncertainty by inventing details the original note never stated. In casual writing, a small hallucination can be an annoyance; in a patient-facing medical tool, an invented symptom can cause real harm.
-
-## Our solution
+LLMs are naturally good at translating complex text into plain English, which makes them an obvious candidate for helping patients understand their own records. The catch is that standard generative models can also tend to hallucinate or invent notes that never existed in the original record. In casual writing, a small hallucination can be an annoyance; in a patient-facing medical tool, an invented symptom can cause real harm.
 
 Instead of asking a single model to do everything at once, FaithfulMed breaks the translation process into five narrow, specialized agents running in a fixed sequence. Because the path never branches unpredictably, every run is deterministic and every transformation can be audited.
 
-Our goal is to produce patient explanations that:
+Our goal is to produce patient explanations that are:
 1. readable at or below an 8th-grade level;
 2. faithful to the source note, with no claim the note does not support;
 3. better than a single prompted model on both counts.
 
-## Core research question
+With FaithfulMed, Google can leverage an agentic system to help close the health literacy gap in the U.S. or even globally, providing millions of patients with medical information that is readable and true to source.
+
+# Core research question
 
 > Does a pipeline of specialized agents produce explanations that are both more readable and more faithful than a single well-prompted LLM, and which agents carry that difference?
 
