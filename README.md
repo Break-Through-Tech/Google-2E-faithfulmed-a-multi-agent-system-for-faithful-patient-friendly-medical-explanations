@@ -30,7 +30,7 @@ Our goal is to produce patient explanations that are:
 
 With FaithfulMed, Google can leverage an agentic system to help close the health literacy gap in the U.S. or even globally, providing millions of patients with medical information that is readable and true to source.
 
-# Core research question
+### Core research question
 
 > Does a pipeline of specialized agents produce explanations that are both more readable and more faithful than a single well-prompted LLM, and which agents carry that difference?
 
