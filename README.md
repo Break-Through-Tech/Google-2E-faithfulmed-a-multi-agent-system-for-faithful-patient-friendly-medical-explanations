@@ -133,6 +133,33 @@ MedAESQA provides human evidence-relation labels for Verifier calibration. MTSam
 
 ## Results and evaluation
 
+### Single-Agent Gemini Baseline
+
+To evaluate the effectiveness of FaithfulMed's multi-agent architecture, we developed a single-agent baseline using Gemini. The baseline provides a reference point for determining whether specialized agents offer measurable improvements over a single LLM call.
+
+Unlike FaithfulMed, which separates extraction, simplification, readability assessment, verification, and refinement into specialized stages, the baseline generates a patient-friendly medical explanation through a single model call.
+
+#### Evaluation Approach
+
+- Evaluated the baseline and multi-agent pipeline using the same 50 MTSamples clinical notes.
+- Compared outputs using readability, faithfulness, and hallucination metrics.
+- Used the Verifier to assess factual consistency and identify unsupported medical claims.
+- Analyzed differences between single-agent generation and the specialized multi-agent architecture.
+
+Gemini was selected as the baseline to provide a relevant comparison within the project's Google AI ecosystem and to investigate the benefits of agent specialization.
+
+#### Baseline Findings
+
+| Metric | Single-Agent Gemini | FaithfulMed |
+|---|---:|---:|
+| Explanations at grade 8 or below | 30% | 83% |
+| Notes containing hallucinations | 13% | 2% |
+| Faithfulness | 95% | 95% |
+
+The multi-agent pipeline improved readability by 53 percentage points and reduced the proportion of notes containing hallucinations by 11 percentage points. However, both approaches achieved the same measured faithfulness score, indicating that the benefits of the multi-agent architecture were primarily observed in readability and hallucination reduction.
+
+**Implementation:** [Single-Agent Gemini Baseline Notebook](notebooks/final-single-gemini-baseline.ipynb)
+
 ### Targets
 
 These targets come from the [success rubric](SUCCESS_RUBRIC.md).
