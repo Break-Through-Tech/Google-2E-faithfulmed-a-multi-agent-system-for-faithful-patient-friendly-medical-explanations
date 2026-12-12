@@ -1,15 +1,15 @@
 # FaithfulMed: A Multi-Agent System for Faithful, Patient-Friendly Medical Explanations
+## Host company: Google
 
 ## Team
 
 | Name             | GitHub handle  | Contribution                                                             |
 |------------------|----------------|--------------------------------------------------------------------------|
 | Jenna Hunte      | @jehunte       | Break Through Tech Coach                                                 |
-| Claudia Jimenez  | @cjimenez909   | Break Through Tech Fellow                                                |
 | Hoang Ngo        | @hoangngo-sudo | Break Through Tech Fellow                                                |
-| Sarada Varshini  | @saraa-siva    | Break Through Tech Fellow                                                |
 | Katelyn Louie    | @katelynlouie  | Break Through Tech Fellow                                                |
 | Tionge Kabwe     | @KettyKay      | Break Through Tech Fellow                                                |
+| Claudia Jimenez  | @cjimenez909   | Break Through Tech Fellow                                                |
 | Milka Zekarias   | @MilkaZek      | Break Through Tech Fellow                                                |
 | Samuel Tuffour   | @samueltuffour | Break Through Tech Fellow                                                |
 | Jaiden Ha        | @jaidenha      | Break Through Tech Fellow                                                |
