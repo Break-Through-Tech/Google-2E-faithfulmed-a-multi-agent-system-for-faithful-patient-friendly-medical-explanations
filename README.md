@@ -7,13 +7,17 @@
 |------------------|----------------|--------------------------------------------------------------------------|
 | Jenna Hunte      | @jehunte       | Break Through Tech Coach                                                 |
 | Hoang Ngo        | @hoangngo-sudo | Break Through Tech Fellow                                                |
-| Katelyn Louie    | @katelynlouie  | Break Through Tech Fellow                                                |
+| Katelyn Louie    | @katelynlouie  | MTSamples EDA, RAG Architecture (ChromaDB/Gemini), Simplifier Agent (Schemas & Ablation)                                               |
 | Tionge Kabwe     | @KettyKay      | Break Through Tech Fellow                                                |
 | Claudia Jimenez  | @cjimenez909   | Break Through Tech Fellow                                                |
 | Milka Zekarias   | @MilkaZek      | Break Through Tech Fellow                                                |
 | Samuel Tuffour   | @samueltuffour | Break Through Tech Fellow                                                |
 | Jaiden Ha        | @jaidenha      | Break Through Tech Fellow                                                |
 
+## Project Highlights
+* Reduced AI hallucinations from **12%** (single Gemini baseline) to **4%** using a 5-agent pipeline
+* Improved patient readability to an 8th-grade level (Flesch-Kincaid 7.87) for **86%** of generated explanations
+* Processed and indexed 2,403 MedlinePlus medical passages into ChromaDB for grounded, factual retrieval
 
 ## Project Overview
 
@@ -108,6 +112,13 @@ These datasets support development and evaluation.
 
 MedAESQA provides human evidence-relation labels for Verifier calibration. MTSamples provides clinical notes for end-to-end simplification experiments.
 
+## Data Exploration & Cleaning
+
+![Data cleaning and preparation flow showing raw, cleaned, and used data counts for MTSamples, MedlinePlus, and MedAESQA](./data_cleaning_chart.png)
+
+*   **MTSamples:** Removed 2,661 duplicate rows and dropped notes under 10 words
+*   **MedlinePlus:** Filtered out Spanish translations and chunked English topics into ~193-word passages
+*   **MedAESQA:** Isolated 100 contradicted claims to create a balanced 400-pair evaluation set
 
 ## Architecture and agents
 
