@@ -8,7 +8,7 @@
 | Jenna Hunte      | @jehunte       | Break Through Tech Coach                                                 |
 | Hoang Ngo        | @hoangngo-sudo | Break Through Tech Fellow                                                |
 | Katelyn Louie    | @katelynlouie  | MTSamples EDA, RAG Architecture (ChromaDB/Gemini), Simplifier Agent (Schemas & Ablation)                                               |
-| Tionge Kabwe     | @KettyKay      | MedAESQA ED, Single-Agent Gemini baseline, Verifier agen, Ablation|
+| Tionge Kabwe     | @KettyKay      | MedAESQA EDA, Single-Agent Gemini baseline, Verifier agen, Ablation|
 | Claudia Jimenez  | @cjimenez909   | Break Through Tech Fellow                                                |
 | Milka Zekarias   | @MilkaZek      | Break Through Tech Fellow                                                |
 | Samuel Tuffour   | @samueltuffour | Break Through Tech Fellow                                                |
