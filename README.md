@@ -6,13 +6,13 @@
 | Name             | GitHub handle  | Contribution                                                             |
 |------------------|----------------|--------------------------------------------------------------------------|
 | Jenna Hunte      | @jehunte       | Break Through Tech Coach                                                 |
-| Hoang Ngo        | @hoangngo-sudo | Break Through Tech Fellow                                                |
+| Hoang Ngo        | @hoangngo-sudo | MedlinePlus & MTSamples EDA, Simplifier Agent (LLM), UI                                               |
 | Katelyn Louie    | @katelynlouie  | MTSamples EDA, RAG Architecture (ChromaDB/Gemini), Simplifier Agent (Schemas & Ablation)                                               |
-| Tionge Kabwe     | @KettyKay      | MedAESQA EDA, Single-Agent Gemini baseline, Verifier agen, Ablation|
-| Claudia Jimenez  | @cjimenez909   | Break Through Tech Fellow                                                |
-| Milka Zekarias   | @MilkaZek      | Break Through Tech Fellow                                                |
-| Samuel Tuffour   | @samueltuffour | Break Through Tech Fellow                                                |
-| Jaiden Ha        | @jaidenha      | Break Through Tech Fellow                                                |
+| Tionge Kabwe     | @KettyKay      | MedAESQA EDA, Single-Agent Gemini Baseline, Verifier Agent, Ablation|
+| Claudia Jimenez  | @cjimenez909   | Success Metrics, Readability Agent, Ablation                                               |
+| Milka Zekarias   | @MilkaZek      | Extractor Agent, Ablation                                               |
+| Samuel Tuffour   | @samueltuffour | Extractor Agent, Pipeline Configuration, UI, Demo                                                |
+| Jaiden Ha        | @jaidenha      | Gemini Baseline, Verifier & Refiner Agent, Evaluation (Error Analysis & Ablation)                                                |
 
 ## Project Highlights
 * Reduced AI hallucinations from **12%** (single Gemini baseline) to **4%** using a 5-agent pipeline
