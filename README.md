@@ -191,15 +191,15 @@ We ran FaithfulMed and a single Gemini call on the same 50 MTSamples notes. 46 f
 
 | Metric | FaithfulMed | One Gemini call | Target |
 |--------|-------------|-----------------|--------|
-| Notes with a hallucination | **2%** | 13% | under 10% |
-| Explanations at grade 8 or below | **83%** | 30% | 80% or more |
+| Notes with a hallucination | **4%** | 12% | under 10% |
+| Explanations at grade 8 or below | **86%** | 24% | 80% or more |
 | Faithfulness | **95%** | 95% | 85% or more |
 
 All three targets are met. Faithfulness is the same as the baseline, so the multi-agent gain shows up in hallucinations and readability, not in the faithfulness score.
 
 **Which stage matters.** Hallucination after each stage: 7% after the Simplifier, 17% after Readability, 2% after the Verifier and Refiner. Pushing the text simpler is where most meaning slipped; the Verifier and Refiner loop is what brings it back under target. On its first pass the Refiner fixed the hallucination in 6 of the 10 notes sent back and introduced none.
 
-**Verifier agreement.** Against the human labels in MedAESQA, the Verifier reached a Cohen's κ of 0.35, below our 0.60 target. Its flags still need a human check.
+**Verifier agreement.** Against the human labels in MedAESQA, the Verifier reached a Cohen's κ of 0.37, below our 0.60 target. Its flags still need a human check.
 
 Full tables, by content type and assertion status, are in `evaluation/error_analysis_out/report.md` (produced by `evaluation/error_analysis.py`).
 
@@ -207,7 +207,7 @@ Full tables, by content type and assertion status, are in `evaluation/error_anal
 
 - **Readability** sometimes shifts tense or certainty ("I will hold" becomes "was held"). The rewrite needs to keep tense, certainty and severity.
 - **Extractor** failed on 4 of 50 notes over near-exact quotes. Mapping close quotes back to the note would let all 50 run.
-- **Verifier** κ is 0.35. Next is a hand check of its flags, then a two-agent debate, aiming for 0.60.
+- **Verifier** κ is 0.37. Next is a hand check of its flags, then a two-agent debate, aiming for 0.60.
 - Stretch goals: Spanish explanations, and comparing Gemini with Gemma.
 
 
