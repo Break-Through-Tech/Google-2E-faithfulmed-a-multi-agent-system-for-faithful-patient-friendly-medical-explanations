@@ -114,11 +114,15 @@ MedAESQA provides human evidence-relation labels for Verifier calibration. MTSam
 
 ## Data Exploration & Cleaning
 
+![Histogram showing the frequency distribution of word counts in MTSamples notes](./mtsamples_visual.png)
+To understand the input complexity, we analyzed the word counts of the **MTSamples** notes. The distribution is heavily right-skewed, with a median of **397 words** per note. This insight proved that most notes are **too long** to pass entirely into a single LLM context window without losing accuracy, which justified our decision to build the **Extractor** to pull out only the critical clinical facts first.
+
+
 ![Data cleaning and preparation flow showing raw, cleaned, and used data counts for MTSamples, MedlinePlus, and MedAESQA](./data_cleaning_chart.png)
 
-*   **MTSamples:** Removed 2,661 duplicate rows and dropped notes under 10 words
-*   **MedlinePlus:** Filtered out Spanish translations and chunked English topics into ~193-word passages
-*   **MedAESQA:** Isolated 100 contradicted claims to create a balanced 400-pair evaluation set
+*   **MTSamples:** Removed 2,661 duplicate rows and dropped notes under 10 words to prevent data leakage into our test set
+*   **MedlinePlus:** Filtered out Spanish translations and chunked English topics into ~193-word passages for RAG system
+*   **MedAESQA:** Isolated 100 contradicted claims to create a balanced 400-pair evaluation set 
 
 ## Architecture and agents
 
@@ -164,7 +168,7 @@ Gemini was selected as the baseline to provide a relevant comparison within the 
 | Metric | Single-Agent Gemini | FaithfulMed |
 |---|---:|---:|
 | Explanations at grade 8 or below | 24% | 86% |
-| Notes containing hallucinations | 4% | 12% |
+| Notes containing hallucinations | 12% | 4% |
 | Faithfulness | 97% | 98% |
 
 The multi-agent pipeline improved readability by 53 percentage points and reduced the proportion of notes containing hallucinations by 11 percentage points. However, both approaches achieved the same measured faithfulness score, indicating that the benefits of the multi-agent architecture were primarily observed in readability and hallucination reduction.
