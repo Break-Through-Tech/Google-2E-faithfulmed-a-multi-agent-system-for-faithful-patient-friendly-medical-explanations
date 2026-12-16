@@ -115,8 +115,16 @@ MedAESQA provides human evidence-relation labels for Verifier calibration. MTSam
 ## Data Exploration & Cleaning
 
 ![Histogram showing the frequency distribution of word counts in MTSamples notes](./mtsamples_visual.png)
+
 To understand the input complexity, we analyzed the word counts of the **MTSamples** notes. The distribution is heavily right-skewed, with a median of **397 words** per note. This insight proved that most notes are **too long** to pass entirely into a single LLM context window without losing accuracy, which justified our decision to build the **Extractor** to pull out only the critical clinical facts first.
 
+![Histogram comparing the word counts of the 1,113 English MedlinePlus documents with the 2,403 passages after chunking](./medlineplus_visual.png)
+
+**MedlinePlus** topic summaries also vary widely in length, from short definitions to topics over 1,000 words. We kept the 1,113 English documents and split each one on sentence boundaries into passages of about **193 words**, the median English topic length. This gave the Simplifier **2,403** passages of a similar size to retrieve from.
+
+![Bar chart comparing the share of each human label in the 7,325 MedAESQA labeled pairs with the balanced 400-pair test set](./medaesqa_visual.png)
+
+**MedAESQA** is heavily imbalanced: of 7,325 labeled sentence-citation pairs, 70% are supported and only **100** (1.4%) are contradicted. A Verifier tested on that mix could score well while missing every contradiction, so we sampled a balanced **400-pair** set (150 supported, 100 contradicted, 150 not supported).
 
 ![Data cleaning and preparation flow showing raw, cleaned, and used data counts for MTSamples, MedlinePlus, and MedAESQA](./data_cleaning_chart.png)
 
